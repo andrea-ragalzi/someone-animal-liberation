@@ -1,0 +1,553 @@
+{
+  "sources": [
+    {
+      "key": "VEGANISMO",
+      "id": "veganism",
+      "links": [
+        {
+          "title": "The Vegan Society, Definition of veganism",
+          "url": "https://www.vegansociety.com/go-vegan/definition-veganism"
+        }
+      ],
+      "kind": "advocacy-resource"
+    },
+    {
+      "key": "COSCIENZA",
+      "id": "consciousness",
+      "links": [
+        {
+          "title": "The New York Declaration on Animal Consciousness, 2024",
+          "url": "https://sites.google.com/nyu.edu/nydeclaration/declaration"
+        }
+      ],
+      "kind": "scientific-assessment",
+      "scope": "Expert declaration. Strength of evidence differs across animal groups."
+    },
+    {
+      "key": "VITELLI",
+      "id": "calves",
+      "links": [
+        {
+          "title": "EFSA, Welfare of calves, 2023",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2023.7896"
+        },
+        {
+          "title": "EFSA: house calves in small groups to improve welfare",
+          "url": "https://www.efsa.europa.eu/en/news/efsa-house-calves-small-groups-improve-welfare"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "LATTE",
+      "id": "dairy",
+      "links": [
+        {
+          "title": "EFSA, Welfare of dairy cows, 2023",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7993"
+        },
+        {
+          "title": "EFSA, Plain language summary: Welfare of dairy cows",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-dairy-cows"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "FINE-CARRIERA",
+      "id": "cull-cows",
+      "links": [
+        {
+          "title": "M. S. Cockram, The welfare of cull dairy cows, 2021",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2590286521000872"
+        }
+      ],
+      "kind": "peer-reviewed-evidence"
+    },
+    {
+      "key": "OVAIOLE",
+      "id": "hens",
+      "links": [
+        {
+          "title": "EFSA, Welfare of laying hens, 2023",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-laying-hens"
+        },
+        {
+          "title": "EFSA, Welfare of laying hens on farm, 2023",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7789"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "DEPOSIZIONE",
+      "id": "laying",
+      "links": [
+        {
+          "title": "University of Maryland Extension, Home Processing and Egg Laying/Handling",
+          "url": "https://extension.umd.edu/resource/home-processing-and-egg-layinghandling"
+        }
+      ],
+      "kind": "practical-recommendation"
+    },
+    {
+      "key": "PULCINI",
+      "id": "chicks",
+      "links": [
+        {
+          "title": "European Commission, Answer to Question E-003166/2023, 13 December 2023 (PDF)",
+          "url": "https://www.europarl.europa.eu/doceo/document/E-9-2023-003166-ASW_EN.pdf"
+        },
+        {
+          "title": "Yan et al., Addressing Two Systemic Bottlenecks in Global Poultry Production: A Review of Non-Destructive Pre-Incubation Freshness and In-Ovo Sex Detection, 2026",
+          "url": "https://www.mdpi.com/2076-2615/16/15/2370",
+          "kind": "peer-reviewed-evidence"
+        }
+      ],
+      "kind": "official-documentation"
+    },
+    {
+      "key": "SUINI",
+      "id": "pigs",
+      "links": [
+        {
+          "title": "EFSA, Welfare of pigs on farm, 2022",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-pigs-farm"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "TRASPORTO-SUINI",
+      "id": "pig-transport",
+      "links": [
+        {
+          "title": "EFSA, Welfare of pigs during transport, 2022",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-pigs-during-transport"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "MACELLAZIONE-SUINI",
+      "id": "pig-slaughter",
+      "links": [
+        {
+          "title": "EFSA, Welfare of pigs at slaughter, 2020",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2020.6148"
+        },
+        {
+          "title": "EFSA, Pigs at slaughter: measures to address welfare concerns",
+          "url": "https://www.efsa.europa.eu/en/news/pigs-slaughter-measures-address-welfare-concerns"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "POLLI",
+      "id": "broilers",
+      "links": [
+        {
+          "title": "EFSA, Welfare of broilers on farm, 2023",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-broilers-farm"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "CATTURE",
+      "id": "bycatch",
+      "links": [
+        {
+          "title": "European Commission, Bycatch",
+          "url": "https://knowledge-for-policy.ec.europa.eu/glossary-item/bycatch_en"
+        }
+      ],
+      "kind": "official-documentation"
+    },
+    {
+      "key": "PESCI",
+      "id": "fish",
+      "links": [
+        {
+          "title": "WOAH, Aquatic animals",
+          "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/aquatic-animals/"
+        },
+        {
+          "title": "WOAH, Aquatic Animal Health Code, section 7 (PDF)",
+          "url": "https://rr-europe.woah.org/app/uploads/2020/08/oie-aqua-code_2019_en.pdf#page=153"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "PELLICCIA",
+      "id": "fur",
+      "links": [
+        {
+          "title": "EFSA, Welfare of animals kept for fur production, 2025",
+          "url": "https://www.efsa.europa.eu/en/infographics/welfare-animals-kept-fur-production"
+        }
+      ],
+      "kind": "scientific-assessment"
+    },
+    {
+      "key": "RICERCA",
+      "id": "research",
+      "links": [
+        {
+          "title": "European Commission, Animals in science",
+          "url": "https://environment.ec.europa.eu/topics/chemicals/animals-science_en"
+        }
+      ],
+      "kind": "official-documentation"
+    },
+    {
+      "key": "NHS",
+      "id": "nhs",
+      "links": [
+        {
+          "title": "NHS, The vegan diet",
+          "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        }
+      ],
+      "kind": "practical-recommendation"
+    },
+    {
+      "key": "DGE",
+      "id": "dge",
+      "links": [
+        {
+          "title": "German Nutrition Society, Update of the DGE position on vegan diet, 2024 (PDF)",
+          "url": "https://www.dge.de/fileadmin/dok/wissenschaft/positionen/DGE_Position-statement_Update_vegan_nutrition_EU_2024_60-84.pdf"
+        }
+      ],
+      "kind": "practical-recommendation"
+    },
+    {
+      "key": "HILDA",
+      "id": "hilda",
+      "kind": "advocacy-resource",
+      "scope": "Rescuer’s account of one named sheep.",
+      "links": [
+        {
+          "title": "Farm Sanctuary, Hilda: The First Animal Rescued by Farm Sanctuary",
+          "url": "https://www.farmsanctuary.org/news-stories/hilda/"
+        }
+      ]
+    },
+    {
+      "key": "PARADOSSO",
+      "id": "meat-paradox",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Experimental findings in a specific study, not a diagnosis of individuals.",
+      "links": [
+        {
+          "title": "Loughnan, Haslam and Bastian, The role of meat consumption in the denial of moral status and mind to meat animals (2010)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20488214/"
+        }
+      ]
+    },
+    {
+      "key": "ETICA",
+      "id": "animal-ethics",
+      "kind": "advocacy-resource",
+      "scope": "Introductory ethical arguments.",
+      "links": [
+        {
+          "title": "Animal Ethics, Speciesism",
+          "url": "https://www.animal-ethics.org/speciesism/"
+        }
+      ]
+    },
+    {
+      "key": "SINGER",
+      "id": "singer-argument",
+      "kind": "philosophical-argument",
+      "scope": "Equal consideration in a consequentialist framework.",
+      "links": [
+        {
+          "title": "Peter Singer, Speciesism and Moral Status (2009)",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9973.2009.01608.x"
+        }
+      ]
+    },
+    {
+      "key": "REGAN",
+      "id": "regan",
+      "kind": "philosophical-argument",
+      "scope": "Inherent value and rights for subjects-of-a-life.",
+      "links": [
+        {
+          "title": "Tom Regan, The Case for Animal Rights (1983, with 2004 preface)",
+          "url": "https://www.ucpress.edu/book/9780520243866/the-case-for-animal-rights"
+        }
+      ]
+    },
+    {
+      "key": "FRANCIONE",
+      "id": "francione",
+      "kind": "philosophical-argument",
+      "scope": "Abolitionist case against treating sentient beings as property.",
+      "links": [
+        {
+          "title": "Gary L. Francione, Introduction to Animal Rights (2000)",
+          "url": "https://tupress.temple.edu/books/introduction-to-animal-rights"
+        }
+      ]
+    },
+    {
+      "key": "FAOSTAT",
+      "id": "faostat",
+      "kind": "official-statistics",
+      "scope": "World, Meat of chickens, fresh or chilled, Producing Animals/Slaughtered, head. Rounded to 72 billion.",
+      "links": [
+        {
+          "title": "FAOSTAT, Crops and Livestock Products, world chicken slaughter, 2019",
+          "url": "https://www.fao.org/faostat/en/#data/QCL"
+        },
+        {
+          "title": "Our World in Data, Land animals slaughtered for meat (FAOSTAT series)",
+          "url": "https://ourworldindata.org/grapher/land-animals-slaughtered-for-meat",
+          "kind": "data-republication"
+        }
+      ]
+    },
+    {
+      "key": "PESCI-ALLEVATI",
+      "id": "farmed-fish-estimate",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Estimated 78–171 billion farmed finfish slaughtered in 2019 from weights and tonnages.",
+      "links": [
+        {
+          "title": "Mood et al., Estimating global numbers of farmed fishes killed for food annually from 1990 to 2019 (2023)",
+          "url": "https://doi.org/10.1017/awf.2023.4"
+        }
+      ]
+    },
+    {
+      "key": "PESCI-SELVATICI",
+      "id": "wild-fish-estimate",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Estimated recorded wild finfish landings, 1.1–2.2 trillion annual average.",
+      "links": [
+        {
+          "title": "Mood and Brooke, Estimating global numbers of fishes caught from the wild annually from 2000 to 2019 (2024)",
+          "url": "https://doi.org/10.1017/awf.2024.7"
+        }
+      ]
+    },
+    {
+      "key": "CAMPI",
+      "id": "crop-deaths",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Reviews evidence and difficulties with extrapolating field deaths.",
+      "links": [
+        {
+          "title": "Fischer and Lamey, Field Deaths in Plant Agriculture (2018)",
+          "url": "https://doi.org/10.1007/s10806-018-9733-8"
+        }
+      ]
+    },
+    {
+      "key": "PIANI",
+      "id": "implementation-intentions",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Evidence on if–then plans across goals and settings.",
+      "links": [
+        {
+          "title": "Sheeran, Listrom and Gollwitzer, The when and how of planning (2024, online publication)",
+          "url": "https://doi.org/10.1080/10463283.2024.2334563"
+        }
+      ]
+    },
+    {
+      "key": "META-BENESSERE",
+      "id": "welfare-appeals",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Promising short-term effects across outcomes often self-reported, including intentions.",
+      "links": [
+        {
+          "title": "Mathur et al., Interventions to reduce meat consumption by appealing to animal welfare (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33984401/"
+        }
+      ]
+    },
+    {
+      "key": "META-CONSUMO",
+      "id": "consumption-evidence",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Small pooled effect across controlled trials with measurement at least a day after intervention.",
+      "links": [
+        {
+          "title": "Meaningfully reducing consumption of meat and animal products is an unsolved problem (2026 issue, 2025 online)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40754144/"
+        },
+        {
+          "title": "Full text at PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376840/"
+        }
+      ]
+    },
+    {
+      "key": "DIGITALE",
+      "id": "digital-advocacy",
+      "kind": "research-report",
+      "scope": "Single exposures and exploratory outcome patterns.",
+      "links": [
+        {
+          "title": "Faunalytics, The Effects of Digital Advocacy",
+          "url": "https://faunalytics.org/the-effects-of-digital-advocacy/"
+        }
+      ]
+    },
+    {
+      "key": "TATTICHE",
+      "id": "advocacy-tactics",
+      "kind": "research-report",
+      "scope": "Survey experiment and self-reported outcomes in studied audiences.",
+      "links": [
+        {
+          "title": "Faunalytics, Planting Seeds: The Impact of Diet & Different Animal Advocacy Tactics",
+          "url": "https://faunalytics.org/relative-effectiveness/"
+        }
+      ]
+    },
+    {
+      "key": "NARRAZIONE",
+      "id": "narrative-framing",
+      "kind": "research-report",
+      "scope": "Qualitative observations and framing hypotheses.",
+      "links": [
+        {
+          "title": "Faunalytics, Using Narrative and Framing in Animal Advocacy",
+          "url": "https://faunalytics.org/using-narrative-and-framing-in-animal-advocacy/"
+        }
+      ]
+    },
+    {
+      "key": "REATTANZA",
+      "id": "reactance",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Effects on reactance across communication contexts, not a test of vegan outreach.",
+      "links": [
+        {
+          "title": "Message effects on psychological reactance: meta-analyses (2026 issue, 2025 online)",
+          "url": "https://academic.oup.com/hcr/article/52/1/38/8178818"
+        }
+      ]
+    },
+    {
+      "key": "ZINCO",
+      "id": "zinc",
+      "kind": "practical-recommendation",
+      "scope": "Sources and lower bioavailability in diets high in phytates.",
+      "links": [
+        {
+          "title": "NIH Office of Dietary Supplements, Zinc",
+          "url": "https://ods.od.nih.gov/factsheets/Zinc-Consumer/"
+        }
+      ]
+    },
+    {
+      "key": "IODIO",
+      "id": "iodine",
+      "kind": "practical-recommendation",
+      "scope": "Sources and variability in iodine content of seaweed.",
+      "links": [
+        {
+          "title": "NIH Office of Dietary Supplements, Iodine",
+          "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+        }
+      ]
+    },
+    {
+      "key": "TROTE",
+      "id": "trout-study",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Nociception and behavioural changes in rainbow trout. One species and one line of evidence.",
+      "links": [
+        {
+          "title": "Sneddon, Braithwaite and Gentle, Do fishes have nociceptors? Evidence for the evolution of a vertebrate sensory system (2003)",
+          "url": "https://doi.org/10.1098/rspb.2003.2349"
+        }
+      ]
+    },
+    {
+      "key": "COSMETICI",
+      "id": "cosmetics",
+      "kind": "official-documentation",
+      "scope": "EU cosmetics-specific testing and marketing bans. Other jurisdictions and regulatory uses may differ.",
+      "links": [
+        {
+          "title": "European Commission, Ban on animal testing for cosmetics",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/ban-animal-testing_en"
+        }
+      ]
+    },
+    {
+      "key": "MACELLAZIONI-2024",
+      "id": "chicken-slaughter",
+      "kind": "official-statistics",
+      "scope": "World, chickens, slaughtered for meat, 2024. The republished CSV stores 78,533,918,720. Rounded to 78.5 billion in the guide.",
+      "links": [
+        {
+          "title": "FAOSTAT via Our World in Data, land animals slaughtered for meat, World (2024)",
+          "url": "https://ourworldindata.org/grapher/land-animals-slaughtered-for-meat?tab=table&time=2024"
+        }
+      ]
+    },
+    {
+      "key": "DOCUMENTARIO",
+      "id": "documentary-trials",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Distinguishes immediate intentions from measured consumption at follow-up.",
+      "links": [
+        {
+          "title": "Effectiveness of a Theory-Informed Documentary to Reduce Consumption of Meat and Animal Products: Three Randomized Controlled Experiments (2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708224/"
+        }
+      ]
+    },
+    {
+      "key": "MENSE",
+      "id": "canteen-studies",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Sales of vegetarian meals in the studied settings. No measurement of vegan adoption.",
+      "links": [
+        {
+          "title": "Garnett et al., Impact of increasing vegetarian availability on meal selection and sales (2019)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6800350/"
+        },
+        {
+          "title": "The effect of increasing availability of vegetarian meals on their sales in worksite cafeterias (2026)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13085307/"
+        }
+      ]
+    },
+    {
+      "key": "PIANI-CIBO",
+      "id": "dietary-planning",
+      "kind": "peer-reviewed-evidence",
+      "scope": "A review of if–then plans and dietary behaviour.",
+      "links": [
+        {
+          "title": "Adriaanse et al., Do implementation intentions help to eat a healthy diet?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21056605/"
+        }
+      ]
+    }
+  ],
+  "researchQueue": [
+    {
+      "kind": "unverified-claim",
+      "claim": "An individual purchase change spares a fixed number of animals.",
+      "status": "Do not publish. No general causal or supply-chain estimate supports a universal number."
+    },
+    {
+      "kind": "unverified-claim",
+      "claim": "This guide or a particular outreach format produces sustained vegan behaviour.",
+      "status": "Do not publish without a suitable outcome study and follow-up."
+    }
+  ]
+}

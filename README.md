@@ -1,0 +1,41 @@
+# Someone
+
+Someone is an independent educational website about animal individuality, ethical veganism, antispeciesism and peaceful animal rights activism. Understand, Act, Defend Them and the FAQ can each be opened directly in all three languages.
+
+## Development
+
+Use Node.js 24 LTS (Node 22.13+ also supported).
+
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
+
+Playwright tests the built site on desktop, tablet and mobile Chromium. Build before running it. To test against an existing local preview, set `PREVIEW_PORT` to its port. Use `npm run preview` to inspect the production output locally.
+
+The application has no accounts, backend, tracking, paid APIs, or runtime calls to remote services. Outbound sources are only opened by the visitor. The published guide does not write progress or answers to browser storage.
+
+## Deploy
+
+Set `SITE_URL` to the public origin, for example `https://someone.example`, before building. This generates absolute canonical and Open Graph URLs and the XML sitemap. The default local build omits the sitemap because the public URL is unknown. Use `BASE_PATH` for a subdirectory, with both slashes, for example `/someone/`. Keep directory index serving enabled and publish the contents of `dist/`.
+
+- **Netlify.** Connect the repository, set `SITE_URL`, and deploy. `netlify.toml` specifies the command, output directory and Node version.
+- **Vercel.** Import the repository, use Node 24, set `SITE_URL`, and deploy. `vercel.json` specifies the static output and trailing-slash URL handling.
+- **GitHub Pages.** Build with `SITE_URL=https://YOUR-ACCOUNT.github.io BASE_PATH=/YOUR-REPOSITORY/ npm run build` for a project site, or leave out `BASE_PATH` for a root site. Upload `dist/` as the Pages artifact from a workflow, or publish its contents using the branch-based Pages deployment. The generated real directories support direct links and `404.html` handles missing paths. Repository subdirectories do not control the origin’s root `robots.txt`.
+
+Build output contains localized HTML per route, a custom 404 document, and locally bundled fonts and photos. Reading routes use native links and a small enhancement that preserves anchors when switching languages. Search and client-side fallback routes load the React app when needed. No edge functions or SPA rewrite are required for valid routes. No deployment has been created from this workspace. Hosting documentation is available for [Netlify static routing](https://docs.netlify.com/resources/troubleshooting/request-chain/), [Vercel configuration](https://vercel.com/docs/project-configuration/vercel-json), and [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-for-github-pages).
+
+## Architecture and content maintenance
+
+- `src/content/{en,it,es}/` holds the six editorial pages. Start each file with `# Page title`, then use `## stable-id | Section title` for chapters and `### stable-id | Subsection title` for linked subsections. Ordinary Markdown subheadings use no ID. Use the same ordered IDs across languages so shared headings survive language changes. Use Markdown for introductions, including contextual links and citations. Media entries use the same subsection format, and their order may vary by edition while section IDs stay shared.
+- Add source records to `content/editorial/source-registry.json` before using their bracketed keys in Markdown. The renderer turns those keys into numbered links to the bibliography. For internal links, use a language-neutral path such as `/act/#meals` or a local fragment such as `#meals`.
+- `src/data/legacy.ts` maps old addresses to their current destinations. `scripts/static.ts` writes localized HTML and redirect files after Vite emits browser bundles. Redirects also work on static hosting without JavaScript.
+- Run `npm run validate` after editorial changes. It checks localized structure, source keys, link destinations and legacy redirects. Run the full build and browser suite before publishing.
+
+See the [contributor checklist](content/editorial/content-review-checklist.md), [editorial and asset provenance](docs/EDITORIAL.md) and the [design notes](DESIGN.md).
