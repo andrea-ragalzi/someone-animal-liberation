@@ -1,0 +1,16 @@
+{
+  "name": "Someone — Ethical Veganism & Animal Liberation",
+  "short_name": "Someone",
+  "description": "Their lives are not ours to use. Someone is a guide to ethical veganism and animal liberation. Understand exploitation, go vegan and defend other animals.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./en/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171917",
+  "theme_color": "#171917",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

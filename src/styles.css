@@ -53,6 +53,10 @@ p, li { line-height: 1.72; }
 .cover { background: #1d211a; color: var(--color-ivory); }
 .cover-inner { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2.5rem, 6vw, 5rem); }
 .cover h1 { font-size: clamp(2.8rem, 5.9vw, 5.75rem); font-weight: 530; text-wrap: balance; }
+.cover-heading { margin: 0; }
+.cover-heading h1 { margin: 0; }
+.cover-tagline { margin: clamp(.6rem, 1.2vw, 1rem) 0 0; font: 500 clamp(1.3rem, 2.3vw, 1.95rem)/1.25 var(--font-editorial); letter-spacing: -.015em; color: #ece6d6; text-wrap: balance; }
+.cover-subtitle { margin: .7rem 0 0; font-size: .78rem; font-weight: 750; line-height: 1.5; letter-spacing: .14em; text-transform: uppercase; color: #b9c6ad; }
 .cover-prose { margin-top: clamp(1.1rem, 2vw, 1.8rem); --link: #f0ad9b; }
 .cover-portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 54% 46%; }
 .cover-portrait figcaption { margin-top: .55rem; font-size: .79rem; line-height: 1.6; color: #ded8c8; }
@@ -65,6 +69,7 @@ p, li { line-height: 1.72; }
 .home-path h2 svg { color: #f0ad9b; flex: none; }
 .home-path .prose { font-size: .88rem; color: #e6e1d5; }
 .footer-inner { min-height: 6rem; padding-block: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; }
+.footer-brand p { margin: .35rem 0 0; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #c9c3b4; }
 .footer-inner nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .footer-inner nav a { min-height: 44px; display: inline-flex; align-items: center; font-size: .88rem; text-decoration: underline; }
 

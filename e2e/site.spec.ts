@@ -8,10 +8,10 @@ test('readers can follow the guide from the opening through the practical list',
     if (!request.url().startsWith(`${baseURL}/`) && !request.url().startsWith('data:')) issues.push(request.url())
   })
   await page.goto('/it/')
-  await expect(page.getByRole('heading', { name: 'La loro vita non è nostra da usare' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Non è nostra.' })).toBeVisible()
   await expect(page.getByText(/^Diventare vegan significa smettere/)).toBeInViewport()
   const paths = page.locator('#journeys')
-  for (const [label, route] of [['Capire', 'understand'], ['Agire', 'act'], ['Difenderli', 'defend']]) {
+  for (const [label, route] of [['Capire', 'understand'], ['Agire', 'act'], ['Difendere', 'defend']]) {
     await expect(paths.getByRole('link', { name: label })).toHaveAttribute('href', `/it/${route}/`)
   }
   await expect(page.getByRole('link', { name: 'Organizza la tua prima spesa vegan' }))

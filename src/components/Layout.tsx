@@ -5,6 +5,7 @@ import { href } from '../data/navigation'
 import { t } from '../i18n/messages'
 import { shareableFragment } from '../lib/core'
 import { journeys, languages } from '../types'
+import { repository } from '../data/site'
 import { useLang } from './Context'
 
 const languageNames = { en: 'English', it: 'Italiano', es: 'Español' }
@@ -52,11 +53,15 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
     <main id="main" tabIndex={-1}>{children}</main>
     <footer className="site-footer">
       <div className="wrap footer-inner">
-        <a className="wordmark" href={href(language)}>Someone<span>.</span></a>
+        <div className="footer-brand">
+          <a className="wordmark" href={href(language)}>Someone<span>.</span></a>
+          <p>{t(language, 'subtitle')}</p>
+        </div>
         <nav aria-label="Someone">
           <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>
           <a href={href(language, 'resources')}>{t(language, 'resources')}</a>
           <a href={href(language, 'credits')}>{t(language, 'credits')}</a>
+          <a href={repository}>{t(language, 'repository')}</a>
         </nav>
       </div>
     </footer>

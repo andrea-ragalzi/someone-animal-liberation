@@ -14,7 +14,11 @@ export function Home() {
   return <section className="cover">
     <div className="wrap cover-inner">
       <div className="cover-copy">
-        <h1>{title}</h1>
+        <hgroup className="cover-heading">
+          <h1>{title}</h1>
+          <p className="cover-tagline">{t(language, 'tagline')}</p>
+          <p className="cover-subtitle">{t(language, 'subtitle')}</p>
+        </hgroup>
         <div className="prose cover-prose"><Markdown>{intro}</Markdown></div>
         <div className="home-paths" id="journeys">
           {paths.map(section => <section key={section.id} className="home-path">

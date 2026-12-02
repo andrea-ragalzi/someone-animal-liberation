@@ -1,4 +1,4 @@
-# Their lives are not ours to use
+# Not Ours.
 
 A cow gives birth. On many dairy farms, her calf is taken away shortly after birth. The farm decides when to separate them, how much milk to sell and when to replace the cow. She may be sent to slaughter. We get a carton of milk. [VITELLI] [LATTE] [FINE-CARRIERA]
 
@@ -17,7 +17,7 @@ What happens to animals used for meat, milk and eggs, or caught for food. Why ev
 
 How to shop, cook, plan for B12 and change what you choose beyond the kitchen.
 
-## defend | Defend Them
+## defend | Defend
 
 How to talk with people who see things differently, find a group and change what an institution does.
 

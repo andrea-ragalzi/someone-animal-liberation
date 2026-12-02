@@ -1,6 +1,11 @@
-# Someone
+# Someone. — Ethical Veganism & Animal Liberation
 
-Someone is an independent educational website about animal individuality, ethical veganism, antispeciesism and peaceful animal rights activism. Understand, Act, Defend Them and the FAQ can each be opened directly in all three languages.
+**Not Ours.** Their lives are not ours to use.
+
+Someone is an independent educational guide to ethical veganism, antispeciesism and animal liberation. It starts from the individual animal whose life is at stake and follows three stages: **Understand** exploitation, **Act** by going vegan, and **Defend** other animals. Understand, Act, Defend and the FAQ can each be opened directly in English, Italian and Spanish.
+
+- Website: <https://someone-animal-liberation.netlify.app>
+- Repository: <https://github.com/andrea-ragalzi/someone-animal-liberation>
 
 ## Development
 
@@ -23,13 +28,13 @@ The application has no accounts, backend, tracking, paid APIs, or runtime calls 
 
 ## Deploy
 
-Set `SITE_URL` to the public origin, for example `https://someone.example`, before building. This generates absolute canonical and Open Graph URLs and the XML sitemap. The default local build omits the sitemap because the public URL is unknown. Use `BASE_PATH` for a subdirectory, with both slashes, for example `/someone/`. Keep directory index serving enabled and publish the contents of `dist/`.
+Set `SITE_URL` to the public origin, for example `https://someone-animal-liberation.netlify.app`, before building. This generates absolute canonical and Open Graph URLs and the XML sitemap. The default local build omits the sitemap because the public URL is unknown. Use `BASE_PATH` for a subdirectory, with both slashes, for example `/someone/`. Keep directory index serving enabled and publish the contents of `dist/`.
 
-- **Netlify.** Connect the repository, set `SITE_URL`, and deploy. `netlify.toml` specifies the command, output directory and Node version.
+- **Netlify.** The production site, `someone-animal-liberation`, deploys automatically from `main` at <https://someone-animal-liberation.netlify.app>. `netlify.toml` specifies the command, output directory, Node version and `SITE_URL`. For a fork, change `SITE_URL` in `netlify.toml` to your own origin.
 - **Vercel.** Import the repository, use Node 24, set `SITE_URL`, and deploy. `vercel.json` specifies the static output and trailing-slash URL handling.
 - **GitHub Pages.** Build with `SITE_URL=https://YOUR-ACCOUNT.github.io BASE_PATH=/YOUR-REPOSITORY/ npm run build` for a project site, or leave out `BASE_PATH` for a root site. Upload `dist/` as the Pages artifact from a workflow, or publish its contents using the branch-based Pages deployment. The generated real directories support direct links and `404.html` handles missing paths. Repository subdirectories do not control the origin’s root `robots.txt`.
 
-Build output contains localized HTML per route, a custom 404 document, and locally bundled fonts and photos. Reading routes use native links and a small enhancement that preserves anchors when switching languages. Search and client-side fallback routes load the React app when needed. No edge functions or SPA rewrite are required for valid routes. No deployment has been created from this workspace. Hosting documentation is available for [Netlify static routing](https://docs.netlify.com/resources/troubleshooting/request-chain/), [Vercel configuration](https://vercel.com/docs/project-configuration/vercel-json), and [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-for-github-pages).
+Build output contains localized HTML per route, a custom 404 document, and locally bundled fonts and photos. Reading routes use native links and a small enhancement that preserves anchors when switching languages. Search and client-side fallback routes load the React app when needed. No edge functions or SPA rewrite are required for valid routes. Hosting documentation is available for [Netlify static routing](https://docs.netlify.com/resources/troubleshooting/request-chain/), [Vercel configuration](https://vercel.com/docs/project-configuration/vercel-json), and [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-for-github-pages).
 
 ## Architecture and content maintenance
 

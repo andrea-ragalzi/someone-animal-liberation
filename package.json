@@ -1,7 +1,13 @@
 {
-  "name": "someone-animal-rights",
+  "name": "someone-animal-liberation",
   "private": true,
   "version": "1.0.0",
+  "description": "Someone. An ethical veganism and animal liberation guide. Understand exploitation, go vegan, and defend other animals.",
+  "homepage": "https://someone-animal-liberation.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrea-ragalzi/someone-animal-liberation.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

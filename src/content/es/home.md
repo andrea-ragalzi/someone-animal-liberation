@@ -1,4 +1,4 @@
-# Sus vidas no nos pertenecen
+# No son nuestras.
 
 Una vaca pare. En muchas granjas lecheras separan a la cría de su madre poco después del parto. La granja decide cuándo separarlas, cuánta leche vender y cuándo sustituir a la vaca. Pueden enviarla al matadero. A nosotros nos llega un cartón de leche. [VITELLI] [LATTE] [FINE-CARRIERA]
 
@@ -17,7 +17,7 @@ Qué viven los animales utilizados para obtener carne, leche o huevos y los que 
 
 Cómo comprar, cocinar, planificar la B12 y cambiar tus decisiones fuera de la cocina.
 
-## defend | Defenderlos
+## defend | Defender
 
 Cómo hablar con quienes piensan distinto, encontrar un grupo y cambiar las prácticas de una institución.
 

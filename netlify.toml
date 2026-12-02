@@ -4,3 +4,5 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  # Public origin used for canonical URLs, Open Graph, structured data and the sitemap.
+  SITE_URL = "https://someone-animal-liberation.netlify.app"

@@ -16,6 +16,11 @@ const fontAssets = (await readdir('dist/assets')).filter(file => /^(manrope|play
 const fontPreloads = fontAssets
   .map(file => `<link rel="preload" href="${base}assets/${file}" as="font" type="font/woff2" crossorigin />`)
   .join('\n')
+const topics = {
+  en: ['Ethical veganism', 'Animal liberation', 'Antispeciesism'],
+  it: ['Veganismo etico', 'Liberazione animale', 'Antispecismo'],
+  es: ['Veganismo ético', 'Liberación animal', 'Antiespecismo'],
+} as const
 const vite = await createServer({ server: { middlewareMode: true, ws: false }, appType: 'custom' })
 
 try {
@@ -24,9 +29,29 @@ try {
   for (const language of languages) {
     for (const route of [...routes, '404']) {
       const current = [language, route].filter(Boolean).join('/')
-      const { title: name, description } = metadata(language, route)
-      const title = `${name} | Someone`
+      const page = metadata(language, route)
+      const home = !route
+      const title = home ? `Someone — ${t(language, 'subtitle')}` : `${page.title} — Someone`
+      const description = home ? `${t(language, 'tagline')} ${t(language, 'summary')}` : page.description
       const url = absolute(`${current}/`)
+      const website = { '@type': 'WebSite', '@id': absolute('#website'), name: 'Someone', alternateName: `Someone — ${t('en', 'subtitle')}`, url: absolute(''), inLanguage: languages }
+      const structuredData = site && indexable(route) ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          home ? { ...website, description: t('en', 'summary'), slogan: t('en', 'tagline') } : website,
+          {
+            '@type': 'WebPage',
+            '@id': `${url}#webpage`,
+            url,
+            name: title,
+            description,
+            inLanguage: language,
+            isPartOf: { '@id': absolute('#website') },
+            about: topics[language].map(name => ({ '@type': 'Thing', name })),
+            primaryImageOfPage: { '@type': 'ImageObject', url: absolute('images/cow.webp') },
+          },
+        ],
+      } : undefined
       const alternates = languages.map(code => `<link rel="alternate" hreflang="${code}" href="${escape(absolute(`${[code, route].filter(Boolean).join('/')}/`))}" />`).join('\n')
       const head = [
         `<title>${escape(title)}</title>`,
@@ -35,13 +60,23 @@ try {
         `<meta name="robots" content="${indexable(route) ? 'index' : 'noindex'},follow" />`,
         `<meta property="og:url" content="${escape(url)}" />`,
         `<meta property="og:image" content="${escape(absolute('images/cow.webp'))}" />`,
+        `<meta property="og:image:width" content="1600" />`,
+        `<meta property="og:image:height" content="1066" />`,
+        `<meta property="og:image:alt" content="${escape(t(language, 'photoCow'))}" />`,
         `<meta property="og:locale" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[language]}" />`,
-      ].join('\n')
+        ...languages.filter(code => code !== language).map(code => `<meta property="og:locale:alternate" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[code]}" />`),
+        `<meta name="twitter:title" content="${escape(title)}" />`,
+        `<meta name="twitter:description" content="${escape(description)}" />`,
+        `<meta name="twitter:image" content="${escape(absolute('images/cow.webp'))}" />`,
+        `<meta name="twitter:image:alt" content="${escape(t(language, 'photoCow'))}" />`,
+        structuredData ? `<script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, '\\u003c')}</script>` : '',
+      ].filter(Boolean).join('\n')
       const markup = renderPage(`${base}${current}`, base)
       const html = template
         .replace('<html lang="en">', `<html lang="${language}">`)
         .replace(/<title>.*?<\/title>/, () => head)
         .replace('</head>', () => `${fontPreloads}\n</head>`)
+        .replace(/href="\/(mark\.svg|site\.webmanifest)"/g, (_, file: string) => `href="${base}${file}"`)
         .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, (_, prefix: string) => prefix + escape(description))
         .replace(/(<meta property="og:title" content=")[^"]*/, (_, prefix: string) => prefix + escape(title))
         .replace('<div id="root"></div>', () => `<div id="root" data-rendered-path="${escape(base + current)}">${markup}</div>`)
@@ -63,7 +98,7 @@ try {
   <meta name="robots" content="noindex,follow">
   <meta http-equiv="refresh" content="0;url=${escape(target)}">
   <link rel="canonical" href="${escape(site ? new URL(target, site).href : target)}">
-  <title>Someone</title>
+  <title>Someone — ${escape(t(language, 'subtitle'))}</title>
 </head>
 <body><main><a href="${escape(target)}">${escape(t(language, 'redirect'))}</a></main></body>
 </html>`
