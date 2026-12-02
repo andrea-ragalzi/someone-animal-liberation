@@ -1,125 +1,119 @@
-# Why go vegan now?
+# Whose life is it?
 
-Someone pours you a glass of milk. For the person drinking it, it takes seconds. Behind it may be a cow whose calf was taken away shortly after birth. Imagine someone else deciding how long you can stay with the young you just gave birth to because they can sell what your body produces. It’s a way to see who decides and who lives with the decision. On farms, the timing and manner of separation vary. We can observe cows and calves and study what contact and separation mean for them. [VITELLI] [LATTE]
+You are an animal. So is the hen whose egg you eat, the cow whose milk you drink and the tiger you watch behind bars. Each experiences the world through a different body, with different senses, relationships and needs. Each has a life of their own.
 
-Their experiences matter to them. A pig’s pain deserves the same weight as comparable pain in a dog. Giving the pig’s pain less weight simply because they are a pig is speciesism. Someone takes an antispeciesist position. Species membership alone gives us no reason to discount what an animal endures. When their interests conflict with a preference we can satisfy another way, our habit is what needs to change. [COSCIENZA]
+What gives you the right to decide what that life is for?
 
-That is why Someone supports animal liberation. Giving a hen more room can reduce harm. Ending exploitation means ceasing to breed and keep hens to sell their eggs. The same question applies when we raise animals for meat, catch them for sale or use them in shows.
+## perspective | Someone becomes something
 
-[See what was filmed in Italy](/watch/#italy) · [Read the hen case study](/understand/#happy-hen)
+At the counter you see meat, milk, eggs and seafood. On a ticket you see a show. Behind those words are a pig, a mother and her calf, a hen, a fish, a tiger. A product name can tell you what you get while concealing who gives it up.
 
-## necessity | Why act now?
-
-In **2024**, about **78.5 billion chickens** were slaughtered for meat worldwide, according to FAOSTAT data processed by Our World in Data. The figure covers chickens slaughtered for meat. The industries that use fish, cows, pigs and laying hens have consequences of their own. A hen may spend another day without a suitable place to nest. A pig who is killed loses all the time they might still have lived. [MACELLAZIONI-2024] [OVAIOLE]
-
-**The reason to act today is in the choice in front of you.** If you can already cook pasta with lentil ragù or have breakfast with a suitable plant drink, you can stop paying for those animal products with your next shop. For healthy adults, the German Nutrition Society considers a well-planned vegan diet practicable with B12 supplementation and adequate intake of other relevant nutrients. You can start with ordinary foods. If cost, health or a menu someone else controls makes a choice impracticable, start with the choices you can make and seek help to expand your options. [DGE] [NHS]
-
-A single shop cannot tell us which animal will be spared. It lets you decide what to support. Together, we can also change the choices available to other people, starting with a canteen or a shared purchasing decision.
-
-[Plan your next shop](/act/#getting-started) · [Change a canteen menu](/defend/#campaigns)
-
-## happy-hen | The happy farmer’s hen
-
-Take the best case. You know the farmer. The hens forage outdoors, have somewhere to lay and receive care when they need it. All of this matters to them. Imagine they stop laying tomorrow. Would the farmer keep paying for food and care for the rest of their lives? Where do replacement hens come from? Who decides whether and when to send them to slaughter?
-
-Commercial supply chains can involve breeding for high egg output, keel bone fractures, killing male chicks after hatching and replacing hens when production drops. Practices vary by farm and country. Some suppliers determine the sex of chicks in the egg before they hatch. To find out what happens on a particular farm, ask where the animals come from and what happens to those the farmer no longer uses. [OVAIOLE] [PULCINI]
-
-Go a step further. The farmer cares for the hens for life. There is still a question about why the farmer breeds or buys them and which decisions they make to keep selling their eggs. If the hens’ interests conflict with production, who has the power to decide? For Someone, caring for animals does not entitle us to organise their lives around a product we can replace. Where a death is involved, a life lived well still had value for the individual living it.
-
-**What about an egg left by a rescued hen?** Suppose the hen receives lifelong care, nobody breeds her for eggs and collecting the egg does her no harm. The strongest objection is that this single act may have no direct victim. Someone chooses to care for the hen without laying claim to what her body produces. Even if you reach a different conclusion about that egg, you still need to justify breeding, selling and controlling the lives of the hens in the supply chain you buy from.
-
-[See the investigation into the egg industry](/watch/#hens) · [What to use instead of eggs](/act/#meals)
-
-## perspective | Someone with a life of their own
-
-Farm Sanctuary describes finding Hilda, a sheep who could no longer stand, at a stockyard. She became the sanctuary’s first rescued resident. Her story tells us what happened to one individual. It also shows how a relationship changes when the purpose of looking after an animal is her own care. [HILDA]
+Exploitation means treating someone as a resource for your own purposes. Respect begins by taking their interests seriously, including when those interests get in the way of something you want.
 
 ### sentience | What it means to experience something
 
-**Sentience** is the capacity to have experiences such as pain or pleasure. **Intelligence** covers abilities such as learning and solving problems. A fish has no need to behave like a dog for their experience to matter. The New York Declaration on Animal Consciousness describes strong scientific support for conscious experience in mammals and birds and at least a realistic possibility in all vertebrates, including fish, and several groups of invertebrates. The evidence varies across groups. [COSCIENZA]
+Sentience is the capacity to have experiences such as pain or pleasure. There is strong scientific support for conscious experience in mammals and birds, and at least a realistic possibility in all vertebrates and several groups of invertebrates. Evidence varies across species. A fish's experience matters to the fish without resembling yours in every detail. [COSCIENZA]
 
-Evidence helps establish who may have experiences. The moral premise is that an experience matters to the individual having it and gives us a reason to consider their interests. Science can inform that premise and show what is at stake. Deciding how to weigh an interest is an ethical judgment.
+## freedom | A life they can live for themselves
 
-## normalisation | How exploitation becomes normal
+For a hen, freedom can mean room to scratch, a place to dust-bathe and somewhere quiet to nest. For a cow, it can mean staying with her calf, resting undisturbed or choosing whom to spend time with. A tiger needs opportunities to explore and to withdraw from contact. Their interests include what they can do, where they can go and what happens to their bodies. [OVAIOLE] [VITELLI] [TIGRI]
 
-A shop label can tell you the cut and price while leaving out the animal, their relationships and how they died. Family meals teach us what counts as food. Laws, advertising and menus can make those expectations feel inevitable. Once a practice is familiar, it can take a deliberate effort even to notice that it involves a choice.
+Some animals need lifelong human care. Leaving a dependent animal to fend for themselves can put them in danger. The responsibility to protect someone gives you reasons to act in their interests. It gives you no claim on their body, their offspring or what they produce.
 
-The **meat paradox** is the tension between caring about animals and eating them. In one experiment, people assigned lower moral status to a cow after eating beef compared with people given nuts. Such findings describe a possible response to tension in a particular setting. They cannot tell us why any given person eats meat. Familiarity and social pressure may explain a practice. Whether the practice is justified depends on what it does and what alternatives are available. [PARADOSSO]
+## normalisation | Care and contradiction
+
+You may care about animals and still pay for others to use them. If a business sells their bodies, what they produce or their performances, your purchase helps sustain demand for that use. You cannot trace an ordinary purchase to a precise number of deaths. You can decide whether to keep paying into the system.
+
+**Your victims are the individuals whose exploitation your choices help sustain.** Calling them your victims names a relationship you can change. Can you respect someone while buying the right to use them for a purpose you could meet another way?
+
+Cognitive dissonance is the discomfort a conflict between beliefs and actions can create. The **meat paradox** is one example. Packaging, family rituals and selective empathy can make it easier to think about a meal without thinking about the animal. The same tension can arise with milk or eggs. Experiments document some ways people distance themselves from the animals they eat. They cannot tell us what you personally feel or why. [PARADOSSO]
+
+## welfare | A comfortable prison is still a prison
+
+Free-range systems can let hens do things cages prevent. More space and better handling can reduce suffering. These differences matter to the individuals living through them. Organic or local farming changes some conditions, and practices vary. A claim of humane slaughter concerns how someone dies. They still lose the rest of their life. [OVAIOLE] [MACELLAZIONE-SUINI]
+
+Welfare asks how an animal fares while humans use them. Liberation asks what entitles humans to use them at all. Even where suffering has been reduced, someone else still decides where the animal lives, what happens to their body and when their life ends.
 
 ## speciesism | Whose interests count?
 
-Imagine a dog and a pig with injuries that cause comparable pain. **Speciesism** is giving the pig’s pain less weight simply because of the species they belong to. **Antispeciesism** asks us to give comparable interests comparable weight. The dog and pig can need different diets, environments and care. Equal consideration allows for all those differences. [ETICA] [SINGER]
+Speciesism gives an individual's interests less weight simply because of their species. Equal consideration takes comparable interests seriously. A hen needs somewhere to nest and a human may need political representation. Both have an interest in avoiding injury and in what happens to their bodies. Intelligence and language change what you can do. How could they give you a claim on someone with less power? [ETICA] [SINGER]
 
-Humans have distinctive capacities, including the ability to organise institutions and reflect on moral duties. Those abilities can give us responsibilities. To claim they give us permission to use another individual, we still need to explain how they outweigh the interests of the one being used.
+### ownership | What ownership lets people do
 
-Antispeciesism is the principle. **Ethical veganism** puts that principle into practice by rejecting animal exploitation wherever possible and practicable. A **plant-based diet** describes how someone eats. The ethical commitment also shapes what someone wears, buys and supports. **Animal liberation** seeks to end the systems that make animals available for human use. [VEGANISMO]
+Records of racialised human slavery in the United States document people treated in law as property and bought and sold. That history has its own victims, institutions and legacy. The ethical parallel concerns mechanisms of domination: controlling movement and reproduction, extracting forced service and valuing bodies by what they yield. A law can enforce ownership and a tradition can normalise it. Neither gives the owner a moral entitlement to another individual. [SCHIAVITU]
 
-## welfare | Why good treatment leaves an ethical question
+## systems | Her body is not yours
 
-The strongest welfare case imagines animals with room to move, social contact, attentive care and lives worth living. If they would otherwise never exist and death is painless, an advocate might argue that both humans and animals benefit. Those improvements matter. A cow who can lie down comfortably has a better day, and preventing fear at slaughter would spare an animal real distress. [LATTE] [MACELLAZIONE-SUINI]
-
-Cruelty concerns what someone makes an animal endure. Exploitation concerns the arrangement that lets someone use the animal for their own ends. **Welfare** asks how the animal fares. **Rights** ask what others may do to them, including when a use would benefit someone else. A good life gives the animal something valuable to lose. Even a painless death takes away their opportunity to keep living it. Care alone gives the carer no entitlement to decide that an animal dies for an avoidable purpose.
-
-There are different arguments here. Peter Singer weighs the consequences for everyone affected and gives similar interests equal consideration. Tom Regan argues that individuals who are subjects of a life have inherent value and a right to respectful treatment. Gary Francione takes sentience as sufficient for a basic right against being treated as property. These approaches can differ over painless killing and permissible interventions. This guide takes an abolitionist position on avoidable use. [SINGER] [REGAN] [FRANCIONE]
-
-## systems | The systems behind everyday products
-
-Follow an everyday purchase back to the individuals affected. Each of these practices meets a human demand. The ethical question is whether that demand warrants the control, harm or killing it entails.
-
-### meat | Meat means someone is killed
-
-A pig explores the ground with their snout. On a farm, the space and materials available can give them more or fewer chances to root. The industry breeds and raises pigs for meat. The animals are usually then transported to a slaughterhouse. Farming and transport can cause different problems, including restricted movement and stress during the journey. At the slaughterhouse, the animal is killed for meat. [SUINI] [TRASPORTO-SUINI] [MACELLAZIONE-SUINI]
-
-Chickens raised for meat often come from lines bred to grow quickly. EFSA has examined problems such as difficulty walking and limited opportunities to move or rest in suitable conditions. Growth rates, space and farming conditions vary. [POLLI]
-
-Reducing suffering and fear matters to those who feel them. Even if we imagine a painless death, we would still have to justify taking a life from the one living it. If we can eat something else, does the taste of that dish seem like enough of a reason?
-
-A free-range label can matter to an animal’s living conditions. It leaves the human decision to kill in place. Try a lentil ragù or chickpeas in a dish you already cook. [Find meal ideas](/act/#meals).
+Think about a principle at the heart of feminist ethics: someone's capacity to reproduce gives others no entitlement to direct their reproduction. In dairy and egg production, businesses profit specifically from female reproductive biology. Ask whose interests guide decisions about pregnancy, offspring and care.
 
 ### dairy | Milk begins with a birth
 
-A cow starts producing milk after she gives birth. On many dairy farms, the calf is separated from their mother shortly after birth and fed separately. The farm can sell the milk it collects. Some calves are raised for meat, while some female calves join the dairy herd. The timing of separation, what calves are fed and where they go vary from farm to farm. [VITELLI] [LATTE]
+After giving birth, a cow produces milk to feed her calf. Dairy farms manage breeding to sustain milk production. Many use artificial insemination and separate cow and calf early, though timing and contact vary. Some male calves are raised for beef or veal, and in some systems calves with little market value may be killed young. Sexed semen can change how many males are born. It leaves farmers in control of who reproduces and why. [VITELLI] [LATTE] [RIPRODUZIONE]
 
-The cow herself may be sent to slaughter when the farm decides to replace her. Reasons can include health or reproductive problems and lower milk yield. In the meantime, very concrete things matter to her. Being able to rest without pain, move around and have contact with other animals. [LATTE] [FINE-CARRIERA]
-
-Keeping mother and calf together longer can matter to both of them. Veganism asks a question that comes before choosing a farming system. If we can drink or cook with something else, what gives us the right to decide what happens to that cow’s body and life so we can have milk?
-
-For breakfast or cooking, try a plant drink that suits the dish. Check for fortification when replacing milk as a regular source of nutrients. [Plan for key nutrients](/act/#vitamin-b12).
+This is reproductive exploitation when people control her reproduction for their own ends without meaningful consent. Some animal liberation advocates describe non-consensual reproductive procedures as sexual violation or use the word *rape* to make a moral claim about that control. Veterinary sources describe the procedure as artificial insemination. The advocacy language expresses an ethical judgement, distinct from clinical descriptions and legal definitions. [LINGUAGGIO]
 
 ### eggs | The egg and the hen who lays it
 
-The egg supply chain depends on hens’ reproduction and on demand for eggs. [The farmer’s hen](#happy-hen) explains breeding, replacement and the rescue exception. Try tofu scramble, chickpea flour batter or a recipe designed without eggs. [Find substitutions](/act/#meals).
+Commercial breeders select hens for egg output. Heavy laying can bring reproductive health problems, and researchers document painful keel bone fractures in laying hens. Producers may replace and send hens to slaughter when laying declines. Conventional hatcheries often kill male chicks from laying breeds. In-ovo sexing allows some hatcheries to identify males before hatching, and practices vary by region and supplier. A chick's right to exist should never depend on whether he can lay eggs. [OVAIOLE] [PULCINI] [GALLINA]
 
-### fishing | A fish has a life, even when we count them by weight
+### meat | Meat means someone is killed
 
-A fish caught in the wild is taken from their own habitat. A net or other fishing gear may also catch animals the people fishing weren’t looking for. A farmed fish lives under human control and is later killed. Methods vary by species and supply chain. The World Organisation for Animal Health publishes guidance on the welfare of farmed fish during transport, stunning and killing. [CATTURE] [PESCI]
+Whether you buy meat from a large supplier or a farmer you know, a living individual had to die for it. Even in the strongest case, where they lived well and died without fear or pain, they lost the time they could have had. What gives you a claim on that time?
 
-At the counter we see a weight and a price. In the sea or on the farm there were individuals, with experiences that research gives us reason to take seriously. Being less familiar with them gives us no reason to ignore what can happen to each of them. [COSCIENZA]
+### fishing | A fish has a life
 
-In one study, rainbow trout exposed to a noxious stimulus took longer to resume feeding. This is one line of evidence relevant to how fish experience injury. It cannot establish how every species responds. [TROTE]
+A wild fish is taken from the habitat where they live. People raise farmed fish under human control and kill them for sale. A net can catch animals the crew did not intend to take. In experiments, rainbow trout changed their behaviour after a noxious stimulus. That is one line of evidence about one species, and a reason to take the individual behind the weight on the label seriously. [CATTURE] [PESCI] [TROTE]
 
-A smaller boat may use different gear and catch fewer animals. A fish is still removed from the water for someone else’s purpose. Beans, tofu or chickpeas can fill the place of fish in a meal. [Plan for key nutrients](/act/#vitamin-b12).
+### aquatic-scale | Reading estimates of fish deaths
 
-### beyond-food | The use of animals goes beyond food
+Researchers estimate the number of individuals from reported weights and assumed average sizes. Farmed fish killed for food and wild fish landed are different measures. Discarded catch and other aquatic animals are outside these estimates. [PESCI-ALLEVATI] [PESCI-SELVATICI]
 
-**Clothing.** A mink needs to move and explore. EFSA has examined how the cages used in fur farming restrict these behaviours. Before buying a garment, you can check what it’s made of and choose something that meets your needs without funding that use. [PELLICCIA]
+## happy-hen | The happy farmer’s hen
 
-**Entertainment.** Think of a show that puts an animal on stage for an audience. From the animal’s point of view, what matters includes being able to leave and having control over the situation. Paying to attend supports that show. You can decide how to spend your time without asking an animal to be part of the performance.
+Take the strongest case. A rescued hen lives outdoors, receives excellent care, is never bred for eggs and will be cared for until she dies. She leaves an unfertilised egg, and you could pick it up without hurting her. Hens can lay without mating. She lays because her body goes through a reproductive process. [GALLINA]
 
-**Experimentation.** Some animals are kept and used in research procedures. In the European Union, the rules are based on replacing the use of animals, reducing the number used and refining procedures to limit suffering. The ethical choice is to look for and promote suitable alternatives where possible. If you need treatment, you can ask your doctor or pharmacist whether suitable alternatives exist and continue to follow your prescription. [RICERCA] [VEGANISMO]
+That egg is an exceptional case. Buying eggs supports a supply chain. Buying a hen may support a breeder or hatchery that selects for laying and disposes of males. Ask where she came from and who would keep caring for her if she never laid again. [OVAIOLE] [PULCINI]
 
-**Cosmetics.** Animal testing has been used to assess the safety of products or their ingredients. The EU bans animal testing for cosmetics, with a related marketing ban. The scope of rules depends on the jurisdiction and the purpose for which a substance is tested. For an optional purchase, check both the ingredients and the testing policy. If a procedure could be made less painful, it would still be worth asking whether those safety goals can be met without using animals. [COSMETICI]
+In the rescued hen's case, assume collecting the egg does her no harm. Someone's abolitionist position is that what her body produces should never be yours by default. Make decisions about her eggs for her welfare, with veterinary guidance when needed. Her care is owed to her even if she never produces anything you can use. [MICROSANTUARIO]
 
-**Wool, leather and honey.** Sheep, cattle and bees enter supply chains because their bodies or what they produce can be sold. The ethical question extends to systems that provide good conditions while making continued care depend on what can be collected or sold. Choose an animal-free fibre or syrup when you need one.
+## beyond-food | When the ticket buys someone else’s time
 
-**Commercial breeding.** A breeder decides which animals reproduce and where their offspring go in order to supply buyers. Better conditions can improve their lives while leaving these decisions governed by demand. When you can provide suitable care, consider adopting an animal from a rescue. [Make choices beyond food](/act/#beyond-the-kitchen).
+A tiger does not exist to be watched. A commercial zoo or circus controls where he can go and when he can withdraw. Research on captive tigers and travelling circuses points to restrictions on movement and natural behaviour. Rescue or rehabilitation can require confinement for the animal's safety. A ticket sale serves a different purpose. [TIGRI]
 
-## aquatic-scale | How many fish are caught or farmed?
+In bullfighting (*tauromaquia*), a bull experiences what happens in the arena. He has no reason to accept it because spectators call it culture or because people earn a living from it. Would tradition justify it if you were the victim?
 
-Aquatic figures answer different questions. One study estimates **78–171 billion farmed finfish killed for food in 2019**. Another estimates **1.1–2.2 trillion wild finfish landed per year**, on average from 2000 to 2019. Both convert reported tonnage using estimates of individual weight. These ranges exclude some categories such as discarded wild catch and do not describe all aquatic animals. [PESCI-ALLEVATI] [PESCI-SELVATICI]
+The same question follows you to dolphin and orca shows, animal racing, rides and tourist encounters, and to leather, wool, commercial breeding and animal experimentation. A plant-based meal leaves those decisions in your hands. Where a practicable alternative exists, whose interests will you put first? [RICERCA]
 
-## questions | Difficult questions
+## sanctuary | Care without a claim
 
-What about the animals harmed in crop farming, a medicine you need, or a family farm you trust? The objection library takes these circumstances seriously and asks what follows in each case.
+Farm Sanctuary describes how Valentino, a rescued steer, kept spending time with his herd as he grew old. When arthritis affected him, his carers treated him and moved him to a herd where they could meet his needs. They remember him resting with Joni, who groomed him. The photograph shows Valentino with other cattle at Farm Sanctuary. [VALENTINO]
 
-[Read the difficult questions](/faq/) · [Put the reasoning into practice](/act/)
+An ethical sanctuary rescues animals, makes room for relationships and provides lifelong care where needed. A fence can protect a resident. Treatment or reproductive management can be warranted for their health and safety. Ask who benefits, whether the restriction is necessary and whether there is a less restrictive option. Care continues when an animal has nothing to sell and no performance to give. [MICROSANTUARIO]
+
+## veganism | What veganism asks of you
+
+**Veganism is the ethical rejection of animal exploitation.** It means refusing to treat other animals as property, resources or objects wherever possible and practicable. Eating plant-based food is one consequence. What you wear, buy, fund and attend follows from the same commitment. [VEGANISMO]
+
+Other animals are the ones who stand to gain. If you were the hen, you would have an interest in what the person paying for your eggs makes possible. When you withdraw your support, you begin acting on the respect you say she and your other victims deserve.
+
+Possible and practicable takes real limits seriously, including access, cost, health and decisions you cannot control. It asks you to refuse avoidable exploitation, respond to mistakes and look for ways around genuine barriers. The aim is to stop the uses you can avoid. No one can guarantee a life without harm.
+
+## questions | What still stands in the way?
+
+A medical need, a budget you cannot stretch or meals controlled by someone else can restrict what you can do. A preference, a tradition or the fact that someone else does it raises an ethical question. Would you accept that justification if you were the victim?
+
+[Examine the justifications](/faq/)
+
+## necessity | If you were the victim
+
+Imagine someone else decides where you can go, what happens to your body and how long you can stay with your family. They agree that using you is wrong. They ask for more time.
+
+How much would you give them? Until tomorrow? Until next month? What would freedom mean to you while you waited?
+
+Now return to your victims. If you have an alternative today, why should their freedom wait?
+
+**How many more animals should be exploited because of you when you have a practicable alternative?**
+
+**Vegan from now on?**
+
+[Act — Live vegan](/act/) · [Explore remaining objections](/faq/)

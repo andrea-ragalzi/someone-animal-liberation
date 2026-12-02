@@ -102,6 +102,10 @@
           "title": "Yan et al., Addressing Two Systemic Bottlenecks in Global Poultry Production: A Review of Non-Destructive Pre-Incubation Freshness and In-Ovo Sex Detection, 2026",
           "url": "https://www.mdpi.com/2076-2615/16/15/2370",
           "kind": "peer-reviewed-evidence"
+        },
+        {
+          "title": "EU Platform on Animal Welfare, Alternatives to killing male day-old chicks (2022)",
+          "url": "https://food.ec.europa.eu/document/download/da298f54-66de-4e19-983f-14d6f4eec56a_en?filename=aw_platform_20221123_sub-killing_min.pdf"
         }
       ],
       "kind": "official-documentation"
@@ -186,7 +190,7 @@
       "links": [
         {
           "title": "EFSA, Welfare of animals kept for fur production, 2025",
-          "url": "https://www.efsa.europa.eu/en/infographics/welfare-animals-kept-fur-production"
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-american-mink-red-and-arctic-foxes-raccoon-dog-and-chinchilla-kept"
         }
       ],
       "kind": "scientific-assessment"
@@ -240,11 +244,15 @@
       "key": "PARADOSSO",
       "id": "meat-paradox",
       "kind": "peer-reviewed-evidence",
-      "scope": "Experimental findings in a specific study, not a diagnosis of individuals.",
+      "scope": "Experiments and a registered replication discuss distinct effects. These findings do not establish how any individual reader feels.",
       "links": [
         {
           "title": "Loughnan, Haslam and Bastian, The role of meat consumption in the denial of moral status and mind to meat animals (2010)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20488214/"
+        },
+        {
+          "title": "Jacobs et al., Revisiting the Motivated Denial of Mind to Animals Used for Food (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372778/"
         }
       ]
     },
@@ -469,7 +477,7 @@
       "links": [
         {
           "title": "Sneddon, Braithwaite and Gentle, Do fishes have nociceptors? Evidence for the evolution of a vertebrate sensory system (2003)",
-          "url": "https://doi.org/10.1098/rspb.2003.2349"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12816648/"
         }
       ]
     },
@@ -536,6 +544,138 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/21056605/"
         }
       ]
+    },
+    {
+      "key": "TIGRI",
+      "id": "tiger-captivity",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Captive tiger welfare review, including inference from zoo studies. General carnivore comparative study on ranging behaviour and stereotypy.",
+      "links": [
+        {
+          "title": "Welfare Implications for Tigers in Travelling Circuses (2024)",
+          "url": "https://www.mdpi.com/2076-2615/14/7/1053"
+        },
+        {
+          "title": "Clubb and Mason, Captivity effects on wide-ranging carnivores (2003)",
+          "url": "https://doi.org/10.1038/425473a"
+        }
+      ]
+    },
+    {
+      "key": "GALLINA",
+      "id": "hen-reproduction",
+      "kind": "veterinary-reference",
+      "scope": "Laying without a rooster and health concerns in backyard poultry.",
+      "links": [
+        {
+          "title": "Mississippi State University Extension, Poultry Beginnings",
+          "url": "https://extension.msstate.edu/publications/poultry-beginnings-raise-your-own-backyard-chickens"
+        },
+        {
+          "title": "Merck Veterinary Manual, Laying and Reproduction in Backyard Poultry",
+          "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry"
+        },
+        {
+          "title": "Michael Ian Clark, Management of Breeding in Small Poultry Production Units",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149392/"
+        }
+      ]
+    },
+    {
+      "key": "SCHIAVITU",
+      "id": "ownership-history",
+      "kind": "historical-record",
+      "scope": "Historically specific United States records of human beings legally treated as property, including bills of sale and records of emancipation. The ethical parallel is Someone’s argument.",
+      "links": [
+        {
+          "title": "US National Archives, Records relating to American Slavery and the International Slave Trade",
+          "url": "https://www.archives.gov/research/african-americans/slavery-records.html"
+        }
+      ]
+    },
+    {
+      "key": "RIPRODUZIONE",
+      "id": "dairy-reproduction",
+      "kind": "industry-practice",
+      "scope": "Artificial insemination, breeding decisions, and sex-sorted semen in commercial dairy systems. Read alongside the EFSA opinion on calves for separation and calf outcomes.",
+      "links": [
+        {
+          "title": "University of Maryland Extension, Dairy Reproduction",
+          "url": "https://extension.umd.edu/resource/dairy-reproduction"
+        },
+        {
+          "title": "EFSA, Welfare of cattle during killing for purposes other than slaughter (2020)",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2020.6312"
+        }
+      ]
+    },
+    {
+      "key": "LINGUAGGIO",
+      "id": "advocacy-terminology",
+      "kind": "advocacy-terminology",
+      "scope": "An example of advocacy terminology, separate from veterinary descriptions and legal definitions.",
+      "links": [
+        {
+          "title": "Jordi Casamitjana, The Forced Insemination of Cows (Vegan FTA, advocacy commentary)",
+          "url": "https://veganfta.com/blog/2024/08/28/the-forced-insemination-of-cows/"
+        }
+      ]
+    },
+    {
+      "key": "MICROSANTUARIO",
+      "id": "sanctuary-principles",
+      "kind": "advocacy-resource",
+      "scope": "Stated care and anti-exploitation principles of an organisation supporting microsanctuaries.",
+      "links": [
+        {
+          "title": "Microsanctuary Resource Center, Core Principles",
+          "url": "https://microsanctuary.org/core-principles/"
+        }
+      ]
+    },
+    {
+      "key": "VALENTINO",
+      "id": "valentino",
+      "kind": "firsthand-account",
+      "scope": "Farm Sanctuary’s account of the steer who died in 2013. The 2005 photograph and account concern this Valentino.",
+      "links": [
+        {
+          "title": "Farm Sanctuary, Remembering Valentino",
+          "url": "https://blog.farmsanctuary.org/2013/12/remembering-valentino/"
+        },
+        {
+          "title": "Jennifer Hultz, Valentino and Friends (2005)",
+          "url": "https://commons.wikimedia.org/wiki/File:Valentino_and_Friends.jpg"
+        }
+      ]
+    },
+    {
+      "key": "AV-OUTREACH",
+      "id": "outreach-reference",
+      "kind": "advocacy-resource",
+      "scope": "Primary editorial reference was AV_English_Outreach_Study_Guide.pdf, a supplied personal study adaptation of the March 2026 flowcharts and February 2026 masterclass. The links describe the organisation and outreach from its own channels.",
+      "links": [
+        {
+          "title": "Anonymous for the Voiceless, street outreach and local chapters",
+          "url": "https://www.anonymousforthevoiceless.org/"
+        },
+        {
+          "title": "Anonymous for the Voiceless, The New Flowchart workshop",
+          "url": "https://www.youtube.com/watch?v=G-aAhxCmTCw"
+        }
+      ]
+    },
+    {
+      "key": "PIANTE",
+      "id": "plant-sentience",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Scientific argument about what plant signalling can establish. The guide does not claim certainty about every possible form of experience.",
+      "links": [
+        {
+          "title": "Taiz et al., Plants Neither Possess nor Require Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31279732/"
+        }
+      ]
     }
   ],
   "researchQueue": [
@@ -548,6 +688,32 @@
       "kind": "unverified-claim",
       "claim": "This guide or a particular outreach format produces sustained vegan behaviour.",
       "status": "Do not publish without a suitable outcome study and follow-up."
+    }
+  ],
+  "editorialNotes": [
+    {
+      "kind": "ethical-argument",
+      "sections": [
+        "understand#welfare",
+        "understand#veganism"
+      ],
+      "scope": "Improved welfare can benefit individuals. Someone’s rejection of using them as resources is a moral position, not a result of a welfare study."
+    },
+    {
+      "kind": "hypothetical-scenario",
+      "sections": [
+        "understand#happy-hen",
+        "understand#necessity",
+        "defend#conversations"
+      ],
+      "scope": "The unused egg and role reversal assume what the text stipulates. Practice dialogues are fictional."
+    },
+    {
+      "kind": "historical-analogy",
+      "sections": [
+        "understand#ownership"
+      ],
+      "scope": "Compares specific mechanisms of ownership and domination across contexts without equating their histories or victims."
     }
   ]
 }

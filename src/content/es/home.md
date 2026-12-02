@@ -1,26 +1,26 @@
 # No son nuestras.
 
-Una vaca pare. En muchas granjas lecheras separan a la cría de su madre poco después del parto. La granja decide cuándo separarlas, cuánta leche vender y cuándo sustituir a la vaca. Pueden enviarla al matadero. A nosotros nos llega un cartón de leche. [VITELLI] [LATTE] [FINE-CARRIERA]
+Una vaca pare. En muchas granjas lecheras alguien decide cuánto tiempo puede quedarse con su ternero y cuándo puede venderse la leche que produce. Dos individuos viven las consecuencias de esa decisión. En la tienda ves un cartón. [VITELLI] [LATTE]
 
-**Hacerse vegano significa dejar de participar en la explotación y la crueldad hacia los animales en la medida en que sea posible y practicable.** Si puedes satisfacer una necesidad de otra manera, el gusto, la costumbre o la comodidad no justifican decidir sobre el cuerpo y la vida de otro individuo. Esto se aplica a lo que comes, vistes, compras y apoyas. [VEGANISMO]
+**Sus vidas les pertenecen.** El veganismo ético implica negarte a utilizar a los demás animales o pagar por su explotación siempre que tengas una alternativa practicable. ¿Qué te da derecho a utilizarlos si puedes elegir otra cosa? [VEGANISMO]
 
-**¿Por qué hoy?** Porque seguimos criando, capturando y matando animales a diario. Si ya tienes una alternativa a tu alcance, puedes dejar de pagar por ese producto animal en tu próxima compra.
+Una gallina puede bañarse en polvo, un ternero puede quedarse cerca de su madre y un animal que depende de ti puede recibir cuidados de por vida. ¿Qué cambia cuando sus intereses guían las decisiones?
 
-- [¿Por qué hacerse vegano hoy?](/understand/#necessity)
-- [Planifica tu primera compra vegana](/act/#getting-started)
+- [Reconoce a alguien](/understand/)
+- [Actuar — Vive de forma vegana](/act/)
 
 ## understand | Comprender
 
-Qué viven los animales utilizados para obtener carne, leche o huevos y los que son capturados para comer. Por qué incluso una granja en la que confías debe responder a la misma pregunta.
+Mira en qué vidas influyen tus decisiones, qué significa la libertad para esos individuos y por qué importa hoy.
 
 ## act | Actuar
 
-Cómo comprar, cocinar, planificar la B12 y cambiar tus decisiones fuera de la cocina.
+Retira tu apoyo a la explotación animal siempre que tengas una alternativa practicable.
 
 ## defend | Defender
 
-Cómo hablar con quienes piensan distinto, encontrar un grupo y cambiar las prácticas de una institución.
+Habla de lo que les ocurre a los demás animales y contribuye a poner fin a las prácticas que los mantienen bajo control humano.
 
 ## watch | Ver y escuchar
 
-[Ve las investigaciones y escucha los debates](/watch/)
+[Mira las investigaciones y escucha los debates](/watch/)

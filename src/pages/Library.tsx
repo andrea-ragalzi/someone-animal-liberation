@@ -28,12 +28,14 @@ export function CreditsPage() {
     <div className="wrap page-body">
       <div className="credits-grid">
         {photos.map(photo => <figure key={photo.id} id={photo.id} tabIndex={-1}>
-          <Picture id={photo.id} sizes="(min-width: 48rem) 22rem, 100vw" />
+          {!('graphic' in photo) && <Picture id={photo.id} sizes="(min-width: 48rem) 22rem, 100vw" />}
           <figcaption>
-            <a href={photo.url} lang="en">{photo.title}</a>
+            {'graphic' in photo
+              ? <a href={photo.url}>{t(language, 'photoWarning')}</a>
+              : <a href={photo.url} lang="en">{photo.title}</a>}
             <span>{photo.author}</span>
             <a href={photo.licenseUrl} lang="en">{photo.license}</a>
-            {photo.modified && <span>{t(language, 'photoChanges')}</span>}
+            {photo.modified && <span>{t(language, 'resizedOnly' in photo ? 'photoReencoded' : 'photoChanges')}</span>}
           </figcaption>
         </figure>)}
       </div>

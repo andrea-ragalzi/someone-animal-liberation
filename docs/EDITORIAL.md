@@ -1,6 +1,10 @@
 # Editorial and asset provenance
 
-The published guide lives in `src/content/{en,it,es}/`. The [contributor checklist](../content/editorial/content-review-checklist.md) and [claim notes](../content/editorial/claims-and-evidence.md) guide updates. The public bibliography is generated from the [source registry](../content/editorial/source-registry.json). Each locale uses the same keys, section IDs and destinations. The Hilda account is attributed to the organisation that rescued her. Hypothetical cases and written outreach examples are labelled in the text.
+The published guide lives in `src/content/{en,it,es}/`. The [contributor checklist](../content/editorial/content-review-checklist.md) and [claim notes](../content/editorial/claims-and-evidence.md) guide updates. The public bibliography is generated from the [source registry](../content/editorial/source-registry.json). Each locale uses the same keys, section IDs and destinations. The Valentino account is attributed to Farm Sanctuary and paired with a credited photograph from 2005. The sanctuary cared for more than one animal named Valentino. The guide uses the account of the steer who died in 2013. Hypothetical cases and written outreach examples are labelled in the text.
+
+## Outreach reference
+
+The principal editorial reference is the supplied `AV_English_Outreach_Study_Guide.pdf`, a personal adaptation of the March 2026 Anonymous for the Voiceless flowcharts and February 2026 Outreach Masterclass. Understand follows exploitation, respect, contradiction, veganism, the victims’ interests and the decision to act. It places a brief route to objections before the final role reversal. Defend adapts the guide’s distinction between practical barriers and ethical justifications and its invitation to actively defend other animals. Someone is independent. The personal PDF stays outside the published assets.
 
 ## Benchmark
 
@@ -23,7 +27,7 @@ The review covered the twelve reference sites. These observations informed struc
 
 ## Photographs
 
-All photographs are distributed locally. Each illustrates individual animals without claiming a name, history or specific conditions of care beyond what the source documents. The site places them beside text without implying that the animal shown is the one discussed.
+All photographs are distributed locally. Each illustrates individual animals without claiming a name, history or specific conditions of care beyond what the source documents. Paired photographs show different individuals and settings, apart from the captioned Valentino portrait, which the photographer identifies.
 
 ### Wikimedia Commons (Creative Commons)
 
@@ -37,6 +41,22 @@ All photographs are distributed locally. Each illustrates individual animals wit
 | `herd-*` | Jennifer Hultz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Valentino and Friends](https://commons.wikimedia.org/wiki/File:Valentino_and_Friends.jpg). Farm Sanctuary, USA |
 
 The derived horizon image is shared under the same CC BY-SA 4.0 licence. The Open Graph cards (`public/og-{en,it,es}.jpg`, built by `scripts/og.mjs`) are adaptations of the horizon photograph under CC BY-SA 4.0.
+
+### Documentary additions
+
+The following sources and licences are also indexed in the public Credits page. Use the filename prefix for the original JPEG when running `scripts/images.sh <originals> --documentary-only`. The shipped renditions are resized and re-encoded without applying the brand colour grade. Layout crops may apply to the non-graphic images on the article page. Share-alike renditions retain their listed licences.
+
+| Files | Author | Licence | Source and context |
+| --- | --- | --- | --- |
+| `hen-cage-*` | Maqi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Battery-farm.jpg](https://commons.wikimedia.org/wiki/File:Battery-farm.jpg), hens in a battery cage |
+| `hen-dust-*` | Dave Crosby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Hen dustbathing.jpg](https://commons.wikimedia.org/wiki/File:Hen_dustbathing.jpg), Hillside Animal Sanctuary |
+| `dairy-barn-*` | Mikinisk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Holstein Friesian cows queuing for milking](https://commons.wikimedia.org/wiki/File:Holstein_Friesian_cows_queuing_for_milking_in_an_automatic_milking_system_in_Bron%C3%B3w.jpg), Bronów, Poland |
+| `calf-contact-*` | Farm Transparency Project | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Cropped file](https://commons.wikimedia.org/wiki/File:Calf_separation_trailer_2_(cropped).jpg) from the [investigation](https://www.farmtransparency.org/photos/l9yyacb8mteztd30c2ch), Tasmania, 2023 |
+| `calf-bond-*` | Flominator | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [Calf 5074.JPG](https://commons.wikimedia.org/wiki/File:Calf_5074.JPG), a cow licking her calf after birth |
+| `tiger-cage-*` | Vickiii1405 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Tiger in a cage in Trivandrum Zoo](https://commons.wikimedia.org/wiki/File:Tiger_in_a_cage_in_Trivandrum_Zoo,_Kerala.jpg), Kerala, 2014 |
+| `tiger-wild-*` | Rana.choudhuri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [A tiger at Ranthambore National Park](https://commons.wikimedia.org/wiki/File:A_tiger_at_Ranthambore_National_Park.jpg), 2020 |
+| `bull-ring-*` | Manuel Durán Blázquez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Alegrar el toro](https://commons.wikimedia.org/wiki/File:Alegrar_el_toro,_Subalterno,_Gij%C3%B3n,_12-8-2017.jpg), Gijón, Spain, 2017 |
+| `hen-injury-*` | Farm Transparency Project | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Hen with eye infection](https://www.farmtransparency.org/photos/imi59dfxjsx7hmhlr799), June 2025, Teesdale, Victoria. Graphic photograph behind a disclosure on Understand. |
 
 ### Pexels
 

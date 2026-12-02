@@ -11,8 +11,8 @@ const fraunces = (await readdir(path.join(fonts, 'fraunces/files'))).find(file =
 const manrope = (await readdir(path.join(fonts, 'manrope/files'))).find(file => file === 'manrope-latin-wght-normal.woff2')
 const cards = {
   en: ['Not Ours.', 'Their lives are not ours to use.', 'Ethical Veganism & Animal Liberation'],
-  it: ['Non è nostra.', 'La loro vita non è nostra da usare.', 'Veganismo etico e liberazione animale'],
-  es: ['No son nuestras.', 'Sus vidas no son nuestras para usarlas.', 'Veganismo ético y liberación animal'],
+  it: ['Non è nostra.', 'La loro vita non ci appartiene.', 'Veganismo etico e liberazione animale'],
+  es: ['No son nuestras.', 'Sus vidas no son nuestras para que las usemos.', 'Veganismo ético y liberación animal'],
 }
 const dir = await mkdtemp(path.join(tmpdir(), 'someone-og-'))
 const browser = await chromium.launch()

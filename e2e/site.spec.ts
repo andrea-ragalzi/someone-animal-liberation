@@ -9,29 +9,27 @@ test('readers can follow the guide from the opening through the practical list',
   })
   await page.goto('/it/')
   await expect(page.getByRole('heading', { level: 1, name: 'Someone. Non è nostra.' })).toBeVisible()
-  await expect(page.getByText(/^Diventare vegan significa smettere/)).toBeInViewport()
+  await expect(page.getByText('I loro corpi e le loro vite appartengono a loro.')).toBeInViewport()
   const paths = page.locator('#journeys')
   for (const [label, route] of [['Capire', 'understand'], ['Agire', 'act'], ['Difendere', 'defend']]) {
     await expect(paths.getByRole('link', { name: label, exact: true })).toHaveAttribute('href', `/it/${route}/`)
   }
-  await expect(page.getByRole('link', { name: 'Organizza la tua prima spesa vegan' }))
-    .toHaveAttribute('href', '/it/act/#getting-started')
-  await page.getByRole('link', { name: 'Perché diventare vegan oggi' }).click()
-  await expect(page).toHaveURL(/\/it\/understand\/#necessity$/)
-  await expect(page.locator('#necessity')).toBeInViewport()
-  await expect(page.locator('#necessity + .prose')).toContainText('78,5 miliardi di polli')
-  await page.getByRole('link', { name: 'Prepara la prossima spesa' }).click()
-  await expect(page).toHaveURL(/\/it\/act\/#getting-started$/)
-  await expect(page.locator('#this-week + .prose ul:first-child > li')).toHaveCount(4)
+  await expect(page.getByRole('link', { name: 'Agire — Vivi vegan' })).toHaveAttribute('href', '/it/act/')
+  await page.getByRole('link', { name: 'Riconosci qualcuno' }).click()
+  await expect(page).toHaveURL(/\/it\/understand\/$/)
+  await expect(page.getByRole('heading', { name: 'Una vita da vivere per sé' })).toBeVisible()
+  await page.locator('#necessity + .prose').getByRole('link', { name: 'Agire — Vivi vegan' }).click()
+  await expect(page).toHaveURL(/\/it\/act\/$/)
+  await expect(page.locator('#getting-started + .prose li')).toHaveCount(4)
   await expect(page.getByRole('checkbox')).toHaveCount(0)
   await page.getByRole('link', { name: 'Impara a difendere gli animali' }).click()
   await expect(page.getByText('Dialogo d’esempio.')).toBeVisible()
   await expect(page.locator('.reading-subsection')).toHaveCount(9)
   const mainNavigation = page.getByRole('navigation', { name: 'Navigazione principale' })
   await mainNavigation.getByRole('link', { name: 'Domande frequenti' }).click()
-  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(19)
+  await expect(page.getByRole('heading', { name: 'Compro solo da allevamenti locali.' })).toBeVisible()
   await expect(page.getByRole('textbox')).toHaveCount(0)
-  await page.getByRole('link', { name: 'Il caso della gallina del contadino', exact: true }).click()
+  await page.getByRole('link', { name: 'Considera il caso della gallina del contadino', exact: true }).click()
   await expect(page).toHaveURL(/\/it\/understand\/#happy-hen$/)
   await expect(page.locator('#happy-hen')).toBeInViewport()
   await expect(page.getByRole('link', { name: 'ES · Español' })).toHaveAttribute('href', '/es/understand/#happy-hen')
@@ -57,7 +55,7 @@ test('localized search works with the keyboard and opens a real section', async 
   const search = page.getByRole('searchbox')
   await search.fill('vitamina b12')
   await search.press('ArrowDown')
-  await expect(page.getByRole('link', { name: 'Prevé una fuente de vitamina B12 desde el principio' })).toBeFocused()
+  await expect(page.getByRole('link', { name: 'Planifica la vitamina B12 desde el principio' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(/\/es\/act\/#vitamin-b12$/)
   await page.reload()
@@ -80,7 +78,7 @@ test('keyboard users can skip the header and follow a citation to its full refer
 
 test('primary screens fit the viewport and pass automated accessibility checks in all languages', async ({ page }) => {
   for (const language of ['en', 'it', 'es']) {
-    for (const route of ['', 'understand/', 'act/', 'defend/', 'faq/', 'watch/', 'resources/']) {
+    for (const route of ['', 'understand/', 'act/', 'defend/', 'faq/', 'watch/', 'resources/', 'credits/', 'search/']) {
       const url = `/${language}/${route}`
       await page.goto(url)
       await expect(page.locator('html')).toHaveAttribute('lang', language)
@@ -140,7 +138,7 @@ test('the media library works without scripts and names the language before the 
     await expect(page.locator('video, audio, iframe')).toHaveCount(0)
     await page.goto('/es/watch/#dominion')
     await expect(page.locator('#dominion')).toBeInViewport()
-    await expect(page.getByRole('link', { name: /doblaje al español/ })).toHaveAttribute('href', 'https://www.youtube.com/watch?v=QlaiMB3dobA')
+    await expect(page.getByRole('link', { name: /versión doblada al español/ })).toHaveAttribute('href', 'https://www.youtube.com/watch?v=QlaiMB3dobA')
   } finally { await page.close() }
 })
 

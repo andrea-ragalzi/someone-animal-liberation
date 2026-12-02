@@ -1,21 +1,43 @@
-# Stop funding exploitation with your next shop
+# Live vegan
 
-If you can already eat or cook another way, start with what you would buy today. Think of three meals you actually make. Pasta with ragù, rice with something substantial, breakfast with milk? Try lentils in the first, chickpeas or tofu in the second and a fortified plant drink you like and can buy in the third. If you have beans, pasta, rice or frozen vegetables at home, start there.
+You can decide today that other animals are not yours to use. You can learn what to buy, cook or ask about as you go. Begin wherever you have a practicable alternative. [VEGANISMO]
 
-Set up a reliable source of vitamin B12 from the start and use the guide below to plan a shop you can repeat. If you expect few options at a family dinner or canteen, tackle it now. Ask what is available or bring a dish to share. Beyond the kitchen, apply the same principle to the next thing you would buy or the next show you would pay to attend. [NHS] [DGE] [VEGANISMO]
+## getting-started | What you can do today
 
-[Plan your shop](/act/#getting-started) · [Organise a source of B12](/act/#vitamin-b12)
+- Cook familiar meals with plant ingredients. Pasta with lentils, rice with beans and vegetables, or bread with hummus and tofu all work with ordinary ingredients.
+- Choose products that avoid using animals wherever practicable.
+- Skip shows, rides and attractions that use animals for entertainment.
+- Check unfamiliar ingredients or practices when you encounter them.
 
-## getting-started | Plan your first grocery trip
+## vitamin-b12 | Plan for vitamin B12 from the start
 
-Going vegan means withdrawing support for animal exploitation wherever you have a practicable alternative. Start with what you use every week so the change carries into ordinary days. [VEGANISMO]
+**Vitamin B12 needs a reliable plan.** Use foods with B12 added or a suitable supplement. The German Nutrition Society recommends regular supplementation on a vegan diet. If you rely on fortified foods, use the label and credible dietary guidance to check the amounts and frequency. Seek professional advice if you suspect a deficiency. [NHS] [DGE]
 
-1. Pick a breakfast, a packed lunch and a dinner. Write down what you already have and what needs replacing.
-2. **Buy the basics.** Oats, bread, rice or pasta, tinned beans or lentils, frozen vegetables, seasonal fruit and a plant drink fortified with calcium. Add tofu, ground flaxseed or peanut butter if they fit your meals and budget.
-3. **Check the labels.** Read the ingredient list on bread, sauces, stock cubes and snacks. Look for milk powder, whey, casein, eggs, gelatine, honey and fish stock or sauce. An allergen list may miss ingredients such as honey or gelatine. A precautionary “may contain” notice concerns possible cross-contact rather than a recipe ingredient. Follow the safety guidance appropriate to any allergy.
-4. **Give the change a cue.** “When I next buy groceries, I’ll put fortified soya drink on the list.” Writing a specific if–then plan can help carry out an intention. [PIANI]
+[NHS guidance on vegan nutrition](https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/)
 
-[Find a reliable source of B12](#vitamin-b12) as you set up the first week.
+### nutrition-details | Other nutrients and individual needs
+
+- **Protein and energy.** Eat enough overall, and include beans, lentils, tofu or other protein-rich foods routinely. Add oil, nuts, seeds or nut butter if you find it hard to eat enough.
+- **Iron.** Pair pulses, seeds or fortified cereal with a vitamin C source such as peppers or citrus. Plant iron is generally absorbed less readily.
+- **Calcium.** Look for calcium on plant drink labels and choose tofu made with calcium salts where available. Other sources include some greens and beans.
+- **Iodine.** Check local guidance on iodised salt, fortified foods or supplements. Seaweed iodine content varies widely. [IODIO]
+- **Omega-3 fats.** Ground flaxseed, chia, walnuts and rapeseed oil provide ALA. Ask about an algae-derived DHA option if your circumstances call for individual advice.
+- **Vitamin D.** Check local guidance for seasonal or ongoing supplementation and check that the source is vegan.
+- **Zinc.** Beans, nuts, seeds and whole grains can contribute. Phytates in these foods can limit absorption. [ZINCO]
+
+Nutritional planning matters. Ask a qualified clinician or registered dietitian for individual guidance during pregnancy, breastfeeding, infancy and childhood, or if you have a medical condition, significant restrictions or concerns about intake. The NHS and DGE guides give starting points and cover other nutrients, including selenium. [NHS] [DGE]
+
+## this-week | The commitment starts today
+
+If you make a mistake, learn what happened and change the next decision. If health, money or access limits a particular choice, act on the choices you do have and look for help with the barrier. Continue taking prescribed medication and discuss suitable alternatives with your prescriber. [VEGANISMO]
+
+[Learn how to advocate for animals](/defend/)
+
+## groceries | Shopping and labels
+
+Check ingredients when you next buy something unfamiliar. Milk powder, whey, casein, eggs, gelatine, honey and fish stock can appear in bread, sauces, stock cubes and snacks. A precautionary “may contain” notice concerns cross-contact. If you have an allergy, follow the advice appropriate to it.
+
+Use what you already have. Oats, bread, rice or pasta, tinned pulses and frozen vegetables are useful staples. Compare unit prices and look for a suitable fortified plant drink if you use it in place of milk. [NHS] [DGE]
 
 ## meals | Affordable meals you can make again
 
@@ -34,20 +56,6 @@ Going vegan means withdrawing support for animal exploitation wherever you have 
 - **Batch cooking.** Make a double portion of a sauce or stew, cool it promptly and refrigerate or freeze in meal-sized containers. Follow local food safety guidance for storage and reheating.
 - **Try a suitable substitution.** Use lentils in a mince sauce, tofu for scrambled eggs, unsweetened plant drink in a savoury sauce, or olive oil where butter adds fat. For baking, start with a tested egg-free recipe because eggs serve different functions in different mixtures.
 
-## vitamin-b12 | Plan for vitamin B12 from the start
-
-**Vitamin B12 needs a reliable plan.** Use foods with B12 added or a suitable supplement. The German Nutrition Society recommends regular supplementation on a vegan diet. If you rely on fortified foods, use the label and credible dietary guidance to check the amounts and frequency. Seek professional advice if you suspect a deficiency. [NHS] [DGE]
-
-- **Protein and energy.** Eat enough overall, and include beans, lentils, tofu or other protein-rich foods routinely. Add oil, nuts, seeds or nut butter if you find it hard to eat enough.
-- **Iron.** Pair pulses, seeds or fortified cereal with a vitamin C source such as peppers or citrus. Plant iron is generally absorbed less readily.
-- **Calcium.** Look for calcium on plant drink labels and choose tofu made with calcium salts where available. Other sources include some greens and beans.
-- **Iodine.** Check local guidance on iodised salt, fortified foods or supplements. Seaweed iodine content varies widely. [IODIO]
-- **Omega-3 fats.** Ground flaxseed, chia, walnuts and rapeseed oil provide ALA. Ask about an algae-derived DHA option if your circumstances call for individual advice.
-- **Vitamin D.** Check local guidance for seasonal or ongoing supplementation and check that the source is vegan.
-- **Zinc.** Beans, nuts, seeds and whole grains can contribute. Phytates in these foods can limit absorption. [ZINCO]
-
-Nutritional planning matters. Ask a qualified clinician or registered dietitian for individual guidance during pregnancy, breastfeeding, infancy and childhood, or if you have a medical condition, significant restrictions or concerns about intake. The NHS and DGE guides give starting points and cover other nutrients, including selenium. [NHS] [DGE]
-
 ## shopping | Eating with other people and away from home
 
 - **Family and holidays.** “I’d like to keep cooking with you. Could we make the beans with oil instead of butter? I’ll bring the main dish.” Keep the shared ritual and agree on the food early.
@@ -62,16 +70,3 @@ Nutritional planning matters. Ask a qualified clinician or registered dietitian 
 - **Entertainment and travel.** Choose venues and activities without animal performances, rides or paid handling. If you visit a sanctuary, ask how animals can withdraw from visitors.
 - **Medicines.** Continue needed treatment. Ask a pharmacist or prescriber whether an appropriate alternative exists and follow medical advice. [VEGANISMO]
 - **Companion animals.** An animal who depends on you needs care tailored to their species and health. Consult a veterinarian about food, treatment and enrichment. Consider adoption when you can make a lifelong commitment.
-
-## this-week | Make the commitment easier to keep
-
-- Choose three familiar meals and list their replacements.
-- Set up a reliable B12 source.
-- Save an option for eating away from home.
-- Decide how you’ll handle your next non-food purchase.
-
-If you buy something by mistake, identify what went wrong and change the next decision. If access or health blocks a change, deal with that barrier and act on the choices you do have. For example, “If I get home too late to cook, I’ll use the stew in the freezer.” These plans can be as short as a line in your shopping notes. [PIANI] [PIANI-CIBO]
-
-Withdrawing your own support is one part of the work. The animals still in these systems also need people to change public practices, available options and institutional decisions.
-
-[Learn how to advocate for animals](/defend/)

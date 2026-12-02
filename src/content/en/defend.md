@@ -1,8 +1,10 @@
-# Defend them beyond your shopping trolley
+# Defend their freedom
 
-You can withdraw your support and help other people do the same. Talk with someone who has seen an investigation and wants to understand. Join a street action. Ask your canteen for a complete vegan meal every day at a comparable price. Find out who decides the menu and check that the meal actually appears.
+If you were the victim, would you want someone only to stop exploiting you? Or would you want them to speak up while others continued?
 
-[See outreach by Anonymous for the Voiceless](/watch/#outreach) · [Find a We The Free group](https://activism.wtf/getinvolved)
+Ending your own participation is a decision you can make. Defending other animals means asking other people and institutions to stop using them too.
+
+[See outreach in practice](/watch/#outreach) · [Find a We The Free group](https://activism.wtf/getinvolved)
 
 ## why-activism | From a personal decision to public change
 
@@ -12,7 +14,7 @@ Social change takes people doing different things together. A volunteer who tran
 
 ## campaigns | Choose an action with a specific request
 
-- **Street outreach.** Ask to observe a shift with a local group. Look for a clear approach to consent, lawful nonviolent action and a chance to debrief. [Activism 101](https://cubeoftruth.com/en/activism101) and [We The Free](https://activism.wtf/) describe different outreach formats and training.
+- **Street outreach.** Ask to observe a shift with a local group. Look for a clear approach to consent, lawful nonviolent action and a chance to debrief. [Anonymous for the Voiceless](https://www.anonymousforthevoiceless.org/) and [We The Free](https://activism.wtf/) describe different outreach formats and training.
 - **Documentary screenings.** Use a venue and screening you have permission to arrange. Provide a clear content note, an easy way to leave, a non-graphic option and time for practical questions. Optional external example: [Dominion, documentary with graphic footage of animal injury and killing](/watch/#dominion).
 - **Education and social media.** Answer one common question with a source and a practical link. For video editing or graphic design, offer to caption footage, prepare accessible graphics or edit a short explanation for an existing campaign.
 - **Software, research and translation.** Ask an organisation which problem needs help. Fix an accessibility barrier, verify the scope of a claim or translate one guide and have it reviewed by a fluent reader. [Browse volunteer actions](https://veganactivism.org/).
@@ -22,20 +24,13 @@ Social change takes people doing different things together. A volunteer who tran
 
 ## conversations | How to have an outreach conversation
 
-Ask permission to begin. Choose one practice and take the other person’s answer seriously. These steps guide a real exchange. You can move between them as the conversation develops.
+Ask if someone wants to talk. Start with one individual and name how people use them. Ask what respect would mean for that animal and whether it is compatible with the use you are discussing. Give the person time to answer.
 
-1. **Find out what they believe.** “What matters to you about where your food comes from?”
-2. **Listen for a value they already hold.** Put it in your own words and check whether you understood.
-3. **Name a tension.** If they oppose avoidable harm, ask how that applies to an ordinary purchase.
-4. **Ask one focused question.** “What happens to the hen when she stops laying?”
-5. **Leave space.** Listen through the answer and check anything you’re unsure about.
-6. **Respond to their actual concern.** Distinguish an uncertain farm fact from an ethical disagreement or an access problem.
-7. **Return to the animal.** Explain who bears the consequence of the decision.
-8. **State the implication.** Say why you choose to withdraw support when an alternative is available.
-9. **Ask what’s in the way.** Price, health and a difficult family situation call for different responses.
-10. **Offer one reachable step.** With permission, share a recipe, a source or a relevant chapter.
+When they raise an objection, ask what it means in practice. A real barrier may call for support. A preference or custom still needs an ethical justification. Ask whether they would accept that reason if they were the victim. Check whether anything else is holding them back before offering specific help.
 
-The examples below are fictional practice exchanges. They illustrate choices within a conversation.
+If they agree the exploitation should end, invite a clear decision: “Vegan from now on?” Acknowledge genuine constraints and offer one practical resource. If the conversation keeps circling, end it respectfully. If they decide to live vegan, ask how they could help defend other animals.
+
+These fictional exchanges adapt principles from a personal study guide based on Anonymous for the Voiceless outreach. Someone is an independent project. [AV-OUTREACH]
 
 ### loves-animals | “I love animals, and I eat meat”
 

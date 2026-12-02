@@ -1,10 +1,50 @@
 # Frequently asked questions
 
-Each question starts with the concern behind it. The answers connect the ethical reasoning to decisions you can make.
+Would you accept the same justification if you were the victim? Start with the reason that still matters to you.
 
-## ethical-farming | What if I buy from a farmer I trust?
+## ethical-farming | I only buy from local farms.
 
-Buying nearby can help you check how the animals live. If they live better, that matters to them. Ask where they come from, what happens when they stop producing and who decides whether they go to slaughter. Someone’s care does not justify using them when you can get what you need another way. [Read the farmer’s hen case study](/understand/#happy-hen)
+Buying nearby may help you verify how animals live. Better care matters to them. How does living nearby give you a claim on their bodies or lives? [Consider the farmer’s hen](/understand/#happy-hen).
+
+## natural | It is natural.
+
+Nature tells you what can happen. You still have to decide what you are justified in doing. If you were the one being used, would it matter that the behaviour occurs in nature?
+
+## omnivores | Humans are omnivores.
+
+Humans can eat a range of foods. What you need depends on what is accessible and nutritionally adequate. If you can meet your needs another way, why should an animal lose their life because you can digest their body? [Read the nutrition guidance](/act/#vitamin-b12). [NHS] [DGE]
+
+## predation | Lions eat other animals.
+
+A lion depends on hunting or scavenging for food. Your choices depend on your own circumstances. If you have an alternative, why should what the lion needs determine what happens to your victim?
+
+## plants | Plants are alive too.
+
+Plants respond to their surroundings. Responsiveness alone has not established that they feel pain. Evidence for conscious experience varies by species and is strong in mammals and birds. How should you act towards an animal who can suffer when an alternative is available? [Read about sentience](/understand/#sentience). [COSCIENZA] [PIANTE]
+
+## tradition | We have always done it.
+
+Traditions can carry memory and belonging. The fact that a practice is old tells you how long it has lasted. Would you accept that as a reason for someone to use you? [Talk about shared meals](/act/#shopping).
+
+## vegetarian | I am vegetarian.
+
+Leaving flesh off your plate still leaves decisions about milk, eggs, clothing and entertainment. If you were a cow whose reproduction someone controlled, what would you need them to stop doing? [Read about reproductive exploitation](/understand/#systems).
+
+## taste | I enjoy the taste.
+
+Enjoying a flavour explains why a change might feel like a loss. If you were the one whose life was taken, would that pleasure justify the decision?
+
+## one-person | One person cannot change the world.
+
+You cannot end an industry with one purchase. You can decide what you pay for and work with others to change what an institution buys. Would you want someone to keep using you because they could not stop everyone else? [Choose a way to defend animals](/defend/#campaigns).
+
+## perfection | Nobody can be perfect.
+
+Accidents, unavoidable harms and genuine limits remain. If you can avoid a particular use, what does the impossibility of avoiding every harm justify doing to this individual?
+
+## time | I need time.
+
+You may need time to resolve a medical, financial or access barrier. You can decide today to refuse exploitation wherever you already have an alternative. What would the wait mean if the decision were about your body? [Live vegan](/act/).
 
 ## farmer-loves | What if the farmer loves the animals?
 
@@ -26,25 +66,9 @@ These foods can appear separate from killing. Producing milk follows a birth, an
 
 A plant-based way of eating can reflect affordability, taste or health. Those reasons say little about buying wool or attending an animal performance. Ethical veganism concerns what we are prepared to do to animals wherever a practicable alternative exists. If you already eat this way, consider [your next purchase beyond food](/act/#beyond-the-kitchen). [VEGANISMO]
 
-## omnivores | Aren’t humans naturally omnivorous?
-
-The strongest concern is nutritional: the ability to eat varied foods helped humans live in different environments, and a change could leave a gap in a real diet. Being able to eat an animal establishes a capacity, while necessity depends on what is accessible and nutritionally adequate today. A planned vegan diet for an adult needs a reliable B12 source and attention to other nutrients. Get individual guidance when needed and [start with the nutrition guide](/act/#vitamin-b12). [NHS] [DGE]
-
-## predation | Why should we change when animals eat each other?
-
-A predator can depend on killing to obtain food. To use that as a reason for our own choices assumes we face a comparable necessity. Where humans have safe alternatives, we can evaluate and choose them. Where survival genuinely depends on hunting or fishing, the alternatives are different. Look at what your situation requires before using predation to justify a purchase.
-
-## plants | Plants are alive too. Why draw a line?
-
-Plants respond to their environment, which can make it reasonable to ask what responsiveness tells us. A response alone is insufficient evidence of an experience. The [case for sentience](/understand/#sentience) depends on converging evidence and varies across animal groups. Even while remaining open to new evidence, we have reasons to act on the better-supported risks of suffering and to improve farming practices. [COSCIENZA]
-
 ## crop-deaths | What about animals killed during crop production?
 
 Harvesting, habitat changes and pest control can injure or kill animals. Some harms are foreseeable or deliberately inflicted. Estimates vary by crop, region and method, and reliable totals are difficult to establish. The existence of these deaths means plant farming deserves scrutiny too. It supplies no general justification for breeding or catching animals when another meal is feasible. Support farming methods that reduce avoidable harm, and avoid using uncertain crop-death totals to rank individual meals. [CAMPI]
-
-## tradition | What if it’s a family tradition?
-
-Traditions can carry love, memory and belonging. The ethical argument for keeping a dish assumes those goods depend on its animal ingredients. Sometimes a recipe change can preserve the occasion. Sometimes the conversation is harder because the ingredients matter to the family’s sense of the dish. Start by asking what people most value about sharing it and bring something to offer. [Find ways to talk about meals](/act/#shopping).
 
 ## costs | Is veganism expensive?
 
@@ -69,10 +93,6 @@ A community can depend on animals for food or material survival where other opti
 ## speciesism | Is a human life morally more valuable?
 
 An emergency raises real conflicts. Special obligations or differences in what individuals would lose can matter, and ethical theories disagree on tragic choices. A rescue decision under severe constraints cannot establish a standing permission to use animals for a replaceable benefit. Ask whether the interests actually conflict and what comparable interest is being set aside. [SINGER] [REGAN]
-
-## one-person | What changes if I’m the only one who stops?
-
-One customer’s demand may barely register in a wholesale order. You can still decide what you pay for today. To affect what other people are offered, work with people who can change a menu or purchasing rule. [Choose a specific request](/defend/#campaigns)
 
 ## reduction | Is reducing consumption enough?
 

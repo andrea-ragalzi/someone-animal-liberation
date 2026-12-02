@@ -59,6 +59,17 @@ export function AnimalPortrait({ id, className = 'chapter-portrait' }: { id: Pho
   </figure>
 }
 
+export function DocumentaryPhoto({ id, caption }: { id: PhotoId; caption?: string }) {
+  const language = useLang()
+  return <figure className={`documentary-photo photo-${id}`}>
+    <Picture id={id} sizes={caption ? '(min-width: 48rem) 42rem, 100vw' : '(min-width: 64rem) 22rem, 50vw'} />
+    <figcaption>
+      <span>{caption ?? t(language, photoById(id).alt)}</span>
+      <PhotoCredit id={id} />
+    </figcaption>
+  </figure>
+}
+
 type HastNode = { type: string; value?: string; tagName?: string; children?: HastNode[] }
 const textOf = (node: HastNode): string => node.value ?? (node.children ?? []).map(textOf).join('')
 const separator = /^[\s·|]*$/

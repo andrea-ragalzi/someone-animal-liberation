@@ -1,47 +1,42 @@
-# Defiéndelos también fuera de tu cesta de la compra
+# Defiende su libertad
 
-Puedes retirar tu apoyo y ayudar a otras personas a hacer lo mismo. Habla con quien haya visto una investigación y quiera entenderla. Súmate a una acción en la calle. Pide al comedor un plato vegano completo cada día y a un precio comparable. Averigua quién decide el menú y comprueba que el plato llegue a servirse.
+Si tú fueras la víctima, ¿querrías solo que alguien dejara de explotarte? ¿O te gustaría que alzara la voz mientras otras personas continuaran?
 
-[Ve cómo hace sensibilización Anonymous for the Voiceless](/watch/#outreach) · [Encuentra un grupo de We The Free](https://activism.wtf/getinvolved)
+Puedes decidir dejar de participar en la explotación. Defender a los demás animales significa pedir a otras personas e instituciones que dejen de utilizarlos.
+
+[Mira un ejemplo de sensibilización](/watch/#outreach) · [Encuentra un grupo de We The Free](https://activism.wtf/getinvolved)
 
 ## why-activism | De la decisión personal al cambio público
 
-El veganismo cambia tu participación. El activismo cambia lo que personas, empresas e instituciones consideran aceptable y las opciones que ofrecen. La liberación animal busca acabar con los sistemas de explotación. La defensa abolicionista pregunta cómo contribuye una propuesta a poner fin a un uso. Una medida que disminuye el sufrimiento puede ayudar hoy a los animales. Evalúa ese beneficio y si la medida favorece o desalienta que continúe el uso.
+El veganismo cambia tu participación. El activismo cambia lo que personas, empresas e instituciones consideran aceptable y las opciones que ofrecen. La liberación animal busca acabar con los sistemas de explotación. El activismo abolicionista pregunta cómo contribuye una propuesta a poner fin a un uso. Una medida que disminuye el sufrimiento puede ayudar hoy a los animales. Evalúa ese beneficio y si la medida favorece o desalienta que continúe el uso.
 
 El cambio social requiere que distintas personas hagan distintas tareas juntas. Quien traduce una guía, quien cambia el menú de un comedor y quien lleva una conversación con cuidado pueden resolver barreras distintas al mismo cambio.
 
 ## campaigns | Elige una acción con una petición concreta
 
-- **Sensibilización en la calle.** Pide observar a un grupo local. Busca un enfoque claro sobre el consentimiento, la acción legal y no violenta y la revisión después del acto. [Activism 101](https://cubeoftruth.com/en/activism101) y [We The Free](https://activism.wtf/) describen varios formatos y formaciones.
-- **Proyecciones.** Organiza una proyección en un espacio donde tengas permiso. Avisa del contenido, facilita salir, ofrece una opción sin imágenes explícitas y deja tiempo para preguntas prácticas. Ejemplo externo opcional: [Dominion, documental con imágenes explícitas de lesiones y matanza de animales](/watch/#dominion).
+- **Sensibilización en la calle.** Pide a un grupo local que te deje observar un turno. Busca un enfoque claro sobre el consentimiento, la acción legal y no violenta y una puesta en común al terminar. [Anonymous for the Voiceless](https://www.anonymousforthevoiceless.org/) y [We The Free](https://activism.wtf/) describen varios formatos y formaciones.
+- **Proyecciones.** Organiza una proyección en un espacio donde tengas permiso. Avisa claramente del contenido, facilita que la gente pueda salir, ofrece una opción sin imágenes explícitas y deja tiempo para preguntas prácticas. Ejemplo externo opcional: [Dominion, documental con imágenes explícitas de lesiones y matanza de animales](/watch/#dominion).
 - **Educación y redes sociales.** Responde a una pregunta habitual con una fuente y un recurso práctico. Si editas vídeos o diseñas, ofrece subtitular material, hacer gráficos accesibles o editar una explicación corta para una campaña.
 - **Software, investigación y traducción.** Pregunta qué necesita la organización. Corrige una barrera de accesibilidad, verifica el alcance de una afirmación o traduce una guía y pide a alguien que domine el idioma que la revise. [Busca oportunidades de voluntariado](https://veganactivism.org/).
 - **Voluntariado en santuarios.** Pregunta qué trabajo ayuda a los animales y qué formación o continuidad requiere. Un turno de cuidados, mantenimiento o recaudación puede cubrir una necesidad real. [Conoce el trabajo de rescate de Farm Sanctuary](https://www.farmsanctuary.org/rescue/).
 - **Incidencia institucional.** Identifica a quien decide el menú del comedor. Pide una comida vegana completa disponible a diario y a un precio comparable. Lleva ejemplos, acuerda responsables y plazos, y comprueba qué se sirve. En estudios sobre opciones vegetarianas, cambiar el menú modificó las compras en los contextos observados. Comprueba qué se sirve y qué se elige. [MENSE]
-- **Apoya organizaciones y crea comunidad.** Pregunta qué hace el grupo, cómo comprueba sus resultados y qué haría posible tu tiempo o dinero. Valora un turno regular, una comida para quienes empiezan o apoyar a un grupo que cubre una necesidad concreta.
+- **Apoya organizaciones y crea comunidad.** Pregunta qué hace el grupo, cómo comprueba sus resultados y qué haría posible tu tiempo o dinero. Valora un turno regular, una comida compartida para quienes empiezan en el veganismo o apoyar a un grupo que cubre una necesidad concreta.
 
 ## conversations | Cómo conversar en una actividad de sensibilización
 
-Pide permiso para empezar. Elige una práctica y toma en serio la respuesta. Estos pasos orientan una conversación real. Puedes adaptarlos a cómo se desarrolle.
+Pregunta si la persona quiere conversar. Empieza por un individuo y explica cómo lo utilizan. Pregunta qué sería respetar a ese animal y si ese respeto es compatible con la práctica de la que habláis. Dale tiempo para responder.
 
-1. **Averigua qué piensa.** «¿Qué te importa sobre el origen de la comida?»
-2. **Identifica un valor que ya tiene.** Reformúlalo con tus palabras y comprueba que lo entendiste.
-3. **Señala una tensión.** Si le preocupa el daño evitable, pregunta cómo se aplica a una compra habitual.
-4. **Haz una pregunta concreta.** «¿Qué ocurre con la gallina cuando deja de poner huevos?»
-5. **Deja espacio.** Escucha hasta el final y comprueba lo que no tengas claro.
-6. **Responde a la preocupación real.** Distingue un dato que falta sobre una granja de un desacuerdo ético o un problema de acceso.
-7. **Vuelve al animal.** Explica quién vive con las consecuencias de la decisión.
-8. **Explica lo que se sigue.** Di por qué retiras tu apoyo cuando hay una alternativa.
-9. **Pregunta qué dificulta el cambio.** El precio, la salud y los problemas familiares requieren respuestas distintas.
-10. **Ofrece un paso factible.** Si la persona quiere, comparte una receta, una fuente o un capítulo pertinente.
+Si plantea una objeción, pregunta qué significa en la práctica. Una barrera real puede requerir apoyo. Una preferencia o una costumbre siguen necesitando una justificación ética. Pregunta si aceptaría esa razón en el lugar de la víctima. Averigua si hay algún otro obstáculo antes de ofrecer ayuda concreta.
 
-Estos son diálogos ficticios para practicar. Ilustran decisiones que se pueden tomar dentro de una conversación.
+Si reconoce que la explotación debe terminar, invítala a tomar una decisión clara: «¿Vivirás de forma vegana a partir de ahora?». Reconoce los límites reales y comparte un recurso práctico. Si la conversación da vueltas, ciérrala con respeto. Si decide vivir de forma vegana, pregúntale cómo podría defender a los demás animales.
+
+Estos diálogos ficticios adaptan principios de una guía de estudio personal basada en la sensibilización de Anonymous for the Voiceless. Someone es un proyecto independiente. [AV-OUTREACH]
 
 ### loves-animals | «Quiero a los animales y como carne»
 
 **Persona:** Cuido mucho a mi perro. Nunca he pensado demasiado en la carne que compro.
 
-**Activista:** Cuidar a tu perro implica tomar en serio su dolor. Si un cerdo siente un dolor parecido, ¿por qué habría de importar menos?
+**Activista:** Cuidar a tu perro implica tomar en serio su dolor. Si un cerdo siente un dolor parecido, ¿qué razón podríamos dar para tratarlo como algo menos importante?
 
 **Persona:** Supongo que conozco mejor a mi perro que a los cerdos.
 
@@ -63,11 +58,11 @@ Estos son diálogos ficticios para practicar. Ilustran decisiones que se pueden 
 
 **Activista:** ¿Qué pastel sueles preparar? Si cambiamos lo que necesitas para hacerlo, puedes dejar de comprar huevos desde la próxima compra.
 
-**Por qué puede ayudar.** Reconoce la mejora y sigue el supuesto hasta el final. Si la persona se refiere a una gallina rescatada y a un huevo abandonado, [habla de ese caso directamente](/understand/#happy-hen).
+**Por qué puede ayudar.** Reconoce la mejora y sigue el supuesto hasta el final. Si la persona se refiere a una gallina rescatada y a un huevo que nadie necesita, [habla de ese caso directamente](/understand/#happy-hen).
 
 ### superiority | «Los humanos somos superiores»
 
-**Persona:** Los humanos hacemos leyes y cuidamos unos de otros. Eso nos da prioridad.
+**Persona:** Los humanos hacemos leyes y cuidamos unos de otros. Eso tiene que darnos prioridad.
 
 **Activista:** Podemos tener deberes especiales hacia otras personas. En esta compra, ¿qué necesidad humana pesa tanto como para justificar lo que le pasa al animal?
 
@@ -105,11 +100,11 @@ Estos son diálogos ficticios para practicar. Ilustran decisiones que se pueden 
 
 **Por qué puede ayudar.** Indaga qué ofrece la tradición y si usar un animal es indispensable. Si la respuesta se refiere a una práctica religiosa, escucha qué importa y pregunta antes de sugerir un cambio.
 
-### defensive | «¿Crees que soy mala persona?»
+### defensive | «¿O sea que crees que soy mala persona?»
 
 **Persona:** Parece que me estás juzgando.
 
-**Activista:** Pregunto por la decisión y lo que significa para el animal. Podemos dejarlo aquí si prefieres.
+**Activista:** Pregunto por la decisión y lo que significa para el animal. Podemos dejarlo aquí si lo prefieres.
 
 **Por qué puede ayudar.** Distingue la acción del valor personal y devuelve la posibilidad de cerrar la conversación. Si la persona quiere seguir, pregunta qué entendió y aclara ese punto.
 
@@ -117,7 +112,7 @@ Estos son diálogos ficticios para practicar. Ilustran decisiones que se pueden 
 
 **Persona:** Creo que está mal. No sé qué dirá mi familia.
 
-**Activista:** ¿Qué comida sería la más difícil? Podemos pensar qué llevarías y qué les quieres decir.
+**Activista:** ¿Qué comida sería la más difícil? Podemos pensar qué llevarías y qué te gustaría decirles.
 
 **Por qué puede ayudar.** Un obstáculo concreto permite preparar una respuesta. Si la familia controla la comida, piensa con la persona qué es seguro y viable. [Consulta ejemplos para comidas en familia](/act/#shopping).
 
@@ -131,12 +126,12 @@ Estos son diálogos ficticios para practicar. Ilustran decisiones que se pueden 
 
 ## sustainability | Mejora tu trabajo y hazlo sostenible
 
-Colabora y acuerda responsabilidades antes del acto. Practica una conversación, pide a otra persona comentarios sobre un momento específico y acuerda cómo traspasar una tarea si necesitas parar. Elige un ritmo sostenible y haz pausas del material difícil.
+Colabora y acuerda responsabilidades antes del acto. Practica una conversación, pide a otra persona comentarios sobre un momento específico y acuerda cómo traspasar una tarea si necesitas parar. Elige un ritmo sostenible y tómate descansos del material que te afecte.
 
-Comprueba quién grabó un vídeo, dónde, cuándo y qué demuestra. Si una afirmación era falsa, corrígela donde la compartiste y avisa a quienes puedan haber confiado en ella. Pide permiso específico antes de grabar y antes de publicar, aclarando el uso y el público. Protege los datos identificativos y respeta que alguien se niegue. Pide permiso antes de mostrar imágenes explícitas, describe su contenido y permite detenerlas.
+Comprueba quién grabó un vídeo, dónde, cuándo y qué demuestra. Si una afirmación era errónea, corrígela donde la compartiste y avisa a quienes puedan haber confiado en ella. Pide permiso específico antes de grabar y antes de publicar, aclarando el uso y el público. Protege los datos identificativos y respeta que alguien se niegue. Pide permiso antes de mostrar imágenes explícitas, describe su contenido y permite detenerlas.
 
 ### Evalúa un resultado que importe
 
-Las apelaciones al bienestar muestran resultados prometedores en un metaanálisis de estudios que a menudo medían a corto plazo, recogían autoinformes o medían intenciones. Una síntesis posterior de intervenciones que midieron el consumo al menos un día después halló un efecto medio pequeño. Faunalytics aporta ejemplos de evaluación de exposiciones digitales únicas, comparación de tácticas y entrevistas sobre barreras. Son diseños que responden a preguntas distintas. Actitudes, intenciones y conductas sostenidas requieren medidas diferentes. El lenguaje amenazante puede aumentar la reactancia en estudios de comunicación. Habla con claridad de la práctica y deja a la persona espacio para responder. [META-BENESSERE] [META-CONSUMO] [DIGITALE] [TATTICHE] [NARRAZIONE] [REATTANZA] En los estudios de un documental cambiaron las intenciones declaradas sin que se detectara una reducción del consumo en el seguimiento. El resultado se refiere a la película y los contextos estudiados. Las imágenes pueden documentar lo ocurrido en los lugares filmados. [DOCUMENTARIO]
+Las apelaciones al bienestar muestran resultados prometedores en un metaanálisis de estudios que a menudo tenían seguimientos cortos o se basaban en autoinformes o intenciones. Una síntesis posterior de intervenciones que midieron el consumo al menos un día después halló un efecto combinado pequeño. Faunalytics aporta ejemplos de evaluación de exposiciones digitales únicas, comparación de tácticas y entrevistas sobre barreras. Son diseños que responden a preguntas distintas. Actitudes, intenciones y conductas sostenidas requieren medidas diferentes. El lenguaje amenazante puede aumentar la reactancia en estudios de comunicación. Habla con claridad de la práctica y deja a la persona espacio para responder. [META-BENESSERE] [META-CONSUMO] [DIGITALE] [TATTICHE] [NARRAZIONE] [REATTANZA] Los ensayos con un documental hallaron un cambio en las intenciones declaradas sin detectar un menor consumo de carne en el seguimiento. El resultado se refiere a la película y los contextos estudiados. Las imágenes pueden documentar lo ocurrido en los lugares filmados. [DOCUMENTARIO]
 
-En una conversación, pregunta si la persona podría distinguir entre buenos cuidados y una justificación del uso. En un evento, averigua con consentimiento si encontraron ayuda práctica. En una campaña, comprueba si el acuerdo se puso en marcha. El interés declarado y el alcance en redes son señales limitadas. Si haces seguimiento de una conducta, que sea voluntario y pregunte por un cambio concreto a lo largo del tiempo.
+En una conversación, pregunta si la persona podría explicar la diferencia entre unos buenos cuidados y una justificación del uso. En un evento, registra, con su consentimiento, si las personas accedieron a ayuda práctica. En una campaña, comprueba si la política acordada entró en vigor. El interés declarado y el alcance en redes son señales limitadas. Si haces un seguimiento de la conducta, que sea opcional, y pregunta por un cambio concreto a lo largo del tiempo.

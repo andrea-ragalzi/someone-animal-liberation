@@ -5,11 +5,11 @@ test('the FAQ filter narrows questions, reports the count and restores the list'
   const filter = page.getByRole('searchbox', { name: 'Find a question' })
   await filter.fill('plants')
   await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(1)
-  await expect(page.getByRole('status').filter({ hasText: 'Showing 1 of 19' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Showing 1 of 24' })).toBeVisible()
   await filter.fill('zzzz')
   await expect(page.getByText('Nothing matches. Try a shorter or different word.')).toBeVisible()
   await filter.fill('')
-  await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(19)
+  await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(24)
 })
 
 test('a practice exchange can be found and copied with its direct link', async ({ page, context, browserName }, info) => {
@@ -74,10 +74,11 @@ test('motion is removed when the reader asks for reduced motion', async ({ brows
 test('every photograph is credited with its licence', async ({ page }) => {
   await page.goto('/en/credits/')
   const figures = page.locator('.credits-grid figure')
-  await expect(figures).toHaveCount(8)
+  await expect(figures).toHaveCount(17)
   for (const figure of await figures.all()) {
     await expect(figure.getByRole('link', { name: /CC BY|Pexels License/ })).toHaveCount(1)
-    await expect(figure.getByRole('img')).toHaveAttribute('alt', /\S/)
+    if (await figure.getAttribute('id') === 'hen-injury') await expect(figure.getByRole('img')).toHaveCount(0)
+    else await expect(figure.getByRole('img')).toHaveAttribute('alt', /\S/)
   }
   await expect(page.locator('#horizon')).toContainText('Cropped, resized and colour graded')
 })

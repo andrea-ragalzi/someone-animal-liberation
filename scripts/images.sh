@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Rebuilds the responsive photographs from the original Wikimedia Commons files.
+# Rebuilds the responsive photographs from the credited original files.
 # Usage: scripts/images.sh <directory with originals>
 # Expected originals (see docs/EDITORIAL.md for sources and licences):
 #   horizon.jpg     PA230329 And the cows came to graze ps.jpg (Vistarphotos, CC BY-SA 4.0)
 #   sheep-pair.jpg  Animals at Wishing Well Sanctuary (14025854344).jpg (Y'amal, CC BY 2.0)
 #   goats.jpg       Buttercups Sanctuary for Goats 194 (33507368736).jpg (The Case Farm, CC BY 2.0)
 #   herd.jpg        Valentino and Friends.jpg (Jennifer Hultz, CC BY 2.0)
-# Changes made: cropped, resized and colour graded towards the site's silver-green palette.
+# Documentary originals use the matching photo ID as filename (see docs/EDITORIAL.md).
+# The four photographs above were cropped, resized and colour graded.
 set -euo pipefail
 src="${1:?originals directory}"
 out="$(dirname "$0")/../public/images"
@@ -23,6 +24,25 @@ encode() { # input filter name width [avif-crf] [webp-quality]
   ffmpeg -hide_banner -loglevel error -y -i "$input" -vf "$filter,scale=$width:-2:flags=lanczos,format=yuv420p" -frames:v 1 -c:v libaom-av1 -still-picture 1 -crf "$crf" -b:v 0 -cpu-used 4 "$out/$name-$width.avif"
 }
 
+encode_documentary() {
+  local name width
+  for name in hen-cage hen-dust dairy-barn calf-contact calf-bond tiger-cage tiger-wild bull-ring hen-injury; do
+    encode "$src/$name.jpg" null "$name" 480 30 83
+    case "$name" in
+      tiger-cage) continue ;;
+      hen-cage) width=900 ;;
+      *) width=960 ;;
+    esac
+    encode "$src/$name.jpg" null "$name" "$width" 30 83
+  done
+}
+
+# Keep documentary colour and framing as supplied.
+if [[ ${2:-} == --documentary-only ]]; then
+  encode_documentary
+  exit
+fi
+
 for w in 960 1600 2400; do encode "$src/horizon.jpg" "$hero" horizon "$w"; done
 # Portrait crop for phones keeps the rising sun and the three nearest cattle.
 for w in 640 960 1280; do encode "$src/horizon.jpg" "crop=iw*0.5625:ih:iw*0.3788:0,$hero" horizon-portrait "$w"; done
@@ -30,4 +50,5 @@ for w in 800 1400; do encode "$src/sheep-pair.jpg" "$soft" sheep-pair "$w"; done
 # Crop removes the garden chair at the right edge.
 for w in 800 1400; do encode "$src/goats.jpg" "crop=iw*0.84:ih:0:0,$soft" goats "$w" 42 60; done
 for w in 800 1400; do encode "$src/herd.jpg" "$soft" herd "$w" 38 66; done
+encode_documentary
 ls -la "$out"

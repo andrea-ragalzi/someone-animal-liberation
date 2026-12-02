@@ -1,25 +1,25 @@
 # Non è nostra.
 
-Una mucca partorisce. In molti allevamenti da latte il vitello viene separato da lei poco dopo la nascita. Chi gestisce l’allevamento decide quando separarli, quanto latte vendere e quando sostituire la mucca. Lei può finire al macello. A noi arriva un cartone di latte. [VITELLI] [LATTE] [FINE-CARRIERA]
+Una mucca partorisce. In molti allevamenti da latte qualcuno decide quanto tempo può stare con il vitello e quando il latte che produce può essere venduto. Due individui vivono le conseguenze di quella decisione. Al negozio vedi un cartone. [VITELLI] [LATTE]
 
-**Diventare vegan significa smettere, per quanto possibile e praticabile, di partecipare allo sfruttamento e alla crudeltà verso gli animali.** Se puoi soddisfare una tua esigenza in un altro modo, il gusto, l’abitudine o la comodità non giustificano decidere del corpo e della vita di qualcun altro. Vale per quello che mangi, indossi, compri e sostieni. [VEGANISMO]
+**I loro corpi e le loro vite appartengono a loro.** Il veganismo etico significa rifiutare di usare gli altri animali o di sostenere il loro sfruttamento ogni volta che hai un’alternativa praticabile. Che cosa ti dà il diritto di usarli quando puoi scegliere altrimenti? [VEGANISMO]
 
-**Perché oggi?** Perché allevare, catturare e uccidere animali è ancora una pratica quotidiana. E se alla prossima spesa hai già un’alternativa che puoi usare, puoi smettere di finanziare quel prodotto da quella spesa.
+Una gallina può fare un bagno di polvere, un vitello può stare accanto a sua madre e chi dipende da te può ricevere cure per tutta la vita. Che cosa cambia se a guidare le decisioni sono i loro interessi?
 
-- [Perché diventare vegan oggi](/understand/#necessity)
-- [Organizza la tua prima spesa vegan](/act/#getting-started)
+- [Riconosci qualcuno](/understand/)
+- [Agire — Vivi vegan](/act/)
 
 ## understand | Capire
 
-Che cosa succede agli animali dietro carne, latte, uova e pesca. Perché anche l’allevamento che gode della tua fiducia deve rispondere alla stessa domanda.
+Guarda chi subisce le conseguenze delle tue scelte, che cosa significa la libertà per loro e perché conta oggi.
 
 ## act | Agire
 
-Come fare la spesa, cucinare, organizzare la B12 e cambiare le scelte che fai fuori dalla cucina.
+Ritira il tuo sostegno allo sfruttamento animale ogni volta che hai un’alternativa praticabile.
 
 ## defend | Difendere
 
-Come parlare con chi vede le cose diversamente, trovare un gruppo e cambiare le pratiche di un’istituzione.
+Parla di ciò che accade agli altri animali e contribuisci a porre fine alle pratiche che li tengono sotto il controllo umano.
 
 ## watch | Guarda e ascolta
 

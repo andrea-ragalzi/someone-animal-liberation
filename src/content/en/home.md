@@ -1,26 +1,26 @@
 # Not Ours.
 
-A cow gives birth. On many dairy farms, her calf is taken away shortly after birth. The farm decides when to separate them, how much milk to sell and when to replace the cow. She may be sent to slaughter. We get a carton of milk. [VITELLI] [LATTE] [FINE-CARRIERA]
+A cow gives birth. On many dairy farms someone decides how long she can stay with her calf and when the milk she produces can be sold. Two individuals live with that decision. At the shop you see a carton. [VITELLI] [LATTE]
 
-**Going vegan means withdrawing from animal exploitation and cruelty wherever possible and practicable.** If you can meet a need another way, taste, habit or convenience cannot justify deciding what happens to someone else’s body and life. This applies to what you eat, wear, buy and support. [VEGANISMO]
+**Their lives are their own.** Ethical veganism means refusing to use other animals or pay for their exploitation wherever you have a practicable alternative. What gives you the right to use them when you can choose otherwise? [VEGANISMO]
 
-**Why today?** Animals are still bred, caught and killed every day. If an alternative is already available to you, you can stop paying for that animal product the next time you shop.
+A hen can dust-bathe, a calf can stay close to his mother and an animal who depends on you can receive care for life. What changes when their interests decide what happens to them?
 
-- [Why go vegan now?](/understand/#necessity)
-- [Plan your first vegan shop](/act/#getting-started)
+- [Recognise someone](/understand/)
+- [Act — Live vegan](/act/)
 
 ## understand | Understand
 
-What happens to animals used for meat, milk and eggs, or caught for food. Why even a farm you trust has to answer the same question.
+Look at whose lives your choices affect, what freedom means to them and why it matters today.
 
 ## act | Act
 
-How to shop, cook, plan for B12 and change what you choose beyond the kitchen.
+Withdraw your support for animal exploitation wherever you have a practicable alternative.
 
 ## defend | Defend
 
-How to talk with people who see things differently, find a group and change what an institution does.
+Speak about what happens to other animals and help end the practices that keep them under human control.
 
 ## watch | Watch & Listen
 
-[Watch investigations and listen to debates](/watch/)
+[Explore documentary investigations and outreach conversations](/watch/)

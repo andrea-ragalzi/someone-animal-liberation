@@ -2,7 +2,7 @@ import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
 import { actShortcuts, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
-import { AnimalPortrait, HorizonPicture, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
+import { AnimalPortrait, DocumentaryPhoto, HorizonPicture, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { journeys, local, type Journey } from '../types'
 
 type Section = typeof editorial.en.understand.sections[number]
@@ -10,8 +10,8 @@ type ReadingPage = Exclude<EditorialPage, 'home'>
 
 // Chapters offered as direct entry points from the home path, for readers who know where they are going.
 const entryPoints: Record<Journey, string[]> = {
-  understand: ['necessity', 'happy-hen', 'speciesism'],
-  act: ['getting-started', 'meals', 'vitamin-b12'],
+  understand: ['freedom', 'systems', 'necessity'],
+  act: ['getting-started', 'vitamin-b12'],
   defend: ['conversations', 'campaigns', 'sustainability'],
 }
 
@@ -95,7 +95,15 @@ function SectionLink({ section }: { section: Section }) {
 }
 
 // Portraits accompany a chapter without claiming that the animal shown is the one discussed.
-const chapterPortraits: Record<string, PhotoId> = { 'happy-hen': 'hen', normalisation: 'sheep', speciesism: 'pig' }
+const chapterPortraits: Record<string, PhotoId> = { 'happy-hen': 'hen', speciesism: 'pig' }
+const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> = {
+  freedom: [['hen-cage', 'hen-dust']],
+  dairy: [['calf-contact', 'calf-bond']],
+  'beyond-food': [['tiger-cage', 'tiger-wild'], ['bull-ring', 'herd']],
+  sanctuary: [['dairy-barn', 'herd']],
+}
+const optionalReadings = new Set(['aquatic-scale', 'nutrition-details', 'groceries', 'meals', 'shopping', 'beyond-the-kitchen'])
+const primaryActSections = ['getting-started', 'vitamin-b12', 'this-week']
 
 function ShareTools({ section }: { section: Section }) {
   const language = useLang()
@@ -105,14 +113,38 @@ function ShareTools({ section }: { section: Section }) {
   </div>
 }
 
-function ReadingSection({ section, shareable, speakers }: { section: Section; shareable: boolean; speakers: readonly string[] }) {
+function ReadingSection({ section, shareable, speakers, children }: {
+  section: Section
+  shareable: boolean
+  speakers: readonly string[]
+  children?: React.ReactNode
+}) {
+  const language = useLang()
   const Heading = section.level === 2 ? 'h2' : 'h3'
   const portrait = chapterPortraits[section.id]
-  return <section className={section.level === 2 ? 'reading-section' : 'reading-subsection'} aria-labelledby={section.id}>
+  const heading = <Heading id={section.id} tabIndex={optionalReadings.has(section.id) ? undefined : -1}>{section.title}</Heading>
+  const prose = <div className="prose"><Markdown speakers={speakers}>{section.markdown}</Markdown></div>
+  const className = section.level === 2 ? 'reading-section' : 'reading-subsection'
+  if (optionalReadings.has(section.id)) {
+    return <details className={`${className} editorial-disclosure`}>
+      <summary>{heading}</summary>
+      {prose}
+      {children}
+    </details>
+  }
+  return <section className={className} aria-labelledby={section.id}>
     {portrait && <AnimalPortrait id={portrait} />}
-    <Heading id={section.id} tabIndex={-1}>{section.title}</Heading>
-    <div className="prose"><Markdown speakers={speakers}>{section.markdown}</Markdown></div>
+    {heading}
+    {prose}
+    {documentaryPairs[section.id]?.map(pair => <div className="documentary-pair" key={pair[0]}>
+      {pair.map(id => <DocumentaryPhoto id={id} key={id} />)}
+    </div>)}
+    {section.id === 'welfare' && <details className="editorial-disclosure evidence">
+      <summary>{t(language, 'photoWarning')}</summary>
+      <DocumentaryPhoto id="hen-injury" caption={t(language, 'photoInvestigation')} />
+    </details>}
     {shareable && <ShareTools section={section} />}
+    {children}
   </section>
 }
 
@@ -126,7 +158,7 @@ function Filter({ label, items }: { label: string; items: string }) {
 }
 
 const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pair', act: 'goats', defend: 'herd' }
-const nextPage: Record<ReadingPage, Journey> = { understand: 'act', act: 'defend', defend: 'understand', faq: 'act', watch: 'understand' }
+const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand' }
 
 export function JourneyPage({ page }: { page: ReadingPage }) {
   const language = useLang()
@@ -143,7 +175,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
   </li>)}</ul>
   const photo = openings[page]
   const longRead = page === 'understand' || page === 'defend' || page === 'faq'
-  const next = editorial[language].home.sections.find(section => section.id === nextPage[page])!
+  const next = editorial[language].home.sections.find(section => section.id === nextPage[page])
 
   return <div className={`journey journey-${page}`}
     data-copied={t(language, 'copied')} data-link-copied={t(language, 'linkCopied')} data-text-copied={t(language, 'textCopied')}>
@@ -160,7 +192,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
 
     {page === 'act'
       ? <nav className="jump" aria-label={contents}>
-        <ul className="wrap">{chapters.map(({ section }) => <li key={section.id}>
+        <ul className="wrap">{chapters.filter(({ section }) => primaryActSections.includes(section.id)).map(({ section }) => <li key={section.id}>
           <a href={`#${section.id}`}>{actShortcuts[section.id] ? local(actShortcuts[section.id], language) : section.title}</a>
         </li>)}</ul>
       </nav>
@@ -179,23 +211,28 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
         {page === 'faq' && <Filter label={t(language, 'filterFaq')} items=".page-faq > .reading-chapter" />}
         {chapters.map(({ section, subsections }) => {
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))
+          const subheadings = subsections.map(subsection => <ReadingSection key={subsection.id} section={subsection}
+            shareable={page === 'defend' && speakers.length > 0} speakers={speakers} />)
           return <div className={`reading-chapter chapter-${section.id}`} key={section.id}>
-            <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers} />
+            {page === 'act' && section.id === 'groceries' &&
+              <p className="practical-reference-title">{t(language, 'optionalGuidance')}</p>}
+            <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers}>
+              {optionalReadings.has(section.id) && subheadings}
+            </ReadingSection>
             {page === 'defend' && section.id === 'conversations' &&
               <Filter label={t(language, 'filterDefend')} items=".chapter-conversations > .reading-subsection" />}
-            {subsections.map(subsection => <ReadingSection key={subsection.id} section={subsection}
-              shareable={page === 'defend' && speakers.length > 0} speakers={speakers} />)}
+            {!optionalReadings.has(section.id) && subheadings}
           </div>
         })}
       </article>
     </div>
 
-    <div className="next-step">
+    {next && <div className="next-step">
       <a className="wrap next-link" href={href(language, next.id)}>
         <span className="next-label">{t(language, 'next')}</span>
         <span className="next-title">{next.title}</span>
         <span className="next-summary">{next.markdown}</span>
       </a>
-    </div>
+    </div>}
   </div>
 }
