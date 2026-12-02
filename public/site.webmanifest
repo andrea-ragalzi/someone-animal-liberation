@@ -7,8 +7,8 @@
   "start_url": "./en/",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#171917",
-  "theme_color": "#171917",
+  "background_color": "#101713",
+  "theme_color": "#101713",
   "categories": ["education", "books"],
   "icons": [
     { "src": "mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }

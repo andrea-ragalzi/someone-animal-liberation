@@ -1,0 +1,25 @@
+## Keyboard order, /en/ desktop
+1. a "Skip to content" outline=solid/3px
+2. a "Understand" outline=solid/3px
+3. a "Act" outline=solid/3px
+4. a "Defend" outline=solid/3px
+5. a "Frequently asked questionsQuestions" outline=solid/3px
+6. a "IT · Italiano" outline=solid/3px
+7. a "ES · Español" outline=solid/3px
+8. a "Search" outline=solid/3px
+9. a "Source 1, The Vegan Society, Definition " outline=solid/3px
+10. a "Why go vegan now?" outline=solid/3px
+11. a "Plan your first vegan shop" outline=solid/3px
+12. a "Photo: Vistarphotos, CC BY-SA 4.0" outline=solid/3px
+13. a "Photo: Elias Tigiser, Pexels License" outline=solid/3px
+14. a "Source 3, EFSA, Welfare of calves, 2023" outline=solid/3px
+## Targets under 44px tall on /en/ (390px): none
+## Targets under 44px tall on /en/understand/ (390px): none
+## Targets under 44px tall on /en/act/ (390px): none
+## Targets under 44px tall on /en/defend/ (390px): none
+## Targets under 44px tall on /en/faq/ (390px): none
+## 200% text /en/: horizontal overflow 0px
+## 200% text /en/understand/: horizontal overflow 0px
+## 200% text /en/act/: horizontal overflow 0px
+## 200% text /it/defend/: horizontal overflow 0px
+## 200% text /es/faq/: horizontal overflow 0px

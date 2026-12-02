@@ -32,21 +32,37 @@ function LanguageLinks({ path }: { path: string }) {
   </nav>
 }
 
+function Wordmark() {
+  const language = useLang()
+  return <a className="wordmark" href={href(language)}>Someone<span className="wordmark-dot">.</span></a>
+}
+
 export function Layout({ path, children }: { path: string; children: ReactNode }) {
   const language = useLang()
+  const pageTitle = (page: typeof pageLinks[number]) =>
+    editorial[language].home.sections.find(section => section.id === page)?.title ?? editorial[language][page].title
   return <>
     <a className="skip" href="#main">{t(language, 'skip')}</a>
-    <header className="site-header">
+    <header className={path === '' ? 'site-header over-hero' : 'site-header'}>
       <div className="header-inner">
-        <a className="wordmark" href={href(language)}>Someone<span>.</span></a>
-        <nav className="nav-links" aria-label={t(language, 'menu')}>
-          {pageLinks.map(page => <a key={page} href={href(language, page)} aria-current={path === page ? 'page' : undefined}>
-            {editorial[language].home.sections.find(section => section.id === page)?.title ?? editorial[language][page].title}
-          </a>)}
+        {path === '' ? <p className="header-descriptor">{t(language, 'subtitle')}</p> : <Wordmark />}
+        {/* One navigation landmark: in the header on wide screens, a thumb-reach bar on phones. */}
+        <nav className="primary-nav" aria-label={t(language, 'menu')}>
+          <ul>
+            {pageLinks.map(page => <li key={page}>
+              <a href={href(language, page)} aria-current={path === page ? 'page' : undefined}>
+                {page === 'faq'
+                  ? <><span className="sr-only">{pageTitle(page)}</span><span aria-hidden="true">{t(language, 'faqShort')}</span></>
+                  : pageTitle(page)}
+              </a>
+            </li>)}
+          </ul>
         </nav>
         <div className="header-actions">
           <LanguageLinks path={path} />
-          <a className="icon-link" href={href(language, 'search')} aria-label={t(language, 'search')}><Search size={20} aria-hidden /></a>
+          <a className="icon-link" href={href(language, 'search')} aria-label={t(language, 'search')} aria-current={path === 'search' ? 'page' : undefined}>
+            <Search size={20} strokeWidth={1.75} aria-hidden />
+          </a>
         </div>
       </div>
     </header>
@@ -54,8 +70,8 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
     <footer className="site-footer">
       <div className="wrap footer-inner">
         <div className="footer-brand">
-          <a className="wordmark" href={href(language)}>Someone<span>.</span></a>
-          <p>{t(language, 'subtitle')}</p>
+          <Wordmark />
+          <p className="footer-subtitle">{t(language, 'subtitle')}</p>
         </div>
         <nav aria-label="Someone">
           <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>
@@ -65,5 +81,6 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
         </nav>
       </div>
     </footer>
+    <p className="sr-only" id="announcer" aria-live="polite" />
   </>
 }

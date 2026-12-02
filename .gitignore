@@ -7,3 +7,7 @@ test-results/
 
 # Local Netlify folder
 .netlify
+
+# Redesign evidence (regenerable, large)
+reports/redesign/screenshots/
+reports/redesign/lighthouse/

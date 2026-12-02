@@ -1,8 +1,8 @@
 import '@fontsource-variable/manrope/wght.css'
-import '@fontsource-variable/playfair-display/wght.css'
-import '@fontsource-variable/playfair-display/wght-italic.css'
+import '@fontsource-variable/fraunces/wght.css'
 import './styles.css'
 import { shareableFragment } from './lib/core'
+import { enhance } from './enhance'
 
 const base = import.meta.env.BASE_URL
 const renderedPath = document.getElementById('root')?.dataset.renderedPath
@@ -22,4 +22,5 @@ if (needsClient) {
   }
   updateLanguageLinks()
   window.addEventListener('hashchange', updateLanguageLinks)
+  enhance()
 }

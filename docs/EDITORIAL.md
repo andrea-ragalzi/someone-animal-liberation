@@ -23,7 +23,24 @@ The review covered the twelve reference sites. These observations informed struc
 
 ## Photographs
 
-All four photos are distributed locally as WebP files under the [Pexels License](https://www.pexels.com/license/). They have been resized or recompressed, and the layout crops them as needed. They illustrate individual animals without claiming identities, histories, or specific conditions of care.
+All photographs are distributed locally. Each illustrates individual animals without claiming a name, history or specific conditions of care beyond what the source documents. The site places them beside text without implying that the animal shown is the one discussed.
+
+### Wikimedia Commons (Creative Commons)
+
+`scripts/images.sh` builds the AVIF and WebP renditions from the originals. **Changes:** cropped, resized and colour graded towards the site palette. The goat photograph is cropped to remove a garden chair. The phone hero is a portrait crop of the same image.
+
+| Files | Author | Licence | Source |
+| --- | --- | --- | --- |
+| `horizon-*`, `horizon-portrait-*` | Vistarphotos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [And the cows came to graze](https://commons.wikimedia.org/wiki/File:PA230329_And_the_cows_came_to_graze_ps.jpg). Cattle at sunrise, Mandalpatti, Kodagu, India |
+| `sheep-pair-*` | Y’amal | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Animals at Wishing Well Sanctuary](https://commons.wikimedia.org/wiki/File:Animals_at_Wishing_Well_Sanctuary_(14025854344).jpg). Ontario, Canada |
+| `goats-*` | The Case Farm | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Buttercups Sanctuary for Goats](https://commons.wikimedia.org/wiki/File:Buttercups_Sanctuary_for_Goats_194_(33507368736).jpg). Kent, UK |
+| `herd-*` | Jennifer Hultz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Valentino and Friends](https://commons.wikimedia.org/wiki/File:Valentino_and_Friends.jpg). Farm Sanctuary, USA |
+
+The derived horizon image is shared under the same CC BY-SA 4.0 licence. The Open Graph cards (`public/og-{en,it,es}.jpg`, built by `scripts/og.mjs`) are adaptations of the horizon photograph under CC BY-SA 4.0.
+
+### Pexels
+
+Distributed as WebP files under the [Pexels License](https://www.pexels.com/license/). They have been resized or recompressed, and the layout crops them as needed.
 
 | File | Photographer | Original |
 | --- | --- | --- |
@@ -32,4 +49,4 @@ All four photos are distributed locally as WebP files under the [Pexels License]
 | `hen.webp` | André Cogez | [Portrait of a Chicken](https://www.pexels.com/photo/portrait-of-a-chicken-23640233/) |
 | `sheep.webp` | Ibrahim-Can DURAN | [Close-up Portrait of a Sheep in a Pastoral Field](https://www.pexels.com/photo/close-up-portrait-of-a-sheep-in-a-pastoral-field-31675603/) |
 
-Manrope and Playfair Display are licensed under the SIL Open Font License 1.1. The source distributions and their license texts are included in the pinned Fontsource packages and copies are shipped with the static assets.
+Fraunces and Manrope are licensed under the SIL Open Font License 1.1. The source distributions and their license texts are included in the pinned Fontsource packages and copies are shipped with the static assets.

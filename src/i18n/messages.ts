@@ -18,6 +18,29 @@ const messages = {
   credits: ['Photo credits', 'Crediti fotografici', 'Créditos fotográficos'],
   portraits: ['Animal portraits', 'Ritratti di animali', 'Retratos de animales'],
   photoCow: ['Highland cow in a misty field', 'Mucca Highland in un campo avvolto dalla nebbia', 'Vaca Highland en un campo entre la niebla'],
+  photoHorizon: ['Cattle grazing on an open ridge at sunrise, silhouetted against the sky', 'Bovini al pascolo su un crinale aperto all’alba, in controluce contro il cielo', 'Ganado pastando en una loma abierta al amanecer, a contraluz contra el cielo'],
+  photoSheepPair: ['Two sheep looking out of a dark barn towards the light at Wishing Well Sanctuary', 'Due pecore guardano fuori da una stalla buia, verso la luce, al Wishing Well Sanctuary', 'Dos ovejas miran desde un establo oscuro hacia la luz en Wishing Well Sanctuary'],
+  photoGoats: ['Goats walking in a long line across a meadow at Buttercups Sanctuary for Goats', 'Capre in fila lungo un prato al Buttercups Sanctuary for Goats', 'Cabras caminando en fila por un prado en Buttercups Sanctuary for Goats'],
+  photoHerd: ['Cows grazing and resting on open hills under a wide sky at Farm Sanctuary', 'Mucche al pascolo e a riposo su colline aperte sotto un cielo ampio a Farm Sanctuary', 'Vacas pastando y descansando en colinas abiertas bajo un cielo amplio en Farm Sanctuary'],
+  photoBy: ['Photo', 'Foto', 'Foto'],
+  photoChanges: ['Cropped, resized and colour graded for this site.', 'Ritagliata, ridimensionata e corretta nel colore per questo sito.', 'Recortada, redimensionada y con corrección de color para este sitio.'],
+  someoneTitle: ['Someone, not something.', 'Qualcuno, non qualcosa.', 'Alguien, no algo.'],
+  pathTitle: ['Understand it. Stop taking part. Defend them.', 'Capire. Smettere di partecipare. Difenderli.', 'Comprender. Dejar de participar. Defenderlos.'],
+  alreadyVegan: ['Already vegan?', 'Sei già vegan?', '¿Ya eres vegano?'],
+  alreadyVeganLink: ['Start with outreach and campaigns', 'Inizia da sensibilizzazione e campagne', 'Empieza por la sensibilización y las campañas'],
+  sections: ['Guide sections', 'Sezioni della guida', 'Secciones de la guía'],
+  faqShort: ['Questions', 'Domande', 'Preguntas'],
+  next: ['Next step', 'Passo successivo', 'Siguiente paso'],
+  copyText: ['Copy text', 'Copia testo', 'Copiar texto'],
+  shareLink: ['Share link', 'Condividi link', 'Compartir enlace'],
+  copied: ['Copied', 'Copiato', 'Copiado'],
+  linkCopied: ['Link copied', 'Link copiato', 'Enlace copiado'],
+  textCopied: ['Text copied', 'Testo copiato', 'Texto copiado'],
+  filterFaq: ['Find a question', 'Trova una domanda', 'Busca una pregunta'],
+  filterDefend: ['Find a practice exchange', 'Trova un dialogo di esempio', 'Busca un diálogo de práctica'],
+  filterCount: ['Showing {n} of {total}', '{n} di {total}', '{n} de {total}'],
+  filterEmpty: ['Nothing matches. Try a shorter or different word.', 'Nessun risultato. Prova una parola più breve o diversa.', 'Nada coincide. Prueba una palabra más corta o distinta.'],
+  progress: ['Reading progress', 'Avanzamento della lettura', 'Progreso de lectura'],
   photoPig: ['A pink pig', 'Un maiale rosa', 'Un cerdo rosado'],
   photoHen: ['Close-up of a hen', 'Primo piano di una gallina', 'Primer plano de una gallina'],
   photoSheep: ['Close-up of a sheep in a field', 'Primo piano di una pecora in un campo', 'Primer plano de una oveja en el campo'],
@@ -28,6 +51,16 @@ const messages = {
   home: ['Back to home', 'Torna alla homepage', 'Volver al inicio'],
   redirect: ['Open the guide', 'Apri la guida', 'Abre la guía'],
 } satisfies Record<string, Localized>
+
+// Short labels for the Act jump bar, keyed by stable section IDs.
+export const actShortcuts: Record<string, Localized> = {
+  'getting-started': ['First shop', 'Prima spesa', 'Primera compra'],
+  meals: ['Meals', 'Pasti', 'Comidas'],
+  'vitamin-b12': ['B12 & nutrients', 'B12 e nutrienti', 'B12 y nutrientes'],
+  shopping: ['Eating out', 'Fuori casa', 'Fuera de casa'],
+  'beyond-the-kitchen': ['Beyond food', 'Oltre il cibo', 'Más allá de la comida'],
+  'this-week': ['This week', 'Questa settimana', 'Esta semana'],
+}
 
 export type Message = keyof typeof messages
 export const t = (language: Language, key: Message) => local(messages[key], language)

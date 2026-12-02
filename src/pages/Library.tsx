@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
-import { asset, href, photos } from '../data/navigation'
+import { href, photos } from '../data/navigation'
+import { Picture } from '../components/Editorial'
 import { sources } from '../data/sources'
 import { t } from '../i18n/messages'
 import { catalog, findEntries } from '../lib/catalog'
@@ -25,11 +26,15 @@ export function CreditsPage() {
   return <>
     <PageIntro title={t(language, 'credits')} description={t(language, 'portraits')} />
     <div className="wrap page-body">
-      <p className="license"><a href="https://www.pexels.com/license/" lang="en">Pexels License</a></p>
       <div className="credits-grid">
-        {photos.map(photo => <figure key={photo.id} id={photo.id}>
-          <img src={asset(`images/${photo.id}.webp`)} alt={t(language, photo.alt)} width={photo.width} height={photo.height} loading="lazy" />
-          <figcaption><a href={photo.url} lang="en">{photo.title}</a> · {photo.author} / Pexels</figcaption>
+        {photos.map(photo => <figure key={photo.id} id={photo.id} tabIndex={-1}>
+          <Picture id={photo.id} sizes="(min-width: 48rem) 22rem, 100vw" />
+          <figcaption>
+            <a href={photo.url} lang="en">{photo.title}</a>
+            <span>{photo.author}</span>
+            <a href={photo.licenseUrl} lang="en">{photo.license}</a>
+            {photo.modified && <span>{t(language, 'photoChanges')}</span>}
+          </figcaption>
         </figure>)}
       </div>
     </div>

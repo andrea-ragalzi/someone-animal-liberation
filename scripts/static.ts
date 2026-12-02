@@ -12,7 +12,7 @@ if (site && (!['http:', 'https:'].includes(site.protocol) || site.pathname !== '
 const absolute = (route: string) => site ? new URL(`${base}${route}`, site).href : `${base}${route}`
 const escape = (value: string) => value.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]!)
 const template = await readFile('dist/index.html', 'utf8')
-const fontAssets = (await readdir('dist/assets')).filter(file => /^(manrope|playfair-display)-latin-wght-normal-.+\.woff2$/.test(file))
+const fontAssets = (await readdir('dist/assets')).filter(file => /^(manrope|fraunces)-latin-wght-normal-.+\.woff2$/.test(file))
 const fontPreloads = fontAssets
   .map(file => `<link rel="preload" href="${base}assets/${file}" as="font" type="font/woff2" crossorigin />`)
   .join('\n')
@@ -48,7 +48,7 @@ try {
             inLanguage: language,
             isPartOf: { '@id': absolute('#website') },
             about: topics[language].map(name => ({ '@type': 'Thing', name })),
-            primaryImageOfPage: { '@type': 'ImageObject', url: absolute('images/cow.webp') },
+            primaryImageOfPage: { '@type': 'ImageObject', url: absolute(`og-${language}.jpg`) },
           },
         ],
       } : undefined
@@ -59,16 +59,17 @@ try {
         indexable(route) ? alternates : '',
         `<meta name="robots" content="${indexable(route) ? 'index' : 'noindex'},follow" />`,
         `<meta property="og:url" content="${escape(url)}" />`,
-        `<meta property="og:image" content="${escape(absolute('images/cow.webp'))}" />`,
-        `<meta property="og:image:width" content="1600" />`,
-        `<meta property="og:image:height" content="1066" />`,
-        `<meta property="og:image:alt" content="${escape(t(language, 'photoCow'))}" />`,
+        `<meta property="og:image" content="${escape(absolute(`og-${language}.jpg`))}" />`,
+        `<meta property="og:image:type" content="image/jpeg" />`,
+        `<meta property="og:image:width" content="1200" />`,
+        `<meta property="og:image:height" content="630" />`,
+        `<meta property="og:image:alt" content="${escape(`Someone. ${t(language, 'tagline')} ${t(language, 'photoHorizon')}`)}" />`,
         `<meta property="og:locale" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[language]}" />`,
         ...languages.filter(code => code !== language).map(code => `<meta property="og:locale:alternate" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[code]}" />`),
         `<meta name="twitter:title" content="${escape(title)}" />`,
         `<meta name="twitter:description" content="${escape(description)}" />`,
-        `<meta name="twitter:image" content="${escape(absolute('images/cow.webp'))}" />`,
-        `<meta name="twitter:image:alt" content="${escape(t(language, 'photoCow'))}" />`,
+        `<meta name="twitter:image" content="${escape(absolute(`og-${language}.jpg`))}" />`,
+        `<meta name="twitter:image:alt" content="${escape(`Someone. ${t(language, 'tagline')} ${t(language, 'photoHorizon')}`)}" />`,
         structuredData ? `<script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, '\\u003c')}</script>` : '',
       ].filter(Boolean).join('\n')
       const markup = renderPage(`${base}${current}`, base)
