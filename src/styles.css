@@ -145,11 +145,21 @@ h3 { text-wrap: balance; }
 
 /* ───────────────────────── Home: hero ───────────────────────── */
 
-.hero-media picture { display: block; overflow: hidden; }
-.hero-image { display: block; width: 100%; height: clamp(8rem, 24svh, 14rem); object-fit: cover; object-position: 50% 86%; }
-.hero-caption { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; padding-block: .45rem; color: var(--fg-2); font-size: .8125rem; }
-.hero-body { padding-block: var(--space-m) var(--space-xl); }
-.hero-title { margin: 0 0 var(--space-s); font: 380 clamp(2.15rem, 1.15rem + 4.5vw, 5.75rem)/.99 var(--font-display); letter-spacing: -.035em; text-wrap: balance; }
+.hero-stage { display: grid; isolation: isolate; min-height: clamp(18rem, 48svh, 25rem); }
+.hero-media, .hero-heading { grid-area: 1 / 1; }
+.hero-media { position: relative; display: flex; align-items: end; }
+.hero-media picture { position: absolute; inset: 0; display: block; overflow: hidden; }
+.hero-media picture::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(16 23 19 / .74), transparent 58%, var(--night) 100%);
+}
+.hero-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 84%; }
+.hero-caption { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1rem; padding-block: .45rem; color: var(--fg-2); font-size: .8125rem; }
+.hero-heading { position: relative; align-self: start; padding-block: clamp(1.75rem, 5svh, 4.5rem) 8rem; pointer-events: none; }
+.hero-title { margin: 0; max-width: 16ch; font: 380 clamp(2.4rem, 1.3rem + 4.5vw, 6.25rem)/.99 var(--font-display); letter-spacing: -.035em; text-wrap: balance; pointer-events: auto; }
+.hero-body { padding-block: 0 var(--space-xl); }
 .reader-routes ul { display: grid; border-top: 1px solid var(--rule-strong); }
 .reader-routes li { min-width: 0; border-bottom: 1px solid var(--rule-strong); }
 .reader-routes a {
@@ -520,7 +530,8 @@ h3 { text-wrap: balance; }
   .primary-nav a:active { background: none; }
   .primary-nav a[aria-current] { color: var(--fg); }
 
-  .hero-image { height: clamp(17rem, 41svh, 31rem); }
+  .hero-stage { min-height: clamp(25rem, 59svh, 42rem); }
+  .hero-image { object-position: 50% 80%; }
   .reader-routes ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-s); }
   .reader-routes a { min-height: 4.5rem; padding-inline: .75rem; }
 

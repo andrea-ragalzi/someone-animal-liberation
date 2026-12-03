@@ -25,15 +25,19 @@ export function Home() {
 
   return <>
     <section className="hero" aria-labelledby="home-title">
-      <figure className="hero-media">
-        <Picture id="horizon" sizes="100vw" className="hero-image" priority />
-        <figcaption className="wrap hero-caption">
-          <span>{t(language, 'heroCaption')}</span>
-          <PhotoCredit id="horizon" />
-        </figcaption>
-      </figure>
+      <div className="hero-stage">
+        <figure className="hero-media">
+          <Picture id="horizon" sizes="100vw" className="hero-image" priority />
+          <figcaption className="wrap hero-caption">
+            <span>{t(language, 'heroCaption')}</span>
+            <PhotoCredit id="horizon" />
+          </figcaption>
+        </figure>
+        <div className="wrap hero-heading">
+          <h1 id="home-title" className="hero-title">{title}</h1>
+        </div>
+      </div>
       <div className="wrap hero-body">
-        <h1 id="home-title" className="hero-title">{title}</h1>
         <ReaderLinks />
         <div className="prose hero-history" id="history"><Markdown>{homeSection('history').markdown}</Markdown></div>
       </div>
