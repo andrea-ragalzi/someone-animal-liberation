@@ -34,7 +34,9 @@ function LocalizedPage() {
     case 'act':
     case 'defend':
     case 'faq':
-    case 'watch': page = <JourneyPage page={route} />; break
+    case 'watch':
+    case 'companions':
+    case 'about': page = <JourneyPage page={route} />; break
     case 'resources': page = <SourcesPage />; break
     case 'credits': page = <CreditsPage />; break
     case 'search': page = <SearchPage />; break

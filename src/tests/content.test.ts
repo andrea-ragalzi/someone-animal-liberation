@@ -6,7 +6,7 @@ import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 4, understand: 19, act: 8, defend: 13, faq: 24, watch: 13 }
+const sectionCounts = { home: 4, understand: 29, act: 10, defend: 16, faq: 32, watch: 13, companions: 8, about: 4 }
 const linksIn = (markdown: string) => [...markdown.matchAll(/\]\((\/[^)]+|#[^)]+)\)/g)].map(match => match[1])
 const citationsIn = (markdown: string) => [...markdown.matchAll(citationPattern)].map(match => match[1])
 
@@ -78,6 +78,25 @@ describe('editorial content', () => {
       const found = route === 'resources' ? sourcesById.has(anchor) : page && editorial.en[page].sections.some(section => section.id === anchor)
       expect(found, `${legacy} -> ${destination}`).toBe(true)
     }
+  })
+
+  it('follows the ten-chapter path through Understand and ends with the decision and a route to Act', () => {
+    for (const language of languages) {
+      const chapters = editorial[language].understand.sections.filter(section => section.level === 2).map(section => section.id)
+      expect(chapters).toEqual(['their-lives', 'perspective', 'respect', 'welfare', 'systems', 'veganism', 'beneficiaries', 'questions', 'necessity', 'decision'])
+      const decision = editorial[language].understand.sections.find(section => section.id === 'decision')!
+      expect(linksIn(decision.markdown)).toEqual(['/act/'])
+    }
+  })
+
+  it('cites every source in the registry somewhere in the guide', () => {
+    const body = languages.flatMap(language => editorialPages.flatMap(page => {
+      const { intro, sections } = editorial[language][page]
+      return [intro, ...sections.map(section => section.markdown)]
+    })).join('\n')
+    const cited = new Set(citationsIn(body))
+    const unused = sources.map(source => source.key).filter(key => !cited.has(key))
+    expect(unused).toEqual([])
   })
 
   it('finds an unaccented query in translated content and ranks the B12 section first', () => {

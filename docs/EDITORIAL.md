@@ -4,7 +4,20 @@ The published guide lives in `src/content/{en,it,es}/`. The [contributor checkli
 
 ## Outreach reference
 
-The principal editorial reference is the supplied `AV_English_Outreach_Study_Guide.pdf`, a personal adaptation of the March 2026 Anonymous for the Voiceless flowcharts and February 2026 Outreach Masterclass. Understand follows exploitation, respect, contradiction, veganism, the victims’ interests and the decision to act. It places a brief route to objections before the final role reversal. Defend adapts the guide’s distinction between practical barriers and ethical justifications and its invitation to actively defend other animals. Someone is independent. The personal PDF stays outside the published assets.
+Two versions of the Anonymous for the Voiceless (AV) outreach method were used as complementary editorial references. Neither is reproduced, and none of their graphics are used. Someone is independent and not an AV publication.
+
+- **The personal outreach study guide** (`AV_English_Outreach_Study_Guide.pdf` and its Spanish counterpart `AV_Guia_personal_outreach_ES.pdf`), a personal adaptation of the March 2026 English flowcharts and February 2026 masterclass. It supplied the principles of exploitation, respect and contradiction, the ethical definition, the victim’s perspective, the distinction between difficulty and justification, handling genuine obstacles, a clear decision and the call to activism.
+- **The Italian ten-question flowchart for non-vegans** (short and extended versions). Its question order puts the victim’s perspective (6) before obstacles (7), as do the March 2026 English materials. The Spanish short flowchart supplied with the earlier material asks about obstacles first (6) and the victim’s perspective second (7).
+
+**How they are used.** *Understand* turns the reasoning behind the questions into ten connected essay chapters, without quizzes, answers or decision trees. It follows the obstacles-first order, because a reader alone benefits from naming what stands in the way before the thought experiment, which then leads straight into the decision. *Defend* presents the actual sequence, in the newer order, as an optional activist reference that explains the purpose of each question and notes the difference between versions. The Spanish edition quotes the wording of the Spanish AV flowchart; the Italian edition follows the Italian flowchart.
+
+**Definitions of veganism.** The guide distinguishes the history recorded by The Vegan Society (Watson, 1944; Cross, 1949), the contemporary Vegan Society wording, and AV’s shorter activist adaptation, and says which is which.
+
+The personal PDFs, flowchart images and recordings stay outside the repository and the published assets.
+
+## Companion animal evidence
+
+The companion animal chapter cites only studies and guidance verified against the publisher, PubMed/Europe PMC or the issuing body in December 2026: Dodd et al. 2021 (cat owner survey, Mitacs-funded), Dodd et al. 2021 (Canadian plant-based food analysis), Knight et al. 2022 (dog guardian survey), Knight, Bauer and Brown 2023 (cat guardian survey, ProVeg-funded), Domínguez-Oliva et al. 2023 (systematic review), Linde et al. 2024 (prospective dog study), Knight 2026 (digestibility review), Mace, Nicholles and Knight 2026 (nutritional adequacy review), Zafalon et al. 2020 (Brazilian food analysis), the BVA’s July 2024 policy position and FEDIAF’s vegetarian diets fact sheet. Funding, design and limitations are stated in the optional “How to read these studies” disclosure. The chapter needs review by a veterinary nutrition professional before it is treated as settled guidance.
 
 ## Benchmark
 

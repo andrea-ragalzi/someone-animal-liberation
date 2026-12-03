@@ -3,13 +3,13 @@ import { expect, test } from '@playwright/test'
 test('the FAQ filter narrows questions, reports the count and restores the list', async ({ page }) => {
   await page.goto('/en/faq/')
   const filter = page.getByRole('searchbox', { name: 'Find a question' })
-  await filter.fill('plants')
+  await filter.fill('lion')
   await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(1)
-  await expect(page.getByRole('status').filter({ hasText: 'Showing 1 of 24' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Showing 1 of 32' })).toBeVisible()
   await filter.fill('zzzz')
   await expect(page.getByText('Nothing matches. Try a shorter or different word.')).toBeVisible()
   await filter.fill('')
-  await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(24)
+  await expect(page.locator('.page-faq > .reading-chapter:visible')).toHaveCount(32)
 })
 
 test('a practice exchange can be found and copied with its direct link', async ({ page, context, browserName }, info) => {

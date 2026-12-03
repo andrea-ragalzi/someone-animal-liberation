@@ -4,15 +4,17 @@ import { actShortcuts, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, HorizonPicture, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { journeys, local, type Journey } from '../types'
+import { editorialUpdated } from '../data/site'
+import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
 type ReadingPage = Exclude<EditorialPage, 'home'>
 
 // Chapters offered as direct entry points from the home path, for readers who know where they are going.
 const entryPoints: Record<Journey, string[]> = {
-  understand: ['freedom', 'systems', 'necessity'],
+  understand: ['respect', 'welfare', 'necessity'],
   act: ['getting-started', 'vitamin-b12'],
-  defend: ['conversations', 'campaigns', 'sustainability'],
+  defend: ['people-pleasing', 'conversations', 'campaigns'],
 }
 
 export function Home() {
@@ -34,7 +36,7 @@ export function Home() {
         </div>
       </div>
       <div className="wrap hero-body">
-        <div className="hero-lede prose"><Markdown>{definition}</Markdown></div>
+        <div className="hero-lede prose"><Markdown>{story}</Markdown></div>
         <div className="hero-actions"><Markdown>{actions}</Markdown></div>
         <p className="hero-credit"><PhotoCredit id="horizon" /></p>
       </div>
@@ -48,7 +50,7 @@ export function Home() {
         </figure>
         <div className="someone-copy">
           <h2 id="someone-title">{t(language, 'someoneTitle')}</h2>
-          <div className="prose someone-story"><Markdown>{story}</Markdown></div>
+          <div className="prose someone-story"><Markdown>{definition}</Markdown></div>
         </div>
       </div>
     </section>
@@ -95,14 +97,18 @@ function SectionLink({ section }: { section: Section }) {
 }
 
 // Portraits accompany a chapter without claiming that the animal shown is the one discussed.
-const chapterPortraits: Record<string, PhotoId> = { 'happy-hen': 'hen', speciesism: 'pig' }
+const chapterPortraits: Record<string, PhotoId> = { 'happy-hen': 'hen', speciesism: 'pig', beneficiaries: 'sheep' }
 const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> = {
   freedom: [['hen-cage', 'hen-dust']],
   dairy: [['calf-contact', 'calf-bond']],
   'beyond-food': [['tiger-cage', 'tiger-wild'], ['bull-ring', 'herd']],
   sanctuary: [['dairy-barn', 'herd']],
 }
-const optionalReadings = new Set(['aquatic-scale', 'nutrition-details', 'groceries', 'meals', 'shopping', 'beyond-the-kitchen'])
+// Detailed or practical material the reader can open on demand.
+const optionalReadings = new Set([
+  'aquatic-scale', 'ownership', 'consent-language', 'definition-history', 'evidence-details',
+  'nutrition-details', 'groceries', 'meals', 'shopping', 'beyond-the-kitchen', 'further-reading',
+])
 const primaryActSections = ['getting-started', 'vitamin-b12', 'this-week']
 
 function ShareTools({ section }: { section: Section }) {
@@ -139,7 +145,7 @@ function ReadingSection({ section, shareable, speakers, children }: {
     {documentaryPairs[section.id]?.map(pair => <div className="documentary-pair" key={pair[0]}>
       {pair.map(id => <DocumentaryPhoto id={id} key={id} />)}
     </div>)}
-    {section.id === 'welfare' && <details className="editorial-disclosure evidence">
+    {section.id === 'eggs' && <details className="editorial-disclosure evidence">
       <summary>{t(language, 'photoWarning')}</summary>
       <DocumentaryPhoto id="hen-injury" caption={t(language, 'photoInvestigation')} />
     </details>}
@@ -158,7 +164,7 @@ function Filter({ label, items }: { label: string; items: string }) {
 }
 
 const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pair', act: 'goats', defend: 'herd' }
-const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand' }
+const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', companions: 'defend', about: 'understand' }
 
 export function JourneyPage({ page }: { page: ReadingPage }) {
   const language = useLang()
@@ -174,7 +180,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
     {subsections.length > 0 && <ul>{subsections.map(subsection => <li key={subsection.id}><SectionLink section={subsection} /></li>)}</ul>}
   </li>)}</ul>
   const photo = openings[page]
-  const longRead = page === 'understand' || page === 'defend' || page === 'faq'
+  const longRead = page === 'understand' || page === 'defend' || page === 'faq' || page === 'companions'
   const next = editorial[language].home.sections.find(section => section.id === nextPage[page])
 
   return <div className={`journey journey-${page}`}
@@ -187,6 +193,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </figure>}
       <div className="wrap opening-inner">
         <h1>{title}</h1>
+        {page === 'about' && <p className="opening-meta">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>}
       </div>
     </header>
 

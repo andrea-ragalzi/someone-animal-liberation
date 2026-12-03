@@ -1,0 +1,6 @@
+# Netlify: visitors who arrive at the bare domain get the edition matching their browser's first language.
+# Language links always point to explicit /en/, /it/ or /es/ paths, so a chosen edition is never overridden.
+# The forced status (!) is needed because / is also a real page (the English home). src/main.tsx applies
+# the same rule in the browser on hosts without server-side language redirects.
+/  /it/  302!  Language=it
+/  /es/  302!  Language=es

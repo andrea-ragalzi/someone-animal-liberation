@@ -1,15 +1,20 @@
 import '@fontsource-variable/manrope/wght.css'
 import '@fontsource-variable/fraunces/wght.css'
 import './styles.css'
-import { shareableFragment } from './lib/core'
+import { preferredLanguage, shareableFragment } from './lib/core'
 import { enhance } from './enhance'
 
 const base = import.meta.env.BASE_URL
 const renderedPath = document.getElementById('root')?.dataset.renderedPath
 const path = window.location.pathname === base ? `${base}en` : window.location.pathname.replace(/\/$/, '')
 const needsClient = !renderedPath || renderedPath !== path || path.endsWith('/search')
+// Only the bare root is negotiated. Every language link points to an explicit /en/, /it/ or /es/ path,
+// so a language the reader has chosen is never overridden.
+const negotiated = window.location.pathname === base ? preferredLanguage(navigator.languages) : 'en'
 
-if (needsClient) {
+if (negotiated !== 'en') {
+  window.location.replace(`${base}${negotiated}/${window.location.hash}`)
+} else if (needsClient) {
   void import('./client')
 } else {
   const languageLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('.languages a[href]'), link => ({

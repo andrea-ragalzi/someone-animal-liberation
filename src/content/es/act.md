@@ -1,13 +1,15 @@
 # Vive de forma vegana
 
-Puedes decidir hoy que los demás animales no están a tu disposición. Puedes aprender qué comprar, cocinar o preguntar conforme lo necesites. Empieza por las decisiones donde tienes una alternativa practicable. [VEGANISMO]
+La decisión de dejar de explotar a los animales puede empezar hoy. Las habilidades llegan con la práctica: qué comprar, qué cocinar, qué decir. Empieza donde tengas una alternativa practicable y sigue desde ahí. [VEGANISMO]
 
-## getting-started | Qué puedes hacer hoy
+## getting-started | Empieza por tu próxima comida
 
-- Cocina platos conocidos con ingredientes vegetales. La pasta con lentejas, el arroz con alubias y verduras o el pan con hummus y tofu se hacen con ingredientes corrientes.
-- Elige productos que eviten el uso de animales siempre que sea practicable.
-- Evita espectáculos, paseos y atracciones que utilizan animales para entretener.
-- Consulta los ingredientes o las prácticas que no conozcas cuando te los encuentres.
+No necesitas saberlo todo antes de empezar. Necesitas una comida sin ingredientes animales, y después la siguiente.
+
+- Cocina algo que ya te guste con ingredientes vegetales. Pasta con tomate y lentejas, arroz con alubias, un curri de verduras o pan con hummus se preparan con una compra normal.
+- Sustituye los productos de uno en uno, a medida que se acaben: una bebida vegetal enriquecida en lugar de la leche, tofu o legumbres donde usabas carne o huevos.
+- Revisa las etiquetas que no conozcas cuando te las encuentres. Aprenderás enseguida los ingredientes más comunes.
+- Evita espectáculos, paseos y atracciones que usan animales.
 
 ## vitamin-b12 | Planifica la vitamina B12 desde el principio
 
@@ -29,9 +31,25 @@ La planificación nutricional importa. Pide orientación individual a un profesi
 
 ## this-week | El compromiso empieza hoy
 
-Si te equivocas, averigua qué pasó y cambia la siguiente decisión. Si la salud, el dinero o el acceso limitan una opción, actúa donde sí puedes y busca ayuda para resolver el obstáculo. Sigue tomando la medicación prescrita y consulta posibles alternativas adecuadas con quien te la recetó. [VEGANISMO]
+El veganismo no es un reto con fecha de caducidad y no necesita un comienzo perfecto. Si te equivocas, averigua qué pasó y cambia la siguiente decisión. Si no tienes claro un ingrediente, infórmate para la próxima vez. Lo que importa es que la decisión está tomada: a partir de ahora, no pagas para que se use a los animales cuando puedes elegir. [VEGANISMO]
 
-[Aprende a defender a los animales](/defend/)
+Un plan sencillo ayuda. Es más fácil cumplir una intención cuando decides de antemano qué harás en una situación concreta: «Si en el comedor no hay nada vegano, cojo la ensalada de alubias y mañana me llevo la comida». [PIANI] [PIANI-CIBO]
+
+Lo que ya tienes es una cuestión distinta de lo que compres después. Muchas personas gastan hasta el final o regalan sus zapatos de piel y sus jerséis de lana en lugar de tirarlos. Lo importante es frenar la próxima compra.
+
+[Aprende a defender a los demás animales](/defend/)
+
+## constraints | Cuando la salud, el dinero o el acceso limitan tus opciones
+
+Los obstáculos reales merecen soluciones reales. No anulan la decisión: determinan cómo llevarla a la práctica.
+
+- **Una enfermedad.** Sigue tu tratamiento y dile a tu médico o a un dietista-nutricionista que quieres comer de forma vegana. Muchas enfermedades se pueden manejar con una alimentación vegana bien planificada, y algunas requieren una planificación específica. Sigue tomando la medicación prescrita y consulta alternativas con quien te la recetó si tienes dudas.
+- **Trastornos de la conducta alimentaria.** Si tienes o has tenido un trastorno alimentario, implica a tu equipo de tratamiento. Una alimentación restrictiva puede ser arriesgada, y cualquier cambio debe hacerse con apoyo.
+- **Un presupuesto ajustado.** Las legumbres secas y en conserva, las lentejas, la avena, el arroz, la pasta, las patatas y las verduras congeladas suelen estar entre los alimentos más baratos de la tienda. Los sustitutos específicos son opcionales.
+- **Una cocina limitada.** Un hervidor, un microondas o no tener cocina siguen dejando opciones. Encontrarás ideas en las comidas de más abajo.
+- **Comidas que deciden otros.** Si un colegio, un hospital, una residencia, la empresa o un familiar decide lo que comes, pide una opción vegana nutricionalmente adecuada y cambia lo que sí depende de ti.
+
+[Encuentra comidas para presupuestos y cocinas limitadas](#meals)
 
 ## groceries | Compra y etiquetas
 
@@ -65,8 +83,17 @@ Usa lo que ya tienes. La avena, el pan, el arroz o la pasta, las legumbres en co
 
 ## beyond-the-kitchen | Aplica el mismo principio más allá de la comida
 
-- **Ropa y calzado.** Comprueba si el forro y los detalles llevan cuero, lana, plumón o seda. Repara lo que tienes o busca alternativas cuando toque sustituirlo. Donar, usar hasta que se gaste o reparar una prenda es una decisión distinta de comprar otra.
-- **Cosméticos y productos domésticos.** Comprueba por separado los ingredientes y la política de ensayos. Si una etiqueta no es clara, pregunta al fabricante qué abarca su declaración. Sustituye los productos a medida que se agoten.
+- **Ropa y calzado.** Comprueba si el forro y los detalles llevan cuero, lana, plumón o seda. Busca alternativas la próxima vez que tengas que sustituir algo.
+- **Cosméticos y productos domésticos.** Comprueba por separado los ingredientes y la política de ensayos. Si una etiqueta no es clara, pregunta al fabricante qué abarca su declaración. Sustituye los productos a medida que se agoten. [COSMETICI]
 - **Ocio y viajes.** Elige actividades sin espectáculos con animales, paseos a lomos de animales ni contacto de pago con ellos. Si visitas un santuario, pregunta cómo pueden retirarse los animales.
 - **Medicamentos.** Mantén los tratamientos que necesitas. Pregunta en la farmacia o a quien los prescribió si hay una alternativa adecuada y sigue las indicaciones sanitarias. [VEGANISMO]
-- **Animales de compañía.** Si un animal depende de ti, necesita cuidados acordes con su especie y su salud. Consulta con un veterinario sobre dieta, tratamiento y enriquecimiento. Considera adoptar si puedes comprometerte durante toda su vida.
+- **Animales a tu cargo.** Un animal que convive contigo necesita cuidados acordes con su especie y su salud. Adopta en lugar de comprar. La alimentación de los animales con los que vives plantea sus propias cuestiones éticas, que se tratan en [tu gato es alguien](/companions/).
+
+## further-reading | Fuentes fiables en español
+
+- **Comunidad de Madrid, Alimentación vegetariana y vegana.** Información sanitaria oficial sobre cómo planificar una dieta vegana, con atención a la vitamina B12. [comunidad.madrid](https://www.comunidad.madrid/salud/alimentacion-vegetariana-vegana)
+- **Unión Vegetariana Española.** Información práctica y recursos sobre alimentación vegetariana y vegana. [unionvegetariana.org](https://unionvegetariana.org/)
+- **The Vegan Society sobre la vitamina B12.** Lo que toda persona vegana debería saber sobre la B12 (en inglés). [vegansociety.com](https://www.vegansociety.com/resources/nutrition-and-health/nutrients/vitamin-b12/what-every-vegan-should-know-about-vitamin-b12)
+- **HappyCow.** Un mapa con buscador de restaurantes veganos y con opciones veganas (web en inglés). [happycow.net](https://www.happycow.net/)
+
+Son organizaciones independientes. Someone no tiene relación con ninguna de ellas.

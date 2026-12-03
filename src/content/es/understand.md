@@ -1,119 +1,255 @@
-# ¿De quién es esa vida?
+# ¿De quién es esta vida?
 
-Eres un animal. También lo son la gallina cuyo huevo comes, la vaca cuya leche bebes y el tigre al que miras tras los barrotes. Cada individuo vive el mundo a través de un cuerpo diferente, con sus propios sentidos, vínculos y necesidades. Cada uno tiene una vida propia.
+Eres un animal. También lo son la gallina cuyos huevos se venden por docenas, la vaca cuya leche llena un cartón y el pez que se vende al peso. Cada uno de ellos vive una vida propia. Esta guía recorre lo que ocurre cuando esa vida se trata como algo que usar, y lo que cambia cuando dejas de participar.
 
-¿Qué te da derecho a decidir para qué sirve esa vida?
+## their-lives | Sus vidas les pertenecen
+
+Antes de que exista un producto, hay alguien viviendo.
+
+Una gallina pasa buena parte del día en movimiento: escarba la tierra, da la vuelta a las hojas, se acomoda en un hueco de tierra seca para darse un baño de polvo. Una vaca elige junto a quién pastar. Una cerda, si tiene paja y espacio, construye un nido antes del parto. [SUINI] Un pez se mueve por el agua respondiendo a lo que ocurre a su alrededor.
+
+Ninguno de ellos está esperando a ser útil. Lo que hacen, lo hacen por razones propias.
+
+Farm Sanctuary cuenta la historia de Valentino, un novillo rescatado que siguió pasando el tiempo con su manada al envejecer. Cuando la artritis le hizo difícil caminar, sus cuidadores lo trasladaron a un grupo donde podían atenderlo mejor. Lo recuerdan descansando junto a Joni, que lo acicalaba. No es una historia sobre lo que Valentino producía. Es una historia sobre a quién eligió tener cerca. [VALENTINO]
+
+### sentience | Qué significa sentir
+
+La sintiencia es la capacidad de tener experiencias: dolor, bienestar, miedo, placer. Significa que las cosas pueden irle bien o mal *a* alguien. Hay un sólido respaldo científico a la experiencia consciente en mamíferos y aves, y al menos una posibilidad realista en todos los vertebrados, peces incluidos, y en varios grupos de invertebrados. Las pruebas son más sólidas en unos grupos que en otros. [COSCIENZA]
+
+Una gallina no necesita resolver tus problemas ni hablar tu idioma para que su dolor le importe a ella. Los seres humanos somos animales con capacidades particulares. Los demás animales tienen otros sentidos, otros cuerpos y otras capacidades. Sus experiencias importan porque son suyas.
+
+### freedom | Qué significa para ellos la libertad
+
+La libertad no es igual para todos.
+
+Para una gallina, puede significar espacio para explorar, un lugar donde bañarse en polvo y un rincón tranquilo y resguardado donde poner. Para una vaca, puede significar mantener los vínculos que ha creado, quedarse con su ternero y decidir cuándo moverse, descansar o buscar compañía. Para un tigre, puede significar un territorio lo bastante amplio para explorar y la posibilidad de apartarse del contacto que no quiere. [OVAIOLE] [VITELLI] [TIGRI]
+
+En todos los casos, la libertad no es un premio. Es el espacio para vivir según los propios intereses, incluido el control sobre el propio cuerpo.
 
 ## perspective | Cuando alguien se convierte en algo
 
-En el mostrador ves carne, leche, huevos y pescado. En la entrada ves un espectáculo. Detrás de esas palabras hay un cerdo, una madre y su ternero, una gallina, un pez, un tigre. El nombre del producto te dice qué obtienes y puede ocultar quién tuvo que perderlo.
+En el supermercado ves carne, leche, huevos, zapatos de piel. En un cartel ves un espectáculo. Los individuos que hay detrás han desaparecido de la vista.
 
-Explotar a alguien es tratarlo como un recurso para tus fines. Respetarlo empieza por tomar en serio sus intereses, incluso cuando interfieren con lo que tú quieres.
+**La carne es el cuerpo de alguien.** Para obtenerla, un cerdo, un pollo o un cordero tuvo que morir.
 
-### sentience | Qué significa experimentar algo
+La leche procede de una madre que ha parido: su cuerpo la produce para su ternero. Los huevos proceden del aparato reproductor de una gallina. El cuero es la piel de un animal. Un paseo en burro, un espectáculo o una foto con un animal en cautividad dependen de que alguien controle adónde va ese animal y qué se le obliga a hacer.
 
-La sintiencia es la capacidad de tener experiencias como el dolor o el placer. Hay evidencia sólida de experiencias conscientes en mamíferos y aves, y al menos una posibilidad realista en todos los vertebrados y varios grupos de invertebrados. La evidencia varía según la especie. Lo que siente un pez le importa aunque su experiencia sea distinta de la tuya. [COSCIENZA]
+El lenguaje comercial hace que estos individuos sean fáciles de pasar por alto. Los cerdos se convierten en *porcino*. Las vacas, en *cabezas de ganado*. A las gallinas que ponen menos se las llama *de desvieje*. Un animal demasiado débil para mantenerse en pie es un *animal caído*. Hilda, la primera oveja rescatada por Farm Sanctuary, fue encontrada sobre un montón de animales muertos en un mercado de ganado, tras desplomarse durante el transporte. Veinte minutos después de llegar al veterinario se levantó y empezó a comer. [HILDA]
 
-## freedom | Una vida que puedan vivir por sí mismos
+### exploitation | Qué significa explotar
 
-Para una gallina, la libertad puede ser escarbar, bañarse en polvo y encontrar un sitio tranquilo para poner sus huevos. Para una vaca puede ser quedarse con su ternero, descansar sin interrupciones o elegir con quién estar. Un tigre necesita poder explorar y alejarse del contacto. Les importa lo que pueden hacer, adónde pueden ir y lo que ocurre con sus cuerpos. [OVAIOLE] [VITELLI] [TIGRI]
+Explotar significa usar a alguien para fines que sirven sobre todo a quien lo usa. Los intereses del animal cuentan solo mientras encajan con ese fin. Cuando dejan de encajar, normalmente gana el fin.
 
-Algunos animales necesitan cuidados humanos toda la vida. Dejarlos a su suerte puede ponerlos en peligro. Proteger a alguien te da razones para actuar en su interés. No te da derechos sobre su cuerpo, sus crías ni lo que produce.
+No toda relación entre humanos y otros animales es explotación. Quien acoge a un perro asustado, quien cura a un pájaro herido para poder liberarlo, un santuario que cuida de una vaca vieja que nunca producirá nada: todos actúan en interés del animal. Una relación también puede ser mutua, como cuando un perro y una persona disfrutan de su compañía.
 
-## normalisation | Cuando el respeto y la conducta chocan
+La diferencia está en qué intereses deciden. ¿La relación existe por el bien del animal, o el animal existe por el bien de la relación?
 
-Pueden importarte los animales y aun así pagar para que otros los utilicen. Cuando una empresa vende sus cuerpos, lo que producen o sus actuaciones, tu compra contribuye a mantener la demanda. Una compra concreta no te dice cuántos animales morirán por ella. Sí puedes decidir si sigues sosteniendo ese sistema.
+## respect | ¿Puedes respetar a alguien mientras lo explotas?
 
-**Tus víctimas son los individuos cuya explotación contribuyes a sostener con tus decisiones.** Llamarlas tus víctimas señala una relación que puedes cambiar. ¿Puedes respetar a alguien si pagas por utilizarlo para algo que podrías conseguir de otra manera?
+Casi todo el mundo dice que los animales merecen respeto. Pocas personas defenderían hacer daño a un animal por diversión, y muchas se conmueven ante un animal que sufre.
 
-La disonancia cognitiva es el malestar que puede surgir cuando las creencias entran en conflicto con los actos. La **paradoja de la carne** es un ejemplo. Los envases, las costumbres familiares y la empatía selectiva permiten pensar en la comida sin pensar en el animal. La misma tensión puede aparecer con la leche y los huevos. Algunos experimentos muestran formas de distanciarse de los animales que comemos. No pueden decir qué sientes tú ni por qué. [PARADOSSO]
+Si tú también lo piensas, merece la pena preguntarte qué implica realmente el respeto.
 
-## welfare | Una cárcel cómoda sigue siendo una cárcel
+El respeto es más que el cariño. Es más que ofrecer a alguien mejores condiciones de vida. Respetar a alguien es tomarse en serio sus intereses, también cuando se interponen en algo que tú quieres.
 
-Los sistemas al aire libre pueden permitir a una gallina hacer cosas que una jaula impide. El espacio y un trato menos agresivo pueden reducir el sufrimiento. A los individuos que viven en esas condiciones les importa la diferencia. En una granja ecológica o local pueden cambiar algunas condiciones, y las prácticas varían. El llamado «sacrificio humanitario» se refiere a cómo muere alguien. Aun así, ese individuo pierde el resto de su vida. [OVAIOLE] [MACELLAZIONE-SUINI]
+Puede que te importen de verdad los animales. Que alguien te importe y respetar su libertad no siempre es lo mismo.
 
-El bienestar animal pregunta cómo le va a un animal mientras lo utilizamos. La liberación animal pregunta qué nos da derecho a utilizarlo. Incluso con menos sufrimiento, otra persona decide dónde vive, qué ocurre con su cuerpo y cuándo termina su vida.
+Una persona puede dar comida, refugio y atención veterinaria a un animal y, al mismo tiempo, decidir cuándo se reproduce, qué pasa con sus crías y cuándo termina su vida. Los cuidados pueden ser reales. El control también.
 
-## speciesism | ¿Qué intereses cuentan?
+**La pregunta no es solo cómo tratas a alguien mientras lo usas. Es qué te da derecho a usarlo.**
 
-El especismo da menos peso a los intereses de alguien por su especie. Considerar los intereses de forma equitativa supone dar un peso similar a intereses comparables. Una gallina necesita un nido y un humano puede necesitar representación política. A ambos les importa evitar el daño y lo que ocurre con su cuerpo. La inteligencia y el lenguaje cambian lo que puedes hacer. ¿Cómo podrían darte derecho a disponer de alguien con menos poder? [ETICA] [SINGER]
+Si respetar a un animal significa tratar su vida como suya, pagar para que esa vida se use en algo de lo que podrías prescindir es difícil de conciliar con ese respeto. Esa es la contradicción: el respeto es sincero, y las compras van en la dirección contraria.
 
-### ownership | Lo que permite la propiedad
+### normalisation | Por qué la contradicción pasa desapercibida
 
-Los archivos de la esclavitud racializada en Estados Unidos documentan cómo la ley trataba como propiedad a personas que eran compradas y vendidas. Esa historia tiene sus propias víctimas, instituciones y consecuencias. El paralelo ético se refiere a mecanismos de dominación como controlar el movimiento y la reproducción, imponer servicios y valorar los cuerpos por lo que producen. La ley puede imponer la propiedad y la tradición normalizarla. Ninguna de las dos da a alguien derecho moral sobre otro individuo. [SCHIAVITU]
+La disonancia cognitiva es el malestar que aparece cuando lo que creemos y lo que hacemos tiran en direcciones distintas. Quienes estudian la *paradoja de la carne* describen cómo personas a las que les importan los animales pueden comérselos, en parte atribuyendo a los animales que comen menos capacidad de sufrir. Los envases, las costumbres familiares y la distancia entre la granja y el plato lo facilitan. Los experimentos documentan algunos de estos patrones. No pueden decirte qué sientes tú ni por qué. [PARADOSSO]
 
-## systems | Su cuerpo no es tuyo
+La empatía selectiva lo facilita todavía más. A muchas personas les horrorizaría ver a un perro tratado como se trata habitualmente a los cerdos. La diferencia rara vez tiene que ver con los animales en sí. Tiene que ver con qué animales hemos aprendido a ver como compañeros y cuáles como comida. [CAVIOLA]
 
-Un principio central de la ética feminista es la autonomía corporal. La capacidad de reproducirse no da a terceros derecho a dirigir esa reproducción. Las industrias láctea y del huevo obtienen beneficios de la biología reproductiva de las hembras. Pregúntate qué intereses guían las decisiones sobre la gestación, las crías y los cuidados.
+Si convives con un animal, ya sabes lo que significa reconocer a alguien. [Tu gato es alguien, y los demás también](/companions/).
+
+### speciesism | ¿Qué intereses cuentan?
+
+El especismo consiste en dar menos peso a los intereses de un individuo solo por la especie a la que pertenece. La igual consideración no significa tratar a todos igual. Una gallina no necesita votar y un ser humano no necesita bañarse en polvo. Significa tomarse en serio los intereses comparables: el interés de una gallina en no sufrir y en controlar su propio cuerpo es un interés de ese tipo. [ETICA] [SINGER]
+
+La inteligencia, el lenguaje y la tecnología dan a los seres humanos un poder enorme sobre los demás animales. El poder explica lo que podemos hacerles. No explica por qué tendríamos derecho a hacerlo.
+
+## welfare | Tratarlos mejor no es necesariamente liberarlos
+
+Piensa en el mejor caso que se te ocurra. Una granja pequeña donde los animales salen al aire libre. Gallinas camperas con espacio para moverse. Un ganadero que conoce a cada animal. Incluso una muerte hipotética sin miedo ni dolor.
+
+Esas diferencias importan a quienes las viven. Más espacio, un mejor manejo y menos sufrimiento son mejoras reales, y un animal preferiría tenerlas. [OVAIOLE] [MACELLAZIONE-SUINI]
+
+Pero el bienestar animal pregunta cómo le va a un animal mientras los humanos lo usan. La liberación pregunta qué da derecho a los humanos a usarlo.
+
+Incluso en la granja más amable, otra persona sigue decidiendo dónde vive el animal, si se le hace criar, qué pasa con sus crías y cuándo termina su vida. Una muerte sin dolor sigue siendo el final de una vida que el animal tenía todas las razones para seguir viviendo. La granja puede reducir el sufrimiento. No puede convertir la propiedad en libertad.
+
+### happy-hen | La gallina feliz del granjero
+
+Es el caso que más se plantea, y merece atención.
+
+**Una gallina no pone huevos para los humanos.** Poner huevos forma parte de su biología reproductiva. Las gallinas ponen haya o no un gallo, y las razas ponedoras modernas se han seleccionado para poner muchas más veces que sus antepasadas salvajes. Una puesta tan intensa puede pasar factura a su salud. [DEPOSIZIONE] [GALLINA] [MICROSANTUARIO]
+
+Empieza por la producción comercial, incluidas las granjas pequeñas y camperas. Las gallinas se crían y se mantienen porque ponen. Los pollitos macho de las razas ponedoras no suelen tener valor comercial: muchas incubadoras los matan poco después de nacer, aunque algunas ya identifican a los machos antes de que eclosionen. Cuando una gallina pone menos, normalmente se la sustituye y se la envía al matadero. Comprar huevos paga para que ese sistema continúe, diga lo que diga la caja. [PULCINI] [OVAIOLE]
+
+Ahora piensa en el caso excepcional. Una gallina ha sido rescatada. Nunca se la hará criar ni se la venderá, recibe atención veterinaria de por vida y se la cuidará ponga o no ponga. En su nido deja un huevo sin fecundar.
+
+Los dos casos no son iguales, y sería deshonesto fingir lo contrario. Aquí no hay incubadora, ni matadero, ni compra. Hay tres preguntas distintas:
+
+- **El daño demostrable.** ¿Le hace daño que cojas ese huevo? Probablemente no de forma directa, aunque la puesta le cuesta mucho a su cuerpo. Algunas personas que cuidan gallinas usan implantes hormonales veterinarios para reducir la puesta cuando eso protege su salud. [MICROSANTUARIO]
+- **La participación económica.** ¿Paga a alguien por criar o mantener gallinas para obtener huevos? Aquí no. Comprar huevos, o comprar una gallina para tenerlos, sí. [PULCINI]
+- **La objeción abolicionista.** ¿Trata su cuerpo como una fuente de cosas para ti? Los santuarios que siguen principios abolicionistas no comen, no regalan ni venden los huevos de sus residentes precisamente por eso, para que el cuidado no se convierta poco a poco en uso. [MICROSANTUARIO]
+
+**Su existencia no te da derecho a lo que produce su cuerpo.** Sus cuidados se le deben aunque nunca produzca nada que puedas usar.
+
+### sanctuary | Cuidar sin reclamar nada
+
+Un santuario ético rescata animales, deja espacio para sus relaciones y ofrece cuidados de por vida cuando los necesitan. Una valla puede proteger a una residente del tráfico o de los depredadores. Un tratamiento veterinario o un control reproductivo pueden proteger su salud. Ante cada restricción, pregúntate quién se beneficia, si es necesaria y si existe una opción menos restrictiva. [MICROSANTUARIO]
+
+La prueba del cuidado es lo que ocurre cuando un animal no tiene nada que vender ni ningún espectáculo que ofrecer.
+
+## systems | ¿Qué ocurre cuando su cuerpo pertenece a otra persona?
+
+Las prácticas que se describen aquí son corrientes. La mayoría son legales. No son excepciones descubiertas en una investigación: son la forma normal de funcionar de estas industrias. Las prácticas varían entre países y granjas, y las fuentes describen esa variación.
+
+El hilo común es sencillo: a un animal se le mantiene mientras es comercialmente útil. Cuando esa utilidad disminuye, disminuye también la razón para mantenerlo con vida.
+
+### meat | La carne significa que alguien muere
+
+Venga la carne de un gran proveedor o de un ganadero que conoces, un individuo vivo tuvo que morir. En 2024 se sacrificaron en el mundo unos 78 500 millones de pollos para carne, según datos de la FAO. [MACELLAZIONI-2024] Los pollos de engorde se han seleccionado para crecer deprisa, algo que la EFSA relaciona con graves problemas de bienestar, y a sus progenitores se les mantiene con hambre mediante restricción de alimento para que no crezcan demasiado para reproducirse. A los lechones se les desteta y se les separa de su madre; en muchos sistemas se les corta la cola. Las cerdas se envían al matadero cuando dejan de considerarse productivas. El transporte al matadero conlleva sus propios daños documentados. [POLLI] [SUINI] [TRASPORTO-SUINI] [MACELLAZIONE-SUINI]
+
+Incluso en el caso más amable que puedas imaginar, el animal pierde el resto de su vida. ¿Qué te da derecho a ese tiempo?
 
 ### dairy | La leche empieza con un nacimiento
 
-Tras parir, una vaca produce leche para alimentar a su cría. Las explotaciones lecheras controlan la reproducción para mantener la producción. Muchas recurren a la inseminación artificial y separan pronto a la madre y a su cría, aunque los plazos y el contacto varían. Algunos terneros machos se crían para carne y en algunos sistemas pueden matarlos muy jóvenes si apenas tienen valor comercial. El semen sexado puede cambiar el número de nacimientos de machos. Quien dirige la explotación sigue decidiendo quién se reproduce y para qué. [VITELLI] [LATTE] [RIPRODUZIONE]
-
-Controlar su reproducción para fines propios sin un consentimiento válido es explotación reproductiva. Hay activistas por la liberación animal que hablan de violencia sexual o emplean la palabra *violación* para expresar un juicio moral sobre estos procedimientos. Las fuentes veterinarias hablan de inseminación artificial. El lenguaje activista expresa una valoración ética, distinta de las descripciones clínicas y las definiciones jurídicas. [LINGUAGGIO]
+Después de parir, una vaca produce leche para alimentar a su ternero. Para mantener la producción, las granjas vuelven a dejarla preñada, a menudo mediante inseminación artificial. Muchas separan pronto a los terneros de sus madres, aunque el momento y el contacto varían. Algunos terneros macho se crían para carne; en algunos sistemas, los terneros con poco valor de mercado pueden morir siendo muy jóvenes. Cuando la producción de leche o la fertilidad de la vaca disminuyen, normalmente se la envía al matadero. [VITELLI] [LATTE] [RIPRODUZIONE] [FINE-CARRIERA]
 
 ### eggs | El huevo y la gallina que lo pone
 
-La cría comercial selecciona gallinas por su alta producción de huevos. La puesta intensa puede causar problemas reproductivos y se han documentado fracturas dolorosas de la quilla del esternón en ponedoras. Cuando baja la puesta, pueden reemplazarlas y enviarlas al matadero. En las incubadoras convencionales se suele matar a los machos de las líneas ponedoras. Algunos proveedores identifican a los machos antes de que eclosionen. Las prácticas varían según la región y el proveedor. El derecho a existir de un pollito no debería depender de si pone huevos. [OVAIOLE] [PULCINI] [GALLINA]
-
-### meat | La carne implica que alguien muere
-
-Compres la carne a un gran proveedor o a un ganadero que conoces, alguien ha muerto para producirla. Incluso en el mejor caso, si vivió bien y murió sin miedo ni dolor, perdió el tiempo que le quedaba por vivir. ¿Qué te da derecho a disponer de ese tiempo?
+Las empresas de genética seleccionan a las gallinas por su producción de huevos. La puesta intensa puede causar problemas reproductivos, y los investigadores documentan dolorosas fracturas de quilla en las gallinas ponedoras. Cuando la puesta disminuye, se sustituye a las gallinas y se las envía al matadero. Las incubadoras convencionales suelen matar a los pollitos macho de razas ponedoras poco después de nacer. El sexado in ovo permite a algunas incubadoras identificar a los machos antes de que eclosionen, y las prácticas varían según la región y el proveedor. El derecho de un pollito a vivir nunca debería depender de que pueda poner huevos. [OVAIOLE] [PULCINI]
 
 ### fishing | Un pez tiene una vida
 
-Quien captura a un pez salvaje lo saca del lugar donde vive. En piscifactoría, las personas controlan su vida y lo matan para venderlo. En una red también pueden caer animales que la tripulación no pretendía capturar. En experimentos, las truchas arcoíris cambiaron su conducta tras un estímulo nocivo. Es un dato sobre una especie y un motivo para tomar en serio al individuo que hay detrás del peso en la etiqueta. [CATTURE] [PESCI] [TROTE]
+A un pez salvaje se le saca del agua donde vive. Los peces de piscifactoría nacen, crecen y mueren bajo control humano. Las redes atrapan animales que la tripulación no pretendía capturar. En experimentos, las truchas arcoíris cambiaron su comportamiento tras un estímulo doloroso. Es una sola línea de evidencia sobre una sola especie, y una razón para tomarse en serio al individuo que hay detrás del peso de la etiqueta. [CATTURE] [PESCI] [TROTE]
 
-### aquatic-scale | Cómo leer las estimaciones de muertes de peces
+### aquatic-scale | Cómo leer las estimaciones de peces muertos
 
-Quienes investigan estiman el número de individuos a partir del peso registrado y de pesos medios estimados. Los peces de cría matados para alimentación y los salvajes desembarcados son medidas distintas. Estas cifras excluyen las capturas descartadas y otros animales acuáticos. [PESCI-ALLEVATI] [PESCI-SELVATICI]
+Los investigadores estiman el número de peces a partir de los pesos declarados y de tamaños medios supuestos. Los peces de piscifactoría sacrificados para alimentación y los peces salvajes capturados se miden de forma distinta. Los descartes y muchos otros animales acuáticos quedan fuera de estas estimaciones. [PESCI-ALLEVATI] [PESCI-SELVATICI]
 
-## happy-hen | La gallina del granjero feliz
+### clothing | Piel, pelo y lana
 
-Piensa en el caso más favorable. Una gallina rescatada vive al aire libre, recibe muy buenos cuidados, nadie la hace criar para obtener huevos y la cuidarán hasta que muera. Deja un huevo sin fecundar y puedes recogerlo sin hacerle daño. Las gallinas pueden poner huevos sin aparearse. La puesta forma parte de su reproducción. [GALLINA]
+El cuero es la piel de un animal. La peletería procede de animales capturados en libertad o criados en jaulas. La EFSA concluyó que la mayoría de los problemas de bienestar causados por esas jaulas no se pueden reducir de forma significativa con el sistema actual. La lana y el plumón proceden de ovejas, patos y ocas criados y mantenidos como recurso, y la mayoría termina su vida en un matadero. Comprar un material de origen animal es pagar para que el cuerpo de alguien se use como tal. [PELLICCIA]
 
-Ese huevo es un caso excepcional. Comprar huevos sostiene una cadena comercial. Comprar una gallina puede apoyar a un criador o a una incubadora que selecciona por puesta y se deshace de los machos. Pregunta de dónde viene y quién la seguirá cuidando si deja de poner. [OVAIOLE] [PULCINI]
+### breeding | Vidas por encargo
 
-En el caso de la gallina rescatada, supongamos que recoger el huevo no le hace daño. La postura abolicionista de Someone es que lo que produce su cuerpo nunca debería estar a tu disposición por defecto. Toma las decisiones sobre sus huevos pensando en su bienestar, con orientación veterinaria cuando haga falta. Merece esos cuidados aunque jamás produzca algo que puedas usar. [MICROSANTUARIO]
+La cría comercial trata la propia reproducción como un producto. A las hembras se las deja preñadas una y otra vez para vender a sus crías: como futuras productoras de leche, como carne o como cachorros, gatitos y otros animales de compañía. Quienes no son elegidos, o ya no pueden criar, no tienen sitio en el negocio. Adoptar da un hogar a alguien que ya existe. Comprar a un criador encarga al siguiente. [Cuidar sin poseer](/companions/#care-without-ownership)
 
-## beyond-food | El tiempo de alguien detrás de una entrada
+### beyond-food | Cuando una entrada compra el tiempo de otro
 
-Un tigre no existe para que lo mires. Un zoo comercial o un circo decide adónde puede ir y cuándo puede apartarse. La investigación sobre tigres en cautividad y circos itinerantes señala restricciones al movimiento y a los comportamientos naturales. El rescate y la rehabilitación pueden requerir un recinto para proteger al animal. Una taquilla tiene otro propósito. [TIGRI]
+Un tigre no existe para que lo miren. Un zoo o un circo controla adónde puede ir y cuándo puede apartarse. La investigación sobre tigres en cautividad y en circos itinerantes señala restricciones en el movimiento y en el comportamiento natural. La cautividad puede ser necesaria cuando un animal no puede volver a la naturaleza con seguridad. Vender entradas para verlo es otro fin. [TIGRI]
 
-En la tauromaquia, el toro experimenta lo que le hacen en la plaza. Llamarlo cultura o ganarse la vida con ello no le da motivos para aceptarlo. Si tú fueras la víctima, ¿lo justificaría la tradición?
+En la tauromaquia, el toro vive lo que ocurre en la plaza. No tiene ninguna razón para aceptarlo porque el público lo llame cultura o porque haya quien se gane la vida con ello. La misma pregunta te acompaña en los espectáculos con delfines, las carreras de animales, los paseos, los encuentros turísticos y las fotos de pago con animales cautivos.
 
-La misma pregunta vale para espectáculos con delfines y orcas, carreras, paseos y encuentros turísticos de pago, y para el cuero, la lana, la cría comercial y la experimentación. Comer alimentos vegetales deja esas decisiones en tus manos. Cuando hay una alternativa practicable, ¿qué intereses vas a defender? [RICERCA]
+### research | Animales en laboratorios
 
-## sanctuary | Cuidar sin reclamar nada
+Se crían, se mantienen y se usan animales en laboratorios para investigación y ensayos. La legislación europea exige sustituir, reducir y refinar el uso de animales siempre que sea posible. La Unión Europea prohibió los ensayos con animales para cosméticos. Apoyar métodos de investigación que sustituyan el uso de animales es compatible con tomar un medicamento que necesitas. [RICERCA] [COSMETICI]
 
-Farm Sanctuary cuenta que Valentino, un buey rescatado, siguió pasando tiempo con su grupo cuando envejeció. Cuando la artritis le dificultó moverse, recibió tratamiento y pasó a un grupo donde podían atender sus necesidades. Lo recuerdan descansando junto a Joni, que lo acicalaba. En la foto aparece Valentino con otros bovinos de Farm Sanctuary. [VALENTINO]
+### ownership | Lo que permite la propiedad
 
-Un santuario ético rescata animales, hace sitio para sus vínculos y los cuida de por vida cuando lo necesitan. Una valla puede proteger a sus residentes. Un tratamiento o una medida de control reproductivo puede estar justificado por su salud y seguridad. Pregunta a quién beneficia, si es necesario y si existe una opción menos restrictiva. Los cuidados continúan cuando el animal no tiene nada que vender ni un espectáculo que ofrecer. [MICROSANTUARIO]
+La propiedad legal permite comprar y vender un animal, confinarlo, decidir si se reproduce y cómo, y poner fin a su vida. La ley puede proteger algunos de sus intereses dejando intacto ese esquema de fondo.
 
-## veganism | Qué te pide el veganismo
+La historia humana ofrece paralelismos que hay que manejar con cuidado. Los archivos de la esclavitud racial en Estados Unidos documentan a seres humanos tratados por la ley como propiedad, comprados y vendidos. Esa historia tiene sus propias víctimas, sus instituciones y un legado que continúa, y no es intercambiable con lo que les ocurre a los demás animales. La comparación se refiere a los mecanismos de dominación: controlar el movimiento y la reproducción, extraer trabajo y valorar los cuerpos por lo que rinden. Una ley puede imponer la propiedad y una tradición puede normalizarla. Ninguna de las dos da al propietario un derecho moral sobre otro individuo. [SCHIAVITU] [FRANCIONE]
 
-**El veganismo es el rechazo ético de la explotación animal.** Significa dejar de tratar a los demás animales como propiedad, recursos u objetos en la medida en que sea posible y practicable. Comer alimentos vegetales es una consecuencia. El mismo compromiso orienta lo que vistes, compras, financias y decides ver. [VEGANISMO]
+La ética feminista ofrece otro principio. La capacidad de alguien para reproducirse no da a otros derecho a controlar su reproducción. En la producción de leche y huevos, el beneficio depende precisamente de la biología reproductiva femenina. Cada opresión tiene su propia historia y sus propias víctimas. Reconocer un principio común no significa jerarquizarlas.
 
-Quienes se benefician son los demás animales. Si tú fueras la gallina, te importaría lo que hace posible quien paga por tus huevos. Al retirar tu apoyo, empiezas a actuar de acuerdo con el respeto que dices tenerle a ella y a tus demás víctimas.
+### consent-language | Control reproductivo y lenguaje de la violación
 
-Lo posible y practicable toma en serio los límites reales, como el acceso, el coste, la salud y las decisiones que no controlas. Te pide rechazar la explotación evitable, corregir los errores y buscar soluciones a las barreras reales. El objetivo es dejar de participar en los usos que puedes evitar. Nadie puede garantizar una vida sin causar daño.
+En las granjas lecheras, se inmoviliza a las vacas y se las insemina a mano para que queden preñadas según el calendario de la explotación. Las fuentes veterinarias y agrarias lo llaman inseminación artificial. [RIPRODUZIONE]
 
-## questions | ¿Qué te impide actuar?
+Algunas personas activistas por la liberación animal lo describen como violencia sexual o usan la palabra *violación*. Están expresando un juicio ético sobre el control no consentido del cuerpo reproductivo de otro individuo. Es lenguaje activista, distinto de las definiciones legales, que se refieren a seres humanos, y de las descripciones clínicas del procedimiento. Uses el término que uses, la pregunta de fondo sigue en pie: ¿quién decide lo que ocurre con su cuerpo, y en beneficio de quién? [LINGUAGGIO]
 
-Una necesidad médica, un presupuesto que no da para más o un menú que decide otra persona pueden limitar tus opciones. Una preferencia, una tradición o el hecho de que otros lo hagan plantean una pregunta ética. Si tú fueras la víctima, ¿aceptarías esa justificación?
+## veganism | ¿Qué es el veganismo?
 
-[Examina las justificaciones](/faq/)
+**El veganismo es el rechazo ético de la explotación animal.** Significa negarse a tratar a los demás animales como propiedad, recursos u objetos siempre que sea posible y practicable.
+
+The Vegan Society lo define como «una filosofía y una forma de vida que busca excluir, en la medida de lo posible y practicable, todas las formas de explotación y crueldad hacia los animales para la alimentación, la vestimenta o cualquier otro fin». [VEGANISMO]
+
+Comer alimentos vegetales es una consecuencia del veganismo, no su definición. Lo que vistes, compras, financias y visitas se deriva del mismo compromiso. Se puede comer solo vegetal por salud y aun así pagar la entrada de un circo. Una persona vegana rechaza ambas cosas porque ambas usan animales.
+
+*Posible y practicable* se toma en serio los límites reales: el acceso, el coste, la salud y las situaciones que no controlas. No es una promesa de no causar ningún daño. Cultivar, conducir y construir siguen afectando a los animales, y nadie puede garantizar una vida sin daño. El veganismo te pide detener la explotación que puedes evitar.
+
+El antiespecismo cuestiona la discriminación por especie, igual que otros movimientos cuestionan la discriminación por otros rasgos arbitrarios. La liberación animal busca acabar con los sistemas que ponen a los animales a disposición de quien quiera usarlos. El veganismo es el punto en el que termina la parte de cada persona en esos sistemas.
+
+### definition-history | De dónde viene la definición
+
+La palabra *vegan* la acuñaron en 1944 Donald Watson y los fundadores de The Vegan Society. Según la historia de la propia asociación, no fue hasta 1949 cuando Leslie Cross señaló que faltaba una definición y propuso «el principio de la emancipación de los animales de la explotación por parte del hombre». Más tarde se precisó como la búsqueda de un fin al uso de los animales por parte del hombre para alimentación, mercancías, trabajo, caza y vivisección, y para cualquier otro uso que los explote. [VEGAN-STORIA]
+
+La redacción actual, en uso desde finales de los años ochenta, añade «en la medida de lo posible y practicable» y habla de promover alternativas sin animales «en beneficio de los animales, los seres humanos y el medio ambiente». [VEGANISMO]
+
+Los grupos de sensibilización suelen usar fórmulas más breves. En los materiales de formación de Anonymous for the Voiceless, el veganismo es el principio ético según el cual los seres humanos deben vivir sin explotar a los demás animales. Es una adaptación activista, no el texto formal de la asociación, aunque mantiene la explotación en el centro, como hizo Cross. [AV-OUTREACH]
+
+## beneficiaries | ¿Quién se beneficia de tu decisión?
+
+Casi todas las webs veganas empiezan por lo que ganas tú: salud, el planeta, recetas nuevas. Algunos de esos beneficios pueden ser reales. No son lo importante.
+
+**El veganismo no trata ante todo de lo que ganas. Trata de qué explotación dejas de apoyar.**
+
+Quienes se benefician son los cerdos que no nacen en un sistema que termina en el matadero. Las gallinas que no nacen para poner hasta que las sustituyen, y sus hermanos, a los que no matan con un día de vida. Las vacas a las que no dejan preñadas para producir leche para otros. Los peces a los que no sacan del agua. Ellos son la razón.
+
+La relación entre una persona y un animal concreto no es exacta. Las tiendas y las granjas responden a la demanda por lotes, y nadie puede decir que una comida concreta haya salvado una vida concreta. Lo que está claro es la dirección: estas industrias crían y matan animales porque la gente paga por lo que producen. Dejar de pagar retira tu parte de esa demanda, y la demanda está hecha de decisiones individuales como la tuya.
+
+Hay un segundo beneficio, y no es una recompensa. Cuando dices que los animales merecen respeto, tus actos dejan de contradecir tus palabras.
+
+## questions | ¿Qué te lo impide?
+
+Si estás de acuerdo con lo que has leído hasta aquí, puede que algo siga pareciéndote difícil. Conviene ponerle nombre con precisión, porque cada obstáculo pide una respuesta distinta.
+
+- **Un obstáculo real.** Una enfermedad que limita lo que puedes comer con seguridad. Un presupuesto que no puedes estirar. Comidas que deciden otros, como un colegio, un hospital o tu familia.
+- **Una dificultad práctica.** No saber qué cocinar, dónde comprar o qué decir en una comida familiar.
+- **Una preferencia.** Que te guste el sabor de algo.
+- **Una tradición.** Un plato ligado a una fiesta, a una región o a una abuela.
+- **Una justificación moral.** Una razón que demostraría que usar al animal es realmente correcto.
+
+Puede que no sepas qué cocinar sin ingredientes animales. Es un problema práctico, y los problemas prácticos tienen solución.
+
+Pero no saber cómo sustituir un producto es distinto de demostrar que explotar a alguien está justificado. La primera pregunta es si existe una alternativa adecuada. La siguiente es si quieres usarla.
+
+**Que algo sea difícil no lo hace justo.** Las preferencias y las tradiciones importan a quienes las viven, pero no responden a la pregunta que haría el animal. Los obstáculos reales son otra cosa: merecen soluciones de verdad, y a veces la ayuda de un médico, de un dietista-nutricionista o de alguien que pueda cambiar lo que está disponible.
+
+[Empieza por tu próxima comida](/act/#getting-started) · [Encuentra respuestas a objeciones concretas](/faq/)
 
 ## necessity | Si tú fueras la víctima
 
-Imagina que otra persona decide adónde puedes ir, qué pasa con tu cuerpo y cuánto tiempo puedes estar con tu familia. Admite que utilizarte está mal. Te pide un poco más de tiempo.
+Lo que sigue es un experimento mental. No pretende decir lo que piensa ningún animal.
 
-¿Cuánto tiempo le darías? ¿Hasta mañana? ¿Hasta el mes que viene? ¿Qué significaría para ti la libertad mientras esperas?
+Imagina que otra persona controla tu vida.
 
-Vuelve ahora a tus víctimas. Si hoy tienes otra opción, ¿por qué debería esperar su libertad?
+Decide dónde vives, qué le ocurre a tu cuerpo y si puedes quedarte con tu familia.
 
-**¿A cuántos animales más deberían explotar por tus decisiones cuando tienes una alternativa practicable?**
+Un día, reconoce que lo que te está haciendo está mal.
 
-**¿Vivirás de forma vegana a partir de ahora?**
+Pero te dice que necesita más tiempo.
 
-[Actuar — Vive de forma vegana](/act/) · [Examina las demás objeciones](/faq/)
+Otra semana. Otro mes. Quizá otro año.
+
+¿Cuánto tiempo querrías que se tomara antes de poner fin a esta injusticia?
+
+Ahora vuelve a los animales cuya explotación sostienen tus compras. Después de entender lo que les ocurre, ya no son desconocidos lejanos. Son tus víctimas: los individuos a los que tus decisiones ayudan a mantener en ese sistema. Llamarlas así no es un insulto. Pone nombre a una relación que puedes terminar.
+
+Desde el lado de quien consume, una transición gradual puede parecer razonable. Desde el lado de la víctima, cada semana de más es otra semana del mismo trato. El ritmo que le resulta cómodo a quien cambia no es el que elegirían las víctimas.
+
+**La decisión es urgente. Algunos problemas prácticos llevan más tiempo.** Una enfermedad, el menú de un comedor o una situación familiar pueden necesitar tiempo para resolverse. Ese tiempo pertenece a ese obstáculo concreto. No se extiende a todo lo demás que ya podrías cambiar hoy.
+
+## decision | ¿Vegano a partir de ahora?
+
+Has seguido el razonamiento desde el individuo hasta el sistema. Los demás animales son alguien. Su vida les importa. Usarlos para fines que podrías cubrir de otra forma es tratarlos como algo. Tratarlos mejor no lo resuelve. El veganismo es negarse a participar.
+
+Así que la pregunta ya no es abstracta.
+
+**A partir de ahora, ¿cuántos animales deberían seguir siendo explotados por ti cuando tienes una alternativa practicable?**
+
+**¿Vegano a partir de ahora?**
+
+No es un formulario. No hay nada que firmar ni que enviar. Es una decisión que puedes tomar por tu cuenta, hoy, estés donde estés.
+
+[Actuar — Vive de forma vegana](/act/)

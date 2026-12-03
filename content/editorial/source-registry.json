@@ -305,23 +305,6 @@
       ]
     },
     {
-      "key": "FAOSTAT",
-      "id": "faostat",
-      "kind": "official-statistics",
-      "scope": "World, Meat of chickens, fresh or chilled, Producing Animals/Slaughtered, head. Rounded to 72 billion.",
-      "links": [
-        {
-          "title": "FAOSTAT, Crops and Livestock Products, world chicken slaughter, 2019",
-          "url": "https://www.fao.org/faostat/en/#data/QCL"
-        },
-        {
-          "title": "Our World in Data, Land animals slaughtered for meat (FAOSTAT series)",
-          "url": "https://ourworldindata.org/grapher/land-animals-slaughtered-for-meat",
-          "kind": "data-republication"
-        }
-      ]
-    },
-    {
       "key": "PESCI-ALLEVATI",
       "id": "farmed-fish-estimate",
       "kind": "peer-reviewed-evidence",
@@ -674,6 +657,254 @@
         {
           "title": "Taiz et al., Plants Neither Possess nor Require Consciousness",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31279732/"
+        }
+      ]
+    },
+    {
+      "key": "VEGAN-STORIA",
+      "id": "veganism-history",
+      "kind": "historical-record",
+      "scope": "The Vegan Society’s own account of its founding in 1944, Leslie Cross’s 1949 proposal and its later charity registration.",
+      "links": [
+        {
+          "title": "The Vegan Society, History",
+          "url": "https://www.vegansociety.com/about-us/history"
+        }
+      ]
+    },
+    {
+      "key": "CAVIOLA",
+      "id": "speciesism-psychology",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Five studies with online and student samples validating a speciesism scale. Correlational for links with other prejudices.",
+      "links": [
+        {
+          "title": "Caviola, Everett and Faber, The moral standing of animals: Towards a psychology of speciesism, Journal of Personality and Social Psychology 116 (2019)",
+          "url": "https://doi.org/10.1037/pspp0000182"
+        }
+      ]
+    },
+    {
+      "key": "MINSON",
+      "id": "do-gooder-derogation",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Experiments with US participants on how people disparage vegetarians when they expect to be morally judged by them.",
+      "links": [
+        {
+          "title": "Minson and Monin, Do-gooder derogation: Disparaging morally motivated minorities to defuse anticipated reproach, Social Psychological and Personality Science (2012)",
+          "url": "https://doi.org/10.1177/1948550611415695"
+        }
+      ]
+    },
+    {
+      "key": "RIBELLI",
+      "id": "moral-rebels",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Four laboratory studies. People who went along with a task disliked a person who refused on principle; uninvolved observers did not.",
+      "links": [
+        {
+          "title": "Monin, Sawyer and Marquez, The rejection of moral rebels: resenting those who do the right thing, Journal of Personality and Social Psychology 95 (2008)",
+          "url": "https://doi.org/10.1037/0022-3514.95.1.76"
+        }
+      ]
+    },
+    {
+      "key": "PREGIUDIZIO",
+      "id": "bias-vegans",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Surveys of attitudes towards vegetarians and vegans and their reported experiences of bias, mainly in Canada and the US.",
+      "links": [
+        {
+          "title": "MacInnis and Hodson, It ain’t easy eating greens: Evidence of bias toward vegetarians and vegans from both source and target, Group Processes & Intergroup Relations (2017)",
+          "url": "https://doi.org/10.1177/1368430215618253"
+        }
+      ]
+    },
+    {
+      "key": "STIGMA",
+      "id": "vegan-stigma",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Focus groups with US college students. Qualitative evidence that anticipated stigma deters change.",
+      "links": [
+        {
+          "title": "Markowski and Roxburgh, “If I became a vegan, my family and friends would hate me”: Anticipating vegan stigma as a barrier to plant-based diets, Appetite 135 (2019)",
+          "url": "https://doi.org/10.1016/j.appet.2018.12.040"
+        }
+      ]
+    },
+    {
+      "key": "IMPRESSIONI",
+      "id": "impression-management",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Qualitative interviews. Vegetarians and vegans describe feeling silenced and using face-saving strategies.",
+      "links": [
+        {
+          "title": "Greenebaum, Managing impressions: “Face-saving” strategies of vegetarians and vegans, Humanity & Society 36 (2012)",
+          "url": "https://doi.org/10.1177/0160597612458898"
+        }
+      ]
+    },
+    {
+      "key": "ASCH",
+      "id": "conformity",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Classic laboratory studies of conformity to a unanimous group judgement. Results vary across later replications and cultures.",
+      "links": [
+        {
+          "title": "Asch, Studies of independence and conformity: I. A minority of one against a unanimous majority, Psychological Monographs 70 (1956)",
+          "url": "https://doi.org/10.1037/h0093718"
+        }
+      ]
+    },
+    {
+      "key": "ISPIRAZIONE",
+      "id": "moral-innovators",
+      "kind": "peer-reviewed-evidence",
+      "scope": "One online experiment. Morally motivated adopters inspired others when their choice did not directly threaten the observer’s moral self-image.",
+      "links": [
+        {
+          "title": "Bolderdijk, Brouwer and Cornelissen, When do morally motivated innovators elicit inspiration instead of irritation?, Frontiers in Psychology 8 (2017)",
+          "url": "https://doi.org/10.3389/fpsyg.2017.02362"
+        }
+      ]
+    },
+    {
+      "key": "BVA",
+      "id": "bva-diets",
+      "kind": "professional-guidance",
+      "scope": "UK veterinary association policy, July 2024. Dogs: possible with caution and monitoring. Cats: considers a complete vegan diet not currently possible.",
+      "links": [
+        {
+          "title": "British Veterinary Association, Policy position on diet choices for cats and dogs (2024, PDF)",
+          "url": "https://bva.co.uk/media/5997/bva-policy-position-on-diet-choices-for-cats-and-dogs.pdf"
+        },
+        {
+          "title": "British Veterinary Association, Diet choices for cats and dogs",
+          "url": "https://www.bva.co.uk/take-action/our-policies/diet-choices-for-cats-and-dogs/"
+        }
+      ]
+    },
+    {
+      "key": "FEDIAF",
+      "id": "fediaf-vegetarian",
+      "kind": "industry-guidance",
+      "scope": "European pet food industry fact sheet. Advises veterinary nutritionist input for cats and checks of vegan foods for specific nutrients.",
+      "links": [
+        {
+          "title": "FEDIAF, Vegetarian diets fact sheet",
+          "url": "https://europeanpetfood.org/pet-food-facts/fact-sheets/nutrition/vegetarian-diets/"
+        },
+        {
+          "title": "FEDIAF, Nutritional Guidelines for Complete and Complementary Pet Food",
+          "url": "https://europeanpetfood.org/nutritional-guidelines"
+        }
+      ]
+    },
+    {
+      "key": "GATTI-SONDAGGIO",
+      "id": "cats-owner-survey",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Cross-sectional owner survey, 1,325 responses, Canada and US. Owner-reported outcomes; the authors note bias and call for prospective study. Funded by Mitacs.",
+      "links": [
+        {
+          "title": "Dodd, Dewey, Khosa and Verbrugghe, A cross-sectional study of owner-reported health in Canadian and American cats fed meat- and plant-based diets, BMC Veterinary Research 17 (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33509191/"
+        }
+      ]
+    },
+    {
+      "key": "GATTI-SALUTE",
+      "id": "cats-guardian-health",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Guardian survey, 1,369 cats (127 vegan). Adjusted risk reductions mostly not statistically significant. Self-selected, mostly UK sample. Funded by ProVeg International.",
+      "links": [
+        {
+          "title": "Knight, Bauer and Brown, Vegan versus meat-based cat food: Guardian-reported health outcomes in 1,369 cats, PLOS ONE 18 (2023)",
+          "url": "https://doi.org/10.1371/journal.pone.0284132"
+        }
+      ]
+    },
+    {
+      "key": "CANI-SALUTE",
+      "id": "dogs-guardian-health",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Guardian survey, 2,536 dogs (336 vegan). Owner-reported indicators; groups differed in age.",
+      "links": [
+        {
+          "title": "Knight, Huang, Rai and Brown, Vegan versus meat-based dog food: Guardian-reported indicators of health, PLOS ONE 17 (2022)",
+          "url": "https://doi.org/10.1371/journal.pone.0265662"
+        }
+      ]
+    },
+    {
+      "key": "RASSEGNA-SALUTE",
+      "id": "health-systematic-review",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Systematic review of 16 studies. Certainty of evidence rated low or very low for most outcomes. Recommends caution and commercial diets formulated for the species.",
+      "links": [
+        {
+          "title": "Domínguez-Oliva, Mota-Rojas, Semendric and Whittaker, The impact of vegan diets on indicators of health in dogs and cats: A systematic review, Veterinary Sciences 10 (2023)",
+          "url": "https://doi.org/10.3390/vetsci10010052"
+        }
+      ]
+    },
+    {
+      "key": "CANI-STUDIO",
+      "id": "dogs-prospective",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Prospective study of 15 healthy adult dogs over 12 months on one commercial diet. No control group; examining veterinarian not blinded.",
+      "links": [
+        {
+          "title": "Linde et al., Domestic dogs maintain clinical, nutritional, and hematological health outcomes when fed a commercial plant-based diet for a year, PLOS ONE 19 (2024)",
+          "url": "https://doi.org/10.1371/journal.pone.0298942"
+        }
+      ]
+    },
+    {
+      "key": "DIGERIBILITA",
+      "id": "digestibility-review",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Narrative review of 31 studies (22 dogs, 2 cats, 7 both). The author notes digestibility alone does not establish nutritional completeness.",
+      "links": [
+        {
+          "title": "Knight, The digestibility of vegan and vegetarian diets for dogs and cats, Animals 16 (2026)",
+          "url": "https://doi.org/10.3390/ani16101454"
+        }
+      ]
+    },
+    {
+      "key": "ADEGUATEZZA",
+      "id": "adequacy-review",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Systematic review of 54 studies of vegan, vegetarian and meat-based pet foods. Deficiencies and excesses found across all food types.",
+      "links": [
+        {
+          "title": "Mace, Nicholles and Knight, How nutritionally sound is commercially available vegan pet food relative to meat-based pet food? A systematic review, Animals 16 (2026)",
+          "url": "https://doi.org/10.3390/ani16142232"
+        }
+      ]
+    },
+    {
+      "key": "CIBI-CANADA",
+      "id": "plant-foods-analysis",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Laboratory analysis of all 26 plant-based pet foods on sale in Ontario in 2018. Few met guidelines; no nutrient was found that could not be supplied from non-animal sources.",
+      "links": [
+        {
+          "title": "Dodd et al., A comparison of key essential nutrients in commercial plant-based pet foods sold in Canada to American and European canine and feline dietary recommendations, Animals 11 (2021)",
+          "url": "https://doi.org/10.3390/ani11082348"
+        }
+      ]
+    },
+    {
+      "key": "CIBI-BRASILE",
+      "id": "plant-foods-brazil",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Analysis of four vegan pet foods sold in Brazil. Every product had at least one nutrient below recommendations.",
+      "links": [
+        {
+          "title": "Zafalon et al., Nutritional inadequacies in commercial vegan foods for dogs and cats, PLOS ONE 15 (2020)",
+          "url": "https://doi.org/10.1371/journal.pone.0227046"
         }
       ]
     }

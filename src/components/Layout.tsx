@@ -3,9 +3,9 @@ import { Search } from 'lucide-react'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
 import { t } from '../i18n/messages'
-import { shareableFragment } from '../lib/core'
+import { formatDate, shareableFragment } from '../lib/core'
 import { journeys, languages } from '../types'
-import { repository } from '../data/site'
+import { editorialUpdated, repository } from '../data/site'
 import { useLang } from './Context'
 
 const languageNames = { en: 'English', it: 'Italiano', es: 'Español' }
@@ -72,8 +72,11 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
         <div className="footer-brand">
           <Wordmark />
           <p className="footer-subtitle">{t(language, 'subtitle')}</p>
+          <p className="footer-updated">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>
         </div>
         <nav aria-label="Someone">
+          <a href={href(language, 'about')}>{editorial[language].about.title}</a>
+          <a href={href(language, 'companions')}>{editorial[language].companions.title}</a>
           <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>
           <a href={href(language, 'resources')}>{t(language, 'resources')}</a>
           <a href={href(language, 'credits')}>{t(language, 'credits')}</a>

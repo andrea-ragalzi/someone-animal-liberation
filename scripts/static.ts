@@ -52,7 +52,10 @@ try {
           },
         ],
       } : undefined
-      const alternates = languages.map(code => `<link rel="alternate" hreflang="${code}" href="${escape(absolute(`${[code, route].filter(Boolean).join('/')}/`))}" />`).join('\n')
+      const alternates = languages.map(code => `<link rel="alternate" hreflang="${code}" href="${escape(absolute(`${[code, route].filter(Boolean).join('/')}/`))}" />`)
+        // The bare root negotiates the language, so it is the default for the home page; other pages default to English.
+        .concat(`<link rel="alternate" hreflang="x-default" href="${escape(absolute(route ? `en/${route}/` : ''))}" />`)
+        .join('\n')
       const head = [
         `<title>${escape(title)}</title>`,
         `<link rel="canonical" href="${escape(url)}" />`,

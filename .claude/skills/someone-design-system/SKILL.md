@@ -5,7 +5,7 @@ description: Design system, creative direction and ethical content rules for Som
 
 # Someone design system
 
-Someone is an ethical veganism and animal liberation guide: **Someone. Not Ours. — Their lives are not ours to use.** Information architecture: **Understand · Act · Defend** (plus FAQ, Watch, Sources, Credits), in English, Italian and Spanish.
+Someone is an ethical veganism and animal liberation guide: **Someone. Not Ours. — Their lives are not ours to use.** Information architecture: **Understand · Act · Defend** (plus FAQ, Watch, the companion animal chapter `companions`, About, Sources, Credits), in English, Italian and Spanish.
 
 It is not a diet, wellness, environmental, welfare-reform or recipe brand. Keep the ethical foundation (the individual animal, abolition of use) visible in every decision.
 
@@ -38,10 +38,11 @@ Type: **Fraunces** (display, light weights 330–420) + **Manrope** (body, UI). 
 Mobile-first. Base styles are the phone layout; breakpoints at 30rem, 48rem (header nav inline, hero overlay), 64rem (sticky contents rail), 80rem. Validate 320, 360, 375, 390, 430, 768, 1024, 1440, 1920.
 
 - **Navigation.** One `<nav aria-label=menu>`: fixed thumb-reach bar on phones (safe-area aware, body padded), inline in the header from 48rem. FAQ shows a short label with the full name kept for assistive tech (label-in-name).
-- **Home.** Dawn hero (portrait crop on phones), definition lede + CTAs in the first viewport, "Someone, not something" cow story, three-step path with *distinct* compositions (type-only / ivory panel with goats / wide herd panorama), ivory closing statement.
-- **Understand** = essay: photo opening, serif standfirst, sticky contents with active chapter, horizon progress, chapter portraits, statements, pathways into Act.
+- **Home.** Dawn hero (portrait crop on phones); the lede is a concrete situation (the animal the reader knows → the products they no longer see), then the primary CTA alone and the Act / Defend routes beneath it. "Someone, not something" section with the cow and the ethical definition, three-step path with *distinct* compositions (type-only / ivory panel with goats / wide herd panorama), ivory closing statement.
+- **Understand** = essay in ten chapters (`their-lives`, `perspective`, `respect`, `welfare`, `systems`, `veganism`, `beneficiaries`, `questions`, `necessity`, `decision`): photo opening, serif standfirst, sticky contents with active chapter, horizon progress, chapter portraits, statements, optional disclosures for history, law and evidence, one green CTA into Act at the end. It adapts the outreach flowchart as guided reading: never quizzes, required answers, decision trees or completion screens.
+- **Companions / About** = type-only essays (no opening photo). Companions carries an evidence disclosure and numbered veterinary steps; About shows the editorial date (`editorialUpdated` in `src/data/site.ts`) under its title.
 - **Act** = reference card: sticky jump bar (`actShortcuts` short labels), numbered steps, reference rows (2-column on desktop), sans standfirst.
-- **Defend** = field kit: numbered conversation path, dialogue transcripts with speaker roles, dark "Why this can help" notes, filter, copy/share.
+- **Defend** = field kit: people-pleasing chapter, numbered conversation path, dialogue transcripts with speaker roles, dark "Why this can help" notes, filter, copy/share, and the annotated outreach flowchart as a numbered list (the one place the actual question sequence appears).
 - **FAQ** = lookup: filter + copy/share per answer.
 
 Don't make pages identical; give a new page a composition that matches its purpose.

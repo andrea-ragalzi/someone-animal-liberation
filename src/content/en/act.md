@@ -1,13 +1,15 @@
 # Live vegan
 
-You can decide today that other animals are not yours to use. You can learn what to buy, cook or ask about as you go. Begin wherever you have a practicable alternative. [VEGANISMO]
+The decision to stop exploiting animals can begin today. The skills come with practice: what to buy, what to cook, what to say. Begin wherever you have a practicable alternative, and keep going from there. [VEGANISMO]
 
-## getting-started | What you can do today
+## getting-started | Start with your next meal
 
-- Cook familiar meals with plant ingredients. Pasta with lentils, rice with beans and vegetables, or bread with hummus and tofu all work with ordinary ingredients.
-- Choose products that avoid using animals wherever practicable.
-- Skip shows, rides and attractions that use animals for entertainment.
-- Check unfamiliar ingredients or practices when you encounter them.
+You do not need to know everything before you begin. You need one meal without animal ingredients, and then the next one.
+
+- Cook something you already like with plant ingredients. Pasta with tomato and lentils, rice and beans, a vegetable curry, or bread with hummus all work with ordinary shopping.
+- Replace one product at a time as it runs out: a fortified plant drink for milk, tofu or beans where you used meat or eggs.
+- Check unfamiliar labels when you meet them. You will learn the common ingredients quickly.
+- Skip shows, rides and attractions that use animals.
 
 ## vitamin-b12 | Plan for vitamin B12 from the start
 
@@ -29,9 +31,25 @@ Nutritional planning matters. Ask a qualified clinician or registered dietitian 
 
 ## this-week | The commitment starts today
 
-If you make a mistake, learn what happened and change the next decision. If health, money or access limits a particular choice, act on the choices you do have and look for help with the barrier. Continue taking prescribed medication and discuss suitable alternatives with your prescriber. [VEGANISMO]
+Veganism is not a challenge with an end date and it does not need a perfect start. If you make a mistake, find out what happened and change the next decision. If you are unsure about an ingredient, look it up next time. What matters is that the decision is made: from now on, you do not pay for animals to be used where you have a choice. [VEGANISMO]
 
-[Learn how to advocate for animals](/defend/)
+A simple plan helps. People are more likely to act on an intention when they decide in advance what they will do in a specific situation: “If the canteen has nothing vegan, I’ll take the bean salad and bring lunch tomorrow.” [PIANI] [PIANI-CIBO]
+
+Finished products you already own are a separate question from what you buy next. Many people wear out or give away leather shoes and wool jumpers rather than throwing them away. The point is to stop the next order.
+
+[Learn how to defend other animals](/defend/)
+
+## constraints | When health, money or access limit your choices
+
+Real constraints deserve real solutions. They do not cancel the decision; they shape how you carry it out.
+
+- **A medical condition.** Keep following your treatment and tell your doctor or a registered dietitian that you want to eat vegan. Many conditions can be managed on a well-planned vegan diet, and some need specific planning. Continue prescribed medication and ask your prescriber about alternatives if you have concerns.
+- **Eating disorders.** If you have, or have had, an eating disorder, involve your treatment team. Restrictive eating can be risky, and a change in what you eat should be made with support.
+- **A tight budget.** Dried and tinned beans, lentils, oats, rice, pasta, potatoes and frozen vegetables are often among the cheapest foods in a shop. Specialist substitutes are optional.
+- **Limited cooking facilities.** A kettle, a microwave or no kitchen at all still leaves options. See the meals below.
+- **Food controlled by others.** If a school, hospital, care home, employer or family member decides what you eat, ask for a nutritionally adequate vegan option and change what you do control.
+
+[Find meals for small budgets and kitchens](#meals)
 
 ## groceries | Shopping and labels
 
@@ -65,8 +83,17 @@ Use what you already have. Oats, bread, rice or pasta, tinned pulses and frozen 
 
 ## beyond-the-kitchen | Apply the same principle beyond food
 
-- **Clothing and footwear.** Check the lining and trim for leather, wool, down or silk. Repair what you have or look for suitable alternatives when replacing it. Donating, wearing out or repairing an existing item is a different decision from placing a new order.
-- **Cosmetics and household products.** Check ingredients and testing policies independently. Ask the maker what its claim covers if a label is unclear. Replace essentials as they run out.
+- **Clothing and footwear.** Check linings and trims for leather, wool, down or silk. Look for alternatives when you next replace something.
+- **Cosmetics and household products.** Check ingredients and testing policies independently. Ask the maker what its claim covers if a label is unclear. Replace essentials as they run out. [COSMETICI]
 - **Entertainment and travel.** Choose venues and activities without animal performances, rides or paid handling. If you visit a sanctuary, ask how animals can withdraw from visitors.
 - **Medicines.** Continue needed treatment. Ask a pharmacist or prescriber whether an appropriate alternative exists and follow medical advice. [VEGANISMO]
-- **Companion animals.** An animal who depends on you needs care tailored to their species and health. Consult a veterinarian about food, treatment and enrichment. Consider adoption when you can make a lifelong commitment.
+- **Animals in your care.** An animal who depends on you needs care suited to their species and health. Adopt rather than buy. Food for the animals you live with raises its own ethical questions, discussed in [your cat is someone](/companions/).
+
+## further-reading | Reliable help in English
+
+- **NHS, The vegan diet.** UK public health guidance on getting the nutrients you need. [nhs.uk](https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/)
+- **British Dietetic Association food fact sheet.** Vegetarian, vegan and plant-based diets, written by dietitians. [bda.uk.com](https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html)
+- **The Vegan Society on vitamin B12.** What every vegan should know about B12. [vegansociety.com](https://www.vegansociety.com/resources/nutrition-and-health/nutrients/vitamin-b12/what-every-vegan-should-know-about-vitamin-b12)
+- **HappyCow.** A searchable map of vegan and vegan-friendly places to eat. [happycow.net](https://www.happycow.net/)
+
+These are independent organisations. Someone has no affiliation with them.

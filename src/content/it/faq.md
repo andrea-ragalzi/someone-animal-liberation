@@ -1,99 +1,131 @@
 # Domande frequenti
 
-Se fossi tu la vittima, accetteresti la stessa giustificazione? Parti dal dubbio che per te conta ancora.
-
-## ethical-farming | Compro solo da allevamenti locali.
-
-Comprare vicino può aiutarti a verificare come vivono gli animali. Cure migliori contano per loro. In che modo la vicinanza ti dà un diritto sui loro corpi o sulle loro vite? [Considera il caso della gallina del contadino](/understand/#happy-hen).
+Parti dalla ragione che per te conta ancora. Ogni risposta comincia dalla risposta etica, poi aggiunge i fatti che contano e, dove esiste, un collegamento a un aiuto pratico.
 
 ## natural | È naturale.
 
-La natura ti dice che cosa può accadere. Sta a te decidere che cosa è giustificato fare. Se fossi tu a essere usato, accetteresti come ragione il fatto che quel comportamento esiste in natura?
+Che una cosa sia naturale non la rende giusta. La natura ti dice che cosa accade, non che cosa hai il diritto di fare. Molti comportamenti naturali, dall’infanticidio al furto, non li accetteremmo mai come ragione per fare del male a una persona. Se fossi tu a essere usato, non ti consolerebbe sapere che in natura succede.
 
 ## omnivores | Gli esseri umani sono onnivori.
 
-Gli esseri umani possono mangiare cibi diversi. Quello di cui hai bisogno dipende dagli alimenti accessibili e adeguati sul piano nutrizionale. Se puoi nutrirti in altro modo, perché un animale dovrebbe perdere la vita solo perché puoi digerire il suo corpo? [Leggi la guida alimentare](/act/#vitamin-b12). [NHS] [DGE]
+Poter digerire qualcosa non è una ragione per togliere una vita. Gli esseri umani possono mangiare moltissimi alimenti, ed è proprio per questo che quasi tutti abbiamo una scelta. Le principali istituzioni di nutrizione considerano adeguata per gli adulti un’alimentazione vegana ben pianificata, con una fonte affidabile di vitamina B12. Se puoi soddisfare i tuoi bisogni in altro modo, un animale non deve perdere la vita perché il tuo corpo è in grado di digerire il suo. [NHS] [DGE] [Leggi le indicazioni sulla nutrizione](/act/#vitamin-b12).
 
 ## predation | I leoni mangiano altri animali.
 
-Un leone dipende dalla caccia o dalla carne che trova per nutrirsi. Le tue scelte dipendono dalla tua situazione. Se hai un’alternativa, perché i bisogni del leone dovrebbero decidere che cosa accade alla tua vittima?
+Una leonessa non ha alternative né la capacità di valutare l’etica di ciò che fa. Tu hai entrambe le cose. E un leone uccide in modi che nessuno accetterebbe come modello per il comportamento umano. Ciò di cui un predatore ha bisogno per sopravvivere non può decidere che cosa succede a un animale che tu non hai alcun bisogno di mangiare.
+
+## superiority | Gli esseri umani sono superiori.
+
+Essere più forti o più capaci non dà a nessuno il diritto di usare chi lo è meno. Gli esseri umani sanno fare cose che gli altri animali non sanno fare: scrivere leggi, costruire città, riflettere sull’etica. Queste capacità spiegano il nostro potere su di loro. Non spiegano perché quel potere debba servire a rinchiuderli e ucciderli. Non accettiamo che un essere umano più intelligente abbia il diritto di usarne uno meno intelligente. Se fossi dall’altra parte di quel potere, non lo accetteresti nemmeno tu. [ETICA] [CAVIOLA]
+
+## speciesism | La vita umana vale di più?
+
+Non serve risolvere questa domanda per smettere di mangiare animali. Le vere emergenze, in cui un essere umano e un animale non possono sopravvivere entrambi, sollevano questioni difficili, e le teorie etiche non sono d’accordo. Ma comprare formaggio o una giacca di pelle non è un’emergenza. Una scelta tragica in condizioni estreme non può diventare un permesso permanente di usare gli animali per un beneficio sostituibile. Chiediti se gli interessi siano davvero in conflitto, e che cosa si stia sacrificando da una parte e dall’altra. [SINGER] [REGAN]
 
 ## plants | Anche le piante sono vive.
 
-Le piante rispondono all’ambiente. La risposta a uno stimolo da sola non dimostra che provino dolore. Le evidenze di esperienze coscienti variano tra specie e sono solide nei mammiferi e negli uccelli. Come dovresti agire verso un animale che può soffrire quando hai un’alternativa? [Leggi della senzienza](/understand/#sentience). [COSCIENZA] [PIANTE]
-
-## tradition | Lo abbiamo sempre fatto.
-
-Le tradizioni possono custodire ricordi e legami. Il fatto che una pratica sia antica ti dice da quanto tempo esiste. Accetteresti questa ragione se qualcuno volesse usare te? [Parla dei pasti condivisi](/act/#shopping).
-
-## vegetarian | Sono vegetariano.
-
-Togliere la carne dal piatto lascia aperte le scelte su latte, uova, abbigliamento e spettacoli. Se fossi una mucca di cui altri controllano la riproduzione, che cosa vorresti che smettessero di fare? [Leggi dello sfruttamento riproduttivo](/understand/#systems).
-
-## taste | Mi piace il sapore.
-
-Il piacere di un sapore aiuta a capire perché cambiare può sembrare una perdita. Se la vita tolta fosse la tua, quel piacere giustificherebbe la decisione?
-
-## one-person | Una persona non può cambiare il mondo.
-
-Con un acquisto non puoi fermare un’industria. Puoi decidere che cosa pagare e chiedere insieme ad altri che un’istituzione cambi i suoi acquisti. Vorresti che qualcuno continuasse a usarti perché non può fermare tutti gli altri? [Scegli come difendere gli animali](/defend/#campaigns).
-
-## perfection | Nessuno può essere perfetto.
-
-Restano errori, danni inevitabili e limiti reali. Se puoi evitare un uso preciso, che cosa giustifica fare a quell’individuo l’impossibilità di evitare ogni danno?
-
-## time | Mi serve tempo.
-
-Risolvere un problema di salute, di costi o di accesso può richiedere tempo. Puoi decidere oggi di rifiutare lo sfruttamento dove hai già un’alternativa. Che cosa significherebbe aspettare, se la decisione riguardasse il tuo corpo? [Vivi vegan](/act/).
-
-## farmer-loves | E se l’allevatore ama gli animali?
-
-Si può voler bene agli animali e, allo stesso tempo, vivere della vendita di ciò che il loro corpo produce. L’affetto dice qualcosa di importante sul rapporto. Resta da capire quali interessi prevalgono quando le cure diventano costose o l’animale smette di produrre. Un allevatore può anche garantire cure per tutta la vita. Pure in quel caso, valuta ogni decisione in base alle sue conseguenze per l’animale e a come viene giustificata. [Leggi il rapporto tra cura e controllo](/understand/#happy-hen).
-
-## eating-animals | E se senza allevamenti quegli animali non esistessero?
-
-L’argomento sostiene che far nascere animali destinati a vivere bene crei un beneficio che altrimenti non esisterebbe. Ammettiamo pure che la loro sia una vita degna di essere vissuta. Far nascere un individuo non dà comunque il diritto di usarlo o di ucciderlo per fini evitabili. In un futuro in cui nascono meno animali destinati alla vendita, possiamo prenderci cura di quelli che sono già vivi. Sostieni le cure a vita e le alternative all’acquisto di animali o di ciò che producono. [FRANCIONE]
-
-## death | La morte conta se l’animale non la comprende?
-
-L’obiezione distingue la paura della morte da una morte indolore. Alcune teorie danno particolare peso ai desideri rivolti al futuro. Ma c’è anche la perdita delle esperienze future: un animale può perdere anni di vita di cui avrebbe goduto, anche senza saperli immaginare. Capacità e teorie morali variano. Quando si uccide per soddisfare una preferenza che si potrebbe soddisfare in altro modo, l’incertezza è una ragione debole per imporre quella perdita. [SINGER] [REGAN]
-
-## milk-and-eggs | Perché rinunciare anche a latte e uova?
-
-Questi alimenti possono sembrare lontani dalla macellazione. Ma il latte arriva dopo una nascita, e la produzione commerciale comporta decisioni sul destino dei vitelli e sulla sostituzione delle mucche. Nella filiera delle uova si decide che fine fanno i pulcini maschi e le galline, quali animali far riprodurre e quando sostituirli. Le pratiche variano. Anche dove le condizioni migliorano, bisogna giustificare il controllo della riproduzione e delle cure per ottenere ciò che gli animali producono. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Trova sostituzioni per i piatti che conosci](/act/#meals).
-
-## diet | Il veganismo è un’alimentazione?
-
-Si può scegliere un’alimentazione vegetale per ragioni di costo, di gusto o di salute. Queste ragioni però dicono poco sull’acquisto di un capo di lana o sulla partecipazione a uno spettacolo con animali. Il veganismo etico riguarda ciò che siamo disposti a fare agli animali quando esiste un’alternativa praticabile. Se mangi già così, pensa al [prossimo acquisto oltre il cibo](/act/#beyond-the-kitchen). [VEGANISMO]
+Essere vivi non è la stessa cosa che avere esperienze. Le piante reagiscono all’ambiente, ma non ci sono buone prove che provino dolore; le prove della coscienza sono invece solide nei mammiferi e negli uccelli. E anche se le piante contassero, mangiarle direttamente ne danneggerebbe comunque meno, perché gli animali allevati per il cibo vengono a loro volta nutriti con grandi quantità di coltivazioni. [COSCIENZA] [PIANTE] [Leggi della senzienza](/understand/#sentience).
 
 ## crop-deaths | E gli animali uccisi nelle coltivazioni?
 
-Il raccolto, le modifiche agli habitat e il controllo degli animali considerati nocivi possono ferire o uccidere. Alcuni danni sono prevedibili o intenzionali. Le stime cambiano a seconda della coltura, della zona e del metodo, e ricavare totali affidabili è difficile. Anche queste morti meritano attenzione, ma da sole non giustificano l’allevamento o la cattura di animali quando si può mangiare altro. Sostieni i metodi che riducono i danni evitabili e non usare totali incerti per stilare classifiche dei singoli pasti. [CAMPI]
+Alcuni animali muoiono nell’agricoltura vegetale, e la cosa merita attenzione. Non giustifica far nascere e uccidere animali di proposito quando c’è un altro pasto disponibile. Raccolto, modifiche agli habitat e controllo dei parassiti possono ferire o uccidere animali. Le stime variano per coltura, area e metodo, ed è difficile stabilire totali affidabili. Sostieni metodi agricoli che riducono i danni evitabili ed evita di usare stime incerte per mettere in classifica i singoli pasti. [CAMPI]
 
-## costs | Vivere da vegan è costoso?
+## tradition | Si è sempre fatto così.
 
-I prodotti sostitutivi specifici possono costare molto. E anche un prezzo basso a porzione può richiedere soldi da anticipare, tempo, spazio e attrezzatura. A seconda dei prezzi locali, cereali comuni, legumi in scatola o secchi e verdure surgelate possono essere un punto di partenza economico. Fai il confronto su una settimana reale e mettici anche alimenti arricchiti e integratori. [Guarda i pasti economici](/act/#meals).
+Da quanto tempo si fa una cosa ti dice quanto è vecchia, non se è giusta. Molte tradizioni sono cambiate quando le persone hanno riconosciuto a chi facevano del male. Una tradizione può custodire memoria, famiglia e appartenenza, e queste cose contano. Quasi sempre sopravvivono a un cambio di ingredienti. All’animale non interessa la tua tradizione: gli interessa la sua vita. [Parla dei pasti in compagnia](/act/#shopping).
 
-## access | Tutti possono diventare vegan?
+## personal-choice | È una scelta personale.
 
-C’è chi dipende da chi lo assiste, da menu limitati o da una scarsa disponibilità di cibo. L’obiezione è più forte quando le alternative sono insicure o inaccessibili. Chi ha meno controllo ha meno opzioni praticabili. Agisci su quelle che hai e chiedi un accesso migliore, per esempio un pasto nutrizionalmente adeguato a scuola o in una struttura di assistenza. [VEGANISMO]
+Una scelta smette di essere solo personale quando decide che cosa succede a qualcun altro. La musica che ascolti è una scelta personale. Che un animale venga fatto nascere, rinchiuso e ucciso per il tuo pasto coinvolge un altro individuo che non ha avuto voce in capitolo. Non chiamiamo semplicemente personali le altre scelte che fanno del male agli altri. Nemmeno l’animale chiamerebbe così questa.
+
+## taste | Mi piace il sapore.
+
+Il piacere è una ragione reale per desiderare qualcosa. Non è una ragione perché qualcun altro muoia. I gusti poi cambiano, e la cucina vegetale offre molti più sapori di quanto la gente si aspetti. Se fossi tu quello a cui viene tolta la vita, il piacere di chi ti mangia non ti sembrerebbe una giustificazione.
+
+## humane-slaughter | E la macellazione «umanitaria»?
+
+Una morte più gentile resta una morte che l’animale non aveva bisogno di subire. Lo stordimento e una manipolazione attenta possono ridurre paura e dolore al momento dell’uccisione, e l’EFSA descrive i modi in cui entrambi possono fallire nella pratica. Ma anche una macellazione perfetta toglie all’animale il resto della sua vita. *Umanitaria* descrive come si uccide qualcuno. Non risponde al perché. [MACELLAZIONE-SUINI] [Leggi di benessere e libertà](/understand/#welfare).
+
+## ethical-farming | Compro solo da allevamenti locali.
+
+Comprare in zona può cambiare il modo in cui un animale vive. Non cambia il fatto che venga fatto nascere, posseduto e ucciso per il tuo acquisto. Cure migliori contano per chi le riceve. Vivere vicino non ti dà alcun diritto sul suo corpo o sulla sua vita. [Considera il caso della gallina del contadino](/understand/#happy-hen).
+
+## farmer-loves | E se l’allevatore ama i suoi animali?
+
+Affetto e sfruttamento possono convivere. Una persona può tenere davvero agli animali e insieme dipendere dalla vendita di ciò che producono i loro corpi. La domanda è quali interessi prevalgono quando le cure diventano costose o un animale smette di produrre. Anche con cure per tutta la vita, ogni decisione va giudicata per ciò che fa all’animale. [Leggi della cura senza pretese](/understand/#sanctuary).
+
+## backyard-eggs | E le uova delle mie galline?
+
+Se le galline sono state comprate per avere uova, quell’acquisto ha sostenuto un sistema di incubatoi che di solito uccide i pulcini maschi e manda al macello le galline quando depongono meno. Se le hai salvate e te ne prenderai cura che depongano o no, la situazione è diversa e merita una risposta attenta, non uno slogan. Anche in quel caso le sue uova non ti sono dovute, e alcune persone ricorrono a impianti veterinari per ridurre la deposizione quando questo protegge la sua salute. [PULCINI] [MICROSANTUARIO] [Leggi il caso della gallina felice](/understand/#happy-hen).
+
+## milk-and-eggs | Perché rinunciare anche a latte e uova?
+
+Perché dipendono dallo stesso sfruttamento della carne, e spesso finiscono nello stesso macello. Il latte segue una nascita: l’industria lattiero-casearia controlla la riproduzione delle mucche, separa presto molti vitelli e manda le mucche al macello quando producono meno. La produzione di uova comporta selezione, uccisione dei pulcini maschi e macellazione delle galline. Le pratiche variano, ma nessuna rende un tuo diritto controllare la riproduzione di un altro individuo. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Trova sostituti per i piatti che conosci](/act/#meals).
+
+## eating-animals | E se senza allevamento questi animali non esistessero?
+
+Far nascere qualcuno non ti dà il diritto di usarlo e ucciderlo. Non accetteremmo mai questo argomento per gli esseri umani: avere figli non dà ai genitori il diritto di venderli. Gli animali da allevamento vengono fatti nascere perché qualcuno paga per i loro corpi. Un futuro con meno animali fatti nascere per essere venduti può comunque prendersi cura di quelli già vivi. [FRANCIONE]
+
+## death | La morte conta se l’animale non la capisce?
+
+La morte danneggia un individuo perché gli toglie la vita che avrebbe vissuto, che possa immaginarla o no. Un animale può perdere anni di cui avrebbe goduto senza essere in grado di figurarseli. Le teorie morali non concordano su quanto peso dare alle preferenze rivolte al futuro. Quando un animale viene ucciso per una preferenza sostituibile, questa incertezza dà poche ragioni per imporgli quella perdita. [SINGER] [REGAN]
+
+## vegetarian | Sono vegetariano.
+
+Il vegetarismo esclude la macellazione che vedi, ma continua a pagare buona parte di quella che non vedi. Mucche da latte e galline ovaiole vengono uccise quando producono meno, e vitelli e pulcini maschi spesso non hanno posto in quelle industrie. Togliere la carne dal piatto lascia ancora aperte le decisioni su latte, uova, abbigliamento e spettacoli. [Leggi dello sfruttamento riproduttivo](/understand/#dairy).
+
+## reduction | Ridurre i consumi basta?
+
+Ridurre è meglio che non ridurre, per gli animali, ma quelli per cui continui a pagare vengono ancora usati. Se qualcuno smettesse di picchiarti quasi tutti i giorni della settimana, non lo chiameresti giustizia. Chi ha ostacoli reali può aver bisogno di cambiare alcune cose prima di altre. Quando un’alternativa è praticabile, la domanda etica vale anche per l’uso che resta. [Prendi l’impegno](/act/#this-week).
+
+## medical | Ho una condizione medica.
+
+Un vincolo medico reale è un ostacolo vero, e merita una soluzione vera, non di essere liquidato. Continua le tue cure. Molte condizioni si possono gestire con un’alimentazione vegana ben pianificata, e un medico o un dietista possono aiutarti ad adattarla alle tue esigenze. Se un certo prodotto animale risultasse davvero necessario per te, quella necessità riguarda quel prodotto, non tutto il resto che potresti cambiare. [Leggi dei vincoli di salute e di accesso](/act/#constraints).
 
 ## medication | E i farmaci?
 
-Gli animali possono essere coinvolti nella formulazione o nello sviluppo di un farmaco. La domanda è se esiste una terapia adeguata che puoi usare in sicurezza. Continua le cure necessarie e, in caso di dubbi, chiedi alternative al farmacista o a chi te le ha prescritte. Sostenere metodi di ricerca che sostituiscono l’uso di animali è compatibile con l’assunzione dei farmaci necessari. [RICERCA] [VEGANISMO]
+Prendi i farmaci di cui hai bisogno. Il veganismo chiede di evitare lo sfruttamento per quanto possibile e praticabile, e una cura necessaria non è facoltativa. Formulazioni e processi di sviluppo possono coinvolgere animali. Se hai dubbi, chiedi al farmacista o a chi ti prescrive la cura se esistono alternative, e sostieni i metodi di ricerca che sostituiscono l’uso di animali. [RICERCA] [VEGANISMO]
 
-## companions | E gli animali da compagnia?
+## costs | Il veganismo costa caro?
 
-Adottare comporta decisioni sul cibo, sull’ambiente e sulle cure. Ciò che lo giustifica eticamente è la responsabilità verso un individuo che esiste già e ha bisogno di assistenza. Allevare animali per venderli solleva una questione diversa, anche quando chi li compra li tratta bene. Valuta l’adozione se puoi prenderti cura dell’animale per tutta la vita e decidi su salute e alimentazione insieme a un veterinario. Le esigenze dell’animale vengono prima.
+Spesso costa meno, anche se dipende da che cosa compri e dove. Legumi, lenticchie, avena, riso, pasta, patate e verdure surgelate sono tra gli alimenti più economici in quasi tutti i negozi. I sostituti specifici possono essere cari e sono facoltativi. Un prezzo basso a porzione può comunque presupporre soldi da anticipare, tempo, spazio per conservare e strumenti per cucinare. Confronta una settimana reale di pasti, B12 compresa. [Usa la guida ai pasti economici](/act/#meals).
 
-## subsistence | E le comunità di sussistenza?
+## access | Tutti possono diventare vegan?
 
-Una comunità può dipendere dagli animali per nutrirsi o sopravvivere quando mancano altre opzioni. Geografia, povertà e restrizioni imposte possono limitare l’accesso al cibo. Un giudizio fondato tiene conto di questi vincoli, senza dare per scontati un supermercato o un reddito stabile. Le circostanze di una comunità di sussistenza non rendono necessario un acquisto che altrove si può sostituire. Sostieni il loro accesso e la loro autonomia, e intanto cambia ciò che è alla tua portata.
+Non tutti hanno le stesse possibilità, e il veganismo chiede solo ciò che è possibile e praticabile. Si può dipendere da chi assiste, da menu istituzionali o da un’offerta di cibo limitata. Chi ha meno controllo ha meno scelte praticabili. Agisci su quelle che hai e chiedi opzioni che ampliano l’accesso, come un pasto vegano nutrizionalmente adeguato a scuola o in una struttura di assistenza. [VEGANISMO]
 
-## speciesism | Una vita umana vale moralmente di più?
+## subsistence | E le comunità che vivono di sussistenza?
 
-In un’emergenza possono esserci conflitti reali. A volte contano obblighi particolari o differenze in ciò che ciascuno perderebbe. Le teorie divergono sulle scelte tragiche. Ma una decisione di soccorso in condizioni estreme non può diventare un permesso generale di usare animali per un beneficio sostituibile. Chiediti se gli interessi sono davvero in conflitto e quale interesse paragonabile viene trascurato. [SINGER] [REGAN]
+Le condizioni di una comunità senza alternative non descrivono il tuo supermercato. Alcune comunità dipendono dagli animali per sopravvivere dove non ci sono altre opzioni, e l’accesso al cibo può dipendere da geografia, povertà e restrizioni imposte. Un buon giudizio etico tiene conto di questi vincoli. Non trasforma in necessità un acquisto sostituibile fatto altrove.
 
-## reduction | Basta ridurre il consumo?
+## diet | Il veganismo è una dieta?
 
-Comprare meno può ridurre il sostegno a una pratica. Chi incontra ostacoli reali può riuscire a cambiare alcune scelte prima di altre. Ma gli usi che restano continuano a coinvolgere degli individui. In questa guida ridurre è un passo pratico di fronte agli ostacoli. Quando un’alternativa è praticabile, la domanda etica vale anche per ciò che resta. [Pianifica la prossima scelta](/act/#this-week).
+No. Il veganismo è una posizione etica contro lo sfruttamento degli animali; un’alimentazione vegetale ne è una conseguenza. Si può mangiare solo vegetale per la salute e comprare comunque la lana o andare al circo. Il veganismo etico riguarda ciò che siamo disposti a fare agli animali ogni volta che esiste un’alternativa praticabile. [VEGANISMO] [Guarda oltre il cibo](/act/#beyond-the-kitchen).
+
+## perfection | Nessuno è perfetto.
+
+Il veganismo non chiede la perfezione. Ti chiede di fermare lo sfruttamento che puoi evitare. Restano incidenti, danni inevitabili e limiti reali. L’impossibilità di evitare ogni danno non giustifica un danno che puoi evitare facilmente.
+
+## time | Mi serve tempo.
+
+Può servirti tempo per risolvere un problema pratico preciso. Non ti serve tempo per decidere che gli animali non debbano essere sfruttati per te. Un ostacolo medico, economico o di accesso può richiedere settimane. Tutto ciò che potresti cambiare oggi, puoi cambiarlo oggi. Se la decisione riguardasse il tuo corpo, non vorresti che venisse rimandata. [Leggi il punto di vista della vittima](/understand/#necessity).
+
+## one-person | Una sola persona non può cambiare il mondo.
+
+Da sola non puoi chiudere un’industria, ma puoi smettere di finanziarla e lavorare con altri per cambiare molto di più. Le industrie rispondono alla domanda, e la domanda è fatta di decisioni individuali. Non vorresti che qualcuno continuasse a usarti perché non può fermare tutti gli altri. [Scegli un modo per difendere gli animali](/defend/#campaigns).
+
+## companions | Posso dare al mio cane o al mio gatto un’alimentazione vegana?
+
+La questione etica è reale: nutrire un animale di solito significa pagare prodotti ricavati da altri. Per i cani, gli studi su alimenti commerciali vegetali formulati con cura sono incoraggianti, anche se le prove a lungo termine sono limitate. Per i gatti le prove sono più scarse e gli organismi veterinari restano più prudenti. Qualsiasi cambiamento va fatto con un professionista veterinario qualificato, usando un alimento commerciale completo e mai una dieta casalinga improvvisata. [BVA] [RASSEGNA-SALUTE] [Leggi la discussione completa](/companions/).
+
+## passive-veganism | Sono vegan. Non basta?
+
+Essere vegan mette fine alla tua partecipazione. Non mette fine allo sfruttamento degli animali che sono ancora in quei sistemi. Rifiutarsi di partecipare e non intervenire sono cose moralmente diverse, e non ogni persona vegana che resta in silenzio è responsabile di ciò che accade loro. Ma se riconosci l’ingiustizia e hai qualche mezzo per contrastarla, hai delle ragioni per chiederti che cosa puoi fare. [Il veganismo non è il traguardo](/defend/#why-activism).
+
+## social-pressure | La mia famiglia e i miei amici ci rimarrebbero male.
+
+Il loro disagio è reale, e lo è anche la situazione degli animali. Solo una delle due cose si risolve con una conversazione. Puoi essere gentile, paziente e disposto a scendere a compromessi su molte cose: quando parlarne, come, che cosa cucinare insieme. Quello che non puoi fare è mettere la vita dell’animale nel compromesso. [STIGMA] [Organizza i pasti in famiglia](/act/#shopping) · [Il comfort di chi stai proteggendo?](/defend/#people-pleasing)
+
+## defend-duty | Perché dovrei fare attivismo?
+
+Nessuno può fare tutto, e l’attivismo ha molte forme. Ma se fossi tu a essere sfruttato, vorresti più di persone che si fanno da parte in silenzio. Vorresti che qualcuno parlasse. Può voler dire una conversazione, una traduzione, mettere a disposizione le proprie competenze, una richiesta alla mensa o un turno in un rifugio. Scegli qualcosa che puoi sostenere nel tempo. [Trova un modo per partecipare](/defend/#campaigns).

@@ -1,25 +1,26 @@
 # No son nuestras.
 
-Una vaca pare. En muchas granjas lecheras alguien decide cuánto tiempo puede quedarse con su ternero y cuándo puede venderse la leche que produce. Dos individuos viven las consecuencias de esa decisión. En la tienda ves un cartón. [VITELLI] [LATTE]
+En casa, quizá conoces a alguien: cómo te recibe tu perro en la puerta, dónde elige dormir tu gata. En el supermercado ves carne, leche y huevos. Ya no ves a los individuos que hay detrás. También son alguien.
 
-**Sus vidas les pertenecen.** El veganismo ético implica negarte a utilizar a los demás animales o pagar por su explotación siempre que tengas una alternativa practicable. ¿Qué te da derecho a utilizarlos si puedes elegir otra cosa? [VEGANISMO]
+**Sus vidas les pertenecen.** Un cerdo, una gallina, una vaca o un pez tienen una vida que les importa, los haya llamado alguien por su nombre o no. El veganismo ético implica negarte a usar a los demás animales, o a pagar por su explotación, siempre que tengas una alternativa practicable. No porque convierta a nadie en mejor persona, sino porque sus vidas no son nuestras para que las usemos. [VEGANISMO]
 
-Una gallina puede bañarse en polvo, un ternero puede quedarse cerca de su madre y un animal que depende de ti puede recibir cuidados de por vida. ¿Qué cambia cuando sus intereses guían las decisiones?
+**Reconocerlos. Dejar de explotarlos. Defenderlos.** Puedes empezar por lo próximo que comas, compres o digas.
 
-- [Reconoce a alguien](/understand/)
+- [Descubre quiénes son](/understand/)
 - [Actuar — Vive de forma vegana](/act/)
+- [Defender — Ya eres vegano](/defend/)
 
 ## understand | Comprender
 
-Mira en qué vidas influyen tus decisiones, qué significa la libertad para esos individuos y por qué importa hoy.
+Quiénes son, qué ocurre cuando su cuerpo pertenece a otra persona y por qué tratarlos mejor no es lo mismo que liberarlos.
 
 ## act | Actuar
 
-Retira tu apoyo a la explotación animal siempre que tengas una alternativa practicable.
+Empieza por tu próxima comida. Ayuda práctica con la comida, la nutrición, la compra y la gente que te rodea.
 
 ## defend | Defender
 
-Habla de lo que les ocurre a los demás animales y contribuye a poner fin a las prácticas que los mantienen bajo control humano.
+Hacerse vegano es el principio, no el final. Alza la voz, aprende a conversar mejor y ayuda a acabar con los sistemas que todavía los retienen.
 
 ## watch | Ver y escuchar
 

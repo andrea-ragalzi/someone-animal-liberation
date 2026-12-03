@@ -36,7 +36,7 @@ test('practical guidance and graphic evidence require an intentional reveal with
     await page.keyboard.press('Enter')
     await expect(recipe).toBeVisible()
 
-    await page.goto('/en/understand/#welfare')
+    await page.goto('/en/understand/#eggs')
     const warning = page.getByText('Graphic photograph of an injured hen', { exact: true })
     const photo = page.getByRole('img', { name: /clouded, swollen eye/ })
     await expect(warning).toBeVisible()

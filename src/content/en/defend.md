@@ -1,34 +1,64 @@
 # Defend their freedom
 
-If you were the victim, would you want someone only to stop exploiting you? Or would you want them to speak up while others continued?
+You have decided to stop exploiting other animals wherever you have a practicable alternative. But what happens to those who are still being exploited?
 
-Ending your own participation is a decision you can make. Defending other animals means asking other people and institutions to stop using them too.
+If you were in their position, would you want others merely to stop participating in the injustice, or would you also want someone to defend you?
 
-[See outreach in practice](/watch/#outreach) · [Find a We The Free group](https://activism.wtf/getinvolved)
+[See outreach in practice](/watch/#outreach) · [Find a way to take part](#campaigns)
 
-## why-activism | From a personal decision to public change
+## why-activism | Veganism is not the finish line
 
-Veganism changes your participation. Advocacy changes what people, businesses and institutions consider acceptable and what options they make available. Animal liberation is the aim of ending systems of exploitation. Abolitionist advocacy asks how a proposal moves towards ending a use. A measure that reduces suffering can help animals now. Evaluate that benefit and whether the measure encourages or discourages continued use.
+**The victims are still there. Becoming vegan is the beginning, not the end.**
 
-Social change takes people doing different things together. A volunteer who translates a guide, a worker who changes a canteen policy and an advocate who has a careful conversation can address different barriers to the same change.
+Personal veganism and animal liberation are related, but they are not the same goal. Veganism ends your participation in exploitation. Liberation means ending the systems themselves: the farms, slaughterhouses, laboratories and arenas that still hold animals today. Those systems will not stop because one more person has quietly changed what they buy.
 
-## campaigns | Choose an action with a specific request
+Some vegans see their responsibility as complete once their own shopping has changed. It is worth being honest about that position. There is a real ethical difference between taking part in exploitation and failing to intervene in it. Someone who pays for an animal to be killed is doing something different from someone who refuses but stays silent. That difference does not make silence morally irrelevant. If you recognise an injustice and have the means to challenge it, you have reasons to consider what you can do.
 
-- **Street outreach.** Ask to observe a shift with a local group. Look for a clear approach to consent, lawful nonviolent action and a chance to debrief. [Anonymous for the Voiceless](https://www.anonymousforthevoiceless.org/) and [We The Free](https://activism.wtf/) describe different outreach formats and training.
-- **Documentary screenings.** Use a venue and screening you have permission to arrange. Provide a clear content note, an easy way to leave, a non-graphic option and time for practical questions. Optional external example: [Dominion, documentary with graphic footage of animal injury and killing](/watch/#dominion).
-- **Education and social media.** Answer one common question with a source and a practical link. For video editing or graphic design, offer to caption footage, prepare accessible graphics or edit a short explanation for an existing campaign.
-- **Software, research and translation.** Ask an organisation which problem needs help. Fix an accessibility barrier, verify the scope of a claim or translate one guide and have it reviewed by a fluent reader. [Browse volunteer actions](https://veganactivism.org/).
-- **Sanctuary volunteering.** Ask what work helps the animals and what training or regular commitment is needed. A care shift, maintenance or fundraising may meet a real need. [Explore Farm Sanctuary’s rescue work](https://www.farmsanctuary.org/rescue/).
-- **Institutional advocacy.** Identify who decides your canteen menu. Ask for a complete vegan meal to be available every day at a comparable price. Bring examples, agree on who will act by when, and check what is actually served. Studies of vegetarian availability found that changing the menu changed purchases in the settings studied. Check what is actually served and chosen. [MENSE]
-- **Support organisations and build community.** Ask what a group does, how it checks results and what time or funding would enable. Consider a recurring shift, a shared meal for new vegans or support for a group filling a gap you can identify.
+This is not a claim that every vegan who is not an activist is no better than an exploiter. People have jobs, children, illnesses, disabilities, safety concerns and limited energy. Some live in places where speaking out carries real risk. Those constraints are genuine. The question is not whether you can do everything. It is whether you are doing what you reasonably can.
+
+Activism does not mean everyone has to stand in the street. A translator, a developer, a designer, a researcher, a video editor, a sanctuary volunteer, a parent who asks the school for a vegan meal and a worker who changes a canteen menu are all defending animals. Abolitionist advocacy asks of each action whether it moves towards ending a use. A measure that reduces suffering can help animals now; judge it by that benefit and by whether it encourages or discourages continued use.
+
+## people-pleasing | Whose comfort are you protecting?
+
+Many vegans know the moment. Someone at the table makes a joke about your food. A relative asks whether you are still “doing that”. A colleague says they could never give up cheese. And you smile, change the subject, or say that it is just a personal choice.
+
+There are understandable reasons. Nobody likes being judged, seeming extreme or upsetting people they love. Research helps explain the pressure. In laboratory studies, people who went along with something disliked a person who refused on principle, apparently because the refusal felt like an implied criticism of them. Other experiments found that people disparage vegetarians more when they expect to be morally judged by them. Vegetarians and vegans report experiencing bias, and describe feeling silenced and managing how others see them. Non-vegans, for their part, anticipate stigma if they change. And classic experiments show how strongly a group can pull an individual towards conformity. [RIBELLI] [MINSON] [PREGIUDIZIO] [IMPRESSIONI] [STIGMA] [ASCH]
+
+None of this tells you what any particular person feels or why. It does show that the pull towards silence is predictable, and that you are not weak for feeling it.
+
+What matters is what that pull leads you to do. Choosing your timing, your tone and your words is strategic communication. Changing what you say so that exploitation sounds acceptable is something else. It can look like:
+
+- Presenting veganism as a personal diet or preference rather than a response to what happens to animals.
+- Saying “each to their own” about killing that could be avoided.
+- Laughing along with jokes about the animals you are defending.
+- Distancing yourself from activists so that people will see you as one of the reasonable ones.
+
+You do not have to insult someone to challenge their actions.
+
+You do not have to start a confrontation at every opportunity.
+
+But protecting another person’s comfort should not require pretending that the exploitation of someone else is acceptable.
+
+**Whose comfort are you protecting, and who bears the cost?**
+
+A choice is not purely personal when it decides what happens to another individual. That is why “it’s just my choice” is not a complete answer for the person buying meat, and why “it’s just my choice” undersells what a vegan is actually doing. You can say, simply, “For me it’s not really a food preference. It’s about the animals. I’m happy to talk about it whenever you like.”
+
+None of this means aggression works better. In one experiment, people who made a moral choice inspired others when their choice did not directly threaten the observer’s sense of being a good person. Threatening language can trigger reactance, a defensive refusal to be told what to do. The aim is effective advocacy, not a performance of outrage: clear about the injustice, respectful towards the person. [ISPIRAZIONE] [REATTANZA]
 
 ## conversations | How to have an outreach conversation
 
-Ask if someone wants to talk. Start with one individual and name how people use them. Ask what respect would mean for that animal and whether it is compatible with the use you are discussing. Give the person time to answer.
+An outreach conversation is not a lecture. It works best when the other person reaches their own conclusions through questions they answer honestly.
 
-When they raise an objection, ask what it means in practice. A real barrier may call for support. A preference or custom still needs an ethical justification. Ask whether they would accept that reason if they were the victim. Check whether anything else is holding them back before offering specific help.
-
-If they agree the exploitation should end, invite a clear decision: “Vegan from now on?” Acknowledge genuine constraints and offer one practical resource. If the conversation keeps circling, end it respectfully. If they decide to live vegan, ask how they could help defend other animals.
+1. **Begin with an invitation.** Ask if they have a moment to talk about how humans treat other animals. Respect a no.
+2. **Name the exploitation.** Explain that animals are used for their flesh, milk, eggs and skin, and what exploitation means: using someone for your own purposes. Check they follow.
+3. **Find shared principles.** Ask whether they think animals deserve respect. Most people say yes. Their answer becomes the reference point for the rest of the conversation.
+4. **Let the contradiction show itself.** Ask whether someone can truly be respected while being used for purposes they did not choose. Then wait. A short question and a real silence often do more than a long explanation.
+5. **Separate difficulty from justification.** When an objection comes, acknowledge it. Then ask whether it shows that exploiting an animal is right, or only that change takes effort.
+6. **Return to the victim’s perspective.** Ask whether they would accept that reason if they were the one being used.
+7. **Find every remaining obstacle.** Ask, “Is there anything else stopping you?” until nothing is left. Test it: “If that weren’t an issue, would you go vegan today?”
+8. **Invite a clear decision.** Not “will you think about it”, but “vegan from now on?” Give them time to answer. Offer one practical resource if they need it.
+9. **End respectfully when it isn’t working.** After two or three deliberate evasions, thank them and move on. Your time is better spent with someone who wants to engage.
+10. **Invite new vegans to defend others.** If they decide to go vegan, ask whether they would also be willing to speak up for animals, and tell them how to take part.
 
 These fictional exchanges adapt principles from a personal study guide based on Anonymous for the Voiceless outreach. Someone is an independent project. [AV-OUTREACH]
 
@@ -124,9 +154,56 @@ These fictional exchanges adapt principles from a personal study guide based on 
 
 **Why this can help.** It checks access before making a suggestion. If the issue is an institutional meal, ask who decides what’s available and offer to help them make a request.
 
-## sustainability | Improve your work and make it sustainable
+### quiet-vegan | “I’m vegan, but I don’t push it on anyone”
 
-Work with others and agree on responsibilities before an event. Practise a conversation, ask a colleague to give feedback on a specific moment, and agree how to hand off a task when you need time away. Set a manageable schedule and take breaks from distressing material.
+*Fictional example dialogue between two vegans.*
+
+**Friend:** I’ve been vegan for years. I just don’t think it’s my place to tell other people what to eat.
+
+**Advocate:** What made you go vegan in the first place?
+
+**Friend:** I saw what happens to calves on dairy farms.
+
+**Advocate:** If you were that calf, would you want the people who knew to keep it to themselves?
+
+**Friend:** No. But I don’t want to be the preachy one.
+
+**Advocate:** You don’t have to be. Could you start by just telling people why you’re vegan, when they ask?
+
+**Why this can help.** It starts from the person’s own reason, not from blame. Moving from silence to honesty when asked is a small, achievable step. If they are interested in more, suggest [a way to take part](#campaigns).
+
+## flowchart | The outreach flowchart, question by question
+
+For activists who do street outreach, this is a readable version of the ten-question sequence taught by Anonymous for the Voiceless in its flowchart for non-vegans. It is not an official AV publication, and AV’s own training is the place to learn it properly. The sequence is not a script. Each question has a purpose, and knowing the purpose lets you adapt the wording to the person in front of you. [AV-OUTREACH]
+
+1. **“How do you feel about humans exploiting other animals?”** Opens the conversation and shows you whether the person is reflective or defensive. Explain what you mean by exploitation: using someone for your own purposes. *“We’re showing some of the most common ways animals are used: for their flesh, their milk, their eggs, their skin.”*
+2. **“Do you agree that humans should respect other animals?”** Establishes a principle the person holds in their own words. You will return to it whenever the conversation drifts.
+3. **“Can you truly respect someone if you use them for your own purposes?”** Brings the contradiction into view. If they offer an excuse, ask whether it would be acceptable if they were the victim. *“I understand. But first, can you respect someone while exploiting them?”*
+4. **“Do you know the definition of veganism?”** Sets the foundation: veganism as an ethical principle against exploitation, not a diet or identity. *“Do you agree that other animals don’t exist as our property or objects?”*
+5. **“Do you know the biggest advantage of being vegan?”** Shifts attention from personal benefit to justice. For the animals, one more person who stands for respect towards them. For the person, words and actions that finally match.
+6. **“If you were in the position of your victims, how quickly would you want this injustice to end?”** Establishes urgency from the victim’s point of view. Recent AV materials place this before the objections, so that every excuse that follows can be weighed against it. Some earlier versions asked about obstacles first.
+7. **“Do you feel there’s anything preventing you from being vegan right now?”** Draws out every obstacle. Keep asking whether there is anything else. Test openness: *“If that weren’t an issue, would you go vegan today?”* Remember: you are asking whether it is justified, not whether it is difficult.
+8. **“From now on, how many animals should be exploited for you: zero or more than zero?”** Makes the consequence of their choice concrete. If they say zero, ask whether that number can be zero unless the decision starts now.
+9. **“So, vegan from now on?”** Asks for a clear decision. Then stay silent and let them answer.
+10. **“Do you agree that we should actively defend other animals?”** Turns a personal decision into a commitment to others. Tell them how they can take part.
+
+On this site, the Understand guide follows the same reasoning as a continuous essay. Like some earlier versions of the flowchart, it names obstacles before the victim’s perspective: a reader on their own benefits from naming what stands in the way first, and the thought experiment then leads straight into the decision. [Read the guided version](/understand/#necessity)
+
+## campaigns | Choose an action with a specific request
+
+- **Street outreach.** Ask to observe a shift with a local group. Look for a clear approach to consent, lawful nonviolent action and a chance to debrief. [Anonymous for the Voiceless](https://www.cubeoftruth.com/en/chapters) runs the Cube of Truth in cities around the world, and [We The Free](https://activism.wtf/getinvolved) offers other outreach formats and training.
+- **Documentary screenings.** Use a venue and screening you have permission to arrange. Provide a clear content note, an easy way to leave, a non-graphic option and time for practical questions. Optional external example: [Dominion, documentary with graphic footage of animal injury and killing](/watch/#dominion).
+- **Education and social media.** Answer one common question with a source and a practical link. For video editing or graphic design, offer to caption footage, prepare accessible graphics or edit a short explanation for an existing campaign.
+- **Software, design, research and translation.** Ask an organisation which problem needs help. Fix an accessibility barrier, verify the scope of a claim or translate one guide and have it reviewed by a fluent reader. [Vegan Hacktivists](https://veganhacktivists.org/) supports animal protection groups with technology and design, and [Vegan Activism](https://veganactivism.org/) lists opportunities by skill and time available.
+- **Sanctuary volunteering.** Ask what work helps the animals and what training or regular commitment is needed. A care shift, maintenance or fundraising may meet a real need. [Explore Farm Sanctuary’s rescue work](https://www.farmsanctuary.org/rescue/) or read the [Microsanctuary Resource Center](https://microsanctuary.org/) principles for small-scale care.
+- **Institutional advocacy.** Identify who decides your canteen menu. Ask for a complete vegan meal to be available every day at a comparable price. Bring examples, agree on who will act by when, and check what is actually served. Studies of vegetarian availability found that changing the menu changed purchases in the settings studied. Check what is actually served and chosen. [MENSE]
+- **Support organisations and build community.** Ask what a group does, how it checks results and what time or funding would enable. Consider a recurring shift, a shared meal for new vegans or support for a group filling a gap you can identify.
+
+## sustainability | Keep going without burning out
+
+Defending animals is long-term work, and burnout helps no one. Work with others and agree on responsibilities before an event. Practise conversations, ask a colleague for feedback on a specific moment and agree how to hand off a task when you need time away. Set a manageable schedule and take breaks from distressing material. Rest is not a betrayal of the animals; it is how you stay able to help them.
+
+Watch for the signs: dreading every conversation, contempt for everyone who is not vegan, losing sleep, or feeling that nothing you do matters. If they appear, step back, talk to people you trust and seek professional support if you need it.
 
 Check who recorded footage, where and when, and what it establishes. If a claim was wrong, correct it where you shared it and tell the people who may have relied on it. Get specific permission before recording and before publishing, including agreement on audience and use. Protect identifying details and honour a refusal. Ask before showing any graphic footage, describe what it contains and let people stop viewing.
 

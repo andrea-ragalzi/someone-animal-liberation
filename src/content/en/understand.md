@@ -1,119 +1,255 @@
 # Whose life is it?
 
-You are an animal. So is the hen whose egg you eat, the cow whose milk you drink and the tiger you watch behind bars. Each experiences the world through a different body, with different senses, relationships and needs. Each has a life of their own.
+You are an animal. So is the hen whose eggs are sold by the dozen, the cow whose milk fills a carton and the fish sold by weight. Each of them is living a life of their own. This guide follows what happens when that life is treated as something to use, and what changes when you stop taking part.
 
-What gives you the right to decide what that life is for?
+## their-lives | Their lives belong to them
 
-## perspective | Someone becomes something
+Before there is a product, there is someone living a life.
 
-At the counter you see meat, milk, eggs and seafood. On a ticket you see a show. Behind those words are a pig, a mother and her calf, a hen, a fish, a tiger. A product name can tell you what you get while concealing who gives it up.
+A hen spends much of her day on her feet: scratching at the ground, turning leaves over, settling into a hollow of dry earth to bathe in the dust. A cow chooses whom she grazes beside. A mother pig, given straw and space, will build a nest before she gives birth. [SUINI] A fish moves through the water in response to what is happening around them.
 
-Exploitation means treating someone as a resource for your own purposes. Respect begins by taking their interests seriously, including when those interests get in the way of something you want.
+None of them is waiting to be useful. What they do, they do for reasons of their own.
+
+Farm Sanctuary describes Valentino, a rescued steer who kept spending time with his herd as he grew old. When arthritis made walking harder, his carers moved him to a group where they could meet his needs. They remember him resting beside Joni, who groomed him. That is not a story about what Valentino produced. It is a story about whom he chose to be close to. [VALENTINO]
 
 ### sentience | What it means to experience something
 
-Sentience is the capacity to have experiences such as pain or pleasure. There is strong scientific support for conscious experience in mammals and birds, and at least a realistic possibility in all vertebrates and several groups of invertebrates. Evidence varies across species. A fish's experience matters to the fish without resembling yours in every detail. [COSCIENZA]
+Sentience is the capacity to have experiences, such as pain, comfort, fear or pleasure. It means that things can go well or badly *for* someone. There is strong scientific support for conscious experience in mammals and birds, and at least a realistic possibility in all vertebrates, including fish, and in several groups of invertebrates. The evidence is stronger for some groups than others. [COSCIENZA]
 
-## freedom | A life they can live for themselves
+A hen does not need to solve your problems or speak your language for her pain to matter to her. Humans are animals with particular abilities. Other animals have different senses, bodies and abilities. What makes their experiences matter is that they are theirs.
 
-For a hen, freedom can mean room to scratch, a place to dust-bathe and somewhere quiet to nest. For a cow, it can mean staying with her calf, resting undisturbed or choosing whom to spend time with. A tiger needs opportunities to explore and to withdraw from contact. Their interests include what they can do, where they can go and what happens to their bodies. [OVAIOLE] [VITELLI] [TIGRI]
+### freedom | What freedom means to them
 
-Some animals need lifelong human care. Leaving a dependent animal to fend for themselves can put them in danger. The responsibility to protect someone gives you reasons to act in their interests. It gives you no claim on their body, their offspring or what they produce.
+Freedom looks different for different individuals.
 
-## normalisation | Care and contradiction
+For a hen, it can mean room to explore, a place to dust-bathe and a quiet, enclosed spot to lay. For a cow, it can mean keeping the relationships she has formed, staying with her calf and deciding when to move, rest or seek company. For a tiger, it can mean a habitat large enough to explore and the possibility of withdrawing from contact he does not want. [OVAIOLE] [VITELLI] [TIGRI]
 
-You may care about animals and still pay for others to use them. If a business sells their bodies, what they produce or their performances, your purchase helps sustain demand for that use. You cannot trace an ordinary purchase to a precise number of deaths. You can decide whether to keep paying into the system.
+In each case, freedom is not a reward. It is the room to live according to one's own interests, including control over one's own body.
 
-**Your victims are the individuals whose exploitation your choices help sustain.** Calling them your victims names a relationship you can change. Can you respect someone while buying the right to use them for a purpose you could meet another way?
+## perspective | When someone becomes something
 
-Cognitive dissonance is the discomfort a conflict between beliefs and actions can create. The **meat paradox** is one example. Packaging, family rituals and selective empathy can make it easier to think about a meal without thinking about the animal. The same tension can arise with milk or eggs. Experiments document some ways people distance themselves from the animals they eat. They cannot tell us what you personally feel or why. [PARADOSSO]
+At the supermarket you see meat, milk, eggs, leather shoes. On a poster you see a show. The individuals behind them have disappeared from view.
 
-## welfare | A comfortable prison is still a prison
+**Meat is someone’s body.** A pig, a chicken or a lamb had to be killed for it.
 
-Free-range systems can let hens do things cages prevent. More space and better handling can reduce suffering. These differences matter to the individuals living through them. Organic or local farming changes some conditions, and practices vary. A claim of humane slaughter concerns how someone dies. They still lose the rest of their life. [OVAIOLE] [MACELLAZIONE-SUINI]
+Milk comes from a mother who has given birth. Her body makes it for her calf. Eggs come from a hen’s reproductive system. Leather is an animal’s skin. A ride, a show or a photo with a captive animal depends on someone controlling where that animal goes and what they are made to do.
 
-Welfare asks how an animal fares while humans use them. Liberation asks what entitles humans to use them at all. Even where suffering has been reduced, someone else still decides where the animal lives, what happens to their body and when their life ends.
+Commercial language makes these individuals easy to miss. Pigs become *pork*. Cattle become *stock*. Hens whose laying declines are called *spent*. An animal too weak to stand is a *downer*. Farm Sanctuary’s first rescue, a sheep named Hilda, was found on a pile of dead animals at a stockyard after collapsing during transport. Twenty minutes after reaching a veterinarian she stood up and began to eat. [HILDA]
 
-## speciesism | Whose interests count?
+### exploitation | What exploitation means
 
-Speciesism gives an individual's interests less weight simply because of their species. Equal consideration takes comparable interests seriously. A hen needs somewhere to nest and a human may need political representation. Both have an interest in avoiding injury and in what happens to their bodies. Intelligence and language change what you can do. How could they give you a claim on someone with less power? [ETICA] [SINGER]
+Exploitation means using someone for purposes that primarily serve the user. The animal’s interests count only so far as they fit that purpose. When they stop fitting, the purpose usually wins.
 
-### ownership | What ownership lets people do
+Not every relationship between humans and other animals is exploitative. A person who takes in a frightened dog, a carer who treats an injured bird so she can be released, a sanctuary that provides for an old cow who will never produce anything: these act in the interests of the animal. An exchange can also be mutual, as when a dog and a person enjoy each other’s company.
 
-Records of racialised human slavery in the United States document people treated in law as property and bought and sold. That history has its own victims, institutions and legacy. The ethical parallel concerns mechanisms of domination: controlling movement and reproduction, extracting forced service and valuing bodies by what they yield. A law can enforce ownership and a tradition can normalise it. Neither gives the owner a moral entitlement to another individual. [SCHIAVITU]
+The difference lies in whose interests decide. Does the relationship exist for the animal’s sake, or does the animal exist for the sake of the relationship?
 
-## systems | Her body is not yours
+## respect | Can you respect someone while exploiting them?
 
-Think about a principle at the heart of feminist ethics: someone's capacity to reproduce gives others no entitlement to direct their reproduction. In dairy and egg production, businesses profit specifically from female reproductive biology. Ask whose interests guide decisions about pregnancy, offspring and care.
+Most people say that animals deserve respect. Few would defend hurting an animal for fun, and many people are moved by an animal in distress.
 
-### dairy | Milk begins with a birth
+If you share that belief, it is worth asking what respect actually involves.
 
-After giving birth, a cow produces milk to feed her calf. Dairy farms manage breeding to sustain milk production. Many use artificial insemination and separate cow and calf early, though timing and contact vary. Some male calves are raised for beef or veal, and in some systems calves with little market value may be killed young. Sexed semen can change how many males are born. It leaves farmers in control of who reproduces and why. [VITELLI] [LATTE] [RIPRODUZIONE]
+Respect is more than affection. It is more than giving someone better living conditions. To respect someone is to take their interests seriously, including when those interests get in the way of something you want.
 
-This is reproductive exploitation when people control her reproduction for their own ends without meaningful consent. Some animal liberation advocates describe non-consensual reproductive procedures as sexual violation or use the word *rape* to make a moral claim about that control. Veterinary sources describe the procedure as artificial insemination. The advocacy language expresses an ethical judgement, distinct from clinical descriptions and legal definitions. [LINGUAGGIO]
+You may genuinely care about animals. Caring about someone and respecting their freedom are not always the same thing.
 
-### eggs | The egg and the hen who lays it
+A person can provide food, shelter and medical care to an animal while still deciding when that animal reproduces, what happens to their offspring and when their life ends. The care can be real. So is the control.
 
-Commercial breeders select hens for egg output. Heavy laying can bring reproductive health problems, and researchers document painful keel bone fractures in laying hens. Producers may replace and send hens to slaughter when laying declines. Conventional hatcheries often kill male chicks from laying breeds. In-ovo sexing allows some hatcheries to identify males before hatching, and practices vary by region and supplier. A chick's right to exist should never depend on whether he can lay eggs. [OVAIOLE] [PULCINI] [GALLINA]
+**The question is not only how well you treat someone while using them. It is what gives you the right to use them in the first place.**
+
+If respecting an animal means treating their life as their own, then paying for that life to be used for something you could do without is hard to reconcile with it. That is the contradiction: the respect is sincere, and the purchases work against it.
+
+### normalisation | Why the contradiction is easy to miss
+
+Cognitive dissonance is the discomfort that arises when what we believe and what we do pull in different directions. Researchers studying the *meat paradox* describe how people who care about animals can still eat them, partly by thinking about the animals they eat as having less capacity to suffer. Packaging, family habits and the distance between farm and plate make this easier. Experiments document some of these patterns. They cannot tell you what you personally feel or why. [PARADOSSO]
+
+Selective empathy makes it easier still. Many people would be horrified to see a dog treated the way pigs are routinely treated. The difference is rarely about the animals themselves. It is about which animals we have learned to see as companions and which as food. [CAVIOLA]
+
+If you share your home with an animal, you already know what it means to recognise someone. [Your cat is someone, and so are the others](/companions/).
+
+### speciesism | Whose interests count?
+
+Speciesism means giving an individual’s interests less weight simply because of the species they belong to. Equal consideration does not mean treating everyone the same. A hen does not need a vote, and a human does not need a dust bath. It means taking comparable interests seriously: a hen’s interest in avoiding pain and controlling her own body counts as an interest of that kind. [ETICA] [SINGER]
+
+Intelligence, language and technology give humans enormous power over other animals. Power explains what we are able to do to them. It does not explain why we would be entitled to.
+
+## welfare | Better treatment is not necessarily freedom
+
+Take the best case you can think of. A small farm where animals go outside. Free-range hens with room to move. A farmer who knows each animal. Even a hypothetical death with no fear and no pain.
+
+These differences matter to the individuals living through them. More space, better handling and less suffering are real improvements. An animal would rather have them than not. [OVAIOLE] [MACELLAZIONE-SUINI]
+
+But welfare asks how an animal fares while humans use them. Liberation asks what entitles humans to use them at all.
+
+Even on the kindest farm, someone else still decides where the animal lives, whether she is bred, what happens to her offspring and when her life ends. A painless death is still the end of a life the animal had every reason to go on living. The farm can reduce suffering. It cannot turn ownership into freedom.
+
+### happy-hen | The happy farmer’s hen
+
+The hen is the case people raise most often, so it deserves care.
+
+**A hen does not lay eggs for humans.** Egg laying is part of her reproductive biology. Hens lay whether or not there is a rooster, and modern laying breeds have been selected to lay far more often than their wild ancestors. That heavy laying can take a toll on her health. [DEPOSIZIONE] [GALLINA] [MICROSANTUARIO]
+
+Start with commercial production, including small and free-range farms. Hens are bred, hatched and kept because they lay. Male chicks of laying breeds usually have no commercial value; many hatcheries kill them shortly after hatching, though some now identify males before they hatch. When a hen’s laying declines, she is usually replaced and sent to slaughter. Buying eggs pays for that system to continue, whatever the label on the box says. [PULCINI] [OVAIOLE]
+
+Now take the exceptional case. A hen has been rescued. She will never be bred or sold, she receives lifelong veterinary care, and she will be looked after whether or not she ever lays again. She leaves an unfertilised egg in her nest.
+
+These cases are not the same, and it would be dishonest to pretend otherwise. Here there is no hatchery, no slaughter and no purchase. Three different questions are involved:
+
+- **Demonstrable harm.** Does taking this egg hurt her? Probably not directly, though laying itself costs her body a great deal. Some carers use veterinary hormone implants to reduce laying where that protects her health. [MICROSANTUARIO]
+- **Economic participation.** Does it pay anyone to breed or keep hens for eggs? Here it does not. Buying eggs, or buying a hen to obtain them, does. [PULCINI]
+- **The abolitionist objection.** Does it treat her body as a source of things for you? Sanctuaries that follow abolitionist principles decline to eat, give away or sell residents’ eggs for this reason, so that care never quietly becomes use. [MICROSANTUARIO]
+
+**Her existence does not create an entitlement to what her body produces.** Her care is owed to her even if she never produces anything you can use.
+
+### sanctuary | Care without a claim
+
+An ethical sanctuary rescues animals, makes room for their relationships and provides lifelong care where they need it. A fence can protect a resident from traffic or predators. Veterinary treatment or reproductive management can protect her health. Ask who benefits from each restriction, whether it is necessary, and whether a less restrictive option exists. [MICROSANTUARIO]
+
+The test of care is what happens when an animal has nothing to sell and no performance to give.
+
+## systems | What happens when their bodies belong to someone else?
+
+The practices below are ordinary. Most are legal. They are not exceptions found by investigators; they are how these industries normally work. Practices vary between countries and farms, and the sources describe that variation.
+
+The common thread is simple: an animal is kept for as long as they are commercially useful. When that usefulness declines, so does the reason to keep them alive.
 
 ### meat | Meat means someone is killed
 
-Whether you buy meat from a large supplier or a farmer you know, a living individual had to die for it. Even in the strongest case, where they lived well and died without fear or pain, they lost the time they could have had. What gives you a claim on that time?
+Whether meat comes from a large supplier or a farmer you know, a living individual had to die for it. In 2024, about 78.5 billion chickens were slaughtered for meat worldwide, according to FAO data. [MACELLAZIONI-2024] Chickens raised for meat have been bred for fast growth, which EFSA links to serious welfare problems, and their parents are kept hungry through feed restriction so they do not grow too fast to breed. Piglets are weaned from their mothers; in many systems their tails are docked. Sows are sent to slaughter when they are no longer considered productive. Transport to the slaughterhouse brings its own documented harms. [POLLI] [SUINI] [TRASPORTO-SUINI] [MACELLAZIONE-SUINI]
+
+Even in the gentlest case you can imagine, the animal loses the rest of their life. What gives you a claim on that time?
+
+### dairy | Milk begins with a birth
+
+After giving birth, a cow produces milk to feed her calf. To keep milk production going, farms make her pregnant again, often by artificial insemination. Many farms separate calves from their mothers early, though timing and contact vary. Some male calves are raised for beef or veal; in some systems, calves with little market value may be killed young. When a cow’s milk yield or fertility declines, she is usually sent to slaughter. [VITELLI] [LATTE] [RIPRODUZIONE] [FINE-CARRIERA]
+
+### eggs | The egg and the hen who lays it
+
+Commercial breeders select hens for egg output. Heavy laying can bring reproductive health problems, and researchers document painful keel bone fractures in laying hens. Producers replace hens when laying declines, and those hens are sent to slaughter. Conventional hatcheries often kill male chicks from laying breeds shortly after hatching. In-ovo sexing allows some hatcheries to identify males before they hatch, and practices vary by region and supplier. A chick’s right to live should never depend on whether he can lay eggs. [OVAIOLE] [PULCINI]
 
 ### fishing | A fish has a life
 
-A wild fish is taken from the habitat where they live. People raise farmed fish under human control and kill them for sale. A net can catch animals the crew did not intend to take. In experiments, rainbow trout changed their behaviour after a noxious stimulus. That is one line of evidence about one species, and a reason to take the individual behind the weight on the label seriously. [CATTURE] [PESCI] [TROTE]
+A wild fish is taken from the water where they live. Farmed fish are bred, raised and killed under human control. Nets catch animals the crew never meant to take. In experiments, rainbow trout changed their behaviour after a painful stimulus. That is one line of evidence about one species, and a reason to take the individual behind the weight on the label seriously. [CATTURE] [PESCI] [TROTE]
 
 ### aquatic-scale | Reading estimates of fish deaths
 
-Researchers estimate the number of individuals from reported weights and assumed average sizes. Farmed fish killed for food and wild fish landed are different measures. Discarded catch and other aquatic animals are outside these estimates. [PESCI-ALLEVATI] [PESCI-SELVATICI]
+Researchers estimate numbers of fish from reported weights and assumed average sizes. Farmed fish killed for food and wild fish caught are measured differently. Discarded catch and many other aquatic animals fall outside these estimates. [PESCI-ALLEVATI] [PESCI-SELVATICI]
 
-## happy-hen | The happy farmer’s hen
+### clothing | Skin, fur and fleece
 
-Take the strongest case. A rescued hen lives outdoors, receives excellent care, is never bred for eggs and will be cared for until she dies. She leaves an unfertilised egg, and you could pick it up without hurting her. Hens can lay without mating. She lays because her body goes through a reproductive process. [GALLINA]
+Leather is the skin of an animal. Fur comes from animals caught in the wild or bred in cages. EFSA found that most of the welfare problems caused by those cages cannot be significantly reduced within the current system. Wool and down come from sheep, ducks and geese who are bred and kept as a resource, and most of them end their lives at a slaughterhouse. Buying an animal-derived material pays for someone’s body to be used as one. [PELLICCIA]
 
-That egg is an exceptional case. Buying eggs supports a supply chain. Buying a hen may support a breeder or hatchery that selects for laying and disposes of males. Ask where she came from and who would keep caring for her if she never laid again. [OVAIOLE] [PULCINI]
+### breeding | Lives made to order
 
-In the rescued hen's case, assume collecting the egg does her no harm. Someone's abolitionist position is that what her body produces should never be yours by default. Make decisions about her eggs for her welfare, with veterinary guidance when needed. Her care is owed to her even if she never produces anything you can use. [MICROSANTUARIO]
+Commercial breeding treats reproduction itself as a product. Female animals are made pregnant again and again so that their offspring can be sold, whether as future milk producers, as meat, or as puppies, kittens and other companions. The animals who are not chosen, or no longer able to breed, have no place in the business. Adoption gives a home to someone who already exists. Buying from a breeder commissions the next one. [Care without ownership](/companions/#care-without-ownership)
 
-## beyond-food | When the ticket buys someone else’s time
+### beyond-food | When a ticket buys someone else’s time
 
-A tiger does not exist to be watched. A commercial zoo or circus controls where he can go and when he can withdraw. Research on captive tigers and travelling circuses points to restrictions on movement and natural behaviour. Rescue or rehabilitation can require confinement for the animal's safety. A ticket sale serves a different purpose. [TIGRI]
+A tiger does not exist to be watched. A zoo or circus controls where he can go and when he can withdraw. Research on captive tigers and travelling circuses points to restrictions on movement and natural behaviour. Confinement can be necessary when an animal cannot be safely returned to the wild. Selling tickets to see him is a different purpose. [TIGRI]
 
-In bullfighting (*tauromaquia*), a bull experiences what happens in the arena. He has no reason to accept it because spectators call it culture or because people earn a living from it. Would tradition justify it if you were the victim?
+In bullfighting, a bull experiences what happens in the arena. He has no reason to accept it because spectators call it culture or because people earn a living from it. The same question follows you to dolphin shows, animal racing, rides, tourist encounters and paid photographs with captive animals.
 
-The same question follows you to dolphin and orca shows, animal racing, rides and tourist encounters, and to leather, wool, commercial breeding and animal experimentation. A plant-based meal leaves those decisions in your hands. Where a practicable alternative exists, whose interests will you put first? [RICERCA]
+### research | Animals in laboratories
 
-## sanctuary | Care without a claim
+Animals are bred, kept and used in laboratories for research and testing. European law requires the replacement, reduction and refinement of animal use where possible. The European Union banned animal testing for cosmetics. Supporting research methods that replace animal use is compatible with taking a medicine you need. [RICERCA] [COSMETICI]
 
-Farm Sanctuary describes how Valentino, a rescued steer, kept spending time with his herd as he grew old. When arthritis affected him, his carers treated him and moved him to a herd where they could meet his needs. They remember him resting with Joni, who groomed him. The photograph shows Valentino with other cattle at Farm Sanctuary. [VALENTINO]
+### ownership | What ownership lets people do
 
-An ethical sanctuary rescues animals, makes room for relationships and provides lifelong care where needed. A fence can protect a resident. Treatment or reproductive management can be warranted for their health and safety. Ask who benefits, whether the restriction is necessary and whether there is a less restrictive option. Care continues when an animal has nothing to sell and no performance to give. [MICROSANTUARIO]
+Legal ownership allows an owner to buy and sell an animal, to confine them, to decide whether and how they reproduce, and to end their life. The law can protect some of their interests while leaving that basic arrangement intact.
 
-## veganism | What veganism asks of you
+Human history offers parallels that must be handled with care. Records of racialised slavery in the United States document human beings who were treated in law as property, bought and sold. That history has its own victims, institutions and continuing legacy, and it is not interchangeable with what happens to other animals. The comparison concerns mechanisms of domination: controlling movement and reproduction, extracting labour and valuing bodies by what they yield. A law can enforce ownership and a tradition can normalise it. Neither gives the owner a moral entitlement to another individual. [SCHIAVITU] [FRANCIONE]
 
-**Veganism is the ethical rejection of animal exploitation.** It means refusing to treat other animals as property, resources or objects wherever possible and practicable. Eating plant-based food is one consequence. What you wear, buy, fund and attend follows from the same commitment. [VEGANISMO]
+Feminist ethics offers another principle. Someone’s capacity to reproduce gives others no entitlement to control their reproduction. In dairy and egg production, profit depends specifically on female reproductive biology. Each oppression has its own history and its own victims. Recognising a shared principle does not rank them.
 
-Other animals are the ones who stand to gain. If you were the hen, you would have an interest in what the person paying for your eggs makes possible. When you withdraw your support, you begin acting on the respect you say she and your other victims deserve.
+### consent-language | Reproductive control and the language of violation
 
-Possible and practicable takes real limits seriously, including access, cost, health and decisions you cannot control. It asks you to refuse avoidable exploitation, respond to mistakes and look for ways around genuine barriers. The aim is to stop the uses you can avoid. No one can guarantee a life without harm.
+In dairy farming, people restrain cows and inseminate them by hand so that they become pregnant on the farm’s schedule. Veterinary and agricultural sources call this artificial insemination. [RIPRODUZIONE]
 
-## questions | What still stands in the way?
+Some animal liberation advocates describe it as sexual violation, or use the word *rape*. They are making an ethical claim about non-consensual control of another individual’s reproductive body. That is advocacy terminology. It is distinct from legal definitions, which concern humans, and from clinical descriptions of the procedure. Whatever term you use, the underlying question remains: who decides what happens to her body, and for whose benefit? [LINGUAGGIO]
 
-A medical need, a budget you cannot stretch or meals controlled by someone else can restrict what you can do. A preference, a tradition or the fact that someone else does it raises an ethical question. Would you accept that justification if you were the victim?
+## veganism | What is veganism?
 
-[Examine the justifications](/faq/)
+**Veganism is the ethical rejection of animal exploitation.** It means refusing to treat other animals as property, resources or objects wherever possible and practicable.
+
+The Vegan Society defines it as “a philosophy and way of living which seeks to exclude — as far as is possible and practicable — all forms of exploitation of, and cruelty to, animals for food, clothing or any other purpose”. [VEGANISMO]
+
+Eating plant-based food is a consequence of veganism, not its definition. What you wear, buy, fund and attend follows from the same commitment. A person can eat only plants for their health and still pay for a circus. A vegan refuses both because both use animals.
+
+*Possible and practicable* takes real limits seriously: access, cost, health, and situations you do not control. It is not a promise to cause no harm at all. Harvesting crops, driving and building still affect animals, and no one can guarantee a harmless life. Veganism asks you to stop the exploitation you can avoid.
+
+Antispeciesism challenges discrimination based on species, in the same way other movements challenge discrimination based on other arbitrary features. Animal liberation seeks to end the systems that make animals available for use. Veganism is where an individual’s part in those systems stops.
+
+### definition-history | Where the definition comes from
+
+The word *vegan* was coined in 1944 by Donald Watson and the founders of The Vegan Society. According to the society’s own history, it was not until 1949 that Leslie Cross pointed out that the society lacked a definition, and proposed “the principle of the emancipation of animals from exploitation by man”. This was later clarified as seeking “an end to the use of animals by man for food, commodities, work, hunting, vivisection” and all other exploitative uses. [VEGAN-STORIA]
+
+The contemporary wording, in use since the late 1980s, adds “as far as is possible and practicable” and describes the promotion of animal-free alternatives “for the benefit of animals, humans and the environment”. [VEGANISMO]
+
+Outreach groups often use shorter wordings. Anonymous for the Voiceless training materials describe veganism as the ethical principle that humans should live without exploiting other animals. That is an activist adaptation, not the society’s formal text, though it keeps exploitation at the centre as Cross did. [AV-OUTREACH]
+
+## beneficiaries | Who benefits from your decision?
+
+Most vegan websites start with what you gain: health, the planet, new recipes. Some of those benefits may be real. They are not the point.
+
+**Veganism is not primarily about what you gain. It is about whose exploitation you stop supporting.**
+
+The beneficiaries are pigs who are not bred into a system that ends at the slaughterhouse. Hens who are not hatched to lay until they are replaced, and their brothers who are not killed at a day old. Cows who are not made pregnant to produce milk for someone else. Fish who are not pulled from the water. They are the reason.
+
+The connection between one person and one animal is not precise. Shops and farms respond to demand in batches, and no one can say that a particular meal saved a particular life. What is clear is the direction: these industries breed and kill animals because people pay for what they produce. Refusing to pay withdraws your share of that demand, and the demand is made of individual decisions like yours.
+
+There is a second benefit, and it is not a reward. When you say that animals deserve respect, your actions stop contradicting your words.
+
+## questions | What is stopping you?
+
+If you agree with what you have read so far, something may still feel difficult. It helps to name it precisely, because different obstacles call for different answers.
+
+- **A genuine barrier.** A medical condition that limits what you can safely eat. A budget you cannot stretch. Meals controlled by someone else, such as a school, a hospital or a parent.
+- **A practical difficulty.** Not knowing what to cook, where to shop or what to say at a family dinner.
+- **A preference.** Liking the taste of something.
+- **A tradition.** A dish that belongs to a holiday, a region or a grandparent.
+- **A moral justification.** A reason that would show that using the animal is actually right.
+
+You may not know what to cook without animal ingredients. That is a practical problem, and practical problems have solutions.
+
+But not knowing how to replace a product is different from showing that exploiting someone is justified. The first question is whether an adequate alternative is available. The next is whether you are willing to use it.
+
+**Something being difficult does not make it justified.** Preferences and traditions matter to the people who hold them, but they do not answer the question the animal would ask. Genuine barriers are different: they deserve real solutions, and sometimes help from a doctor, a dietitian or someone who can change what is available.
+
+[Start with your next meal](/act/#getting-started) · [Find answers to specific objections](/faq/)
 
 ## necessity | If you were the victim
 
-Imagine someone else decides where you can go, what happens to your body and how long you can stay with your family. They agree that using you is wrong. They ask for more time.
+What follows is a thought experiment. It is not a claim about what any animal thinks.
 
-How much would you give them? Until tomorrow? Until next month? What would freedom mean to you while you waited?
+Imagine that someone else controls your life.
 
-Now return to your victims. If you have an alternative today, why should their freedom wait?
+They decide where you live, what happens to your body and whether you can stay with your family.
 
-**How many more animals should be exploited because of you when you have a practicable alternative?**
+One day, they recognise that what they are doing to you is wrong.
+
+But they tell you they need more time.
+
+Another week. Another month. Perhaps another year.
+
+How much time would you want them to take before ending the injustice?
+
+Now return to the animals whose exploitation your purchases support. Once you have understood what happens to them, they are not distant strangers. They are your victims: the individuals your choices help keep in that system. Calling them that is not an insult. It names a relationship you can end.
+
+From the consumer’s side, a gradual transition can feel reasonable. From the victim’s side, every additional week is another week of the same treatment. The pace that feels comfortable to the person changing is not the pace the victims would choose.
+
+**The decision is urgent. Some practical problems take longer.** A medical condition, an institutional menu or a family situation may take time to work through. That time belongs to the specific barrier. It does not extend to everything else you could already change today.
+
+## decision | Vegan from now on?
+
+You have followed the argument from the individual to the system. Other animals are someone. Their lives matter to them. Using them for purposes you could meet another way treats them as something. Better treatment does not resolve that. Veganism is the refusal to take part.
+
+So the question is no longer abstract.
+
+**From now on, how many animals should continue to be exploited for you when you have a practicable alternative?**
 
 **Vegan from now on?**
 
-[Act — Live vegan](/act/) · [Explore remaining objections](/faq/)
+This is not a form to fill in. There is nothing to sign and nothing to submit. It is a decision you can make on your own, today, wherever you are.
+
+[Act — Live vegan](/act/)

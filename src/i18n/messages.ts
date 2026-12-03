@@ -9,6 +9,7 @@ const messages = {
     'Someone es una guía de veganismo ético y liberación animal. Comprende la explotación, hazte vegano y defiende a los demás animales.',
   ],
   repository: ['Source code', 'Codice sorgente', 'Código fuente'],
+  lastUpdated: ['Last updated', 'Ultimo aggiornamento', 'Última actualización'],
   language: ['Language', 'Lingua', 'Idioma'],
   menu: ['Main navigation', 'Navigazione principale', 'Navegación principal'],
   skip: ['Skip to content', 'Vai al contenuto', 'Saltar al contenido'],
