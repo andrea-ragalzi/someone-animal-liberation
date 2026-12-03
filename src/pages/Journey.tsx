@@ -45,8 +45,8 @@ export function Home() {
     <section className="someone" aria-labelledby="someone-title">
       <div className="wrap someone-inner">
         <figure className="someone-portrait">
-          <Picture id="cow" sizes="(min-width: 64rem) 34rem, 100vw" />
-          <figcaption><PhotoCredit id="cow" /></figcaption>
+          <Picture id="octopus" sizes="(min-width: 64rem) 34rem, 100vw" />
+          <figcaption><PhotoCredit id="octopus" /></figcaption>
         </figure>
         <div className="someone-copy">
           <h2 id="someone-title">{t(language, 'someoneTitle')}</h2>

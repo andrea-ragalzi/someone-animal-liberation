@@ -18,7 +18,7 @@ const messages = {
   reference: ['Source', 'Fonte', 'Fuente'],
   credits: ['Photo credits', 'Crediti fotografici', 'Créditos fotográficos'],
   portraits: ['Animal portraits', 'Ritratti di animali', 'Retratos de animales'],
-  photoCow: ['Highland cow in a misty field', 'Mucca Highland in un campo avvolto dalla nebbia', 'Vaca Highland en un campo entre la niebla'],
+  photoOctopus: ['A common octopus among seaweed on the seabed, looking towards the camera', 'Un polpo comune tra le alghe sul fondale, con lo sguardo verso l’obiettivo', 'Un pulpo común entre algas en el fondo marino, mirando hacia la cámara'],
   photoHorizon: ['Cattle grazing on an open ridge at sunrise, silhouetted against the sky', 'Bovini al pascolo su un crinale aperto all’alba, in controluce contro il cielo', 'Ganado pastando en una loma abierta al amanecer, a contraluz contra el cielo'],
   photoSheepPair: ['Two sheep looking out of a dark barn towards the light at Wishing Well Sanctuary', 'Due pecore guardano fuori da una stalla buia, verso la luce, al Wishing Well Sanctuary', 'Dos ovejas miran desde un establo oscuro hacia la luz en Wishing Well Sanctuary'],
   photoGoats: ['Goats walking in a long line across a meadow at Buttercups Sanctuary for Goats', 'Capre che attraversano un prato in una lunga fila al Buttercups Sanctuary for Goats', 'Cabras caminando en fila por un prado en Buttercups Sanctuary for Goats'],

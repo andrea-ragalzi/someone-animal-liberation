@@ -19,12 +19,7 @@ export function Picture({ id, sizes, priority = false, className }: { id: PhotoI
     width: photo.width, height: photo.height, alt: t(language, photo.alt), className, decoding: 'async' as const,
     loading: priority ? undefined : 'lazy' as const, fetchPriority: priority ? 'high' as const : undefined,
   }
-  if (photo.widths.length === 0) {
-    const cow = id === 'cow'
-    return <img src={asset(`images/${id}.webp`)} sizes={cow ? sizes : undefined}
-      srcSet={cow ? `${asset('images/cow-small.webp')} 720w, ${asset('images/cow-medium.webp')} 1120w, ${asset('images/cow.webp')} 1600w` : undefined}
-      {...common} />
-  }
+  if (photo.widths.length === 0) return <img src={asset(`images/${id}.webp`)} {...common} />
   return <picture>
     <source type="image/avif" srcSet={srcSet(photo, 'avif')} sizes={sizes} />
     <source type="image/webp" srcSet={srcSet(photo, 'webp')} sizes={sizes} />

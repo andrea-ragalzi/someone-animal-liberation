@@ -52,6 +52,7 @@ All photographs are distributed locally. Each illustrates individual animals wit
 | `sheep-pair-*` | Y’amal | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Animals at Wishing Well Sanctuary](https://commons.wikimedia.org/wiki/File:Animals_at_Wishing_Well_Sanctuary_(14025854344).jpg). Ontario, Canada |
 | `goats-*` | The Case Farm | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Buttercups Sanctuary for Goats](https://commons.wikimedia.org/wiki/File:Buttercups_Sanctuary_for_Goats_194_(33507368736).jpg). Kent, UK |
 | `herd-*` | Jennifer Hultz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Valentino and Friends](https://commons.wikimedia.org/wiki/File:Valentino_and_Friends.jpg). Farm Sanctuary, USA |
+| `octopus-*` | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Pulpo común (Octopus vulgaris), Parque natural de la Arrábida](https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_33.jpg). Wild octopus, Arrábida, Portugal, 2020. Resized and colour graded; shared under the same licence |
 
 The derived horizon image is shared under the same CC BY-SA 4.0 licence. The Open Graph cards (`public/og-{en,it,es}.jpg`, built by `scripts/og.mjs`) are adaptations of the horizon photograph under CC BY-SA 4.0.
 
@@ -77,7 +78,6 @@ Distributed as WebP files under the [Pexels License](https://www.pexels.com/lice
 
 | File | Photographer | Original |
 | --- | --- | --- |
-| `cow.webp`, `cow-medium.webp`, `cow-small.webp` | Elias Tigiser | [Close-up of a Cow Head](https://www.pexels.com/photo/close-up-of-a-cow-head-9920644/) |
 | `pig.webp` | Matthias Zomer | [Pink Pig](https://www.pexels.com/photo/pink-pig-66627/) |
 | `hen.webp` | André Cogez | [Portrait of a Chicken](https://www.pexels.com/photo/portrait-of-a-chicken-23640233/) |
 | `sheep.webp` | Ibrahim-Can DURAN | [Close-up Portrait of a Sheep in a Pastoral Field](https://www.pexels.com/photo/close-up-portrait-of-a-sheep-in-a-pastoral-field-31675603/) |

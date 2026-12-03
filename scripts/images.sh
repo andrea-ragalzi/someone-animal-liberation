@@ -6,8 +6,9 @@
 #   sheep-pair.jpg  Animals at Wishing Well Sanctuary (14025854344).jpg (Y'amal, CC BY 2.0)
 #   goats.jpg       Buttercups Sanctuary for Goats 194 (33507368736).jpg (The Case Farm, CC BY 2.0)
 #   herd.jpg        Valentino and Friends.jpg (Jennifer Hultz, CC BY 2.0)
+#   octopus.jpg     Pulpo común (Octopus vulgaris), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 33.jpg (Diego Delso, CC BY-SA 4.0)
 # Documentary originals use the matching photo ID as filename (see docs/EDITORIAL.md).
-# The four photographs above were cropped, resized and colour graded.
+# The five photographs above were cropped, resized and colour graded.
 set -euo pipefail
 src="${1:?originals directory}"
 out="$(dirname "$0")/../public/images"
@@ -50,5 +51,6 @@ for w in 800 1400; do encode "$src/sheep-pair.jpg" "$soft" sheep-pair "$w"; done
 # Crop removes the garden chair at the right edge.
 for w in 800 1400; do encode "$src/goats.jpg" "crop=iw*0.84:ih:0:0,$soft" goats "$w" 42 60; done
 for w in 800 1400; do encode "$src/herd.jpg" "$soft" herd "$w" 38 66; done
+for w in 800 1400; do encode "$src/octopus.jpg" "$soft" octopus "$w"; done
 encode_documentary
 ls -la "$out"
