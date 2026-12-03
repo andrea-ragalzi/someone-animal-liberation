@@ -1,6 +1,8 @@
 # Vivi vegan
 
-La decisione di smettere di sfruttare gli animali può cominciare oggi. Le competenze arrivano con la pratica: che cosa comprare, che cosa cucinare, che cosa dire. Comincia da dove hai un’alternativa praticabile e prosegui da lì. [VEGANISMO]
+La loro vita appartiene a loro. Metti in pratica questa scelta già oggi. Puoi cambiare ciò che metti nel carrello, il prossimo biglietto che compri o l’attività che prenoti. [VEGANISMO]
+
+[Spesa ed etichette](#groceries) · [Ricette e pasti](#meals) · [Nutrizione e vitamina B12](#vitamin-b12) · [Vestiti, spettacoli e viaggi](#beyond-the-kitchen)
 
 ## getting-started | Inizia dal prossimo pasto
 
@@ -83,9 +85,9 @@ Usa ciò che hai già. Avena, pane, riso o pasta, legumi in scatola e verdure su
 
 ## beyond-the-kitchen | Applica lo stesso principio oltre il cibo
 
-- **Abbigliamento e scarpe.** Controlla se fodere e finiture contengono pelle, lana, piume o seta. Cerca alternative la prossima volta che devi sostituire qualcosa.
+- **Vestiti e prodotti di origine animale.** Per il prossimo acquisto, controlla tomaia, fodera e finiture per individuare pelle, lana, piume o seta. Chiedi al venditore di quale materiale è fatto il prodotto e scegli un’alternativa che vada bene per l’uso che ne farai.
 - **Cosmetici e prodotti per la casa.** Controlla separatamente ingredienti e politiche di sperimentazione. Se un’etichetta non è chiara, chiedi al produttore che cosa garantisce. Sostituisci i prodotti man mano che finiscono. [COSMETICI]
-- **Spettacoli e viaggi.** Scegli attività senza esibizioni di animali, giri in groppa o contatti a pagamento. Se visiti un rifugio, chiedi se e come gli animali possono allontanarsi dai visitatori.
+- **Biglietti e prenotazioni.** Chiedi all’organizzatore se l’attività prevede cavalcate, spettacoli o foto con animali trattenuti per i visitatori. Se sì, scegli un’altra attività. Se vuoi osservare animali selvatici, scegli un operatore che mantenga le distanze e lasci loro la possibilità di allontanarsi.
 - **Farmaci.** Continua le cure necessarie. Chiedi a chi te le ha prescritte o al farmacista se esiste un’alternativa adatta e segui le indicazioni sanitarie. [VEGANISMO]
 - **Animali che dipendono da te.** Chi vive con te ha bisogno di cure adatte alla sua specie e alla sua salute. Adotta invece di comprare. L’alimentazione degli animali con cui vivi solleva questioni etiche proprie, discusse in [il tuo gatto è qualcuno](/companions/).
 

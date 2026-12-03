@@ -27,7 +27,10 @@ encode() { # input filter name width [avif-crf] [webp-quality]
 
 encode_documentary() {
   local name width
-  for name in hen-cage hen-dust dairy-barn calf-contact calf-bond tiger-cage tiger-wild bull-ring hen-injury; do
+  if [[ $# == 0 ]]; then
+    set -- hen-cage hen-dust dairy-barn calf-contact calf-bond tiger-cage tiger-wild bull-ring hen-injury elephant-ride elephant-herd turtle-net turtle-swim
+  fi
+  for name in "$@"; do
     encode "$src/$name.jpg" null "$name" 480 30 83
     case "$name" in
       tiger-cage) continue ;;
@@ -35,12 +38,14 @@ encode_documentary() {
       *) width=960 ;;
     esac
     encode "$src/$name.jpg" null "$name" "$width" 30 83
+    if [[ $name == elephant-herd ]]; then encode "$src/$name.jpg" null "$name" 1600 32 78; fi
   done
 }
 
 # Keep documentary colour and framing as supplied.
 if [[ ${2:-} == --documentary-only ]]; then
-  encode_documentary
+  shift 2
+  encode_documentary "$@"
   exit
 fi
 

@@ -44,11 +44,11 @@ All photographs are distributed locally. Each illustrates individual animals wit
 
 ### Wikimedia Commons (Creative Commons)
 
-`scripts/images.sh` builds the AVIF and WebP renditions from the originals. **Changes:** cropped, resized and colour graded towards the site palette. The goat photograph is cropped to remove a garden chair. The phone hero is a portrait crop of the same image.
+`scripts/images.sh` builds the AVIF and WebP renditions from the originals. **Changes:** cropped, resized and colour graded towards the site palette. The goat photograph is cropped to remove a garden chair. The original horizon composition is also available as a portrait crop.
 
 | Files | Author | Licence | Source |
 | --- | --- | --- | --- |
-| `horizon-*`, `horizon-portrait-*` | Vistarphotos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [And the cows came to graze](https://commons.wikimedia.org/wiki/File:PA230329_And_the_cows_came_to_graze_ps.jpg). Cattle at sunrise, Mandalpatti, Kodagu, India |
+| `horizon-*`, `horizon-portrait-*` | Vistarphotos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [And the cows came to graze](https://commons.wikimedia.org/wiki/File:PA230329_And_the_cows_came_to_graze_ps.jpg). Cattle at sunrise, Mandalpatti, Kodagu, India. Used in the homepage opening |
 | `sheep-pair-*` | Y’amal | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Animals at Wishing Well Sanctuary](https://commons.wikimedia.org/wiki/File:Animals_at_Wishing_Well_Sanctuary_(14025854344).jpg). Ontario, Canada |
 | `goats-*` | The Case Farm | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Buttercups Sanctuary for Goats](https://commons.wikimedia.org/wiki/File:Buttercups_Sanctuary_for_Goats_194_(33507368736).jpg). Kent, UK |
 | `herd-*` | Jennifer Hultz | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Valentino and Friends](https://commons.wikimedia.org/wiki/File:Valentino_and_Friends.jpg). Farm Sanctuary, USA |
@@ -70,6 +70,10 @@ The following sources and licences are also indexed in the public Credits page. 
 | `tiger-cage-*` | Vickiii1405 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Tiger in a cage in Trivandrum Zoo](https://commons.wikimedia.org/wiki/File:Tiger_in_a_cage_in_Trivandrum_Zoo,_Kerala.jpg), Kerala, 2014 |
 | `tiger-wild-*` | Rana.choudhuri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [A tiger at Ranthambore National Park](https://commons.wikimedia.org/wiki/File:A_tiger_at_Ranthambore_National_Park.jpg), 2020 |
 | `bull-ring-*` | Manuel Durán Blázquez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Alegrar el toro](https://commons.wikimedia.org/wiki/File:Alegrar_el_toro,_Subalterno,_Gij%C3%B3n,_12-8-2017.jpg), Gijón, Spain, 2017 |
+| `elephant-ride-*` | PA | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Elephant riding, Ayutthaya](https://commons.wikimedia.org/wiki/File:Elephant_riding,_Ayutthaya.jpg), Ayutthaya, Thailand, 2 November 2017 |
+| `elephant-herd-*` | Pailoolom | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Asian elephant herd in Khao Yai National Park](https://commons.wikimedia.org/wiki/File:Asian_elephant_herd_in_Khao_Yai_National_Park.jpg), Thailand, 7 October 2025 |
+| `turtle-net-*` | Doug Helton / NOAA | [Public domain (U.S. NOAA)](https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA) | [Sea turtle entangled in a ghost net](https://commons.wikimedia.org/wiki/File:Sea_turtle_entangled_in_a_ghost_net.jpg). The source provides neither a location nor a capture date |
+| `turtle-swim-*` | Profmauri, colour adjustment by Togabi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Green turtle swimming](https://commons.wikimedia.org/wiki/File:Green_turtle_swimming.JPG), Pom Pom Island, Sabah, Malaysia, 1 July 2010 |
 | `hen-injury-*` | Farm Transparency Project | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Hen with eye infection](https://www.farmtransparency.org/photos/imi59dfxjsx7hmhlr799), June 2025, Teesdale, Victoria. Graphic photograph behind a disclosure on Understand. |
 
 ### Pexels

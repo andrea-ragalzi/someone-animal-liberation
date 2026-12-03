@@ -9,7 +9,8 @@ import { editorialUpdated, repository } from '../data/site'
 import { useLang } from './Context'
 
 const languageNames = { en: 'English', it: 'Italiano', es: 'Español' }
-const pageLinks = [...journeys, 'faq'] as const
+const toolsPath = 'defend#activist-tools'
+const pageLinks = [...journeys, toolsPath, 'faq'] as const
 const subscribeToHash = (notify: () => void) => {
   window.addEventListener('hashchange', notify)
   return () => window.removeEventListener('hashchange', notify)
@@ -40,12 +41,13 @@ function Wordmark() {
 export function Layout({ path, children }: { path: string; children: ReactNode }) {
   const language = useLang()
   const pageTitle = (page: typeof pageLinks[number]) =>
-    editorial[language].home.sections.find(section => section.id === page)?.title ?? editorial[language][page].title
+    page === toolsPath ? t(language, 'toolsShort')
+      : editorial[language].home.sections.find(section => section.id === page)?.title ?? editorial[language][page].title
   return <>
     <a className="skip" href="#main">{t(language, 'skip')}</a>
-    <header className={path === '' ? 'site-header over-hero' : 'site-header'}>
+    <header className="site-header">
       <div className="header-inner">
-        {path === '' ? <p className="header-descriptor">{t(language, 'subtitle')}</p> : <Wordmark />}
+        <Wordmark />
         {/* One navigation landmark: in the header on wide screens, a thumb-reach bar on phones. */}
         <nav className="primary-nav" aria-label={t(language, 'menu')}>
           <ul>
@@ -75,6 +77,7 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
           <p className="footer-updated">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>
         </div>
         <nav aria-label="Someone">
+          <a href={href(language, toolsPath)}>{t(language, 'activistTools')}</a>
           <a href={href(language, 'about')}>{editorial[language].about.title}</a>
           <a href={href(language, 'companions')}>{editorial[language].companions.title}</a>
           <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>

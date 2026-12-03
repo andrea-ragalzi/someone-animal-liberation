@@ -907,6 +907,62 @@
           "url": "https://doi.org/10.1371/journal.pone.0227046"
         }
       ]
+    },
+    {
+      "key": "ABOLIZIONE",
+      "id": "resistance-and-abolition",
+      "kind": "historical-record",
+      "scope": "Resistance by enslaved people, Black abolitionist leadership, and organizing against slavery in the United States.",
+      "links": [
+        {
+          "title": "Library of Congress, Resistance and Abolition",
+          "url": "https://www.loc.gov/classroom-materials/immigration/african/resistance-and-abolition/"
+        },
+        {
+          "title": "Library of Congress, Frederick Douglass Papers",
+          "url": "https://www.loc.gov/collections/frederick-douglass-papers/about-this-collection/"
+        }
+      ]
+    },
+    {
+      "key": "RETI-FANTASMA",
+      "id": "derelict-fishing-gear",
+      "kind": "industry-practice",
+      "scope": "Lost or discarded fishing gear can continue to entangle sea turtles and other animals.",
+      "links": [
+        {
+          "title": "NOAA Marine Debris Program, Derelict Fishing Gear",
+          "url": "https://marinedebris.noaa.gov/what-marine-debris/derelict-fishing-gear"
+        }
+      ]
+    },
+    {
+      "key": "POLPO",
+      "id": "octopus-navigation",
+      "kind": "experimental-research",
+      "scope": "Experimental evidence of spatial learning and field observations of chemosensory navigation in octopuses.",
+      "links": [
+        {
+          "title": "Boal et al., Experimental evidence for spatial learning on octopuses (2000)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10994840/"
+        },
+        {
+          "title": "Octopus track chemosensory plumes to find food",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41061014/"
+        }
+      ]
+    },
+    {
+      "key": "CORRIDA",
+      "id": "bullfighting-regulation",
+      "kind": "industry-practice",
+      "scope": "The Spanish bullfighting code describes the final stage of the corrida and the exceptional indulto.",
+      "links": [
+        {
+          "title": "Boletín Oficial del Estado, Reglamento de Espectáculos Taurinos, arts. 80–84",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4945#a80"
+        }
+      ]
     }
   ],
   "researchQueue": [
@@ -942,9 +998,10 @@
     {
       "kind": "historical-analogy",
       "sections": [
-        "understand#ownership"
+        "understand#ownership",
+        "defend#why-activism"
       ],
-      "scope": "Compares specific mechanisms of ownership and domination across contexts without equating their histories or victims."
+      "scope": "Historically specific example of normalization, resistance by enslaved people, and public organizing against an institution protected by law and custom."
     }
   ]
 }

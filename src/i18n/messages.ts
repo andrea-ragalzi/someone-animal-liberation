@@ -2,11 +2,13 @@ import { local, type Language, type Localized } from '../types'
 
 const messages = {
   tagline: ['Their lives are not ours to use.', 'La loro vita non ci appartiene.', 'Sus vidas no son nuestras para que las usemos.'],
-  subtitle: ['Ethical Veganism & Animal Liberation', 'Veganismo etico e liberazione animale', 'Veganismo ético y liberación animal'],
+  subtitle: ['Antispeciesism and animal liberation', 'Antispecismo e liberazione animale', 'Antiespecismo y liberación animal'],
+  readerRoutes: ['Where to start', 'Da dove cominciare', 'Por dónde empezar'],
+  activistTools: ['Tools to defend animals', 'Strumenti per difenderli', 'Herramientas para defenderlos'],
   summary: [
-    'Someone is a guide to ethical veganism and animal liberation. Understand exploitation, go vegan and defend other animals.',
-    'Someone è una guida al veganismo etico e alla liberazione animale. Per capire lo sfruttamento, diventare vegan e difendere gli altri animali.',
-    'Someone es una guía de veganismo ético y liberación animal. Comprende la explotación, hazte vegano y defiende a los demás animales.',
+    'Someone is an antispeciesist guide to going vegan and taking action for animal liberation.',
+    'Someone è una guida antispecista per diventare vegan e agire per la liberazione animale.',
+    'Someone es una guía antiespecista para hacerte vegano y actuar por la liberación animal.',
   ],
   repository: ['Source code', 'Codice sorgente', 'Código fuente'],
   lastUpdated: ['Last updated', 'Ultimo aggiornamento', 'Última actualización'],
@@ -19,6 +21,7 @@ const messages = {
   credits: ['Photo credits', 'Crediti fotografici', 'Créditos fotográficos'],
   portraits: ['Animal portraits', 'Ritratti di animali', 'Retratos de animales'],
   photoOctopus: ['A common octopus among seaweed on the seabed, looking towards the camera', 'Un polpo comune tra le alghe sul fondale, con lo sguardo verso l’obiettivo', 'Un pulpo común entre algas en el fondo marino, mirando hacia la cámara'],
+  heroCaption: ['Cattle graze at sunrise on a ridge in Mandalpatti, India.', 'Bovini al pascolo all’alba su un crinale a Mandalpatti, in India.', 'El ganado pasta al amanecer en una loma de Mandalpatti, India.'],
   photoHorizon: ['Cattle grazing on an open ridge at sunrise, silhouetted against the sky', 'Bovini al pascolo su un crinale aperto all’alba, in controluce contro il cielo', 'Ganado pastando en una loma abierta al amanecer, a contraluz contra el cielo'],
   photoSheepPair: ['Two sheep looking out of a dark barn towards the light at Wishing Well Sanctuary', 'Due pecore guardano fuori da una stalla buia, verso la luce, al Wishing Well Sanctuary', 'Dos ovejas miran desde un establo oscuro hacia la luz en Wishing Well Sanctuary'],
   photoGoats: ['Goats walking in a long line across a meadow at Buttercups Sanctuary for Goats', 'Capre che attraversano un prato in una lunga fila al Buttercups Sanctuary for Goats', 'Cabras caminando en fila por un prado en Buttercups Sanctuary for Goats'],
@@ -31,6 +34,16 @@ const messages = {
   photoTigerCage: ['A tiger behind metal bars at Trivandrum Zoo in Kerala', 'Una tigre dietro le sbarre allo zoo di Trivandrum, in Kerala', 'Un tigre tras los barrotes del zoo de Trivandrum, en Kerala'],
   photoTigerWild: ['A tiger walks through Ranthambore National Park, India', 'Una tigre cammina nel parco nazionale di Ranthambore, in India', 'Un tigre camina por el Parque Nacional de Ranthambore, en India'],
   photoBullRing: ['A bull faces a bullfighter and cape in the arena in Gijón, Spain', 'Un toro davanti a un torero con la cappa nell’arena di Gijón, in Spagna', 'Un toro frente a un torero con el capote en la plaza de Gijón, España'],
+  photoElephantHerdCaption: ["Wild Asian elephants move together in Khao Yai National Park, Thailand.", "Elefanti asiatici selvatici si muovono insieme nel Parco nazionale di Khao Yai, in Thailandia.", "Elefantes asiáticos salvajes se desplazan juntos por el Parque Nacional de Khao Yai, Tailandia."],
+  photoElephantRide: ["An elephant carries riders beneath a red parasol along a paved road in Ayutthaya, Thailand", "Un elefante trasporta persone sotto un parasole rosso lungo una strada ad Ayutthaya, in Thailandia", "Un elefante lleva pasajeros bajo una sombrilla roja por una calle de Ayutthaya, Tailandia"],
+  photoElephantHerd: ["Adult and young Asian elephants among tall grass at the forest edge in Khao Yai National Park, Thailand", "Elefanti asiatici adulti e giovani nell’erba alta ai margini della foresta a Khao Yai, in Thailandia", "Elefantes asiáticos adultos y jóvenes entre hierba alta al borde del bosque en Khao Yai, Tailandia"],
+  photoTurtleNet: ["A green sea turtle just below the surface with netting wrapped around its shell and body", "Una tartaruga verde appena sotto la superficie con una rete avvolta attorno al carapace e al corpo", "Una tortuga verde justo bajo la superficie con una red enredada alrededor del caparazón y el cuerpo"],
+  photoTurtleSwim: ["A green sea turtle swims with one flipper raised off Pom Pom Island, Sabah, Malaysia", "Una tartaruga verde nuota con una pinna sollevata al largo di Pom Pom, nel Sabah, in Malaysia", "Una tortuga verde nada con una aleta levantada frente a la isla de Pom Pom, en Sabah, Malasia"],
+  photoBullRingCaption: ['A bull faces the cape at a bullfight in Gijón, Spain, in 2017.', 'Un toro fronteggia la cappa durante una corrida a Gijón, in Spagna, nel 2017.', 'Un toro se enfrenta al capote en una corrida en Gijón, España, en 2017.'],
+  photoHerdCaption: ['Valentino and other rescued cattle at Farm Sanctuary in California.', 'Valentino e altri bovini salvati al rifugio Farm Sanctuary, in California.', 'Valentino y otros bovinos rescatados en Farm Sanctuary, California.'],
+  photoTurtleNetCaption: ["A green sea turtle entangled in a lost or discarded fishing net. The NOAA record does not specify a location.", "Una tartaruga verde impigliata in una rete da pesca dispersa. La scheda NOAA non precisa il luogo.", "Una tortuga verde enredada en una red de pesca perdida o abandonada. La ficha de la NOAA no especifica el lugar."],
+  photoElephantRideCaption: ["A tourist ride in Ayutthaya, Thailand.", "Una cavalcata turistica ad Ayutthaya, in Thailandia.", "Un paseo turístico a lomos de un elefante en Ayutthaya, Tailandia."],
+  photoTurtleSwimCaption: ["A green sea turtle swims off Pom Pom Island, Malaysia.", "Una tartaruga verde nuota al largo dell’isola di Pom Pom, in Malaysia.", "Una tortuga verde nada frente a la isla de Pom Pom, Malasia."],
   photoHenInjury: ['A hen with a clouded, swollen eye in a barn in Teesdale, Australia', 'Una gallina con un occhio gonfio e opaco in un capannone a Teesdale, in Australia', 'Una gallina con un ojo hinchado y opaco en una nave de Teesdale, Australia'],
   photoReencoded: ['Resized and re-encoded for this site.', 'Ridimensionata e ricodificata per questo sito.', 'Redimensionada y recodificada para este sitio.'],
   photoWarning: ['Graphic photograph of an injured hen', 'Foto esplicita di una gallina ferita', 'Fotografía explícita de una gallina herida'],
@@ -41,9 +54,8 @@ const messages = {
   photoChanges: ['Cropped, resized and colour graded for this site.', 'Ritagliata, ridimensionata e corretta nei colori per questo sito.', 'Recortada, redimensionada y con corrección de color para este sitio.'],
   someoneTitle: ['Someone, not something.', 'Qualcuno, non qualcosa.', 'Alguien, no algo.'],
   pathTitle: ['Understand it. Stop taking part. Defend them.', 'Capire. Smettere di partecipare. Difenderli.', 'Comprender. Dejar de participar. Defenderlos.'],
-  alreadyVegan: ['Already vegan?', 'Sei già vegan?', '¿Ya vives de forma vegana?'],
-  alreadyVeganLink: ['Start with outreach and campaigns', 'Comincia dalla sensibilizzazione e dalle campagne', 'Empieza por la sensibilización y las campañas'],
   sections: ['Guide sections', 'Sezioni della guida', 'Secciones de la guía'],
+  toolsShort: ['Tools', 'Strumenti', 'Recursos'],
   faqShort: ['Questions', 'Domande', 'Preguntas'],
   next: ['Next step', 'Passo successivo', 'Siguiente paso'],
   copyText: ['Copy text', 'Copia il testo', 'Copiar texto'],
@@ -66,6 +78,24 @@ const messages = {
   home: ['Back to home', 'Torna alla homepage', 'Volver al inicio'],
   redirect: ['Open the guide', 'Apri la guida', 'Abre la guía'],
 } satisfies Record<string, Localized>
+
+export const readerRoutes = [
+  {
+    destination: 'understand',
+    audience: ['I’m not vegan', 'Non sono vegan', 'No soy vegano'],
+    action: ['Why go vegan?', 'Perché diventare vegan', 'Por qué hacerte vegano'],
+  },
+  {
+    destination: 'defend',
+    audience: ['I’m vegan', 'Sono vegan', 'Soy vegano'],
+    action: ['Why become an activist?', 'Perché diventare attivista', 'Por qué hacer activismo'],
+  },
+  {
+    destination: 'defend#activist-tools',
+    audience: ['I’m an activist', 'Sono attivista', 'Hago activismo'],
+    action: messages.activistTools,
+  },
+] as const satisfies readonly { destination: string; audience: Localized; action: Localized }[]
 
 // Short labels for the Act jump bar, keyed by stable section IDs.
 export const actShortcuts: Record<string, Localized> = {

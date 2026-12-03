@@ -16,7 +16,7 @@ Una leona no tiene alternativa ni capacidad de valorar la ética de lo que hace.
 
 ## superiority | Los humanos somos superiores.
 
-Ser más fuerte o más capaz no da a nadie derecho a usar a quien lo es menos. Los seres humanos sabemos hacer cosas que los demás animales no saben: escribir leyes, construir ciudades, reflexionar sobre ética. Esas capacidades explican nuestro poder sobre ellos. No explican por qué ese poder debería servir para encerrarlos y matarlos. No aceptamos que un ser humano más inteligente tenga derecho a usar a otro menos inteligente. Si estuvieras al otro lado de ese poder, tampoco lo aceptarías. [ETICA] [CAVIOLA]
+¿Superiores en qué? Los seres humanos pueden escribir leyes y un pulpo se orienta bajo el agua con capacidades diferentes de las nuestras. Hacer algo mejor no da derecho sobre el cuerpo, las crías ni la vida de otro individuo. Al decidir si se encierra a un animal, importa su interés por moverse libremente, aunque no sepa hacer nada que nos impresione. [POLPO] [ETICA] [CAVIOLA]
 
 ## speciesism | ¿Vale más una vida humana?
 

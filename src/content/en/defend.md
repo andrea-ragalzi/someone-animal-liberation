@@ -1,22 +1,18 @@
-# Defend their freedom
+# Why become an activist?
 
-You have decided to stop exploiting other animals wherever you have a practicable alternative. But what happens to those who are still being exploited?
+Their lives belong to them. Going vegan changes what you support through your own choices. For the animals still being exploited, you can also help other people and institutions change theirs.
 
-If you were in their position, would you want others merely to stop participating in the injustice, or would you also want someone to defend you?
-
-[See outreach in practice](/watch/#outreach) · [Find a way to take part](#campaigns)
+[A first action for this week](#first-action) · [Tools to defend animals](#activist-tools)
 
 ## why-activism | Veganism is not the finish line
 
-**The victims are still there. Becoming vegan is the beginning, not the end.**
+When you stop buying eggs, you stop paying others to use hens for you. A conversation can help another person see what they are paying for and find an alternative they can use. That person decides what to buy on their next shop.
 
-Personal veganism and animal liberation are related, but they are not the same goal. Veganism ends your participation in exploitation. Liberation means ending the systems themselves: the farms, slaughterhouses, laboratories and arenas that still hold animals today. Those systems will not stop because one more person has quietly changed what they buy.
+A campaign can change a recurring purchase. If a school canteen buys eggs for its Friday dish, families and students can ask the person who manages the contract to replace it with a nutritionally adequate vegan dish. The contract manager can approve the change and the caterer can change its orders. The decision carries through every week.
 
-Some vegans see their responsibility as complete once their own shopping has changed. It is worth being honest about that position. There is a real ethical difference between taking part in exploitation and failing to intervene in it. Someone who pays for an animal to be killed is doing something different from someone who refuses but stays silent. That difference does not make silence morally irrelevant. If you recognise an injustice and have the means to challenge it, you have reasons to consider what you can do.
+In the United States, law protected slavery and custom made it seem ordinary. Enslaved people resisted at work, escaped and helped others escape. Frederick Douglass, who escaped slavery, spoke publicly and founded an abolitionist newspaper. Free and formerly enslaved Black people led abolitionist societies and campaigns alongside other allies. Their example shows how resistance and public organizing can challenge an institution a society has learned to accept. [ABOLIZIONE]
 
-This is not a claim that every vegan who is not an activist is no better than an exploiter. People have jobs, children, illnesses, disabilities, safety concerns and limited energy. Some live in places where speaking out carries real risk. Those constraints are genuine. The question is not whether you can do everything. It is whether you are doing what you reasonably can.
-
-Activism does not mean everyone has to stand in the street. A translator, a developer, a designer, a researcher, a video editor, a sanctuary volunteer, a parent who asks the school for a vegan meal and a worker who changes a canteen menu are all defending animals. Abolitionist advocacy asks of each action whether it moves towards ending a use. A measure that reduces suffering can help animals now; judge it by that benefit and by whether it encourages or discourages continued use.
+You can contribute with the time, energy and safety you have. A private conversation, a translation for a group or a written request to someone who controls a purchase are different ways to help.
 
 ## people-pleasing | Whose comfort are you protecting?
 
@@ -41,9 +37,19 @@ But protecting another person’s comfort should not require pretending that the
 
 **Whose comfort are you protecting, and who bears the cost?**
 
-A choice is not purely personal when it decides what happens to another individual. That is why “it’s just my choice” is not a complete answer for the person buying meat, and why “it’s just my choice” undersells what a vegan is actually doing. You can say, simply, “For me it’s not really a food preference. It’s about the animals. I’m happy to talk about it whenever you like.”
+If a colleague says they could never give up cheese, you can answer calmly. “I understand why you like it. I don’t buy it because many cows on dairy farms are separated from their calves early. If you like, I can show you what I use instead.” Let them decide whether to continue the conversation. [VITELLI]
 
 None of this means aggression works better. In one experiment, people who made a moral choice inspired others when their choice did not directly threaten the observer’s sense of being a good person. Threatening language can trigger reactance, a defensive refusal to be told what to do. The aim is effective advocacy, not a performance of outrage: clear about the injustice, respectful towards the person. [ISPIRAZIONE] [REATTANZA]
+
+## first-action | Your first action this week
+
+Choose someone you can talk to safely. Ask if they would like to hear why you stopped buying eggs. Explain in one sentence what happens to a hen when she lays fewer eggs. If the person is interested, find an alternative together for a dish they already cook and ask if they want to check in after their next shop.
+
+[Practise with an example conversation](#farmer) · [Help find an alternative](/act/#meals)
+
+## activist-tools | Tools to defend animals
+
+[Outreach method and practice conversations](#conversations) · [Outreach materials](/watch/#outreach) · [Plan a campaign](#campaigns) · [Follow up on what changed](#follow-up)
 
 ## conversations | How to have an outreach conversation
 
@@ -191,6 +197,8 @@ On this site, the Understand guide follows the same reasoning as a continuous es
 
 ## campaigns | Choose an action with a specific request
 
+To plan a campaign, write down the purchase you want to end and the alternative you are asking for. Find out who signs the contract and when it is renewed. Gather support from people affected, make a request with a date, and agree when you can expect a response.
+
 - **Street outreach.** Ask to observe a shift with a local group. Look for a clear approach to consent, lawful nonviolent action and a chance to debrief. [Anonymous for the Voiceless](https://www.cubeoftruth.com/en/chapters) runs the Cube of Truth in cities around the world, and [We The Free](https://activism.wtf/getinvolved) offers other outreach formats and training.
 - **Documentary screenings.** Use a venue and screening you have permission to arrange. Provide a clear content note, an easy way to leave, a non-graphic option and time for practical questions. Optional external example: [Dominion, documentary with graphic footage of animal injury and killing](/watch/#dominion).
 - **Education and social media.** Answer one common question with a source and a practical link. For video editing or graphic design, offer to caption footage, prepare accessible graphics or edit a short explanation for an existing campaign.
@@ -207,8 +215,10 @@ Watch for the signs: dreading every conversation, contempt for everyone who is n
 
 Check who recorded footage, where and when, and what it establishes. If a claim was wrong, correct it where you shared it and tell the people who may have relied on it. Get specific permission before recording and before publishing, including agreement on audience and use. Protect identifying details and honour a refusal. Ask before showing any graphic footage, describe what it contains and let people stop viewing.
 
-### Evaluate an outcome that matters
+### follow-up | Measure the results that matter
 
 Welfare appeals look promising in a meta-analysis of studies that often used short follow-ups, self-reports or intentions. A later synthesis of interventions measuring consumption at least a day later found a small pooled effect. Faunalytics provides examples of testing single digital exposures, comparing tactics and using interviews to investigate barriers. These designs answer different questions. Attitudes, intentions and sustained behaviour require different measures. Threatening language can increase reactance in communication studies. Use direct language about the practice and give the person room to respond. [META-BENESSERE] [META-CONSUMO] [DIGITALE] [TATTICHE] [NARRAZIONE] [REATTANZA] Trials of one documentary found a change in stated intentions without detecting lower meat consumption at follow-up. That result concerns the film and settings studied. Footage can document what happened at the locations filmed. [DOCUMENTARIO]
 
 For a conversation, ask whether the person could explain the difference between good care and a justification for use. For an event, record whether people accessed practical help with their consent. For a campaign, check whether an agreed policy took effect. Treat expressed interest and social media reach as limited signals. If you follow up about behaviour, make it optional and ask about a specific change over time.
+
+[Put the plan into practice with your next campaign](#campaigns)

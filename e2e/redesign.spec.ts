@@ -74,9 +74,9 @@ test('motion is removed when the reader asks for reduced motion', async ({ brows
 test('every photograph is credited with its licence', async ({ page }) => {
   await page.goto('/en/credits/')
   const figures = page.locator('.credits-grid figure')
-  await expect(figures).toHaveCount(17)
+  await expect(figures).toHaveCount(21)
   for (const figure of await figures.all()) {
-    await expect(figure.getByRole('link', { name: /CC BY|Pexels License/ })).toHaveCount(1)
+    await expect(figure.getByRole('link', { name: /CC BY|Pexels License|Public domain/ })).toHaveCount(1)
     if (await figure.getAttribute('id') === 'hen-injury') await expect(figure.getByRole('img')).toHaveCount(0)
     else await expect(figure.getByRole('img')).toHaveAttribute('alt', /\S/)
   }

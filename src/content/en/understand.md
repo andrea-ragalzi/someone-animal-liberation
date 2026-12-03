@@ -1,6 +1,6 @@
-# Whose life is it?
+# Why go vegan?
 
-You are an animal. So is the hen whose eggs are sold by the dozen, the cow whose milk fills a carton and the fish sold by weight. Each of them is living a life of their own. This guide follows what happens when that life is treated as something to use, and what changes when you stop taking part.
+Their lives belong to them. An animal has an interest in avoiding pain, moving freely and staying alive. Antispeciesism takes those interests seriously across species. If you can get what you want without taking control of someone’s body or life, what could justify exploiting them?
 
 ## their-lives | Their lives belong to them
 
@@ -17,6 +17,12 @@ Farm Sanctuary describes Valentino, a rescued steer who kept spending time with 
 Sentience is the capacity to have experiences, such as pain, comfort, fear or pleasure. It means that things can go well or badly *for* someone. There is strong scientific support for conscious experience in mammals and birds, and at least a realistic possibility in all vertebrates, including fish, and in several groups of invertebrates. The evidence is stronger for some groups than others. [COSCIENZA]
 
 A hen does not need to solve your problems or speak your language for her pain to matter to her. Humans are animals with particular abilities. Other animals have different senses, bodies and abilities. What makes their experiences matter is that they are theirs.
+
+### speciesism | Whose interests count?
+
+Speciesism means giving an individual’s interests less weight simply because of the species they belong to. Equal consideration does not mean treating everyone the same. A hen does not need a vote, and a human does not need a dust bath. It means taking comparable interests seriously: a hen’s interest in avoiding pain and controlling her own body counts as an interest of that kind.
+
+“Humans are superior.” Superior at what? We can write laws. An octopus explores and navigates underwater with abilities very different from ours. [POLPO] Being better at a task gives you no right to someone else’s body, offspring or life. An animal’s pain matters even when none of their abilities impress us. Taking comparable interests seriously means asking what each individual stands to lose, whether it’s freedom to move or the rest of their life. [ETICA] [SINGER]
 
 ### freedom | What freedom means to them
 
@@ -68,12 +74,6 @@ Selective empathy makes it easier still. Many people would be horrified to see a
 
 If you share your home with an animal, you already know what it means to recognise someone. [Your cat is someone, and so are the others](/companions/).
 
-### speciesism | Whose interests count?
-
-Speciesism means giving an individual’s interests less weight simply because of the species they belong to. Equal consideration does not mean treating everyone the same. A hen does not need a vote, and a human does not need a dust bath. It means taking comparable interests seriously: a hen’s interest in avoiding pain and controlling her own body counts as an interest of that kind. [ETICA] [SINGER]
-
-Intelligence, language and technology give humans enormous power over other animals. Power explains what we are able to do to them. It does not explain why we would be entitled to.
-
 ## welfare | Better treatment is not necessarily freedom
 
 Take the best case you can think of. A small farm where animals go outside. Free-range hens with room to move. A farmer who knows each animal. Even a hypothetical death with no fear and no pain.
@@ -114,6 +114,28 @@ The practices below are ordinary. Most are legal. They are not exceptions found 
 
 The common thread is simple: an animal is kept for as long as they are commercially useful. When that usefulness declines, so does the reason to keep them alive.
 
+### beyond-food | When a ticket buys someone else’s time
+
+A tiger does not exist to be watched. A zoo or circus controls where he can go and when he can withdraw. Research on captive tigers and travelling circuses points to restrictions on movement and natural behaviour. Confinement can be necessary when an animal cannot be safely returned to the wild. Selling tickets to see him is a different purpose. [TIGRI]
+
+### elephant-tourism | An elephant ride in Thailand
+
+In Ayutthaya, booking a ride pays for an elephant to carry people along a route chosen by the operator. In Khao Yai National Park, other elephants move together at the forest edge. What is the tourist buying? The time and work of an individual who, at that moment, cannot choose where to go or who to be with. You can choose an outing that leaves animals free to move away.
+
+### bullfighting | A bullfight in Spain
+
+In the Gijón arena, a bull faces a bullfighter’s cape. A ticket pays for a spectacle that subjects an individual to fear, injury and usually death. [CORRIDA] Tradition explains why the event keeps taking place. The bull still has an interest in leaving the arena and staying alive. At Farm Sanctuary, Valentino could graze with other cattle and rest next to Joni, who groomed him. [VALENTINO]
+
+### fishing | A fish has a life
+
+A wild fish is taken from the water where they live. Farmed fish are bred, raised and killed under human control. Nets catch animals the crew never meant to take. In experiments, rainbow trout changed their behaviour after a painful stimulus. That is one line of evidence about one species, and a reason to take the individual behind the weight on the label seriously. [CATTURE] [PESCI] [TROTE]
+
+A fishing net can catch animals the crew did not intend to take. Lost or discarded nets continue to trap animals, including sea turtles. An entangled green turtle can struggle to swim or surface to breathe. When you buy fish, you support an industry that uses gear such as these nets. [RETI-FANTASMA]
+
+### aquatic-scale | Reading estimates of fish deaths
+
+Researchers estimate numbers of fish from reported weights and assumed average sizes. Farmed fish killed for food and wild fish caught are measured differently. Discarded catch and many other aquatic animals fall outside these estimates. [PESCI-ALLEVATI] [PESCI-SELVATICI]
+
 ### meat | Meat means someone is killed
 
 Whether meat comes from a large supplier or a farmer you know, a living individual had to die for it. In 2024, about 78.5 billion chickens were slaughtered for meat worldwide, according to FAO data. [MACELLAZIONI-2024] Chickens raised for meat have been bred for fast growth, which EFSA links to serious welfare problems, and their parents are kept hungry through feed restriction so they do not grow too fast to breed. Piglets are weaned from their mothers; in many systems their tails are docked. Sows are sent to slaughter when they are no longer considered productive. Transport to the slaughterhouse brings its own documented harms. [POLLI] [SUINI] [TRASPORTO-SUINI] [MACELLAZIONE-SUINI]
@@ -128,14 +150,6 @@ After giving birth, a cow produces milk to feed her calf. To keep milk productio
 
 Commercial breeders select hens for egg output. Heavy laying can bring reproductive health problems, and researchers document painful keel bone fractures in laying hens. Producers replace hens when laying declines, and those hens are sent to slaughter. Conventional hatcheries often kill male chicks from laying breeds shortly after hatching. In-ovo sexing allows some hatcheries to identify males before they hatch, and practices vary by region and supplier. A chick’s right to live should never depend on whether he can lay eggs. [OVAIOLE] [PULCINI]
 
-### fishing | A fish has a life
-
-A wild fish is taken from the water where they live. Farmed fish are bred, raised and killed under human control. Nets catch animals the crew never meant to take. In experiments, rainbow trout changed their behaviour after a painful stimulus. That is one line of evidence about one species, and a reason to take the individual behind the weight on the label seriously. [CATTURE] [PESCI] [TROTE]
-
-### aquatic-scale | Reading estimates of fish deaths
-
-Researchers estimate numbers of fish from reported weights and assumed average sizes. Farmed fish killed for food and wild fish caught are measured differently. Discarded catch and many other aquatic animals fall outside these estimates. [PESCI-ALLEVATI] [PESCI-SELVATICI]
-
 ### clothing | Skin, fur and fleece
 
 Leather is the skin of an animal. Fur comes from animals caught in the wild or bred in cages. EFSA found that most of the welfare problems caused by those cages cannot be significantly reduced within the current system. Wool and down come from sheep, ducks and geese who are bred and kept as a resource, and most of them end their lives at a slaughterhouse. Buying an animal-derived material pays for someone’s body to be used as one. [PELLICCIA]
@@ -143,12 +157,6 @@ Leather is the skin of an animal. Fur comes from animals caught in the wild or b
 ### breeding | Lives made to order
 
 Commercial breeding treats reproduction itself as a product. Female animals are made pregnant again and again so that their offspring can be sold, whether as future milk producers, as meat, or as puppies, kittens and other companions. The animals who are not chosen, or no longer able to breed, have no place in the business. Adoption gives a home to someone who already exists. Buying from a breeder commissions the next one. [Care without ownership](/companions/#care-without-ownership)
-
-### beyond-food | When a ticket buys someone else’s time
-
-A tiger does not exist to be watched. A zoo or circus controls where he can go and when he can withdraw. Research on captive tigers and travelling circuses points to restrictions on movement and natural behaviour. Confinement can be necessary when an animal cannot be safely returned to the wild. Selling tickets to see him is a different purpose. [TIGRI]
-
-In bullfighting, a bull experiences what happens in the arena. He has no reason to accept it because spectators call it culture or because people earn a living from it. The same question follows you to dolphin shows, animal racing, rides, tourist encounters and paid photographs with captive animals.
 
 ### research | Animals in laboratories
 
@@ -158,7 +166,7 @@ Animals are bred, kept and used in laboratories for research and testing. Europe
 
 Legal ownership allows an owner to buy and sell an animal, to confine them, to decide whether and how they reproduce, and to end their life. The law can protect some of their interests while leaving that basic arrangement intact.
 
-Human history offers parallels that must be handled with care. Records of racialised slavery in the United States document human beings who were treated in law as property, bought and sold. That history has its own victims, institutions and continuing legacy, and it is not interchangeable with what happens to other animals. The comparison concerns mechanisms of domination: controlling movement and reproduction, extracting labour and valuing bodies by what they yield. A law can enforce ownership and a tradition can normalise it. Neither gives the owner a moral entitlement to another individual. [SCHIAVITU] [FRANCIONE]
+In the United States, archival records show how law protected the buying and selling of enslaved people. Legality can make injustice appear normal. [Defend](/defend/#why-activism) shows how organized resistance challenged that system. [SCHIAVITU] [FRANCIONE]
 
 Feminist ethics offers another principle. Someone’s capacity to reproduce gives others no entitlement to control their reproduction. In dairy and egg production, profit depends specifically on female reproductive biology. Each oppression has its own history and its own victims. Recognising a shared principle does not rank them.
 
@@ -170,17 +178,17 @@ Some animal liberation advocates describe it as sexual violation, or use the wor
 
 ## veganism | What is veganism?
 
-**Veganism is the ethical rejection of animal exploitation.** It means refusing to treat other animals as property, resources or objects wherever possible and practicable.
-
-The Vegan Society defines it as “a philosophy and way of living which seeks to exclude — as far as is possible and practicable — all forms of exploitation of, and cruelty to, animals for food, clothing or any other purpose”. [VEGANISMO]
+Veganism is the refusal of animal exploitation, starting with our own choices. It means stopping our use of other animals and no longer paying for them to be used on our behalf.
 
 Eating plant-based food is a consequence of veganism, not its definition. What you wear, buy, fund and attend follows from the same commitment. A person can eat only plants for their health and still pay for a circus. A vegan refuses both because both use animals.
 
-*Possible and practicable* takes real limits seriously: access, cost, health, and situations you do not control. It is not a promise to cause no harm at all. Harvesting crops, driving and building still affect animals, and no one can guarantee a harmless life. Veganism asks you to stop the exploitation you can avoid.
+[Necessary medication](/faq/#medication) · [Access and dependence on caregivers](/faq/#access)
 
 Antispeciesism challenges discrimination based on species, in the same way other movements challenge discrimination based on other arbitrary features. Animal liberation seeks to end the systems that make animals available for use. Veganism is where an individual’s part in those systems stops.
 
 ### definition-history | Where the definition comes from
+
+The Vegan Society defines it as “a philosophy and way of living which seeks to exclude — as far as is possible and practicable — all forms of exploitation of, and cruelty to, animals for food, clothing or any other purpose”. [VEGANISMO]
 
 The word *vegan* was coined in 1944 by Donald Watson and the founders of The Vegan Society. According to the society’s own history, it was not until 1949 that Leslie Cross pointed out that the society lacked a definition, and proposed “the principle of the emancipation of animals from exploitation by man”. This was later clarified as seeking “an end to the use of animals by man for food, commodities, work, hunting, vivisection” and all other exploitative uses. [VEGAN-STORIA]
 
@@ -220,25 +228,13 @@ But not knowing how to replace a product is different from showing that exploiti
 
 ## necessity | If you were the victim
 
-What follows is a thought experiment. It is not a claim about what any animal thinks.
+You are deciding whether to buy a ticket to a bullfight. To you it offers a spectacle rooted in tradition. For the bull it means being held in the arena while others decide what happens to his body and his life.
 
-Imagine that someone else controls your life.
+**If you were in the victim’s place, would you find it acceptable?**
 
-They decide where you live, what happens to your body and whether you can stay with your family.
+Tradition does not answer his interest in leaving the arena and staying alive. Apply the same reasoning to a ride bought for pleasure, a product chosen for convenience or eggs from a hen who receives good care. Pleasure and convenience matter to the person paying. Care matters to the hen. None of these reasons gives someone the right to decide for her or for the elephant.
 
-One day, they recognise that what they are doing to you is wrong.
-
-But they tell you they need more time.
-
-Another week. Another month. Perhaps another year.
-
-How much time would you want them to take before ending the injustice?
-
-Now return to the animals whose exploitation your purchases support. Once you have understood what happens to them, they are not distant strangers. They are your victims: the individuals your choices help keep in that system. Calling them that is not an insult. It names a relationship you can end.
-
-From the consumer’s side, a gradual transition can feel reasonable. From the victim’s side, every additional week is another week of the same treatment. The pace that feels comfortable to the person changing is not the pace the victims would choose.
-
-**The decision is urgent. Some practical problems take longer.** A medical condition, an institutional menu or a family situation may take time to work through. That time belongs to the specific barrier. It does not extend to everything else you could already change today.
+A genuine constraint calls for a practical response. If you depend on someone else for meals, ask for a nutritionally adequate option and suggest a dish they already know how to make. If you lack an alternative to necessary medication, continue treatment and talk to your prescriber. In the meantime, you can change the choices you control, from your next shop to your next ticket.
 
 ## decision | Vegan from now on?
 

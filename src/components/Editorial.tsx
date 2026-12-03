@@ -2,7 +2,7 @@ import { Children, type ReactNode } from 'react'
 import ReactMarkdown from 'react-markdown'
 import { asset, href, photos, type PhotoId } from '../data/navigation'
 import { sourcesById, sourcesByKey } from '../data/sources'
-import { t } from '../i18n/messages'
+import { t, type Message } from '../i18n/messages'
 import { citationPattern } from '../lib/catalog'
 import { useLang } from './Context'
 
@@ -27,20 +27,6 @@ export function Picture({ id, sizes, priority = false, className }: { id: PhotoI
   </picture>
 }
 
-/** The home hero: a portrait crop for phones and the full landscape from tablets up. */
-export function HorizonPicture() {
-  const language = useLang()
-  const photo = photoById('horizon')
-  return <picture>
-    <source media="(max-width: 47.99rem)" type="image/avif" srcSet={srcSet(photo, 'avif', 'horizon-portrait', [640, 960, 1280])} sizes="100vw" />
-    <source media="(max-width: 47.99rem)" type="image/webp" srcSet={srcSet(photo, 'webp', 'horizon-portrait', [640, 960, 1280])} sizes="100vw" />
-    <source type="image/avif" srcSet={srcSet(photo, 'avif')} sizes="100vw" />
-    <source type="image/webp" srcSet={srcSet(photo, 'webp')} sizes="100vw" />
-    <img className="hero-image" src={asset('images/horizon-1600.webp')} width={photo.width} height={photo.height}
-      alt={t(language, photo.alt)} fetchPriority="high" decoding="async" />
-  </picture>
-}
-
 export function PhotoCredit({ id }: { id: PhotoId }) {
   const language = useLang()
   const photo = photoById(id)
@@ -54,12 +40,22 @@ export function AnimalPortrait({ id, className = 'chapter-portrait' }: { id: Pho
   </figure>
 }
 
+const documentaryCaptions: Partial<Record<PhotoId, Message>> = {
+  'elephant-ride': 'photoElephantRideCaption',
+  'elephant-herd': 'photoElephantHerdCaption',
+  'bull-ring': 'photoBullRingCaption',
+  herd: 'photoHerdCaption',
+  'turtle-net': 'photoTurtleNetCaption',
+  'turtle-swim': 'photoTurtleSwimCaption',
+}
+
 export function DocumentaryPhoto({ id, caption }: { id: PhotoId; caption?: string }) {
   const language = useLang()
+  const captionKey = documentaryCaptions[id] ?? photoById(id).alt
   return <figure className={`documentary-photo photo-${id}`}>
     <Picture id={id} sizes={caption ? '(min-width: 48rem) 42rem, 100vw' : '(min-width: 64rem) 22rem, 50vw'} />
     <figcaption>
-      <span>{caption ?? t(language, photoById(id).alt)}</span>
+      <span>{caption ?? t(language, captionKey)}</span>
       <PhotoCredit id={id} />
     </figcaption>
   </figure>

@@ -1,6 +1,8 @@
 # Vive de forma vegana
 
-La decisión de dejar de explotar a los animales puede empezar hoy. Las habilidades llegan con la práctica: qué comprar, qué cocinar, qué decir. Empieza donde tengas una alternativa practicable y sigue desde ahí. [VEGANISMO]
+Sus vidas les pertenecen. Pon esa decisión en práctica hoy mismo. Puedes cambiar lo que metes en la cesta, la próxima entrada que compres o la actividad que reserves. [VEGANISMO]
+
+[Compra y etiquetas](#groceries) · [Recetas y comidas](#meals) · [Nutrición y vitamina B12](#vitamin-b12) · [Ropa, espectáculos y viajes](#beyond-the-kitchen)
 
 ## getting-started | Empieza por tu próxima comida
 
@@ -83,9 +85,9 @@ Usa lo que ya tienes. La avena, el pan, el arroz o la pasta, las legumbres en co
 
 ## beyond-the-kitchen | Aplica el mismo principio más allá de la comida
 
-- **Ropa y calzado.** Comprueba si el forro y los detalles llevan cuero, lana, plumón o seda. Busca alternativas la próxima vez que tengas que sustituir algo.
+- **Ropa y productos de origen animal.** En tu próxima compra, comprueba si el exterior, el forro y los detalles llevan cuero, lana, plumón o seda. Pregunta de qué material está hecho el producto y elige una alternativa adecuada para el uso que le vas a dar.
 - **Cosméticos y productos domésticos.** Comprueba por separado los ingredientes y la política de ensayos. Si una etiqueta no es clara, pregunta al fabricante qué abarca su declaración. Sustituye los productos a medida que se agoten. [COSMETICI]
-- **Ocio y viajes.** Elige actividades sin espectáculos con animales, paseos a lomos de animales ni contacto de pago con ellos. Si visitas un santuario, pregunta cómo pueden retirarse los animales.
+- **Entradas y reservas.** Pregunta al operador si la actividad incluye paseos a lomos de animales, espectáculos o fotos con animales retenidos para los visitantes. Si es así, elige otra actividad. Para observar fauna salvaje, busca un operador que mantenga la distancia y permita que los animales se alejen.
 - **Medicamentos.** Mantén los tratamientos que necesitas. Pregunta en la farmacia o a quien los prescribió si hay una alternativa adecuada y sigue las indicaciones sanitarias. [VEGANISMO]
 - **Animales a tu cargo.** Un animal que convive contigo necesita cuidados acordes con su especie y su salud. Adopta en lugar de comprar. La alimentación de los animales con los que vives plantea sus propias cuestiones éticas, que se tratan en [tu gato es alguien](/companions/).
 

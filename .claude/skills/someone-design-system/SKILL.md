@@ -13,7 +13,7 @@ It is not a diet, wellness, environmental, welfare-reform or recipe brand. Keep 
 
 - **The animals are the protagonists.** Real photographs of individuals living freely (sanctuary or open land), never mascots, never staged rescues, never humans "granting" freedom.
 - **Dark → open.** Dark surfaces (`--night`) hold arrival moments: hero, page openings, home path, next-step band, footer. Ivory (`--ivory`) holds reading and practical lookup — the open air. Use the transition to carry meaning, not decoration.
-- **One signature: the horizon.** The hero headline sits in the dawn sky above cattle on a ridge. The same thin line of light reappears as the reading-progress bar, chapter dividers and the next-step line (`--horizon`). Don't add a second decorative motif.
+- **One signature: the horizon.** The thin line of light recurs as the reading-progress bar, chapter dividers and the next-step line (`--horizon`). Don't add a second decorative motif.
 - Rationale and alternatives: `reports/redesign/creative-direction.md`.
 
 ## Tokens (src/styles.css `:root`)
@@ -31,14 +31,14 @@ It is not a diet, wellness, environmental, welfare-reform or recipe brand. Keep 
 
 Components use **semantic roles** (`--bg --fg --fg-2 --fg-3 --link --rule --rule-strong --focus --accent`). Dark scopes override them in one selector list; a new dark block should be added to that list rather than hard-coding colours. Contrast is verified by axe on every route — keep new pairs at AA (4.5:1 text, 3:1 UI boundaries).
 
-Type: **Fraunces** (display, light weights 330–420) + **Manrope** (body, UI). Two families only. Fluid scale `--step--1 … --step-4`, `--step-hero`; spacing `--space-3xs … --space-2xl`; radii `--radius-s` (2px) / `--radius-m` (4px); motion `--ease-out`, `--duration-*`; layout `--measure` (66ch), `--wrap`, `--gutter`, `--nav-height`.
+Type: **Fraunces** (display, light weights 330–420) + **Manrope** (body, UI). Two families only. Fluid scale `--step--1 … --step-4`; spacing `--space-3xs … --space-2xl`; radii `--radius-s` (2px) / `--radius-m` (4px); motion `--ease-out`, `--duration-*`; layout `--measure` (66ch), `--wrap`, `--gutter`, `--nav-height`.
 
 ## Layout and pages
 
-Mobile-first. Base styles are the phone layout; breakpoints at 30rem, 48rem (header nav inline, hero overlay), 64rem (sticky contents rail), 80rem. Validate 320, 360, 375, 390, 430, 768, 1024, 1440, 1920.
+Mobile-first. Base styles are the phone layout; breakpoints at 30rem, 48rem (header nav inline, homepage routes in one row), 64rem (sticky contents rail), 80rem. Validate 320, 360, 375, 390, 430, 768, 1024, 1440, 1920.
 
 - **Navigation.** One `<nav aria-label=menu>`: fixed thumb-reach bar on phones (safe-area aware, body padded), inline in the header from 48rem. FAQ shows a short label with the full name kept for assistive tech (label-in-name).
-- **Home.** Dawn hero (portrait crop on phones); the lede is a concrete situation (the animal the reader knows → the products they no longer see), then the primary CTA alone and the Act / Defend routes beneath it. "Someone, not something" section with the cow and the ethical definition, three-step path with *distinct* compositions (type-only / ivory panel with goats / wide herd panorama), ivory closing statement.
+- **Home.** Captioned photo of cattle grazing at sunrise in Mandalpatti, followed by the headline and three routes for people who are not vegan, already vegan, or already organizing. The octopus accompanies the ethical definition in the next section.
 - **Understand** = essay in ten chapters (`their-lives`, `perspective`, `respect`, `welfare`, `systems`, `veganism`, `beneficiaries`, `questions`, `necessity`, `decision`): photo opening, serif standfirst, sticky contents with active chapter, horizon progress, chapter portraits, statements, optional disclosures for history, law and evidence, one green CTA into Act at the end. It adapts the outreach flowchart as guided reading: never quizzes, required answers, decision trees or completion screens.
 - **Companions / About** = type-only essays (no opening photo). Companions carries an evidence disclosure and numbered veterinary steps; About shows the editorial date (`editorialUpdated` in `src/data/site.ts`) under its title.
 - **Act** = reference card: sticky jump bar (`actShortcuts` short labels), numbered steps, reference rows (2-column on desktop), sans standfirst.
@@ -69,7 +69,7 @@ Never hard-code educational text in components. New UI strings go in `src/i18n/m
 
 - Real, properly licensed photos, stored locally under `public/images/` as AVIF + WebP renditions built by `scripts/images.sh` (crop, resize, silver-green grade). Record source, author, licence and changes in `src/data/navigation.ts` `photos` (rendered on /credits) and `docs/EDITORIAL.md`. CC BY / BY-SA require attribution and change notes.
 - Alt text describes what is visible; never name an animal or claim a history the source doesn't document, and don't place a photo where it implies it shows a specific animal from the text.
-- Use `<Picture>` (explicit width/height, lazy by default) and pass `priority` only for the LCP image. Hero uses `HorizonPicture`. OG cards: `node scripts/og.mjs`.
+- Use `<Picture>` (explicit width/height, lazy by default) and pass `priority` only for the LCP image. The homepage uses the `horizon` photograph. OG cards: `node scripts/og.mjs`.
 - No stock farmers, idyllic farming, aspirational animal products, placeholders or hotlinked images.
 
 ## Motion

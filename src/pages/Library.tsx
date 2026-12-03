@@ -5,6 +5,7 @@ import { sources } from '../data/sources'
 import { t } from '../i18n/messages'
 import { catalog, findEntries } from '../lib/catalog'
 import { useLang } from '../components/Context'
+import { formatDate } from '../lib/core'
 import { PageIntro } from '../components/Intro'
 
 export function SourcesPage() {
@@ -34,6 +35,7 @@ export function CreditsPage() {
               ? <a href={photo.url}>{t(language, 'photoWarning')}</a>
               : <a href={photo.url} lang="en">{photo.title}</a>}
             <span>{photo.author}</span>
+            {'date' in photo && <time dateTime={photo.date}>{formatDate(language, photo.date)}</time>}
             <a href={photo.licenseUrl} lang="en">{photo.license}</a>
             {photo.modified && <span>{t(language, 'resizedOnly' in photo ? 'photoReencoded' : 'photoChanges')}</span>}
           </figcaption>

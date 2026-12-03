@@ -1,27 +1,25 @@
-# No son nuestras.
+# Sus vidas les pertenecen
 
-En casa, quizá conoces a alguien: cómo te recibe tu perro en la puerta, dónde elige dormir tu gata. En el supermercado ves carne, leche y huevos. Ya no ves a los individuos que hay detrás. También son alguien.
+Someone es una guía antiespecista. La especie a la que perteneces no determina cuánto importan tu dolor, tu necesidad de libertad o tu interés en seguir viviendo.
 
-**Sus vidas les pertenecen.** Un cerdo, una gallina, una vaca o un pez tienen una vida que les importa, los haya llamado alguien por su nombre o no. El veganismo ético implica negarte a usar a los demás animales, o a pagar por su explotación, siempre que tengas una alternativa practicable. No porque convierta a nadie en mejor persona, sino porque sus vidas no son nuestras para que las usemos. [VEGANISMO]
-
-**Reconocerlos. Dejar de explotarlos. Defenderlos.** Puedes empezar por lo próximo que comas, compres o digas.
-
-- [Descubre quiénes son](/understand/)
-- [Actuar — Vive de forma vegana](/act/)
-- [Defender — Ya eres vegano](/defend/)
+El veganismo es el rechazo a la explotación animal, empezando por nuestras propias decisiones. Significa dejar de usar a los demás animales y de pagar para que los usen por nosotros.
 
 ## understand | Comprender
 
-Quiénes son, qué ocurre cuando su cuerpo pertenece a otra persona y por qué tratarlos mejor no es lo mismo que liberarlos.
+¿Por qué dejar de pagar para usar el cuerpo, el tiempo o la vida de otro animal? Empieza por quien sufre las consecuencias.
 
 ## act | Actuar
 
-Empieza por tu próxima comida. Ayuda práctica con la comida, la nutrición, la compra y la gente que te rodea.
+Organiza tu próxima compra y tu próxima comida. Aplica el mismo criterio al comprar ropa, elegir una atracción o reservar un viaje.
 
 ## defend | Defender
 
-Hacerse vegano es el principio, no el final. Alza la voz, aprende a conversar mejor y ayuda a acabar con los sistemas que todavía los retienen.
+Dejar de participar cambia lo que apoyas. Una conversación o una campaña puede cambiar lo que deciden otras personas e instituciones.
 
 ## watch | Ver y escuchar
 
 [Mira las investigaciones y escucha los debates](/watch/)
+
+## history | Cuando un sistema deja de parecer inevitable
+
+En Estados Unidos, la ley y las costumbres protegían la esclavitud. Las personas esclavizadas resistieron y quienes lograron escapar, entre ellos Frederick Douglass, lideraron la lucha abolicionista junto con otros organizadores. Incluso un sistema que se da por normal se puede cuestionar cuando las personas actúan juntas. [ABOLIZIONE]

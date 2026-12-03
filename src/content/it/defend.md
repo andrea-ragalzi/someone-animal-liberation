@@ -1,22 +1,18 @@
-# Difendere la loro libertà
+# Perché diventare attivista?
 
-Hai deciso di smettere di sfruttare gli altri animali ogni volta che hai un’alternativa praticabile. Ma che cosa succede a chi viene ancora sfruttato?
+La loro vita appartiene a loro. Diventare vegan cambia ciò che sostieni con le tue scelte. Per gli animali che vengono ancora sfruttati, puoi anche aiutare altre persone e istituzioni a cambiare le proprie.
 
-Se fossi al loro posto, vorresti che gli altri si limitassero a non partecipare all’ingiustizia, o vorresti anche che qualcuno ti difendesse?
-
-[Guarda la sensibilizzazione in pratica](/watch/#outreach) · [Trova un modo per partecipare](#campaigns)
+[Una prima azione per questa settimana](#first-action) · [Strumenti per difenderli](#activist-tools)
 
 ## why-activism | Il veganismo non è il traguardo
 
-**Le vittime sono ancora lì. Diventare vegan è l’inizio, non la fine.**
+Quando smetti di comprare uova, smetti di pagare perché altri usino le galline per te. Una conversazione può aiutare un’altra persona a capire che cosa paga quando le compra e a trovare un’alternativa che può usare. È quella persona a decidere la sua prossima spesa.
 
-Veganismo personale e liberazione animale sono legati, ma non sono lo stesso obiettivo. Il veganismo mette fine alla tua partecipazione allo sfruttamento. La liberazione significa porre fine ai sistemi stessi: gli allevamenti, i macelli, i laboratori e le arene che ancora oggi tengono prigionieri gli animali. Quei sistemi non si fermeranno perché una persona in più ha cambiato in silenzio ciò che compra.
+Una campagna può cambiare un acquisto che si ripete. Se la mensa di una scuola compra uova per il piatto del venerdì, famiglie e studenti possono chiedere a chi gestisce il contratto di sostituirlo con un piatto vegano nutrizionalmente adeguato. Chi ha la responsabilità del contratto può approvare il cambio, e il fornitore può cambiare gli ordini. La decisione vale ogni settimana.
 
-Alcune persone vegane considerano esaurita la propria responsabilità una volta cambiata la spesa. Vale la pena essere onesti su questa posizione. C’è una differenza etica reale tra partecipare allo sfruttamento e non intervenire per fermarlo. Chi paga perché un animale venga ucciso fa qualcosa di diverso da chi si rifiuta ma resta in silenzio. Questa differenza non rende il silenzio moralmente irrilevante. Se riconosci un’ingiustizia e hai i mezzi per contrastarla, hai delle ragioni per chiederti che cosa puoi fare.
+Negli Stati Uniti la schiavitù era protetta dalla legge e resa ordinaria dalle consuetudini. Le persone ridotte in schiavitù resistettero sul lavoro, fuggirono e aiutarono altre persone a fuggire. Frederick Douglass, fuggito dalla schiavitù, parlò in pubblico e fondò un giornale abolizionista. Persone nere libere e già schiavizzate guidarono società e campagne abolizioniste con altri alleati. L’esempio mostra come la resistenza e l’organizzazione pubblica possano contestare un’istituzione che la società ha imparato ad accettare. [ABOLIZIONE]
 
-Non significa che ogni persona vegana che non fa attivismo valga quanto chi sfrutta. Le persone hanno un lavoro, figli, malattie, disabilità, problemi di sicurezza ed energie limitate. Alcune vivono in luoghi dove esporsi comporta rischi reali. Sono vincoli veri. La domanda non è se puoi fare tutto. È se stai facendo ciò che ragionevolmente puoi.
-
-L’attivismo non significa che tutti debbano scendere in strada. Chi traduce, sviluppa software, progetta grafiche, fa ricerca o monta video, chi fa volontariato in un rifugio, il genitore che chiede alla scuola un pasto vegano e chi fa cambiare il menu della mensa aziendale stanno tutti difendendo gli animali. L’attivismo abolizionista chiede di ogni azione se avvicina la fine di un uso. Una misura che riduce la sofferenza può aiutare gli animali oggi: valutala per questo beneficio e per il fatto che incoraggi o scoraggi l’uso.
+Puoi contribuire con il tempo, le energie e la sicurezza di cui disponi. Una conversazione privata, una traduzione per un gruppo o una richiesta scritta a chi decide un acquisto sono modi diversi di aiutare.
 
 ## people-pleasing | Il comfort di chi stai proteggendo?
 
@@ -41,9 +37,19 @@ Ma proteggere il comfort di un’altra persona non dovrebbe richiedere di finger
 
 **Il comfort di chi stai proteggendo, e chi ne paga il prezzo?**
 
-Una scelta non è puramente personale quando decide che cosa succede a un altro individuo. Per questo «è una mia scelta» non è una risposta sufficiente per chi compra carne, e per questo «è una mia scelta» sminuisce ciò che una persona vegana sta davvero facendo. Puoi dire semplicemente: «Per me non è una questione di gusti. Riguarda gli animali. Se ti va, ne parliamo quando vuoi».
+Se un collega dice che non rinuncerebbe mai al formaggio, puoi rispondere con calma. «Capisco che ti piaccia. Io non lo compro perché, negli allevamenti da latte, molte mucche vengono separate presto dai vitelli. Se vuoi, ti faccio vedere cosa uso al suo posto». Lascia che decida se proseguire la conversazione. [VITELLI]
 
 Questo non significa che l’aggressività funzioni meglio. In un esperimento, chi faceva una scelta morale ispirava gli altri quando la sua scelta non minacciava direttamente l’idea che l’osservatore aveva di sé come persona buona. Un linguaggio minaccioso può suscitare reattanza, il rifiuto difensivo di sentirsi dire che cosa fare. L’obiettivo è un attivismo efficace, non una messa in scena dell’indignazione: chiaro sull’ingiustizia, rispettoso verso la persona. [ISPIRAZIONE] [REATTANZA]
+
+## first-action | La tua prima azione questa settimana
+
+Scegli una persona con cui puoi parlare in sicurezza. Chiedile se vuole sapere perché hai smesso di comprare uova. Spiega in una frase che cosa succede a una gallina quando depone meno. Se la persona è interessata, scegliete insieme un’alternativa per un piatto che prepara già e chiedile se vuole risentirti dopo la prossima spesa.
+
+[Esercitati con un dialogo](#farmer) · [Aiuta a trovare un’alternativa](/act/#meals)
+
+## activist-tools | Strumenti per difenderli
+
+[Metodo e dialoghi di sensibilizzazione](#conversations) · [Materiali per la sensibilizzazione](/watch/#outreach) · [Pianifica una campagna](#campaigns) · [Verifica che cosa è cambiato](#follow-up)
 
 ## conversations | Come condurre una conversazione di sensibilizzazione
 
@@ -191,6 +197,8 @@ Su questo sito, la sezione Capire segue lo stesso ragionamento sotto forma di sa
 
 ## campaigns | Scegli un’azione con una richiesta precisa
 
+Per preparare una campagna, scrivi quale acquisto vuoi far cessare e quale alternativa chiedi. Individua chi firma il contratto e quando si rinnova. Raccogli adesioni tra le persone coinvolte, presenta una richiesta con una data e concorda quando riceverai una risposta.
+
 - **Dialogo in strada.** Chiedi a un gruppo locale di poter assistere a un turno. Cerca regole chiare sul consenso, attività legali e non violente e un momento di confronto dopo l’evento. [Anonymous for the Voiceless](https://www.cubeoftruth.com/it) organizza il Cube of Truth in molte città del mondo, e [We The Free](https://activism.wtf/getinvolved) propone altri formati di sensibilizzazione e formazione.
 - **Proiezioni.** Verifica di poter organizzare la proiezione nello spazio scelto. Avvisa chiaramente sui contenuti, fai in modo che si possa uscire facilmente, offri un’alternativa senza immagini esplicite e lascia spazio alle domande pratiche. Esempio esterno facoltativo: [Dominion, documentario con immagini esplicite di ferite e uccisioni di animali](/watch/#dominion).
 - **Divulgazione e social.** Rispondi a una domanda frequente con una fonte e una risorsa concreta. Se sai montare video o fare grafica, offriti di sottotitolare un video, preparare grafiche accessibili o montare una spiegazione per una campagna già avviata.
@@ -207,10 +215,12 @@ Fai attenzione ai segnali: temere ogni conversazione, provare disprezzo per chiu
 
 Controlla chi ha registrato un video, dove, quando e che cosa dimostra. Se un’affermazione è sbagliata, correggila dove l’hai condivisa e avvisa chi potrebbe averla usata. Chiedi un consenso specifico prima di registrare e prima di pubblicare, chiarendo chi vedrà il materiale e a quale scopo. Proteggi i dati che permettono di identificare le persone e rispetta chi dice di no. Prima di mostrare contenuti espliciti, chiedi il permesso, descrivi che cosa contengono e fai in modo che la visione si possa interrompere.
 
-### Valuta i risultati che contano
+### follow-up | Valuta i risultati che contano
 
 Una meta-analisi trova risultati promettenti per gli appelli al benessere animale, ma gli studi inclusi usano spesso misure a breve termine, dati autodichiarati o intenzioni. Una sintesi successiva degli interventi che misuravano i consumi dopo almeno un giorno ha trovato in media un effetto piccolo. Faunalytics offre esempi di analisi su singole esposizioni online, di confronti tra tattiche e di interviste sugli ostacoli al cambiamento. Questi studi rispondono a domande diverse: atteggiamenti, intenzioni e comportamenti mantenuti nel tempo richiedono misure diverse. Negli studi sulla comunicazione, un linguaggio percepito come minaccioso può aumentare la reattanza, cioè la resistenza a chi cerca di convincerci. Parla direttamente della pratica e lascia spazio alla risposta. [META-BENESSERE] [META-CONSUMO] [DIGITALE] [TATTICHE] [NARRAZIONE] [REATTANZA]
 
 Negli studi su un documentario sono cambiate le intenzioni dichiarate, ma nei controlli successivi non si è osservato un calo misurabile dei consumi. Il risultato riguarda quel film e i contesti studiati. Le riprese possono comunque documentare ciò che è avvenuto nei luoghi filmati. [DOCUMENTARIO]
 
 Durante un dialogo, verifica se la persona sa distinguere tra prendersi cura di un animale e giustificarne l’uso. Dopo un evento, chiedi a chi ha partecipato, se è d’accordo, se ha trovato un aiuto pratico. Per una campagna, controlla se il cambiamento concordato è entrato in vigore. Interesse dichiarato e visibilità online sono segnali limitati. Se chiedi come sono cambiati i comportamenti nel tempo, rendi facoltativa la risposta e chiedi di un cambiamento concreto.
+
+[Metti in pratica il piano con la tua prossima campagna](#campaigns)

@@ -8,15 +8,13 @@ test('readers can follow the guide from the opening through the practical list',
     if (!request.url().startsWith(`${baseURL}/`) && !request.url().startsWith('data:')) issues.push(request.url())
   })
   await page.goto('/it/')
-  await expect(page.getByRole('heading', { level: 1, name: 'Someone. Non è nostra.' })).toBeVisible()
-  await expect(page.getByText('Anche loro sono qualcuno.')).toBeInViewport()
+  await expect(page.getByRole('heading', { level: 1, name: 'La loro vita appartiene a loro' })).toBeVisible()
+  await expect(page.locator('.hero-image')).toBeInViewport()
   const paths = page.locator('#journeys')
   for (const [label, route] of [['Capire', 'understand'], ['Agire', 'act'], ['Difendere', 'defend']]) {
     await expect(paths.getByRole('link', { name: label, exact: true })).toHaveAttribute('href', `/it/${route}/`)
   }
-  await expect(page.getByRole('link', { name: 'Agire — Vivi vegan' })).toHaveAttribute('href', '/it/act/')
-  await expect(page.getByRole('link', { name: 'Difendere — Sei già vegan' })).toHaveAttribute('href', '/it/defend/')
-  await page.getByRole('link', { name: 'Scopri chi sono' }).click()
+  await page.getByRole('link', { name: 'Non sono vegan Perché diventare vegan' }).click()
   await expect(page).toHaveURL(/\/it\/understand\/$/)
   await expect(page.getByRole('heading', { name: 'La loro vita appartiene a loro' })).toBeVisible()
   await expect(page.locator('main form, main input, main [role=radio]')).toHaveCount(0)
@@ -26,7 +24,7 @@ test('readers can follow the guide from the opening through the practical list',
   await expect(page.getByRole('checkbox')).toHaveCount(0)
   await page.getByRole('link', { name: 'Impara a difendere gli altri animali' }).click()
   await expect(page.getByText('Dialogo d’esempio.', { exact: true })).toBeVisible()
-  await expect(page.locator('.reading-subsection')).toHaveCount(10)
+  await expect(page.locator('.reading-subsection')).toHaveCount(11)
   const mainNavigation = page.getByRole('navigation', { name: 'Navigazione principale' })
   await mainNavigation.getByRole('link', { name: 'Domande frequenti' }).click()
   await expect(page.getByRole('heading', { name: 'Compro solo da allevamenti locali.' })).toBeVisible()
@@ -78,8 +76,8 @@ test('keyboard users can skip the header and follow a citation to its full refer
   await expect(page.getByRole('link', { name: 'EFSA, Welfare of calves, 2023' })).toHaveAttribute('href', /https:\/\/efsa\.onlinelibrary\.wiley\.com\/.+7896$/)
 })
 
-test('primary screens fit the viewport and pass automated accessibility checks in all languages', async ({ page }) => {
-  for (const language of ['en', 'it', 'es']) {
+for (const language of ['en', 'it', 'es']) {
+  test(`primary screens fit the viewport and pass automated accessibility checks in ${language}`, async ({ page }) => {
     for (const route of ['', 'understand/', 'act/', 'defend/', 'faq/', 'watch/', 'companions/', 'about/', 'resources/', 'credits/', 'search/']) {
       const url = `/${language}/${route}`
       await page.goto(url)
@@ -94,8 +92,8 @@ test('primary screens fit the viewport and pass automated accessibility checks i
       const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()
       expect(result.violations, url).toEqual([])
     }
-  }
-})
+  })
+}
 
 test('unknown content shows a localized 404 and the real home link', async ({ page }) => {
   await page.goto('/es/understand/missing/')

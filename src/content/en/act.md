@@ -1,6 +1,8 @@
 # Live vegan
 
-The decision to stop exploiting animals can begin today. The skills come with practice: what to buy, what to cook, what to say. Begin wherever you have a practicable alternative, and keep going from there. [VEGANISMO]
+Their lives belong to them. Put that decision into practice today. You can change what goes in your basket, the next ticket you buy or the activity you book. [VEGANISMO]
+
+[Groceries and labels](#groceries) · [Recipes and meals](#meals) · [Nutrition and vitamin B12](#vitamin-b12) · [Clothes, entertainment and travel](#beyond-the-kitchen)
 
 ## getting-started | Start with your next meal
 
@@ -83,9 +85,9 @@ Use what you already have. Oats, bread, rice or pasta, tinned pulses and frozen 
 
 ## beyond-the-kitchen | Apply the same principle beyond food
 
-- **Clothing and footwear.** Check linings and trims for leather, wool, down or silk. Look for alternatives when you next replace something.
+- **Clothing and animal-derived products.** On your next purchase, check uppers, linings and trims for leather, wool, down or silk. Ask the seller what the product is made of and choose an alternative that suits how you will use it.
 - **Cosmetics and household products.** Check ingredients and testing policies independently. Ask the maker what its claim covers if a label is unclear. Replace essentials as they run out. [COSMETICI]
-- **Entertainment and travel.** Choose venues and activities without animal performances, rides or paid handling. If you visit a sanctuary, ask how animals can withdraw from visitors.
+- **Tickets and bookings.** Ask the operator whether the activity includes rides, performances or photographs with animals held for visitors. If it does, choose another activity. To watch wildlife, look for an operator who keeps a distance and leaves animals free to move away.
 - **Medicines.** Continue needed treatment. Ask a pharmacist or prescriber whether an appropriate alternative exists and follow medical advice. [VEGANISMO]
 - **Animals in your care.** An animal who depends on you needs care suited to their species and health. Adopt rather than buy. Food for the animals you live with raises its own ethical questions, discussed in [your cat is someone](/companions/).
 

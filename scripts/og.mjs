@@ -1,4 +1,4 @@
-// Renders the 1200×630 Open Graph cards (one per language) from the hero photograph.
+// Renders the 1200×630 Open Graph cards (one per language) from the horizon photograph.
 // Usage: node scripts/og.mjs   (writes public/og-{en,it,es}.jpg)
 import { mkdtemp, readdir, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'

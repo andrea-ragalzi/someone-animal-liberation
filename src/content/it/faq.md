@@ -16,7 +16,7 @@ Una leonessa non ha alternative né la capacità di valutare l’etica di ciò c
 
 ## superiority | Gli esseri umani sono superiori.
 
-Essere più forti o più capaci non dà a nessuno il diritto di usare chi lo è meno. Gli esseri umani sanno fare cose che gli altri animali non sanno fare: scrivere leggi, costruire città, riflettere sull’etica. Queste capacità spiegano il nostro potere su di loro. Non spiegano perché quel potere debba servire a rinchiuderli e ucciderli. Non accettiamo che un essere umano più intelligente abbia il diritto di usarne uno meno intelligente. Se fossi dall’altra parte di quel potere, non lo accetteresti nemmeno tu. [ETICA] [CAVIOLA]
+Superiori in che cosa? Gli esseri umani sanno scrivere leggi e un polpo sa orientarsi sott’acqua con capacità diverse dalle nostre. Essere più abili in qualcosa non dà diritto al corpo, ai piccoli o alla vita di qualcun altro. Per decidere se rinchiudere un animale, conta il suo interesse a muoversi liberamente, anche se non sa fare nulla che ci impressioni. [POLPO] [ETICA] [CAVIOLA]
 
 ## speciesism | La vita umana vale di più?
 

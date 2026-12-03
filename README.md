@@ -1,8 +1,8 @@
-# Someone. — Ethical Veganism & Animal Liberation
+# Someone. — Antispeciesism and animal liberation
 
-**Not Ours.** Their lives are not ours to use.
+**Their lives belong to them.**
 
-Someone is an independent educational guide to ethical veganism, antispeciesism and animal liberation. It starts from the individual animal whose life is at stake and follows three stages: **Understand** exploitation, **Act** by going vegan, and **Defend** other animals. Understand, Act, Defend and the FAQ can each be opened directly in English, Italian and Spanish.
+Someone is an independent educational guide to ethical veganism, antispeciesism and animal liberation. It starts from the individual animal whose life is at stake and follows three stages: **Understand** exploitation, **Act** by going vegan, and **Defend** other animals. The homepage links directly to the case for going vegan, the case for activism, and outreach and campaign tools. All routes are available in English, Italian and Spanish.
 
 - Website: <https://someone-animal-liberation.netlify.app>
 - Repository: <https://github.com/andrea-ragalzi/someone-animal-liberation>

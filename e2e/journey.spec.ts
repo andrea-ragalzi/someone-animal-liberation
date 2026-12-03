@@ -13,19 +13,11 @@ test('a visitor arriving at the bare root sees the edition for their browser lan
   const page = await context.newPage()
   try {
     await page.goto('/')
-    await expect(page.getByRole('heading', { level: 1, name: 'Someone. Not Ours.' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Their lives belong to them' })).toBeVisible()
     // An explicit language path is never renegotiated.
     await page.goto('/en/understand/')
     await expect(page).toHaveURL(/\/en\/understand\/$/)
   } finally { await context.close() }
-})
-
-test('the homepage opens with someone the reader knows and offers a route for every reader', async ({ page }) => {
-  await page.goto('/en/')
-  await expect(page.getByText('They are someone too.')).toBeInViewport()
-  await expect(page.getByRole('link', { name: 'Understand their lives' })).toHaveAttribute('href', '/en/understand/')
-  await expect(page.getByRole('link', { name: 'Act — Live vegan' })).toHaveAttribute('href', '/en/act/')
-  await expect(page.getByRole('link', { name: 'Defend — Already vegan' })).toHaveAttribute('href', '/en/defend/')
 })
 
 test('Understand reads as one argument and ends with a decision that leads to Act', async ({ page }) => {

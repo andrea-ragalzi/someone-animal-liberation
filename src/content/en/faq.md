@@ -16,7 +16,7 @@ A lion has no alternative and no capacity to weigh the ethics of what she does. 
 
 ## superiority | Humans are superior.
 
-Being more powerful or more capable does not give anyone the right to use those who are less so. Humans can do things other animals cannot: write laws, build cities, reflect on ethics. Those abilities explain our power over them. They do not explain why that power should be used to confine and kill them. We do not accept that a cleverer human is entitled to use a less clever one. If you were on the other side of that power, you would not accept it either. [ETICA] [CAVIOLA]
+Superior at what? Humans can write laws and an octopus navigates underwater with abilities different from ours. Being better at something gives you no right to someone else’s body, offspring or life. When deciding whether to confine an animal, their interest in moving freely matters even if they can do nothing that impresses us. [POLPO] [ETICA] [CAVIOLA]
 
 ## speciesism | Is a human life morally more valuable?
 

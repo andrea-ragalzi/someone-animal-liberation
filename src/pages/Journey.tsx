@@ -1,8 +1,8 @@
 import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
-import { actShortcuts, t } from '../i18n/messages'
+import { actShortcuts, readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
-import { AnimalPortrait, DocumentaryPhoto, HorizonPicture, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
+import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { journeys, local, type Journey } from '../types'
 import { editorialUpdated } from '../data/site'
 import { formatDate } from '../lib/core'
@@ -20,25 +20,22 @@ const entryPoints: Record<Journey, string[]> = {
 export function Home() {
   const language = useLang()
   const { title, intro, sections } = editorial[language].home
-  const [story, definition, today, actions] = intro.split('\n\n')
   const homeSection = (id: string) => sections.find(section => section.id === id)!
   const watch = homeSection('watch')
 
   return <>
     <section className="hero" aria-labelledby="home-title">
-      <div className="hero-stage">
-        <div className="hero-media"><HorizonPicture /></div>
-        <div className="wrap hero-heading">
-          <h1 id="home-title" className="hero-title">
-            <span className="hero-brand">Someone.</span> <span className="hero-claim">{title}</span>
-          </h1>
-          <p className="hero-tagline">{t(language, 'tagline')}</p>
-        </div>
-      </div>
+      <figure className="hero-media">
+        <Picture id="horizon" sizes="100vw" className="hero-image" priority />
+        <figcaption className="wrap hero-caption">
+          <span>{t(language, 'heroCaption')}</span>
+          <PhotoCredit id="horizon" />
+        </figcaption>
+      </figure>
       <div className="wrap hero-body">
-        <div className="hero-lede prose"><Markdown>{story}</Markdown></div>
-        <div className="hero-actions"><Markdown>{actions}</Markdown></div>
-        <p className="hero-credit"><PhotoCredit id="horizon" /></p>
+        <h1 id="home-title" className="hero-title">{title}</h1>
+        <ReaderLinks />
+        <div className="prose hero-history" id="history"><Markdown>{homeSection('history').markdown}</Markdown></div>
       </div>
     </section>
 
@@ -50,7 +47,7 @@ export function Home() {
         </figure>
         <div className="someone-copy">
           <h2 id="someone-title">{t(language, 'someoneTitle')}</h2>
-          <div className="prose someone-story"><Markdown>{definition}</Markdown></div>
+          <div className="prose someone-story"><Markdown>{intro}</Markdown></div>
         </div>
       </div>
     </section>
@@ -78,18 +75,30 @@ export function Home() {
             </li>
           })}
         </ol>
-        <p className="path-skip">{t(language, 'alreadyVegan')} <a href={href(language, 'defend#campaigns')}>{t(language, 'alreadyVeganLink')}</a></p>
       </div>
     </section>
 
     <section className="closing" aria-labelledby="closing-title">
       <div className="wrap closing-inner">
-        <h2 id="closing-title" className="closing-title">{t(language, 'tagline')}</h2>
-        <div className="prose closing-copy"><Markdown>{today}</Markdown></div>
+        <h2 id="closing-title" className="closing-title">{watch.title}</h2>
         <div className="prose closing-watch"><Markdown>{watch.markdown}</Markdown></div>
       </div>
     </section>
   </>
+}
+
+function ReaderLinks() {
+  const language = useLang()
+  return <nav className="reader-routes" aria-label={t(language, 'readerRoutes')}>
+    <ul>
+      {readerRoutes.map(({ destination, audience, action }) => <li key={destination}>
+        <a href={href(language, destination)}>
+          <span className="reader-audience">{local(audience, language)}</span>
+          <span>{local(action, language)}</span>
+        </a>
+      </li>)}
+    </ul>
+  </nav>
 }
 
 function SectionLink({ section }: { section: Section }) {
@@ -100,9 +109,11 @@ function SectionLink({ section }: { section: Section }) {
 const chapterPortraits: Record<string, PhotoId> = { 'happy-hen': 'hen', speciesism: 'pig', beneficiaries: 'sheep' }
 const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> = {
   freedom: [['hen-cage', 'hen-dust']],
-  dairy: [['calf-contact', 'calf-bond']],
-  'beyond-food': [['tiger-cage', 'tiger-wild'], ['bull-ring', 'herd']],
-  sanctuary: [['dairy-barn', 'herd']],
+  dairy: [['dairy-barn', 'herd']],
+  'beyond-food': [['tiger-cage', 'tiger-wild']],
+  'elephant-tourism': [['elephant-ride', 'elephant-herd']],
+  bullfighting: [['bull-ring', 'herd']],
+  fishing: [['turtle-net', 'turtle-swim']],
 }
 // Detailed or practical material the reader can open on demand.
 const optionalReadings = new Set([
@@ -164,7 +175,7 @@ function Filter({ label, items }: { label: string; items: string }) {
 }
 
 const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pair', act: 'goats', defend: 'herd' }
-const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', companions: 'defend', about: 'understand' }
+const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', act: 'defend', companions: 'defend', about: 'understand' }
 
 export function JourneyPage({ page }: { page: ReadingPage }) {
   const language = useLang()
@@ -234,6 +245,8 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </article>
     </div>
 
+    {(page === 'understand' || page === 'act' || page === 'defend') &&
+      <div className="route-switcher"><div className="wrap"><ReaderLinks /></div></div>}
     {next && <div className="next-step">
       <a className="wrap next-link" href={href(language, next.id)}>
         <span className="next-label">{t(language, 'next')}</span>
