@@ -108,6 +108,8 @@ Un rifugio etico salva animali, lascia spazio alle loro relazioni e offre cure p
 
 La prova della cura è ciò che accade quando un animale non ha niente da vendere e nessuno spettacolo da offrire.
 
+Una gallina in cortile può razzolare e fare bagni di polvere. Nel santuario in Vietnam, l’orsa Celeste ha potuto uscire all’aperto e giocare con Kenny. In Islanda, Ísteka descrive il prelievo di sangue da cavalle gravide per ottenere un ormone usato nella riproduzione degli animali allevati. In ciascun caso, a chi spetta decidere? [Scopri come usiamo gli animali](/animal-use/).
+
 ## systems | Che cosa succede quando il loro corpo appartiene a qualcun altro?
 
 Le pratiche descritte qui sono ordinarie. Quasi tutte sono legali. Non sono eccezioni scoperte da un’inchiesta: sono il modo in cui queste industrie funzionano normalmente. Le pratiche variano tra paesi e allevamenti, e le fonti descrivono questa variabilità.

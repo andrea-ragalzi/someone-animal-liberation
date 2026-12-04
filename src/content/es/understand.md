@@ -108,6 +108,8 @@ Un santuario ético rescata animales, deja espacio para sus relaciones y ofrece 
 
 La prueba del cuidado es lo que ocurre cuando un animal no tiene nada que vender ni ningún espectáculo que ofrecer.
 
+Una gallina en un corral puede escarbar y darse baños de polvo. En su santuario de Vietnam, la osa Celeste pudo salir y jugar con Kenny. En Islandia, Ísteka describe cómo se extrae sangre de yeguas gestantes para obtener una hormona que se usa en la reproducción de animales de granja. En cada caso, ¿quién decide? [Explora cómo usamos a los animales](/animal-use/).
+
 ## systems | ¿Qué ocurre cuando su cuerpo pertenece a otra persona?
 
 Las prácticas que se describen aquí son corrientes. La mayoría son legales. No son excepciones descubiertas en una investigación: son la forma normal de funcionar de estas industrias. Las prácticas varían entre países y granjas, y las fuentes describen esa variación.

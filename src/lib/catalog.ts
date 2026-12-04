@@ -1,8 +1,9 @@
 import { editorial, editorialPages } from '../data/chapters'
 import { routes } from '../data/navigation'
+import { animalUseCopy } from '../i18n/animalUse'
 import { t } from '../i18n/messages'
 import type { Language } from '../types'
-import { normalizeSearch } from './core'
+export { findEntries } from './search'
 
 export const citationPattern = /\[([A-Z][A-Z0-9-]+)\](?!\()/g
 
@@ -25,18 +26,6 @@ export function catalog(language: Language) {
   })
 }
 
-export function findEntries<T extends { title: string; description: string; body?: string }>(entries: T[], query: string) {
-  const tokens = normalizeSearch(query).split(' ').filter(Boolean)
-  if (tokens.length === 0) return entries
-  return entries.flatMap(entry => {
-    const title = normalizeSearch(entry.title)
-    const description = normalizeSearch(entry.description)
-    const body = normalizeSearch(entry.body || '')
-    if (!tokens.every(token => title.includes(token) || description.includes(token) || body.includes(token))) return []
-    return [{ entry, score: tokens.reduce((score, token) => score + (title.includes(token) ? 5 : description.includes(token) ? 2 : 1), 0) }]
-  }).sort((a, b) => b.score - a.score).map(result => result.entry)
-}
-
 export function metadata(language: Language, path: string) {
   const key = !path ? 'home' : editorialPages.find(page => page === path)
   if (key) {
@@ -47,6 +36,10 @@ export function metadata(language: Language, path: string) {
     return { title, description: description.length > 35 ? description : title, found: true }
   }
   const route = routes.find(route => route === path)
+  if (route === 'animal-use') {
+    const { title, description } = animalUseCopy[language]
+    return { title, description, found: true }
+  }
   if (route === 'resources' || route === 'credits' || route === 'search') {
     const title = t(language, route)
     return { title, description: title, found: true }

@@ -1,9 +1,10 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import { href, photos } from '../data/navigation'
 import { Picture } from '../components/Editorial'
 import { sources } from '../data/sources'
 import { t } from '../i18n/messages'
-import { catalog, findEntries } from '../lib/catalog'
+import { catalog } from '../lib/catalog'
+import { enhanceSearch } from '../enhanceSearch'
 import { useLang } from '../components/Context'
 import { formatDate } from '../lib/core'
 import { PageIntro } from '../components/Intro'
@@ -47,25 +48,31 @@ export function CreditsPage() {
 
 export function SearchPage() {
   const language = useLang()
-  const [query, setQuery] = useState('')
-  const first = useRef<HTMLAnchorElement>(null)
-  const results = findEntries(catalog(language), query)
+  const search = useRef<HTMLDivElement>(null)
+  // Only the client-rendered fallback runs this effect. Static pages use main.tsx.
+  useEffect(() => {
+    if (search.current) return enhanceSearch(search.current)
+  }, [])
+  const entries = catalog(language)
   return <>
     <PageIntro title={t(language, 'search')} />
     <div className="wrap page-body">
-      <div className="search-guide">
-        <label htmlFor="guide-search">{t(language, 'searchLabel')}</label>
-        <input id="guide-search" className="field" type="search" value={query} onChange={event => setQuery(event.target.value)}
-          onKeyDown={event => {
-            if (event.key === 'ArrowDown' && first.current) {
-              event.preventDefault()
-              first.current.focus()
-            }
-          }} />
-        <p role="status">{results.length || t(language, 'empty')}</p>
+      <div className="search-guide" ref={search}>
+        <div data-search-control hidden>
+          <label htmlFor="guide-search">{t(language, 'searchLabel')}</label>
+          <input id="guide-search" className="field" type="search" />
+        </div>
+        <div className="search-loading">
+          <p className="sr-only" role="status">{t(language, 'searchLoading')}</p>
+          <div aria-hidden="true">
+            <div className="loading-label"><span className="loading-block"></span></div>
+            <span className="loading-block loading-field field"></span>
+          </div>
+        </div>
+        <p role="status" data-search-count data-empty={t(language, 'empty')}>{entries.length || t(language, 'empty')}</p>
         <ul className="search-results">
-          {results.map((result, index) => <li key={result.path}>
-            <a href={href(language, result.path)} ref={index === 0 ? first : undefined}>
+          {entries.map(result => <li key={result.path} data-description={result.description} data-body={result.body}>
+            <a href={href(language, result.path)}>
               {result.title}
             </a>
             <p>{result.category}</p>

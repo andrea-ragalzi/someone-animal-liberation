@@ -108,6 +108,8 @@ An ethical sanctuary rescues animals, makes room for their relationships and pro
 
 The test of care is what happens when an animal has nothing to sell and no performance to give.
 
+A backyard hen can scratch and dust-bathe. At her sanctuary in Vietnam, Celeste could go outside and play with Kenny. In Iceland, Ísteka describes collecting blood from pregnant mares to obtain a hormone used in farmed-animal breeding. In each case, whose decision is it? [Explore how we use animals](/animal-use/).
+
 ## systems | What happens when their bodies belong to someone else?
 
 The practices below are ordinary. Most are legal. They are not exceptions found by investigators; they are how these industries normally work. Practices vary between countries and farms, and the sources describe that variation.

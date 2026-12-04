@@ -16,7 +16,8 @@ export function Picture({ id, sizes, priority = false, className }: { id: PhotoI
   const language = useLang()
   const photo = photoById(id)
   const common = {
-    width: photo.width, height: photo.height, alt: t(language, photo.alt), className, decoding: 'async' as const,
+    width: photo.width, height: photo.height, alt: t(language, photo.alt),
+    className: className ? `photo-loading ${className}` : 'photo-loading', decoding: 'async' as const,
     loading: priority ? undefined : 'lazy' as const, fetchPriority: priority ? 'high' as const : undefined,
   }
   if (photo.widths.length === 0) return <img src={asset(`images/${id}.webp`)} {...common} />

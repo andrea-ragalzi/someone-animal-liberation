@@ -1,0 +1,118 @@
+# food
+beef | 1, 2
+pork | 1, 2
+chicken-meat | 3
+other-poultry | 1, 4
+sheep-goat-meat | 1
+other-farmed-meat | 1
+cow-milk | 5
+other-milk | 1, 6
+eggs | 3, 4
+male-chicks | 7
+foie-gras | 4
+wild-meat | 8, 9
+dog-meat | 10
+frog-legs | 11
+turtle-meat | 12, 78
+edible-insects | 13
+honey | 14, 6
+civet-coffee | 15, 77
+edible-nests | 16
+# fishing
+open-water-fishing | 17
+bottom-fishing | 17, 18
+cephalopod-fishing | 17, 19
+marine-fish-farming | 20
+freshwater-fish-farming | 20
+shrimp-farming | 20
+crustaceans | 17, 19
+bivalves | 20
+marine-invertebrates | 17, 20
+shark-products | 21
+fish-feed | 17
+insect-feed | 22
+feeder-animals | 23
+recreational-fishing | 24
+whaling | 25
+seal-hunt | 26, 88
+caviar | 27, 20, 79
+# materials
+leather | 6
+reptile-skins | 28, 29
+farmed-fur | 30
+wild-fur | 31
+wool | 6, 87
+angora | 6, 87
+down | 32, 6
+silk | 33
+pearls | 34
+carmine | 35
+wildlife-ornaments | 8, 29
+mulesing | 36
+# body
+farm-breeding | 6, 90
+mare-blood | 37, 38
+bear-bile | 39, 76
+ejiao | 40
+dried-seahorses | 41
+ray-gills | 21
+rennet-gelatine | 42
+antivenom | 43
+horseshoe-crab-blood | 44, 80
+# research
+animal-research | 45
+toxicity-testing | 45
+teaching | 45, 11, 84, 86
+cephalopod-research | 45, 19
+xenotransplantation | 46
+# entertainment
+elephant-tourism | 47
+wildlife-photos | 48
+marine-shows | 47, 81
+animal-cafes | 49
+zoos | 47, 9
+circuses | 47, 82
+bullfighting | 50, 85
+rodeo | 51
+greyhound-racing | 52
+equestrian-sport | 53
+animal-fights | 54
+staged-rescues | 55
+sled-dog-races | 56
+ritual-slaughter | 57
+# work
+working-transport | 58
+brick-kilns | 59
+farm-work | 6, 58
+live-transport | 60
+navy-animals | 61
+commercial-pollination | 14
+wartime-animals | 62
+# pets
+puppy-mills | 63
+flat-faced-dogs | 64
+pet-birds | 9, 29
+exotic-pets | 9, 29
+home-aquariums | 65
+pet-primates | 9, 55
+captivity-after-sale | 9, 23
+# hunting
+ivory-poaching | 8
+rhino-horn | 8
+pangolin-trade | 8
+big-cat-trade | 8, 29
+trophy-hunting | 66
+fenced-hunting | 67
+marine-souvenirs | 29, 41, 9
+# harms
+bycatch | 68
+ghost-fishing | 69
+seabed-damage | 18, 70
+habitat-loss | 70
+pollinator-loss | 14
+pollution | 69, 70
+climate-change | 70
+predator-control | 71
+disease-culls | 72, 73, 83, 89
+stray-dogs | 74
+introduced-animals | 75

@@ -1,0 +1,92 @@
+1 | FAO Livestock Hub | https://livestock.fao.org/
+2 | WOAH · Slaughter of animals | https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_slaughter.htm
+3 | Better protection for laying hens and broilers | European Parliament Research | https://research.europarl.europa.eu/EPRS_BRI%282026%29797027
+4 | Welfare of ducks, geese and quail on farm | https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7992
+5 | EFSA · Welfare of calves | https://doi.org/10.2903/j.efsa.2023.7896
+6 | FAO · Uses and values of animal genetic resources | https://www.fao.org/fileadmin/user_upload/animal_genetics/docs/Third_report/Part1Section_UsesValues.pdf#page=3
+7 | Male chick culling | Think Tank | European Parliament | https://www.europarl.europa.eu/thinktank/en/document/EPRS_ATA%282022%29739246
+8 | World wildlife crime report 2024 :: trafficking in protected species | https://digitallibrary.un.org/record/4047217?ln=en
+9 | Chains of Commerce: A Comprehensive Review of Animal Welfare Impacts in the International Wildlife Trade | https://www.mdpi.com/2076-2615/15/7/971
+10 | Vietnam | World Animal Protection | https://api.worldanimalprotection.org/country/vietnam
+11 | Auliya et al. · International trade in frogs’ legs | https://cites.org/sites/default/files/common/docs/meeting_info/amphibians/2023_Auliya%20etal_uncertainties-in-frogs-legs-trade_NatCons.pdf#page=7
+12 | Cayman Islands Government · Cayman Turtle Centre ownership agreement | https://gov.ky/documents/35692/0/2026-27%2BOwnership%2BAgreements.pdf/1d2fa4c4-f509-5cb0-16aa-2353707536a2?t=1764047717080#page=400
+13 | Home | Insects for food and feed | Food and Agriculture Organization of the United Nations | https://www.fao.org/edible-insects/en
+14 | The Assessment Report on Pollinators, Pollination and Food Production | IPBES secretariat | https://www.ipbes.net/document-library-catalogue/assessment-report-pollinators-pollination-and-food-production
+15 | Welfare and Management of Civets in Civet Coffee Tourism Plantations. | https://pubmed.ncbi.nlm.nih.gov/37853780/
+16 | Zulkefle et al. · Edible bird’s nest production | https://doi.org/10.1155/2024/5608357
+17 | FAO · The State of World Fisheries and Aquaculture | https://www.fao.org/publications/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture/en
+18 | Fishing Gear: Dredges | NOAA Fisheries | https://www.fisheries.noaa.gov/national/bycatch/fishing-gear-dredges
+19 | Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans | https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans
+20 | NACA · Aquaculture species profiles | https://enaca.org/species
+21 | Shark and ray trade: why sharks are threatened | TRAFFIC | https://www.traffic.org/what-we-do/species-and-landscapes/sharks-and-rays/
+22 | Insects for Feed | Home | Insects for food and feed | Food and Agriculture Organization of the United Nations | https://www.fao.org/edible-insects/home/insects-for-feed/en
+23 | Management and Husbandry of Reptiles - Exotic and Laboratory Animals - Merck Veterinary Manual | https://www.merckvetmanual.com/exotic-and-laboratory-animals/reptiles/management-and-husbandry-of-reptiles?mredirectid=71&ruleredirectid=477
+24 | NOAA Fisheries · Catch and release fishing | https://www.fisheries.noaa.gov/national/resources-fishing/catch-and-release-fishing-best-practices
+25 | Whaling | https://iwc.int/management-and-conservation/whaling
+26 | Standing Committee on Fisheries and Oceans (FOPO) | https://www.dfo-mpo.gc.ca/transparency-transparence/briefing-breffage/2026/budget-implementation-act-loi-execution-budgetaire-eng.html
+27 | CITES Trade: A SnapshotThe CITES Secretariat, in collaboration | https://cites.org/sites/default/files/common/docs/CITES-trade-snapshot-eng.pdf#page=2
+28 | Farming & the Crocodile Industry – IUCNCSG.org | https://iucncsg.org/executives-thematic-groups/industry-trade/farming-the-crocodile-industry/
+29 | CITES Trade Database | https://trade.cites.org/
+30 | EFSA · Welfare of animals kept for fur | https://www.efsa.europa.eu/en/plain-language-summary/welfare-american-mink-red-and-arctic-foxes-raccoon-dog-and-chinchilla-kept
+31 | Idaho Fish and Game · Trapping and furbearers | https://idfg.idaho.gov/trap
+32 | EFSA · Feather collection from live geese | https://pmc.ncbi.nlm.nih.gov/articles/PMC13129921/
+33 | FAO · Silk reeling | https://www.fao.org/4/y4351e/y4351e0d.htm
+34 | Pearl Oyster Farming and Pearl Culture | https://www.fao.org/4/ab726e/ab726e11.htm
+35 | Regulatory Status of Color Additives | https://hfpappexternal.fda.gov/scripts/Fdcc/index.cfm?id=Carmine&set=ColorAdditives
+36 | RSPCA Australia · Sheep mulesing | https://www.rspca.org.au/key-issues/sheep-mulesing/
+37 | Ísteka · Blood from farms | https://isteka.is/manufacture/manufacture/blood-from-farms/
+38 | Junta de Salto · Resolución N.º 287/2024 | https://juntadesalto.gub.uy/2024/08/resolucion-n-287-2024/
+39 | Animals Asia · Ending bear bile farming in Vietnam | https://www.animalsasia.org/our-work/ending-bear-bile-farming-vietnam/
+40 | Feral pharmaceuticalization—Biomedical uses of animal life in light of the global donkey hide trade | https://pmc.ncbi.nlm.nih.gov/articles/PMC9823251/
+41 | Seahorse trade: why seahorses are threatened | TRAFFIC | https://www.traffic.org/what-we-do/species-and-landscapes/seahorses/
+42 | CFR e USDA · Caglio e gelatina | https://www.law.cornell.edu/cfr/text/21/184.1685
+42 | USDA APHIS · Gelatin certificate | https://www.aphis.usda.gov/sites/default/files/in-gel-bs-cert.pdf
+43 | Control of Neglected Tropical Diseases | https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/
+44 | Of Bacteria and Bad Actors | FDA | https://www.fda.gov/about-fda/regulatory-news-stories-and-features/bacteria-and-bad-actors
+45 | Statistics and non-technical project summaries | https://environment.ec.europa.eu/topics/chemicals/animals-science/statistics-and-non-technical-project-summaries_en
+46 | Xenotransplantation | FDA | https://www.fda.gov/vaccines-blood-biologics/xenotransplantation
+47 | Responsible Travel Companies Pledged to Protect Wildlife | https://www.worldanimalprotection.org/our-campaigns/wildlife/commercial-exploitation/travel-tourism/wildlife-friendly-pledge/
+48 | Tourist mauled by tiger during Thailand selfie incident | https://www.worldanimalprotection.org/latest/news/tourist-mauled-by-tiger-in-thailand/
+49 | Unveiling welfare concerns in Japanese exotic animal cafes | https://pmc.ncbi.nlm.nih.gov/articles/PMC12712171/
+50 | Spain | World Animal Protection | https://api.worldanimalprotection.org/country/spain
+51 | Calgary Stampede · Tie-down roping | https://www.calgarystampede.com/stampede/rodeo/tie-down-roping
+52 | RSPCA Australia · Greyhound racing | https://www.rspca.org.au/key-issues/greyhound-racing/
+53 | Discipline | FEI.org | https://www.fei.org/DISCIPLINES
+54 | Fighting | ASPCA | https://www.aspca.org/about-us/aspca-policy-and-position-statements/fighting
+55 | REPORTS | SMACC | https://www.endcrueltyonline.com/reports
+56 | Iditarod · 2026 race rules | https://cloud.iditarod.com/wp-content/uploads/2025/06/2026-Iditarod-Race-Rules.pdf
+57 | Humane World for Animals · 2024 Gadhimai festival | https://www.humaneworld.org/en/news/mass-beheading-hundreds-thousands
+58 | WOAH · Welfare of working equids | https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_aw_working_equids.htm
+59 | Farhat et al. · Working donkeys in Egyptian brick kilns | https://pmc.ncbi.nlm.nih.gov/articles/PMC7552282/
+60 | WOAH · Animal welfare during transport | https://www.woah.org/en/statement-on-animal-welfare-during-transport/
+61 | Marine Mammal Program - NIWC Pacific | https://www.niwcpacific.navy.mil/About/Departments/Intelligence-Surveillance-and-Reconnaissance/Marine-Mammal-Program/trk/public_post_comment-text/
+62 | UK Parliament · Contribution of animals to the Armed Forces | https://edm.parliament.uk/early-day-motion/62723/contribution-of-animals-to-the-armed-forces
+63 | Barred From Love | Puppies | Hallmarks of Cruelty | ASPCA | https://www.aspca.org/barred-from-love/puppy-mills-101/hallmarks-cruel-breeding
+64 | Brachycephalic dog breeding - Australian Veterinary Association | https://www.ava.com.au/policy/brachycephalic-dog-breeding
+65 | From ocean to aquarium: the global trade in marine ornamental species | https://wedocs.unep.org/items/3331a4f0-bab3-41f4-8bab-0ab1050fe0be
+66 | Cecil the lion died 10 years ago. The killing didn't. | Humane World for Animals | https://www.humaneworld.org/en/news/cecil-died-10-years-ago
+67 | Shooting fish in a barrel: U.S. canned hunting industry offers 'menus' of rare animals for a thrill kill | Humane World for Animals | https://www.humaneworld.org/en/blog/shooting-fish-barrel-us-canned-hunting
+67 | Humane World for Animals · African lion fact sheet | https://www.humaneworld.org/sites/default/files/uploads/2021/06/African-lion-factsheet.pdf
+68 | Understanding Bycatch | NOAA Fisheries | https://cd2-www.fisheries.noaa.gov/insight/understanding-bycatch
+69 | Wildlife Entanglement and Ghost Fishing | Marine Debris Program | https://marinedebris.noaa.gov/why-marine-debris-problem/wildlife-entanglement-and-ghost-fishing
+70 | Media Release: Nature’s Dangerous Decline ‘Unprecedented’; Species Extinction Rates ‘Accelerating’ | IPBES secretariat | https://www.ipbes.net/news/Media-Release-Global-Assessment
+71 | Program Data Reports | Animal and Plant Health Inspection Service | https://www.aphis.usda.gov/wildlife-services/publications/pdr
+72 | WOAH calls for heightened vigilance as reported avian influenza outbreaks rise - WOAH - World Organisation for Animal Health | https://www.woah.org/en/woah-calls-for-heightened-vigilance-as-reported-avian-influenza-outbreaks-rise/
+73 | WOAH · Killing of animals for disease control purposes | https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_aw_killing.htm
+74 | WOAH · Dog population management | https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_aw_stray_dog.htm
+75 | New Zealand Department of Conservation · Why we use 1080 | https://www.doc.govt.nz/nature/pests-and-threats/methods-of-control/1080/why-we-use-1080/
+76 | Animals Asia · Celeste | https://www.animalsasia.org/our-work/bear-sanctuaries/meet-the-bears/celeste/
+77 | Lewis-Whelan et al. · Civet coffee plantations in Bali | https://doi.org/10.1080/10888705.2023.2270414
+78 | Cayman Islands Parliament · Cayman Turtle Centre annual report | https://parliament.ky/wp-content/uploads/2024/12/CTCEC-Annual-Report-for-the-Year-ended-31st-December-2021.pdf#page=7
+79 | CITES · Sturgeons, paddlefish and caviar trade | https://cites.org/sites/default/files/eng/com/sc/74/E-SC74-48.pdf#page=7
+80 | FDA · Endotoxin testing guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pyrogen-and-endotoxins-testing-questions-and-answers
+81 | SeaWorld San Diego · Orca, dolphin and sea lion presentations | https://seaworld.com/san-diego/events/summer-spectacular/animal-experiences/
+82 | Defra · Wild animals in travelling circuses in England | https://www.gov.uk/guidance/travelling-circuses-wild-animal-performance-and-exhibition
+83 | WOAH · African swine fever | https://www.woah.org/en/disease/african-swine-fever/
+84 | European Union · Directive on animals used for scientific purposes | https://eur-lex.europa.eu/eli/dir/2010/63/oj
+85 | Boletín Oficial del Estado · Reglamento de Espectáculos Taurinos | https://www.boe.es/buscar/pdf/1996/BOE-A-1996-4945-consolidado.pdf#page=39
+86 | Study of dissection in American biology classrooms | https://pubmed.ncbi.nlm.nih.gov/35594405/
+87 | FAO · Harvesting textile animal fibres | https://www.fao.org/4/v9384E/v9384e05.htm
+88 | Fisheries and Oceans Canada · Atlantic seal management plan | https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/40433304.pdf#page=18
+89 | USDA APHIS · African swine fever response plan | https://www.aphis.usda.gov/sites/default/files/asf-responseplan.pdf#page=30
+90 | FAO · Livestock biotechnology | https://www.fao.org/biotechnology/topics/livestock/en

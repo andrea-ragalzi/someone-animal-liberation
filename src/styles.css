@@ -273,6 +273,19 @@ h3 { text-wrap: balance; }
 .page-intro p { max-width: var(--measure); margin-top: var(--space-xs); color: var(--fg-2); }
 .page-body { padding-block: var(--space-l) var(--space-xl); min-height: 36vh; }
 
+/* CSS placeholders keep the reading layout in place during loading. */
+.loading-block, .photo-loading {
+  background-color: color-mix(in srgb, var(--fg) 10%, var(--bg));
+}
+.page-loading, .search-loading { display: none; }
+.js:not(.client-unavailable) :is(.page-loading, .search-loading:not([hidden])) { display: block; }
+.loading-block { display: block; border-radius: var(--radius-s); }
+.page-loading .wrap { display: block; }
+.loading-title { width: min(80%, 12ch); height: calc(var(--leading-tight) * var(--step-4)); font: 350 var(--step-4)/var(--leading-tight) var(--font-display); }
+.loading-line { width: min(100%, 56ch); height: .85rem; margin-block-end: var(--space-s); }
+.loading-line:nth-child(2) { width: min(90%, 49ch); }
+.loading-line:nth-child(3) { width: min(65%, 35ch); }
+
 /* Horizon progress line for long reading. */
 .progress { position: fixed; inset: 0 0 auto; z-index: 45; height: 3px; pointer-events: none; }
 .progress span { display: block; height: 100%; background: var(--green-deep); transform: scaleX(0); transform-origin: 0 50%; box-shadow: 0 0 0 1px rgb(244 243 237 / .6); }
@@ -502,6 +515,9 @@ h3 { text-wrap: balance; }
 .credits-grid figcaption a:first-child { color: var(--ink); font-weight: 700; }
 .search-guide { max-width: var(--measure); }
 .search-guide label { font-weight: 750; }
+.loading-label { display: grid; align-items: center; min-height: calc(var(--step-0) * var(--leading-body)); }
+.loading-label .loading-block { width: 9rem; height: .75rem; }
+.loading-field.field { background: var(--ivory-shade); border-color: transparent; }
 .search-results { margin-top: var(--space-s); }
 .search-results li { border-top: 1px solid var(--rule); padding-block: .6rem; }
 .search-results a { font-weight: 700; }
@@ -605,4 +621,64 @@ h3 { text-wrap: balance; }
   .reading { font-size: 11pt; }
   h1 { font-size: 29pt; }
   h2 { break-after: avoid; }
+}
+
+/* The story leads into an index of cases, with sources and links inside each disclosure. */
+.home-animal-use { margin-block: var(--space-s) var(--space-m); }
+.home-animal-use a { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 750; }
+
+.animal-use .opening-inner { padding-block: var(--space-m); }
+.animal-use-story { max-width: 62ch; margin-top: var(--space-m); color: var(--fg-2); }
+.animal-use-story h2 { color: var(--fg); font-size: var(--step-1); margin-bottom: var(--space-xs); }
+.animal-use-credit { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--step--1); }
+.animal-use-layout { padding-block: var(--space-m) var(--space-xl); }
+.animal-use-directory > p { max-width: 66ch; margin-top: var(--space-xs); }
+.animal-use-filter { max-width: 40rem; margin-block: var(--space-m) var(--space-xs); }
+.animal-use-filter label, .animal-case-source-label { font-weight: 750; }
+.animal-use-filter p { color: var(--fg-2); font-size: var(--step--1); }
+.animal-use-filter .filter-status:empty { min-height: 0; margin: 0; }
+.animal-use-search-row { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-xs); }
+.animal-use-search-row input { flex: 1 1 13rem; }
+#case-search-hint { margin-top: var(--space-2xs); }
+.animal-use .button { border: 1px solid var(--rule-strong); min-height: 44px; }
+.animal-use .button:hover { border-color: var(--ink); background: var(--ivory-shade); }
+
+.animal-use-categories { margin-top: var(--space-s); }
+.animal-use-categories ul { display: grid; column-gap: var(--space-m); }
+.animal-use-categories a { display: flex; align-items: center; min-height: 44px; padding-block: .45rem; border-bottom: 1px solid var(--rule); color: var(--link); font-weight: 650; }
+.animal-use-context { margin-block: var(--space-l); max-width: 66ch; }
+.animal-use-question { font: 380 var(--step-1)/1.44 var(--font-display); color: var(--link); }
+
+.animal-use-area { margin-block: var(--space-l); }
+.animal-use-area h2 { font-size: var(--step-2); margin-bottom: var(--space-xs); }
+.animal-use-directory h2 { font-size: var(--step-2); }
+.animal-use-subarea h3 { font-weight: 750; margin-block: var(--space-s) var(--space-xs); }
+.animal-use-evidence { color: var(--fg-2); font-size: var(--step--1); max-width: 66ch; }
+.animal-case { border-top: 1px solid var(--rule); }
+.animal-case:last-of-type { border-bottom: 1px solid var(--rule); }
+.animal-case summary { cursor: pointer; min-height: 44px; padding: .8rem .35rem; }
+.animal-case summary::marker { color: var(--link); }
+.animal-case summary:hover .animal-case-title { text-decoration: underline; }
+.animal-case-title { font-weight: 750; }
+.animal-case-species { display: block; color: var(--fg-2); font-size: var(--step--1); margin-inline-start: 1.15rem; }
+.animal-case-body { padding: .15rem var(--space-s) var(--space-s) 1.5rem; max-width: 68ch; }
+.animal-case-body > p:first-child { margin-block-start: 0; }
+.animal-case-question { font-family: var(--font-display); font-size: var(--step-1); color: var(--link); }
+.animal-case .animal-case-sources { margin-top: .2rem; }
+.animal-case-sources a { overflow-wrap: anywhere; }
+.animal-case-links { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2xs) var(--space-s); }
+.animal-case-links > a, .animal-use-back { display: inline-flex; align-items: center; min-height: 44px; }
+.animal-case-body .animal-case-status:empty { margin: 0; }
+.animal-case:target { background: var(--ivory-shade); box-shadow: inset 0 2px var(--green-deep); }
+
+@media (min-width: 42rem) {
+  .animal-use-categories ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .animal-use-results { max-width: 52rem; }
+}
+
+@media (min-width: 64rem) {
+  .animal-use-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr); gap: var(--space-l); align-items: start; }
+  .animal-use-context { margin-block: 0; padding-inline-start: var(--space-m); border-inline-start: 1px solid var(--rule); }
+  .animal-use-results { grid-column: 1 / -1; }
+  .animal-use-area:first-child { margin-top: 0; }
 }

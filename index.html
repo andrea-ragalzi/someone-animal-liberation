@@ -16,7 +16,16 @@
   <link rel="manifest" href="/site.webmanifest" />
 </head>
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <main class="page-loading" aria-hidden="true">
+      <header class="page-intro"><span class="wrap"><span class="loading-block loading-title"></span></span></header>
+      <section class="wrap page-body">
+        <span class="loading-block loading-line"></span>
+        <span class="loading-block loading-line"></span>
+        <span class="loading-block loading-line"></span>
+      </section>
+    </main>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

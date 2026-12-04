@@ -1,5 +1,6 @@
 import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
+import { animalUseCopy } from '../i18n/animalUse'
 import { actShortcuts, readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
@@ -39,6 +40,7 @@ export function Home() {
       </div>
       <div className="wrap hero-body">
         <ReaderLinks />
+        <p className="home-animal-use"><a href={href(language, 'animal-use')}>{animalUseCopy[language].homeLink}</a></p>
         <div className="prose hero-history" id="history"><Markdown>{homeSection('history').markdown}</Markdown></div>
       </div>
     </section>

@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from 'react'
+import { useEffect, type ComponentType, type ReactNode } from 'react'
 import { Route, Routes, useParams } from 'react-router-dom'
 import { LanguageContext } from './components/Context'
 import { NotFound } from './components/Intro'
@@ -16,7 +16,7 @@ function Redirect({ language, destination }: { language: Language; destination: 
   return <p className="wrap page-body"><a className="button primary" href={link}>{t(language, 'redirect')}</a></p>
 }
 
-function LocalizedPage() {
+function LocalizedPage({ AnimalUsePage }: { AnimalUsePage?: ComponentType }) {
   const { language, '*': tail = '' } = useParams()
   const lang = languages.find(code => code === language) ?? 'en'
   const path = tail.replace(/\/$/, '')
@@ -37,6 +37,7 @@ function LocalizedPage() {
     case 'watch':
     case 'companions':
     case 'about': page = <JourneyPage page={route} />; break
+    case 'animal-use': page = AnimalUsePage ? <AnimalUsePage /> : <NotFound />; break
     case 'resources': page = <SourcesPage />; break
     case 'credits': page = <CreditsPage />; break
     case 'search': page = <SearchPage />; break
@@ -48,9 +49,9 @@ function LocalizedPage() {
   </LanguageContext.Provider>
 }
 
-export default function App() {
+export default function App({ AnimalUsePage }: { AnimalUsePage?: ComponentType }) {
   return <Routes>
-    <Route path="/" element={<LocalizedPage />} />
-    <Route path="/:language/*" element={<LocalizedPage />} />
+    <Route path="/" element={<LocalizedPage AnimalUsePage={AnimalUsePage} />} />
+    <Route path="/:language/*" element={<LocalizedPage AnimalUsePage={AnimalUsePage} />} />
   </Routes>
 }

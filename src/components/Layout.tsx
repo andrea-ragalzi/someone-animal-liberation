@@ -2,6 +2,7 @@ import { useSyncExternalStore, type ReactNode } from 'react'
 import { Search } from 'lucide-react'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
+import { animalUseCopy } from '../i18n/animalUse'
 import { t } from '../i18n/messages'
 import { formatDate, shareableFragment } from '../lib/core'
 import { journeys, languages } from '../types'
@@ -81,6 +82,7 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
           <a href={href(language, 'about')}>{editorial[language].about.title}</a>
           <a href={href(language, 'companions')}>{editorial[language].companions.title}</a>
           <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>
+          <a href={href(language, 'animal-use')}>{animalUseCopy[language].title}</a>
           <a href={href(language, 'resources')}>{t(language, 'resources')}</a>
           <a href={href(language, 'credits')}>{t(language, 'credits')}</a>
           <a href={repository}>{t(language, 'repository')}</a>

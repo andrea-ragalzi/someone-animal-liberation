@@ -73,6 +73,7 @@ const messages = {
   photoSheep: ['Close-up of a sheep in a field', 'Primo piano di una pecora in un campo', 'Primer plano de una oveja en el campo'],
   search: ['Search', 'Cerca', 'Buscar'],
   searchLabel: ['Search the guide', 'Cerca nella guida', 'Buscar en la guía'],
+  searchLoading: ['Loading search', 'Caricamento della ricerca', 'Cargando la búsqueda'],
   empty: ['No results', 'Nessun risultato', 'Sin resultados'],
   notFound: ['We couldn’t find this page.', 'Non abbiamo trovato questa pagina.', 'No se ha encontrado esta página.'],
   home: ['Back to home', 'Torna alla homepage', 'Volver al inicio'],

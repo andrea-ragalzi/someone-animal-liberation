@@ -83,7 +83,7 @@ try {
         .replace(/href="\/(mark\.svg|site\.webmanifest)"/g, (_, file: string) => `href="${base}${file}"`)
         .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, (_, prefix: string) => prefix + escape(description))
         .replace(/(<meta property="og:title" content=")[^"]*/, (_, prefix: string) => prefix + escape(title))
-        .replace('<div id="root"></div>', () => `<div id="root" data-rendered-path="${escape(base + current)}">${markup}</div>`)
+        .replace(/<div id="root">[\s\S]*?<\/main>\s*<\/div>/, () => `<div id="root" data-rendered-path="${escape(base + current)}">${markup}</div>`)
       const directory = path.join('dist', current)
       await mkdir(directory, { recursive: true })
       await writeFile(path.join(directory, 'index.html'), html)

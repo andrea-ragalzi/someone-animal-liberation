@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
 import { legacyRoutes } from '../data/legacy'
 import { routes } from '../data/navigation'
@@ -102,5 +103,31 @@ describe('editorial content', () => {
     expect(findEntries(catalog('es'), 'vitamina b12')[0]?.path).toBe('act#vitamin-b12')
     expect(findEntries(catalog('it'), 'coscienza').some(result => result.path === 'understand#sentience')).toBe(true)
     expect(findEntries(catalog('en'), 'qqqqq')).toEqual([])
+  })
+})
+
+describe('animal-use catalogue', () => {
+  it('publishes the same 108 stable case IDs, categories and source URLs in every edition', () => {
+    const master = animalUseCatalogue('it')
+    expect(master.map(area => area.entries.length)).toEqual([19, 17, 12, 9, 5, 14, 7, 7, 7, 11])
+    const ids = master.flatMap(area => area.entries.map(entry => entry.id))
+    expect(new Set(ids).size).toBe(108)
+    expect(catalogueSources.filter(source => Number(source.id) <= 75)).toHaveLength(77)
+    for (const language of languages) {
+      expect(metadata(language, 'animal-use').found).toBe(true)
+      expect(catalogueEditions[language].size).toBe(108)
+      const areas = animalUseCatalogue(language)
+      expect(areas.map(area => area.id)).toEqual(master.map(area => area.id))
+      const entries = areas.flatMap(area => area.entries)
+      expect(entries.map(entry => entry.id)).toEqual(ids)
+      expect(entries.map(entry => entry.sources.map(source => source.url)))
+        .toEqual(master.flatMap(area => area.entries.map(entry => entry.sources.map(source => source.url))))
+      for (const entry of entries) {
+        expect(entry.id).toMatch(/^case-[a-z]+(?:-[a-z]+)*$/)
+        for (const text of [entry.title, entry.animals, entry.description]) expect(text.trim()).not.toBe('')
+        expect(entry.sources.length).toBeGreaterThan(0)
+        for (const source of entry.sources) expect(new URL(source.url).protocol).toBe('https:')
+      }
+    }
   })
 })
