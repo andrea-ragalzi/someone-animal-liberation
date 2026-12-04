@@ -98,12 +98,5 @@ export const readerRoutes = [
   },
 ] as const satisfies readonly { destination: string; audience: Localized; action: Localized }[]
 
-// Short labels for the Act jump bar, keyed by stable section IDs.
-export const actShortcuts: Record<string, Localized> = {
-  'getting-started': ['What to do', 'Che cosa fare', 'Qué hacer'],
-  'vitamin-b12': ['B12 & nutrients', 'B12 e nutrienti', 'B12 y nutrientes'],
-  'this-week': messages.decisionBar,
-}
-
 export type Message = keyof typeof messages
 export const t = (language: Language, key: Message) => local(messages[key], language)

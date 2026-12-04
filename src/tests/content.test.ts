@@ -7,7 +7,7 @@ import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 5, understand: 31, act: 10, defend: 19, faq: 32, watch: 13, companions: 8, about: 4 }
+const sectionCounts = { home: 5, understand: 31, act: 14, defend: 19, faq: 32, watch: 13, companions: 8, about: 4 }
 const linksIn = (markdown: string) => [...markdown.matchAll(/\]\((\/[^)]+|#[^)]+)\)/g)].map(match => match[1])
 const citationsIn = (markdown: string) => [...markdown.matchAll(citationPattern)].map(match => match[1])
 

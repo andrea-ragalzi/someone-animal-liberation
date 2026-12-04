@@ -30,7 +30,7 @@ test('search shows a placeholder until the field is interactive', async ({ page 
     await expect(page.getByRole('heading', { name: 'Buscar' })).toBeVisible()
     await expect(page.getByRole('status').filter({ hasText: 'Cargando la búsqueda' })).toBeAttached()
     await expect(page.getByRole('searchbox')).toBeHidden()
-    await expect(page.getByRole('link', { name: 'Planifica la vitamina B12 desde el principio' })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Necesitas vitamina B12. Puedes obtenerla sin utilizar a los animales.' })).toBeVisible()
   } finally {
     releaseSearch()
   }
@@ -40,7 +40,7 @@ test('search shows a placeholder until the field is interactive', async ({ page 
   await expect(page.getByText('Cargando la búsqueda')).toBeHidden()
   await field.fill('vitamina b12')
   await field.press('ArrowDown')
-  await expect(page.getByRole('link', { name: 'Planifica la vitamina B12 desde el principio' })).toBeFocused()
+  await expect(page.getByRole('link', { name: 'Necesitas vitamina B12. Puedes obtenerla sin utilizar a los animales.' })).toBeFocused()
 
   await field.fill('qqqqq')
   await expect(page.getByRole('status')).toHaveText('Sin resultados')

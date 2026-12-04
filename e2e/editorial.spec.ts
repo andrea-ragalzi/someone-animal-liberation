@@ -24,17 +24,17 @@ test('a shared dairy chapter opens at the same section across languages', async 
   await expect(page.getByRole('heading', { name: 'El huevo y la gallina que lo pone' })).toBeFocused()
 })
 
-test('practical guidance and graphic evidence require an intentional reveal without scripts', async ({ browser, baseURL }) => {
+test('Act meals are readable and optional nutrition detail and graphic evidence can be revealed without scripts', async ({ browser, baseURL }) => {
   const page = await browser.newPage({ javaScriptEnabled: false, baseURL })
   try {
-    await page.goto('/en/act/#meals')
-    const recipe = page.getByText('Simmer oats', { exact: false })
-    await expect(page.getByText('Vitamin B12 needs a reliable plan.')).toBeVisible()
-    await expect(recipe).toBeHidden()
-    const meals = page.locator('summary').filter({ hasText: 'Affordable meals you can make again' })
-    await meals.focus()
+    await page.goto('/en/act/#recipes')
+    await expect(page.getByRole('heading', { name: 'Chickpea wrap' })).toBeVisible()
+    await expect(page.getByLabel('Maximum time')).toBeHidden()
+    const detail = page.locator('summary:has(#nutrition-details) + .prose')
+    await expect(detail).toBeHidden()
+    await page.locator('summary').filter({ hasText: 'Other nutrients and individual needs' }).focus()
     await page.keyboard.press('Enter')
-    await expect(recipe).toBeVisible()
+    await expect(detail).toBeVisible()
 
     await page.goto('/en/understand/#eggs')
     const warning = page.getByText('Graphic photograph of an injured hen', { exact: true })

@@ -1,7 +1,10 @@
+import { useEffect } from 'react'
+import { actNav } from '../data/act'
+import { GroceryList, MealGallery, RecipeFinder, SwapGuide } from '../components/ActTools'
 import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
 import { animalUseCopy } from '../i18n/animalUse'
-import { actShortcuts, readerRoutes, t } from '../i18n/messages'
+import { readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { journeys, local, type Journey } from '../types'
@@ -14,7 +17,7 @@ type ReadingPage = Exclude<EditorialPage, 'home'>
 // Chapters offered as direct entry points from the home path, for readers who know where they are going.
 const entryPoints: Record<Journey, string[]> = {
   understand: ['respect', 'welfare', 'necessity'],
-  act: ['getting-started', 'vitamin-b12'],
+  act: ['meals', 'groceries'],
   defend: ['people-pleasing', 'conversations', 'campaigns'],
 }
 
@@ -124,9 +127,11 @@ const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> =
 // Detailed or practical material the reader can open on demand.
 const optionalReadings = new Set([
   'aquatic-scale', 'ownership', 'consent-language', 'definition-history', 'evidence-details',
-  'nutrition-details', 'groceries', 'meals', 'shopping', 'beyond-the-kitchen', 'further-reading',
+  'nutrition-details', 'constraints',
 ])
-const primaryActSections = ['getting-started', 'vitamin-b12', 'this-week']
+const actTools: Record<string, React.ComponentType> = {
+  meals: MealGallery, recipes: RecipeFinder, groceries: GroceryList, alternatives: SwapGuide,
+}
 
 function ShareTools({ section }: { section: Section }) {
   const language = useLang()
@@ -184,6 +189,18 @@ const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pai
 const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', act: 'defend', companions: 'defend', about: 'understand' }
 
 export function JourneyPage({ page }: { page: ReadingPage }) {
+  // Prerendered pages are enhanced by main.tsx. The client fallback mounts the same guide in development.
+  useEffect(() => {
+    if (page !== 'act') return
+    let mounted = true
+    void Promise.all([import('../enhance'), import('../enhanceAct')]).then(([base, act]) => {
+      if (!mounted) return
+      base.enhance()
+      act.enhanceAct()
+    })
+    return () => { mounted = false }
+  }, [page])
+
   const language = useLang()
   const { title, intro, sections } = editorial[language][page]
   const contents = t(language, 'contents')
@@ -216,8 +233,8 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
 
     {page === 'act'
       ? <nav className="jump" aria-label={contents}>
-        <ul className="wrap">{chapters.filter(({ section }) => primaryActSections.includes(section.id)).map(({ section }) => <li key={section.id}>
-          <a href={`#${section.id}`}>{actShortcuts[section.id] ? local(actShortcuts[section.id], language) : section.title}</a>
+        <ul className="wrap">{Object.entries(actNav).map(([id, label]) => <li key={id}>
+          <a href={`#${id}`}>{local(label, language)}</a>
         </li>)}</ul>
       </nav>
       : <details className="section-index-mobile wrap">
@@ -232,15 +249,21 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </nav>}
       <article className={`reading page-${page}`} aria-label={title}>
         {intro && <div className="prose standfirst"><Markdown>{intro}</Markdown></div>}
+        {page === 'act' && <div className="act-quick-links">
+          {['meals', 'recipes', 'groceries', 'labels'].map(id => <a href={`#${id}`} key={id}>{local(actNav[id], language)}</a>)}
+        </div>}
         {page === 'faq' && <Filter label={t(language, 'filterFaq')} items=".page-faq > .reading-chapter" />}
         {chapters.map(({ section, subsections }) => {
+          const ActTool = page === 'act' ? actTools[section.id] : undefined
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))
           const subheadings = subsections.map(subsection => <ReadingSection key={subsection.id} section={subsection}
             shareable={page === 'defend' && speakers.length > 0} speakers={speakers} />)
           return <div className={`reading-chapter chapter-${section.id}`} key={section.id}>
-            {page === 'act' && section.id === 'groceries' &&
-              <p className="practical-reference-title">{t(language, 'optionalGuidance')}</p>}
             <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers}>
+              {page === 'act' && section.id === 'alternatives' && <Filter
+                label={local(['Find a replacement','Cerca un’alternativa','Busca una alternativa'], language)}
+                items=".act-swaps > div" />}
+              {ActTool && <ActTool />}
               {optionalReadings.has(section.id) && subheadings}
             </ReadingSection>
             {page === 'defend' && section.id === 'conversations' &&
@@ -251,13 +274,17 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </article>
     </div>
 
-    {(page === 'understand' || page === 'act' || page === 'defend') &&
+    {(page === 'understand' || page === 'defend') &&
       <div className="route-switcher"><div className="wrap"><ReaderLinks /></div></div>}
     {next && <div className="next-step">
       <a className="wrap next-link" href={href(language, next.id)}>
         <span className="next-label">{t(language, 'next')}</span>
         <span className="next-title">{next.title}</span>
-        <span className="next-summary">{next.markdown}</span>
+        <span className="next-summary">{page === 'act' ? local([
+          'Animals are still being exploited. Find out how to stand with them and challenge the system that uses them.',
+          'Gli animali continuano a essere sfruttati. Scopri come stare dalla loro parte e contrastare il sistema che li usa.',
+          'Los animales siguen siendo explotados. Descubre cómo ponerte de su lado y enfrentarte al sistema que los utiliza.',
+        ], language) : next.markdown}</span>
       </a>
     </div>}
   </div>
