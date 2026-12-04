@@ -112,7 +112,7 @@ Può servirti tempo per risolvere un problema pratico preciso. Non ti serve temp
 
 ## one-person | Una sola persona non può cambiare il mondo.
 
-Da sola non puoi chiudere un’industria, ma puoi smettere di finanziarla e lavorare con altri per cambiare molto di più. Le industrie rispondono alla domanda, e la domanda è fatta di decisioni individuali. Non vorresti che qualcuno continuasse a usarti perché non può fermare tutti gli altri. [Scegli un modo per difendere gli animali](/defend/#campaigns).
+Da sola non puoi chiudere un’industria, ma puoi smettere di finanziarla e lavorare con altri per cambiare molto di più. Le industrie rispondono alla domanda, e la domanda è fatta di decisioni individuali. Non vorresti che qualcuno continuasse a usarti perché non può fermare tutti gli altri. [Scegli un modo per difendere gli animali](/defend/#contribute).
 
 ## companions | Posso dare al mio cane o al mio gatto un’alimentazione vegana?
 
@@ -120,7 +120,7 @@ La questione etica è reale: nutrire un animale di solito significa pagare prodo
 
 ## passive-veganism | Sono vegan. Non basta?
 
-Essere vegan mette fine alla tua partecipazione. Non mette fine allo sfruttamento degli animali che sono ancora in quei sistemi. Rifiutarsi di partecipare e non intervenire sono cose moralmente diverse, e non ogni persona vegana che resta in silenzio è responsabile di ciò che accade loro. Ma se riconosci l’ingiustizia e hai qualche mezzo per contrastarla, hai delle ragioni per chiederti che cosa puoi fare. [Il veganismo non è il traguardo](/defend/#why-activism).
+Diventare vegan cambia ciò che sostieni. Gli animali che continuano a essere sfruttati dalle istituzioni hanno bisogno che qualcuno le cambi. [Perché agire insieme](/defend/#why-activism).
 
 ## social-pressure | La mia famiglia e i miei amici ci rimarrebbero male.
 
@@ -128,4 +128,4 @@ Il loro disagio è reale, e lo è anche la situazione degli animali. Solo una de
 
 ## defend-duty | Perché dovrei fare attivismo?
 
-Nessuno può fare tutto, e l’attivismo ha molte forme. Ma se fossi tu a essere sfruttato, vorresti più di persone che si fanno da parte in silenzio. Vorresti che qualcuno parlasse. Può voler dire una conversazione, una traduzione, mettere a disposizione le proprie competenze, una richiesta alla mensa o un turno in un rifugio. Scegli qualcosa che puoi sostenere nel tempo. [Trova un modo per partecipare](/defend/#campaigns).
+Scegli un impegno che puoi mantenere, da un turno al rifugio a una traduzione o un’ora di allestimento. [Trova un ruolo adatto a te](/defend/#contribute).

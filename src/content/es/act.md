@@ -17,7 +17,9 @@ Cuando puedas elegir, deja de pagar para que se utilice a los animales. Dar con 
 
 ## meals | Los mismos platos, con otros ingredientes
 
-Empieza por algo que ya cocines. Quédate con la salsa, los condimentos o la forma de cocinar que te gusta y cambia el ingrediente de origen animal.
+Conserva el condimento, la salsa o la manera de preparar un plato. Cambia el ingrediente de origen animal.
+
+**Ser vegano no significa comer a la perfección.** El veganismo es un compromiso ético. Hay sitio para pizza, hamburguesas, chocolate, comida preparada y recetas familiares. Come lo suficiente y asegúrate de contar con [una fuente fiable de B12](#vitamin-b12).
 
 ### meal-more | Más ideas para la mesa
 
@@ -60,16 +62,12 @@ Empieza por los pasillos que ya conoces. Escoge algunos ingredientes que puedas 
 
 ## shopping | Comer en compañía y fuera de casa
 
-- **Familia y fiestas.** «Me gustaría seguir cocinando contigo. ¿Podemos hacer las alubias con aceite? Yo llevo el plato principal». Conserva la costumbre compartida y acuerda el menú con tiempo.
-- **Pareja.** «¿Podemos elegir dos cenas que nos gusten y comprar juntos los ingredientes?» Acordad cómo repartir el trabajo y gestionar las compras por separado.
-- **Restaurantes y viajes.** Revisa el menú. «¿El arroz se cuece con caldo de carne? ¿Podrían preparar algo con legumbres y verduras?» Localiza una tienda de alimentación cercana y lleva una comida de reserva donde esté permitido. Si comes con compañeros de trabajo, pide con antelación una opción sustanciosa.
-- **Críticas y presión.** «Lo hago porque no quiero que se usen animales cuando hay otra manera. Si quieres, lo hablamos luego». Si un plato tiene importancia cultural, pregunta qué lo hace reconocible y prueba una versión con quien lo prepara.
+- **Familia, convivencia y citas.** Propón una comida que podáis compartir. Acordad quién compra, quién cocina y cómo usar la cocina. Ante un regalo, explica qué productos usas y pregunta si se puede cambiar.
+- **Restaurantes y comida para llevar.** Busca en [HappyCow](https://www.happycow.net/) y confirma qué puede preparar la cocina. «¿El arroz lleva caldo de carne? ¿Podría pedir arroz con alubias sin mantequilla?»
+- **Viajes y comidas de trabajo.** Localiza una tienda, comprueba los horarios y lleva una comida de reserva si está permitido. Pide con tiempo una opción completa a quien organiza.
+- **Presiones o críticas.** «Hago esto porque no quiero que se utilicen animales cuando hay otra forma. Si quieres, lo hablamos más tarde». Si el plato es una tradición, pregunta qué parte les importa conservar.
 
-- **Piso compartido y citas.** «¿Elegimos un sitio donde pueda pedir un plato completo?» En casa, acordad qué alimentos y espacios compartís y quién paga cada compra.
-- **Regalos.** «Gracias por pensar en mí. No uso cuero. ¿Podemos cambiarlo o dárselo a alguien que lo necesite?»
-- **De viaje o con poca oferta.** Guarda algunos sitios de [HappyCow](https://www.happycow.net/), comprueba los horarios y lleva algo que llene si puedes. «¿Pueden preparar el arroz y los frijoles sin mantequilla, queso ni caldo de carne?» Si dependes de otras personas para comer, pide con tiempo una opción completa.
-
-Si el comedor no ofrece un plato vegano, pídelo hoy y lleva un wrap de garbanzos mañana. Un plan específico puede ayudarte a llevar la decisión a la práctica. [PIANI] [PIANI-CIBO]
+Si mañana el comedor no tiene un plato adecuado, habla hoy con quien prepara el menú y lleva un bocadillo de hummus. Un plan concreto puede ayudarte a cumplir lo que te has propuesto. [PIANI] [PIANI-CIBO]
 
 ## constraints | Cuando la salud, el dinero o el acceso limitan tus opciones
 
@@ -92,7 +90,6 @@ Los obstáculos reales merecen soluciones reales. No anulan la decisión: determ
 - **Animales a tu cargo.** Un animal que convive contigo necesita cuidados acordes con su especie y su salud. Adopta en lugar de comprar. La alimentación de los animales con los que vives plantea sus propias cuestiones éticas, que se tratan en [tu gato es alguien](/companions/).
 
 - **Santuarios y rescate.** Apoya lugares que ponen por delante las necesidades de los animales y les permiten apartarse de las visitas. Conoce el trabajo de [Fundación Santuario Gaia](https://fundacionsantuariogaia.org/). Cuidar a quienes dependen de nosotros supone atender sus necesidades sin criarlos para venderlos o exhibirlos.
-- **Alimentación de los animales a tu cargo.** Ten en cuenta a quienes dependen de ti y a los animales utilizados para elaborar su comida. Perros y gatos tienen necesidades distintas. La evidencia sobre los efectos de las dietas vegetales sigue siendo limitada, sobre todo en gatos. Antes de cambiar su dieta, habla con un profesional veterinario especializado en nutrición, elige un alimento completo adecuado a su especie y edad y acuerda un seguimiento. Evita las dietas caseras improvisadas. [La British Veterinary Association desaconseja actualmente las dietas veganas para gatos.](https://www.bva.co.uk/pet-owners-and-breeders/advice-for-pet-owners/pet-food-diets/what-should-i-feed-my-cat/) [Revisión sistemática veterinaria](https://pubmed.ncbi.nlm.nih.gov/36669053/).
 
 ## further-reading | Dónde pedir ayuda
 

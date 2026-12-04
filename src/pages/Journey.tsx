@@ -3,29 +3,20 @@ import { actNav } from '../data/act'
 import { GroceryList, MealGallery, RecipeFinder, SwapGuide } from '../components/ActTools'
 import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
-import { animalUseCopy } from '../i18n/animalUse'
 import { readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
-import { journeys, local, type Journey } from '../types'
+import { local, type Journey } from '../types'
 import { editorialUpdated } from '../data/site'
 import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
-type ReadingPage = Exclude<EditorialPage, 'home'>
-
-// Chapters offered as direct entry points from the home path, for readers who know where they are going.
-const entryPoints: Record<Journey, string[]> = {
-  understand: ['respect', 'welfare', 'necessity'],
-  act: ['meals', 'groceries'],
-  defend: ['people-pleasing', 'conversations', 'campaigns'],
-}
+type ReadingPage = Exclude<EditorialPage, 'home' | 'directory'>
 
 export function Home() {
   const language = useLang()
   const { title, intro, sections } = editorial[language].home
-  const homeSection = (id: string) => sections.find(section => section.id === id)!
-  const watch = homeSection('watch')
+  const watch = sections.find(section => section.id === 'watch')!
 
   return <>
     <section className="hero" aria-labelledby="home-title">
@@ -38,13 +29,15 @@ export function Home() {
           </figcaption>
         </figure>
         <div className="wrap hero-heading">
-          <h1 id="home-title" className="hero-title">{title}</h1>
+          <h1 id="home-title" className="hero-title"><span className="sr-only">Someone. </span>{title}</h1>
+          <p className="hero-tagline">{t(language, 'tagline')}</p>
         </div>
       </div>
       <div className="wrap hero-body">
         <ReaderLinks />
-        <p className="home-animal-use"><a href={href(language, 'animal-use')}>{animalUseCopy[language].homeLink}</a></p>
-        <div className="prose hero-history" id="history"><Markdown>{homeSection('history').markdown}</Markdown></div>
+        <p id="history" className="moved-chapter"><a href={href(language, 'defend#collective-change')}>
+          {editorial[language].defend.sections.find(section => section.id === 'collective-change')!.title}
+        </a></p>
       </div>
     </section>
 
@@ -61,34 +54,9 @@ export function Home() {
       </div>
     </section>
 
-    <section className="path" aria-labelledby="path-title">
-      <div className="wrap">
-        <h2 id="path-title" className="path-title">{t(language, 'pathTitle')}</h2>
-        <ol className="path-steps" id="journeys">
-          {journeys.map(id => {
-            const section = homeSection(id)
-            const chapters = entryPoints[id].map(chapter => editorial[language][id].sections.find(entry => entry.id === chapter)!)
-            const photo: PhotoId | undefined = id === 'act' ? 'goats' : id === 'defend' ? 'herd' : undefined
-            return <li key={id} className={`step step-${id}`}>
-              <div className="step-body">
-                <h3><a href={href(language, id)}>{section.title}</a></h3>
-                <div className="prose step-summary"><Markdown>{section.markdown}</Markdown></div>
-                <ul className="step-links">
-                  {chapters.map(chapter => <li key={chapter.id}><a href={href(language, `${id}#${chapter.id}`)}>{chapter.title}</a></li>)}
-                </ul>
-              </div>
-              {photo && <figure className="step-photo">
-                <Picture id={photo} sizes="(min-width: 64rem) 40vw, 100vw" />
-                <figcaption><PhotoCredit id={photo} /></figcaption>
-              </figure>}
-            </li>
-          })}
-        </ol>
-      </div>
-    </section>
-
     <section className="closing" aria-labelledby="closing-title">
       <div className="wrap closing-inner">
+        <p className="closing-commitment">{t(language, 'pathTitle')}</p>
         <h2 id="closing-title" className="closing-title">{watch.title}</h2>
         <div className="prose closing-watch"><Markdown>{watch.markdown}</Markdown></div>
       </div>
@@ -99,11 +67,12 @@ export function Home() {
 function ReaderLinks() {
   const language = useLang()
   return <nav className="reader-routes" aria-label={t(language, 'readerRoutes')}>
-    <ul>
+    <ul id="journeys">
       {readerRoutes.map(({ destination, audience, action }) => <li key={destination}>
         <a href={href(language, destination)}>
+          <span className="reader-destination">{editorial[language].home.sections.find(section => section.id === destination)!.title}</span>
           <span className="reader-audience">{local(audience, language)}</span>
-          <span>{local(action, language)}</span>
+          <span className="reader-question">{local(action, language)}</span>
         </a>
       </li>)}
     </ul>
@@ -127,7 +96,8 @@ const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> =
 // Detailed or practical material the reader can open on demand.
 const optionalReadings = new Set([
   'aquatic-scale', 'ownership', 'consent-language', 'definition-history', 'evidence-details',
-  'nutrition-details', 'constraints',
+  'nutrition-details', 'constraints', 'meal-more',
+  'public-action', 'animal-care', 'campaigns-local', 'media-work', 'skilled-work', 'sustain-team',
 ])
 const actTools: Record<string, React.ComponentType> = {
   meals: MealGallery, recipes: RecipeFinder, groceries: GroceryList, alternatives: SwapGuide,
@@ -191,13 +161,9 @@ const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'un
 export function JourneyPage({ page }: { page: ReadingPage }) {
   // Prerendered pages are enhanced by main.tsx. The client fallback mounts the same guide in development.
   useEffect(() => {
-    if (page !== 'act') return
     let mounted = true
-    void Promise.all([import('../enhance'), import('../enhanceAct')]).then(([base, act]) => {
-      if (!mounted) return
-      base.enhance()
-      act.enhanceAct()
-    })
+    void import('../enhance').then(({ enhance }) => { if (mounted) enhance() })
+    if (page === 'act') void import('../enhanceAct').then(({ enhanceAct }) => { if (mounted) enhanceAct() })
     return () => { mounted = false }
   }, [page])
 
@@ -214,7 +180,9 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
     {subsections.length > 0 && <ul>{subsections.map(subsection => <li key={subsection.id}><SectionLink section={subsection} /></li>)}</ul>}
   </li>)}</ul>
   const photo = openings[page]
-  const longRead = page === 'understand' || page === 'defend' || page === 'faq' || page === 'companions'
+  const longRead = page === 'understand' || page === 'defend' || page === 'tools' || page === 'faq' || page === 'companions'
+  const moved = page === 'defend' ? editorial[language].tools.sections.filter(section =>
+    section.level === 3 || ['conversations', 'flowchart', 'campaigns', 'sustainability', 'follow-up'].includes(section.id)) : []
   const next = editorial[language].home.sections.find(section => section.id === nextPage[page])
 
   return <div className={`journey journey-${page}`}
@@ -227,6 +195,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </figure>}
       <div className="wrap opening-inner">
         <h1>{title}</h1>
+        {page === 'defend' && <a className="button primary defend-cta" href={href(language, 'directory')}>{t(language, 'directoryAction')}</a>}
         {page === 'about' && <p className="opening-meta">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>}
       </div>
     </header>
@@ -248,6 +217,9 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
         {sectionLinks}
       </nav>}
       <article className={`reading page-${page}`} aria-label={title}>
+        {moved.map(section => <p key={section.id} id={section.id} className="moved-chapter">
+          <a href={href(language, `tools#${section.id}`)}>{section.title} · {t(language, 'activistTools')}</a>
+        </p>)}
         {intro && <div className="prose standfirst"><Markdown>{intro}</Markdown></div>}
         {page === 'act' && <div className="act-quick-links">
           {['meals', 'recipes', 'groceries', 'labels'].map(id => <a href={`#${id}`} key={id}>{local(actNav[id], language)}</a>)}
@@ -257,25 +229,25 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
           const ActTool = page === 'act' ? actTools[section.id] : undefined
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))
           const subheadings = subsections.map(subsection => <ReadingSection key={subsection.id} section={subsection}
-            shareable={page === 'defend' && speakers.length > 0} speakers={speakers} />)
+            shareable={page === 'tools' && speakers.length > 0} speakers={speakers} />)
           return <div className={`reading-chapter chapter-${section.id}`} key={section.id}>
             <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers}>
               {page === 'act' && section.id === 'alternatives' && <Filter
                 label={local(['Find a replacement','Cerca un’alternativa','Busca una alternativa'], language)}
                 items=".act-swaps > div" />}
               {ActTool && <ActTool />}
+              {page === 'defend' && section.id === 'contribute' &&
+                <DocumentaryPhoto id="cube-outreach" caption={t(language, 'photoCubeCaption')} />}
               {optionalReadings.has(section.id) && subheadings}
             </ReadingSection>
-            {page === 'defend' && section.id === 'conversations' &&
-              <Filter label={t(language, 'filterDefend')} items=".chapter-conversations > .reading-subsection" />}
+            {page === 'tools' && section.id === 'conversations' &&
+              <Filter label={t(language, 'filterTools')} items=".chapter-conversations > .reading-subsection" />}
             {!optionalReadings.has(section.id) && subheadings}
           </div>
         })}
       </article>
     </div>
 
-    {(page === 'understand' || page === 'defend') &&
-      <div className="route-switcher"><div className="wrap"><ReaderLinks /></div></div>}
     {next && <div className="next-step">
       <a className="wrap next-link" href={href(language, next.id)}>
         <span className="next-label">{t(language, 'next')}</span>

@@ -17,7 +17,9 @@ Choose to stop paying for animals to be used wherever you have a choice. Learnin
 
 ## meals | Same meals. Different choices.
 
-Start with a meal you already know. Keep the seasoning, the sauce or the way you cook it. Change the ingredient that came from an animal.
+Keep the seasoning, the sauce or the way you cook a dish. Change the ingredient that came from an animal.
+
+**Being vegan doesn’t mean eating perfectly.** Veganism is an ethical commitment. Pizza, burgers, chocolate, convenience food and family recipes can all fit. Eat enough and make [B12 a reliable routine](#vitamin-b12).
 
 ### meal-more | More familiar plates
 
@@ -60,16 +62,12 @@ Start in the aisles you already use. Pick a few things that go together and comp
 
 ## shopping | Eating with other people and away from home
 
-- **Family and holidays.** “I’d like to keep cooking with you. Could we make the beans with oil instead of butter? I’ll bring the main dish.” Keep the shared ritual and agree on the food early.
-- **Relationships.** “Can we plan two dinners we both like and buy the ingredients together?” Agree how to share the work and how to handle separate purchases.
-- **Restaurants and travel.** Check the menu first. “Is the rice cooked in meat stock? Is there a dish you could make with beans and vegetables?” Save a nearby grocery option and take a backup meal where permitted. At a work lunch, ask the organiser in advance for a substantial option.
-- **Criticism and pressure.** “I’m doing this because I don’t want animals used when there’s another way. We can talk later if you like.” When a dish carries cultural meaning, ask the cook what ingredients or techniques make it recognisable and try a version together.
+- **Family, housemates and dates.** Suggest a meal everyone can share. Agree on who shops, who cooks and how you’ll use the kitchen. For gifts, explain what you use and ask about an exchange if needed.
+- **Restaurants and takeaways.** Check [HappyCow](https://www.happycow.net/) and confirm what the kitchen can serve. “Is the rice cooked with meat stock? Could I have the beans and rice without butter?”
+- **Travel and work lunches.** Save a grocery option, check opening hours and bring a substantial backup where permitted. Ask the organizer early for a complete meal.
+- **Pressure or criticism.** “I’m doing this because I don’t want animals used when there’s another way. We can talk later if you like.” If the meal carries a tradition, ask how to keep what people value about it.
 
-- **Housemates and dates.** “Could we pick a place where I can get a full meal?” At home, agree on shared staples, kitchen space and which groceries each person pays for.
-- **Gifts.** “Thanks for thinking of me. I don’t use leather. Could we exchange it or give it to someone who needs it?”
-- **Travel and limited options.** Save a few places on [HappyCow](https://www.happycow.net/), check opening times and carry something substantial where permitted. “Could I have the rice and beans without butter, cheese or meat stock?” If someone else controls your meals, ask for a substantial option up front.
-
-If the canteen has no vegan main, ask the organiser today and pack a chickpea wrap for tomorrow. Making a specific plan can help you follow through. [PIANI] [PIANI-CIBO]
+If tomorrow’s canteen has no suitable main, ask the person who plans the menu today and pack a chickpea wrap. A specific plan can help you follow through. [PIANI] [PIANI-CIBO]
 
 ## constraints | When health, money or access limit your choices
 
@@ -92,7 +90,6 @@ Real constraints deserve real solutions. They do not cancel the decision; they s
 - **Animals in your care.** An animal who depends on you needs care suited to their species and health. Adopt rather than buy. Food for the animals you live with raises its own ethical questions, discussed in [your cat is someone](/companions/).
 
 - **Sanctuaries and rescue.** Support places that put residents’ care first and let them retreat from visitors. [The Global Federation of Animal Sanctuaries](https://sanctuaryfederation.org/find-a-sanctuary/) lists accredited or verified sites. Responsible care means meeting the needs of individuals who depend on us, without breeding, selling or displaying them for profit.
-- **Feeding animals in your care.** Consider both the individual who depends on you and the animals used in feed. Dogs and cats have different nutritional needs. Evidence on outcomes for plant-based diets remains limited, especially for cats. Discuss any change with a veterinarian with nutrition expertise, use a complete diet suited to the species and life stage, and agree on follow-up. Avoid improvised homemade diets. [The British Veterinary Association currently advises against vegan diets for cats.](https://www.bva.co.uk/pet-owners-and-breeders/advice-for-pet-owners/pet-food-diets/what-should-i-feed-my-cat/) [Veterinary systematic review](https://pubmed.ncbi.nlm.nih.gov/36669053/).
 
 ## further-reading | Help when you need it
 

@@ -26,23 +26,26 @@ encode() { # input filter name width [avif-crf] [webp-quality]
 }
 
 encode_documentary() {
-  local name width
+  local name width filter
   if [[ $# == 0 ]]; then
-    set -- hen-cage hen-dust dairy-barn calf-contact calf-bond tiger-cage tiger-wild bull-ring hen-injury elephant-ride elephant-herd turtle-net turtle-swim
+    set -- hen-cage hen-dust dairy-barn calf-contact calf-bond tiger-cage tiger-wild bull-ring hen-injury elephant-ride elephant-herd turtle-net turtle-swim cube-outreach
   fi
   for name in "$@"; do
-    encode "$src/$name.jpg" null "$name" 480 30 83
+    filter=null
+    # Keep masked participants central and remove bystanders at the edges.
+    if [[ $name == cube-outreach ]]; then filter='crop=2450:1850:405:570'; fi
+    encode "$src/$name.jpg" "$filter" "$name" 480 30 83
     case "$name" in
       tiger-cage) continue ;;
       hen-cage) width=900 ;;
       *) width=960 ;;
     esac
-    encode "$src/$name.jpg" null "$name" "$width" 30 83
+    encode "$src/$name.jpg" "$filter" "$name" "$width" 30 83
     if [[ $name == elephant-herd ]]; then encode "$src/$name.jpg" null "$name" 1600 32 78; fi
   done
 }
 
-# Keep documentary colour and framing as supplied.
+# Preserve documentary colour and the recorded event context.
 if [[ ${2:-} == --documentary-only ]]; then
   shift 2
   encode_documentary "$@"

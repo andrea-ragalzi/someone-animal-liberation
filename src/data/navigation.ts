@@ -27,11 +27,12 @@ export const photos = [
   { id: 'turtle-net', author: 'Doug Helton / NOAA', title: 'Sea turtle entangled in a ghost net', url: 'https://commons.wikimedia.org/wiki/File:Sea_turtle_entangled_in_a_ghost_net.jpg', license: 'Public domain (U.S. NOAA)', licenseUrl: 'https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA', alt: 'photoTurtleNet', width: 1344, height: 1792, widths: [480, 960], modified: true, resizedOnly: true },
   { id: 'turtle-swim', author: 'Profmauri (colour adjustment by Togabi)', title: 'Green turtle swimming', url: 'https://commons.wikimedia.org/wiki/File:Green_turtle_swimming.JPG', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', alt: 'photoTurtleSwim', width: 1356, height: 962, widths: [480, 960], date: '2010-07-01', modified: true, resizedOnly: true },
   { id: 'hen-injury', author: 'Farm Transparency Project', title: 'Hen with eye infection', url: 'https://www.farmtransparency.org/photos/imi59dfxjsx7hmhlr799', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/', alt: 'photoHenInjury', width: 1800, height: 1200, widths: [480, 960], modified: true, resizedOnly: true, graphic: true },
+  { id: 'cube-outreach', author: 'Maggie Jones', title: 'Cube of Truth, Leicester Square', url: 'https://commons.wikimedia.org/wiki/File:Cube_of_Truth,_Leicester_Square_(45702084151).jpg', license: 'Public Domain Mark 1.0', licenseUrl: 'https://creativecommons.org/publicdomain/mark/1.0/', alt: 'photoCube', width: 960, height: 724, widths: [480, 960], date: '2018-11-03', modified: true, croppedOnly: true },
 ] as const
 
 export type PhotoId = typeof photos[number]['id']
 
-export const routes = ['', 'understand', 'act', 'defend', 'faq', 'watch', 'companions', 'about', 'animal-use', 'resources', 'credits', 'search'] as const
+export const routes = ['', 'understand', 'act', 'defend', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'animal-use', 'resources', 'credits', 'search'] as const
 
 export function href(language: Language, path = '') {
   const [route, fragment] = path.split('#')

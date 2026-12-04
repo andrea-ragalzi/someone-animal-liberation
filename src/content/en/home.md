@@ -1,25 +1,27 @@
-# Their lives belong to them
+# Not Ours.
 
-Someone is an antispeciesist guide. The species you belong to does not determine how much your pain, your need for freedom or your interest in staying alive counts.
+A hen looks for a quiet place to lay an egg. An octopus explores the seabed and retreats when disturbed. Each has a life that matters to them.
 
-Veganism is the refusal of animal exploitation, starting with our own choices. It means stopping our use of other animals and no longer paying for them to be used on our behalf.
+Someone is an abolitionist and antispeciesist guide to animal liberation. Veganism puts that commitment to justice into practice by withdrawing from animal exploitation wherever we can. The question begins with the individual whose body or freedom is at stake.
 
 ## understand | Understand
 
-Why stop paying to use another animal’s body, time or life? Start with the individual who bears the consequences.
+Recognize the individual and the injustice.
 
 ## act | Act
 
-Plan your next shop and your next meal. Apply the same principle when you buy clothes, choose an attraction or book a trip.
+Stop participating in their exploitation.
 
 ## defend | Defend
 
-Withdrawing changes what you support. A conversation or a campaign can change what other people and institutions choose.
+Find others and challenge the systems that use animals.
+
+## tools | Tools
+
+Practise and improve your advocacy.
 
 ## watch | Watch & Listen
 
 [Explore documentary investigations and outreach conversations](/watch/)
 
-## history | When a system stops seeming inevitable
-
-In the United States, law and custom protected slavery. Enslaved people resisted, and people who escaped, including Frederick Douglass, led the abolitionist struggle alongside other organizers. Even a system treated as normal can be challenged when people act together. [ABOLIZIONE]
+[Explore how we use animals](/animal-use/)

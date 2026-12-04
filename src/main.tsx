@@ -34,6 +34,7 @@ if (negotiated !== 'en') {
   enhance()
   const search = document.querySelector<HTMLElement>('.search-guide')
   if (search) void import('./enhanceSearch').then(({ enhanceSearch }) => enhanceSearch(search)).catch(clientUnavailable)
+  if (path.endsWith('/directory')) void import('./enhanceDirectory').then(({ enhanceDirectory }) => enhanceDirectory()).catch(clientUnavailable)
   if (path.endsWith('/act')) void import('./enhanceAct').then(({ enhanceAct }) => enhanceAct()).catch(clientUnavailable)
   if (path.endsWith('/animal-use')) void import('./enhanceAnimalUse').then(({ enhanceAnimalUse }) => enhanceAnimalUse())
 }

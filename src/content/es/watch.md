@@ -72,8 +72,8 @@ Conversaciones sobre qué podría justificar el uso de animales.
 **Formación y conversaciones de sensibilización · Audio en inglés.** Anonymous for the Voiceless publica materiales sobre el Cube of Truth. Busca «Focus On Exploitation – the Root of This Injustice» entre los ejemplos. **La página incluye también imágenes explícitas.**
 
 - [Abre Activism 101](https://cubeoftruth.com/en/activism101)
-- [Abre la guía para defender a los animales](/defend/#conversations)
+- [Abre la guía para defender a los animales](/tools/#conversations)
 
 ## next | Qué puedes hacer ahora
 
-**¿Ya has visto suficiente para decidir?** [Prepara tu primera compra vegana](/act/#getting-started). **¿Ya vives de forma vegana?** [Elige cómo defender a los animales](/defend/#campaigns).
+**¿Ya has visto suficiente para decidir?** [Prepara tu primera compra vegana](/act/#getting-started). **¿Ya vives de forma vegana?** [Elige cómo defender a los animales](/defend/#contribute).

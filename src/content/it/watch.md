@@ -63,8 +63,8 @@ Confronti su che cosa possa giustificare l’uso degli animali.
 
 **Formazione ed esempi di conversazioni in strada · Inglese.** Anonymous for the Voiceless pubblica materiali di formazione sul Cube of Truth. Tra gli esempi, cerca «Focus On Exploitation – the Root of This Injustice». La pagina raccoglie anche filmati espliciti.\
 - [Apri Activism 101](https://cubeoftruth.com/en/activism101)
-- [Vai alla guida per difenderli](/defend/#conversations)
+- [Vai alla guida per difenderli](/tools/#conversations)
 
 ## next | Che cosa puoi fare adesso
 
-**Hai già visto abbastanza per decidere?** [Prepara la tua prima spesa vegan](/act/#getting-started). **Se sei già vegan**, [scegli come difendere gli animali](/defend/#campaigns).
+**Hai già visto abbastanza per decidere?** [Prepara la tua prima spesa vegan](/act/#getting-started). **Se sei già vegan**, [scegli come difendere gli animali](/defend/#contribute).

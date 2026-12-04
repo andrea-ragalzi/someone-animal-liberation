@@ -112,7 +112,7 @@ Puede que necesites tiempo para resolver un problema práctico concreto. No nece
 
 ## one-person | Una sola persona no puede cambiar el mundo.
 
-No puedes acabar con una industria tú solo, pero puedes dejar de financiarla y trabajar con otras personas para cambiar mucho más. Las industrias responden a la demanda, y la demanda está hecha de decisiones individuales. No querrías que alguien siguiera usándote porque no puede frenar a todos los demás. [Elige una forma de defender a los animales](/defend/#campaigns).
+No puedes acabar con una industria tú solo, pero puedes dejar de financiarla y trabajar con otras personas para cambiar mucho más. Las industrias responden a la demanda, y la demanda está hecha de decisiones individuales. No querrías que alguien siguiera usándote porque no puede frenar a todos los demás. [Elige una forma de defender a los animales](/defend/#contribute).
 
 ## companions | ¿Puedo dar a mi perro o a mi gato una alimentación vegana?
 
@@ -120,7 +120,7 @@ La cuestión ética es real: alimentar a un animal suele significar pagar produc
 
 ## passive-veganism | Soy vegano. ¿No es suficiente?
 
-Ser vegano pone fin a tu participación. No pone fin a la explotación de los animales que siguen en esos sistemas. Negarse a participar y no intervenir son cosas moralmente distintas, y no toda persona vegana que guarda silencio es responsable de lo que les ocurre. Pero si reconoces la injusticia y tienes algún medio para hacerle frente, tienes razones para preguntarte qué puedes hacer. [El veganismo no es la meta](/defend/#why-activism).
+Hacerte vegano cambia lo que apoyas. Los animales a los que siguen utilizando las instituciones necesitan que alguien cambie esas instituciones. [Por qué importa actuar en grupo](/defend/#why-activism).
 
 ## social-pressure | A mi familia y a mis amigos les sentaría mal.
 
@@ -128,4 +128,4 @@ Su malestar es real, y la situación de los animales también. Solo una de las d
 
 ## defend-duty | ¿Por qué tendría que hacer activismo?
 
-Nadie puede hacerlo todo, y el activismo tiene muchas formas. Pero si fueras tú a quien explotan, querrías algo más que gente apartándose en silencio. Querrías que alguien hablara. Puede ser una conversación, una traducción, poner tus habilidades al servicio de una causa, una petición al comedor o un turno en un santuario. Elige algo que puedas sostener en el tiempo. [Encuentra una forma de participar](/defend/#campaigns).
+Elige una tarea que puedas mantener, como un turno en un santuario, una traducción o una hora de montaje. [Encuentra una tarea que encaje contigo](/defend/#contribute).

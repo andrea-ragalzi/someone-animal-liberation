@@ -1,13 +1,14 @@
 import { describe, expect, it } from 'vitest'
 import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
+import { directoryListings } from '../data/directory'
 import { legacyRoutes } from '../data/legacy'
 import { routes } from '../data/navigation'
 import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 5, understand: 31, act: 14, defend: 19, faq: 32, watch: 13, companions: 8, about: 4 }
+const sectionCounts = { home: 5, understand: 31, act: 14, defend: 15, tools: 18, directory: 13, faq: 32, watch: 13, companions: 8, about: 4 }
 const linksIn = (markdown: string) => [...markdown.matchAll(/\]\((\/[^)]+|#[^)]+)\)/g)].map(match => match[1])
 const citationsIn = (markdown: string) => [...markdown.matchAll(citationPattern)].map(match => match[1])
 
@@ -50,7 +51,15 @@ describe('editorial content', () => {
           }
         }
       }
-      expect(editorial[language].home.sections.map(section => section.id)).toEqual([...journeys, 'watch', 'history'])
+      expect(editorial[language].home.sections.map(section => section.id)).toEqual([...journeys, 'watch'])
+    }
+  })
+
+  it('gives every directory entry matching filter data and a localized contact link', () => {
+    for (const language of languages) {
+      const entries = editorial[language].directory.sections
+      expect(entries.map(entry => entry.id)).toEqual(Object.keys(directoryListings))
+      for (const entry of entries) expect(entry.markdown).toMatch(/\]\(https:\/\//)
     }
   })
 

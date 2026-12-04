@@ -15,7 +15,7 @@ test('the FAQ filter narrows questions, reports the count and restores the list'
 test('a practice exchange can be found and copied with its direct link', async ({ page, context, browserName }, info) => {
   test.skip(browserName !== 'chromium' || info.project.name === 'mobile', 'Clipboard permissions are granted in desktop Chromium')
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
-  await page.goto('/en/defend/')
+  await page.goto('/en/tools/')
   await page.getByRole('searchbox', { name: 'Find a practice exchange' }).fill('tradition')
   const exchange = page.getByRole('region', { name: '“This is part of our tradition”' })
   await expect(exchange).toBeVisible()
@@ -24,10 +24,10 @@ test('a practice exchange can be found and copied with its direct link', async (
   await expect(page.locator('#announcer')).toHaveText('Text copied')
   const copied = await page.evaluate(() => navigator.clipboard.readText())
   expect(copied).toContain('My grandfather taught me to cook this.')
-  expect(copied).toMatch(/\/en\/defend\/#tradition$/)
+  expect(copied).toMatch(/\/en\/tools\/#tradition$/)
   expect(copied).not.toMatch(/\[\d+\]/)
   await exchange.getByRole('button', { name: 'Share link' }).click()
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\/en\/defend\/#tradition$/)
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\/en\/tools\/#tradition$/)
 })
 
 test('the Act jump bar follows the section being read', async ({ page }) => {
@@ -74,9 +74,9 @@ test('motion is removed when the reader asks for reduced motion', async ({ brows
 test('every photograph is credited with its licence', async ({ page }) => {
   await page.goto('/en/credits/')
   const figures = page.locator('.credits-grid figure')
-  await expect(figures).toHaveCount(21)
+  await expect(figures).toHaveCount(22)
   for (const figure of await figures.all()) {
-    await expect(figure.getByRole('link', { name: /CC BY|Pexels License|Public domain/ })).toHaveCount(1)
+    await expect(figure.getByRole('link', { name: /CC BY|Pexels License|Public [Dd]omain/ })).toHaveCount(1)
     if (await figure.getAttribute('id') === 'hen-injury') await expect(figure.getByRole('img')).toHaveCount(0)
     else await expect(figure.getByRole('img')).toHaveAttribute('alt', /\S/)
   }

@@ -6,6 +6,7 @@ import { Layout } from './components/Layout'
 import { legacyRoutes } from './data/legacy'
 import { href, routes } from './data/navigation'
 import { t } from './i18n/messages'
+import { DirectoryPage } from './pages/Directory'
 import { Home, JourneyPage } from './pages/Journey'
 import { CreditsPage, SearchPage, SourcesPage } from './pages/Library'
 import { languages, type Language } from './types'
@@ -33,10 +34,12 @@ function LocalizedPage({ AnimalUsePage }: { AnimalUsePage?: ComponentType }) {
     case 'understand':
     case 'act':
     case 'defend':
+    case 'tools':
     case 'faq':
     case 'watch':
     case 'companions':
     case 'about': page = <JourneyPage page={route} />; break
+    case 'directory': page = <DirectoryPage />; break
     case 'animal-use': page = AnimalUsePage ? <AnimalUsePage /> : <NotFound />; break
     case 'resources': page = <SourcesPage />; break
     case 'credits': page = <CreditsPage />; break

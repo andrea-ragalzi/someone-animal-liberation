@@ -52,19 +52,9 @@ La differenza sta in quali interessi decidono. Il rapporto esiste per il bene de
 
 ## respect | Puoi rispettare qualcuno mentre lo sfrutti?
 
-Quasi tutti dicono che gli animali meritano rispetto. Pochi difenderebbero chi fa del male a un animale per divertimento, e molti si commuovono davanti a un animale in difficoltà.
+Rispettare un animale significa prendere sul serio i suoi interessi quando entrano in conflitto con i nostri. Chi alleva può nutrire un animale e curarlo, pur decidendo quando si riproduce, che cosa succede ai suoi piccoli e quando finisce la sua vita. Affetto e controllo possono coesistere.
 
-Se anche tu la pensi così, vale la pena chiederti che cosa comporti davvero il rispetto.
-
-Il rispetto è più dell’affetto. È più che offrire a qualcuno condizioni di vita migliori. Rispettare qualcuno significa prendere sul serio i suoi interessi, anche quando ostacolano qualcosa che desideri.
-
-Puoi tenere sinceramente agli animali. Tenere a qualcuno e rispettarne la libertà non sono sempre la stessa cosa.
-
-Una persona può dare cibo, riparo e cure veterinarie a un animale e intanto decidere quando si riprodurrà, che cosa accadrà ai suoi figli e quando finirà la sua vita. Le cure possono essere reali. Lo è anche il controllo.
-
-**La domanda non è soltanto come tratti qualcuno mentre lo usi. È che cosa ti dia il diritto di usarlo.**
-
-Se rispettare un animale significa considerare la sua vita come sua, pagare perché quella vita venga usata per qualcosa di cui potresti fare a meno è difficile da conciliare con quel rispetto. Ecco la contraddizione: il rispetto è sincero, e gli acquisti vanno nella direzione opposta.
+**Che cosa ci dà il diritto di prendere queste decisioni per qualcun altro?** Se possiamo raggiungere lo scopo senza usare l’animale, a decidere dovrebbero essere i suoi interessi.
 
 ### normalisation | Perché la contraddizione passa inosservata
 
@@ -168,7 +158,7 @@ Gli animali vengono fatti nascere, tenuti e usati nei laboratori per la ricerca 
 
 La proprietà legale permette di comprare e vendere un animale, di confinarlo, di decidere se e come si riprodurrà e di porre fine alla sua vita. La legge può tutelare alcuni suoi interessi lasciando intatto questo assetto di fondo.
 
-Negli Stati Uniti gli archivi documentano come la legge abbia protetto la compravendita di persone ridotte in schiavitù. La legalità può far apparire normale un’ingiustizia. In [Difendere](/defend/#why-activism) trovi un esempio di come la resistenza organizzata abbia messo in discussione quel sistema. [SCHIAVITU] [FRANCIONE]
+Negli Stati Uniti gli archivi documentano come la legge abbia protetto la compravendita di persone ridotte in schiavitù. La legalità può far apparire normale un’ingiustizia. In [Difendere](/defend/#collective-change) trovi un esempio di come la resistenza organizzata abbia messo in discussione quel sistema. [SCHIAVITU] [FRANCIONE]
 
 L’etica femminista offre un altro principio. La capacità di qualcuno di riprodursi non dà ad altri il diritto di controllarne la riproduzione. Nella produzione di latte e uova, il profitto dipende proprio dalla biologia riproduttiva femminile. Ogni oppressione ha la sua storia e le sue vittime. Riconoscere un principio comune non significa metterle in classifica.
 
@@ -200,33 +190,15 @@ I gruppi di sensibilizzazione usano spesso formule più brevi. Nei materiali di 
 
 ## beneficiaries | Chi trae beneficio dalla tua scelta?
 
-Quasi tutti i siti vegani cominciano da ciò che ci guadagni tu: la salute, il pianeta, nuove ricette. Alcuni di questi vantaggi possono essere reali. Non sono il punto.
+Una gallina può vivere e muoversi per i propri scopi. Un vitello può mantenere i legami che forma. È per questi interessi che smettere di comprare uova e latte ha importanza.
 
-**Il veganismo non riguarda anzitutto ciò che ci guadagni. Riguarda lo sfruttamento di chi smetti di sostenere.**
-
-I beneficiari sono i maiali che non vengono fatti nascere in un sistema che finisce al macello. Le galline che non vengono fatte nascere per deporre finché non vengono sostituite, e i loro fratelli che non vengono uccisi a un giorno di vita. Le mucche che non vengono rese gravide per produrre latte per qualcun altro. I pesci che non vengono tirati fuori dall’acqua. Sono loro la ragione.
-
-Il legame tra una persona e un singolo animale non è preciso. Negozi e allevamenti rispondono alla domanda per lotti, e nessuno può dire che un certo pasto abbia salvato una certa vita. È chiara però la direzione: queste industrie fanno nascere e uccidono animali perché le persone pagano per ciò che producono. Smettere di pagare ritira la tua parte di quella domanda, e la domanda è fatta di decisioni individuali come la tua.
-
-C’è un secondo vantaggio, e non è un premio. Quando dici che gli animali meritano rispetto, le tue azioni smettono di contraddire le tue parole.
+Allevamenti e negozi rispondono alla domanda per lotti, quindi non possiamo collegare un acquisto al destino di un singolo animale. Smettere di pagare toglie la tua parte alla domanda che sostiene allevamento e uccisione. [Scopri che cosa può cambiare quando ci si organizza](/defend/#collective-change).
 
 ## questions | Che cosa ti impedisce di farlo?
 
-Se sei d’accordo con ciò che hai letto finora, qualcosa può sembrarti ancora difficile. Conviene darle un nome preciso, perché ostacoli diversi richiedono risposte diverse.
+Che cosa dovrebbe cambiare perché tu possa smettere di partecipare? Se altri decidono che cosa mangi, o se salute e costi limitano le tue scelte, parti da ciò che controlli e chiedi aiuto per il resto. Se ti serve una ricetta o un modo per parlarne in famiglia, individua il passo concreto. Se ti mancherebbe un sapore o una tradizione, chiediti come conservare ciò a cui tieni senza usare un animale.
 
-- **Un ostacolo reale.** Una condizione medica che limita ciò che puoi mangiare in sicurezza. Un budget che non puoi allargare. Pasti decisi da altri, come una scuola, un ospedale o un genitore.
-- **Una difficoltà pratica.** Non sapere che cosa cucinare, dove fare la spesa o che cosa dire a una cena di famiglia.
-- **Una preferenza.** Il sapore di qualcosa che ti piace.
-- **Una tradizione.** Un piatto legato a una festa, a una regione, a una nonna.
-- **Una giustificazione morale.** Una ragione che dimostrerebbe che usare l’animale è davvero giusto.
-
-Magari non sai che cosa cucinare senza ingredienti animali. È un problema pratico, e i problemi pratici hanno soluzioni.
-
-Ma non sapere come sostituire un prodotto è diverso dal dimostrare che sfruttare qualcuno sia giustificato. La prima domanda è se esiste un’alternativa adeguata. La seconda è se vuoi usarla.
-
-**Che una cosa sia difficile non la rende giusta.** Preferenze e tradizioni contano per chi le vive, ma non rispondono alla domanda che porrebbe l’animale. Gli ostacoli reali sono un’altra cosa: meritano soluzioni vere, e a volte l’aiuto di un medico, di un dietista o di chi può cambiare ciò che è disponibile.
-
-[Inizia dal prossimo pasto](/act/#getting-started) · [Trova risposte alle obiezioni specifiche](/faq/)
+[Inizia dal prossimo pasto](/act/#getting-started) · [Trova risposte alle obiezioni](/faq/)
 
 ## necessity | Se fossi tu la vittima
 
@@ -240,14 +212,8 @@ Un vincolo reale richiede una risposta concreta. Se dipendi da chi prepara i pas
 
 ## decision | Vegan da adesso?
 
-Hai seguito il ragionamento dall’individuo al sistema. Gli altri animali sono qualcuno. La loro vita conta per loro. Usarli per scopi che potresti soddisfare in altro modo significa trattarli come qualcosa. Trattarli meglio non risolve il problema. Il veganismo è il rifiuto di prenderne parte.
+**Da oggi, quanti animali dovrebbero continuare a essere sfruttati per te quando hai un’alternativa praticabile?**
 
-Quindi la domanda non è più astratta.
-
-**Da adesso in poi, quanti animali dovrebbero continuare a essere sfruttati per te, quando hai un’alternativa praticabile?**
-
-**Vegan da adesso?**
-
-Non è un modulo da compilare. Non c’è niente da firmare né da inviare. È una decisione che puoi prendere in autonomia, oggi, ovunque tu sia.
+Metti in pratica la decisione al prossimo pasto, alla prossima spesa o alla prossima uscita.
 
 [Agire — Vivi vegan](/act/)

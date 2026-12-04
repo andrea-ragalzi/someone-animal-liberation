@@ -38,7 +38,7 @@ export function CreditsPage() {
             <span>{photo.author}</span>
             {'date' in photo && <time dateTime={photo.date}>{formatDate(language, photo.date)}</time>}
             <a href={photo.licenseUrl} lang="en">{photo.license}</a>
-            {photo.modified && <span>{t(language, 'resizedOnly' in photo ? 'photoReencoded' : 'photoChanges')}</span>}
+            {photo.modified && <span>{t(language, 'croppedOnly' in photo ? 'photoCrop' : 'resizedOnly' in photo ? 'photoReencoded' : 'photoChanges')}</span>}
           </figcaption>
         </figure>)}
       </div>

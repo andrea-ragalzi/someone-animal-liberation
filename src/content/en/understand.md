@@ -52,19 +52,9 @@ The difference lies in whose interests decide. Does the relationship exist for t
 
 ## respect | Can you respect someone while exploiting them?
 
-Most people say that animals deserve respect. Few would defend hurting an animal for fun, and many people are moved by an animal in distress.
+Respect means taking an animal’s interests seriously when they conflict with ours. A farmer can provide food and veterinary care while still deciding when an animal reproduces, what happens to their offspring and when their life ends. Affection and control can coexist.
 
-If you share that belief, it is worth asking what respect actually involves.
-
-Respect is more than affection. It is more than giving someone better living conditions. To respect someone is to take their interests seriously, including when those interests get in the way of something you want.
-
-You may genuinely care about animals. Caring about someone and respecting their freedom are not always the same thing.
-
-A person can provide food, shelter and medical care to an animal while still deciding when that animal reproduces, what happens to their offspring and when their life ends. The care can be real. So is the control.
-
-**The question is not only how well you treat someone while using them. It is what gives you the right to use them in the first place.**
-
-If respecting an animal means treating their life as their own, then paying for that life to be used for something you could do without is hard to reconcile with it. That is the contradiction: the respect is sincere, and the purchases work against it.
+**What gives us the right to make those decisions for someone else?** If the purpose can be met without using them, their interests should decide.
 
 ### normalisation | Why the contradiction is easy to miss
 
@@ -168,7 +158,7 @@ Animals are bred, kept and used in laboratories for research and testing. Europe
 
 Legal ownership allows an owner to buy and sell an animal, to confine them, to decide whether and how they reproduce, and to end their life. The law can protect some of their interests while leaving that basic arrangement intact.
 
-In the United States, archival records show how law protected the buying and selling of enslaved people. Legality can make injustice appear normal. [Defend](/defend/#why-activism) shows how organized resistance challenged that system. [SCHIAVITU] [FRANCIONE]
+In the United States, archival records show how law protected the buying and selling of enslaved people. Legality can make injustice appear normal. [Defend](/defend/#collective-change) shows how organized resistance challenged that system. [SCHIAVITU] [FRANCIONE]
 
 Feminist ethics offers another principle. Someone’s capacity to reproduce gives others no entitlement to control their reproduction. In dairy and egg production, profit depends specifically on female reproductive biology. Each oppression has its own history and its own victims. Recognising a shared principle does not rank them.
 
@@ -200,31 +190,13 @@ Outreach groups often use shorter wordings. Anonymous for the Voiceless training
 
 ## beneficiaries | Who benefits from your decision?
 
-Most vegan websites start with what you gain: health, the planet, new recipes. Some of those benefits may be real. They are not the point.
+A hen can live and move for her own purposes. A calf can keep the relationships he forms. Their interests are what make refusing to buy eggs and milk matter.
 
-**Veganism is not primarily about what you gain. It is about whose exploitation you stop supporting.**
-
-The beneficiaries are pigs who are not bred into a system that ends at the slaughterhouse. Hens who are not hatched to lay until they are replaced, and their brothers who are not killed at a day old. Cows who are not made pregnant to produce milk for someone else. Fish who are not pulled from the water. They are the reason.
-
-The connection between one person and one animal is not precise. Shops and farms respond to demand in batches, and no one can say that a particular meal saved a particular life. What is clear is the direction: these industries breed and kill animals because people pay for what they produce. Refusing to pay withdraws your share of that demand, and the demand is made of individual decisions like yours.
-
-There is a second benefit, and it is not a reward. When you say that animals deserve respect, your actions stop contradicting your words.
+Farms and shops respond to demand in batches, so a single purchase cannot be mapped to an individual’s fate. Withdrawing payment removes your share of the demand for animals to be bred and killed. [Find out what can change when people organize](/defend/#collective-change).
 
 ## questions | What is stopping you?
 
-If you agree with what you have read so far, something may still feel difficult. It helps to name it precisely, because different obstacles call for different answers.
-
-- **A genuine barrier.** A medical condition that limits what you can safely eat. A budget you cannot stretch. Meals controlled by someone else, such as a school, a hospital or a parent.
-- **A practical difficulty.** Not knowing what to cook, where to shop or what to say at a family dinner.
-- **A preference.** Liking the taste of something.
-- **A tradition.** A dish that belongs to a holiday, a region or a grandparent.
-- **A moral justification.** A reason that would show that using the animal is actually right.
-
-You may not know what to cook without animal ingredients. That is a practical problem, and practical problems have solutions.
-
-But not knowing how to replace a product is different from showing that exploiting someone is justified. The first question is whether an adequate alternative is available. The next is whether you are willing to use it.
-
-**Something being difficult does not make it justified.** Preferences and traditions matter to the people who hold them, but they do not answer the question the animal would ask. Genuine barriers are different: they deserve real solutions, and sometimes help from a doctor, a dietitian or someone who can change what is available.
+What would have to change for you to stop taking part? If someone else decides what you eat, or health or cost limits what you can choose, start with what you control and ask for help with the rest. If you need a recipe or a way to talk to your family, name the practical step. If what you would miss is a taste or a tradition, ask how to keep what you value without using an animal.
 
 [Start with your next meal](/act/#getting-started) · [Find answers to specific objections](/faq/)
 
@@ -240,14 +212,8 @@ A genuine constraint calls for a practical response. If you depend on someone el
 
 ## decision | Vegan from now on?
 
-You have followed the argument from the individual to the system. Other animals are someone. Their lives matter to them. Using them for purposes you could meet another way treats them as something. Better treatment does not resolve that. Veganism is the refusal to take part.
-
-So the question is no longer abstract.
-
 **From now on, how many animals should continue to be exploited for you when you have a practicable alternative?**
 
-**Vegan from now on?**
-
-This is not a form to fill in. There is nothing to sign and nothing to submit. It is a decision you can make on your own, today, wherever you are.
+Make the decision concrete at your next shop, meal or outing.
 
 [Act — Live vegan](/act/)

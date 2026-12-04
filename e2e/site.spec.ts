@@ -8,13 +8,9 @@ test('readers can follow the guide from the opening through the practical list',
     if (!request.url().startsWith(`${baseURL}/`) && !request.url().startsWith('data:')) issues.push(request.url())
   })
   await page.goto('/it/')
-  await expect(page.getByRole('heading', { level: 1, name: 'La loro vita appartiene a loro' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Someone. Non ci appartengono.' })).toBeVisible()
   await expect(page.locator('.hero-image')).toBeInViewport()
-  const paths = page.locator('#journeys')
-  for (const [label, route] of [['Capire', 'understand'], ['Agire', 'act'], ['Difendere', 'defend']]) {
-    await expect(paths.getByRole('link', { name: label, exact: true })).toHaveAttribute('href', `/it/${route}/`)
-  }
-  await page.getByRole('link', { name: 'Non sono vegan Perché diventare vegan' }).click()
+  await page.locator('#journeys').getByRole('link', { name: /Non sono vegan/ }).click()
   await expect(page).toHaveURL(/\/it\/understand\/$/)
   await expect(page.getByRole('heading', { name: 'La loro vita appartiene a loro' })).toBeVisible()
   await expect(page.locator('main form, main input, main [role=radio]')).toHaveCount(0)
@@ -24,8 +20,10 @@ test('readers can follow the guide from the opening through the practical list',
   await page.getByText('Lista della spesa da spuntare').click()
   await expect(page.getByRole('checkbox', { name: 'Fiocchi d’avena' })).toBeVisible()
   await page.locator('.next-step a').click()
+  await expect(page).toHaveURL('/it/defend/')
+  await expect(page.locator('#solidarity')).toBeVisible()
+  await page.locator('#activist-tools + .prose').getByRole('link').click()
   await expect(page.getByText('Dialogo d’esempio.', { exact: true })).toBeVisible()
-  await expect(page.locator('.reading-subsection')).toHaveCount(11)
   const mainNavigation = page.getByRole('navigation', { name: 'Navigazione principale' })
   await mainNavigation.getByRole('link', { name: 'Domande frequenti' }).click()
   await expect(page.getByRole('heading', { name: 'Compro solo da allevamenti locali.' })).toBeVisible()
@@ -79,7 +77,7 @@ test('keyboard users can skip the header and follow a citation to its full refer
 
 for (const language of ['en', 'it', 'es']) {
   test(`primary screens fit the viewport and pass automated accessibility checks in ${language}`, async ({ page }) => {
-    for (const route of ['', 'understand/', 'act/', 'defend/', 'faq/', 'watch/', 'companions/', 'about/', 'resources/', 'credits/', 'search/']) {
+    for (const route of ['', 'understand/', 'act/', 'defend/', 'tools/', 'directory/', 'faq/', 'watch/', 'companions/', 'about/', 'resources/', 'credits/', 'search/']) {
       const url = `/${language}/${route}`
       await page.goto(url)
       await expect(page.locator('html')).toHaveAttribute('lang', language)
@@ -117,7 +115,7 @@ test('old shared sections and references are reachable on static hosting without
     await expect(page).toHaveURL(/\/en\/resources\/#veganism$/)
     await expect(page.getByRole('link', { name: 'The Vegan Society, Definition of veganism' })).toBeVisible()
     await page.goto('/en/simulator/vegetarian/')
-    await expect(page).toHaveURL(/\/en\/defend\/#conversations$/)
+    await expect(page).toHaveURL(/\/en\/tools\/#conversations$/)
     await expect(page.getByRole('heading', { name: 'How to have an outreach conversation' })).toBeInViewport()
   } finally { await page.close() }
 })
@@ -126,7 +124,7 @@ test('the media library works without scripts and names the language before the 
   const page = await browser.newPage({ javaScriptEnabled: false, baseURL })
   try {
     await page.goto('/it/')
-    await page.getByRole('link', { name: 'Guarda le inchieste e ascolta i dibattiti' }).click()
+    await page.getByRole('link', { name: 'Esplora inchieste e dialoghi di sensibilizzazione' }).click()
     await expect(page).toHaveURL(/\/it\/watch\/$/)
     await expect(page.locator('.page-watch h3').first()).toHaveAttribute('id', 'italy')
     const card = page.getByRole('region', { name: 'Dominion' })

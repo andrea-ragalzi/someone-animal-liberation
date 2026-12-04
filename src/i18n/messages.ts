@@ -6,9 +6,9 @@ const messages = {
   readerRoutes: ['Where to start', 'Da dove cominciare', 'Por dónde empezar'],
   activistTools: ['Tools to defend animals', 'Strumenti per difenderli', 'Herramientas para defenderlos'],
   summary: [
-    'Someone is an antispeciesist guide to going vegan and taking action for animal liberation.',
-    'Someone è una guida antispecista per diventare vegan e agire per la liberazione animale.',
-    'Someone es una guía antiespecista para hacerte vegano y actuar por la liberación animal.',
+    'Someone is an abolitionist and antispeciesist guide to going vegan and taking action for animal liberation.',
+    'Someone è una guida abolizionista e antispecista per diventare vegan e agire per la liberazione animale.',
+    'Someone es una guía abolicionista y antiespecista para hacerte vegano y actuar por la liberación animal.',
   ],
   repository: ['Source code', 'Codice sorgente', 'Código fuente'],
   lastUpdated: ['Last updated', 'Ultimo aggiornamento', 'Última actualización'],
@@ -45,6 +45,9 @@ const messages = {
   photoElephantRideCaption: ["A tourist ride in Ayutthaya, Thailand.", "Una cavalcata turistica ad Ayutthaya, in Thailandia.", "Un paseo turístico a lomos de un elefante en Ayutthaya, Tailandia."],
   photoTurtleSwimCaption: ["A green sea turtle swims off Pom Pom Island, Malaysia.", "Una tartaruga verde nuota al largo dell’isola di Pom Pom, in Malaysia.", "Una tortuga verde nada frente a la isla de Pom Pom, Malasia."],
   photoHenInjury: ['A hen with a clouded, swollen eye in a barn in Teesdale, Australia', 'Una gallina con un occhio gonfio e opaco in un capannone a Teesdale, in Australia', 'Una gallina con un ojo hinchado y opaco en una nave de Teesdale, Australia'],
+  photoCube: ['Masked animal rights activists holding signs and laptops at a Cube of Truth in Leicester Square, London', 'Attivisti per i diritti animali con maschere, cartelli e computer al Cubo della Verità a Leicester Square, Londra', 'Activistas enmascarados con carteles y portátiles en un Cubo de la Verdad en Leicester Square, Londres'],
+  photoCubeCaption: ['Activists at a Cube of Truth in Leicester Square, London, in 2018.', 'Attivisti al Cubo della Verità a Leicester Square, Londra, nel 2018.', 'Activistas en un Cubo de la Verdad en Leicester Square, Londres, en 2018.'],
+  photoCrop: ['Cropped, resized and re-encoded for this site.', 'Ritagliata, ridimensionata e ricodificata per questo sito.', 'Recortada, redimensionada y recodificada para este sitio.'],
   photoReencoded: ['Resized and re-encoded for this site.', 'Ridimensionata e ricodificata per questo sito.', 'Redimensionada y recodificada para este sitio.'],
   photoWarning: ['Graphic photograph of an injured hen', 'Foto esplicita di una gallina ferita', 'Fotografía explícita de una gallina herida'],
   photoInvestigation: ['Farm Transparency Project photographed this hen during its June 2025 investigation of a barn egg farm in Teesdale, Victoria.', 'Farm Transparency Project ha fotografato questa gallina nel giugno 2025 durante un’inchiesta in un allevamento di ovaiole a terra a Teesdale, nello stato di Victoria.', 'Farm Transparency Project fotografió a esta gallina en junio de 2025 durante una investigación en una granja de gallinas criadas en nave en Teesdale, Victoria.'],
@@ -53,9 +56,10 @@ const messages = {
   photoBy: ['Photo', 'Foto', 'Foto'],
   photoChanges: ['Cropped, resized and colour graded for this site.', 'Ritagliata, ridimensionata e corretta nei colori per questo sito.', 'Recortada, redimensionada y con corrección de color para este sitio.'],
   someoneTitle: ['Someone, not something.', 'Qualcuno, non qualcosa.', 'Alguien, no algo.'],
-  pathTitle: ['Understand it. Stop taking part. Defend them.', 'Capire. Smettere di partecipare. Difenderli.', 'Comprender. Dejar de participar. Defenderlos.'],
+  pathTitle: ['Understand the injustice. Stop participating. Defend their freedom.', 'Comprendi l’ingiustizia. Smetti di partecipare. Difendi la loro libertà.', 'Comprende la injusticia. Deja de participar. Defiende su libertad.'],
   sections: ['Guide sections', 'Sezioni della guida', 'Secciones de la guía'],
-  toolsShort: ['Tools', 'Strumenti', 'Recursos'],
+  directoryShort: ['Volunteer directory', 'Opportunità di volontariato', 'Directorio de voluntariado'],
+  directoryAction: ['Find a group or volunteer role', 'Trova un gruppo o un’opportunità di volontariato', 'Encuentra un grupo o una tarea de voluntariado'],
   faqShort: ['Questions', 'Domande', 'Preguntas'],
   next: ['Next step', 'Passo successivo', 'Siguiente paso'],
   copyText: ['Copy text', 'Copia il testo', 'Copiar texto'],
@@ -64,7 +68,7 @@ const messages = {
   linkCopied: ['Link copied', 'Link copiato', 'Enlace copiado'],
   textCopied: ['Text copied', 'Testo copiato', 'Texto copiado'],
   filterFaq: ['Find a question', 'Cerca una domanda', 'Busca una pregunta'],
-  filterDefend: ['Find a practice exchange', 'Cerca un dialogo di esempio', 'Busca un diálogo de práctica'],
+  filterTools: ['Find a practice exchange', 'Cerca un dialogo di esempio', 'Busca un diálogo de práctica'],
   filterCount: ['Showing {n} of {total}', '{n} di {total}', '{n} de {total}'],
   filterEmpty: ['Nothing matches. Try a shorter or different word.', 'Nessun risultato. Prova con una parola più breve o diversa.', 'Nada coincide. Prueba una palabra más corta o distinta.'],
   progress: ['Reading progress', 'Avanzamento della lettura', 'Progreso de lectura'],
@@ -84,19 +88,24 @@ export const readerRoutes = [
   {
     destination: 'understand',
     audience: ['I’m not vegan', 'Non sono vegan', 'No soy vegano'],
-    action: ['Why go vegan?', 'Perché diventare vegan', 'Por qué hacerte vegano'],
+    action: ['Why should I become vegan?', 'Perché diventare vegan?', '¿Por qué hacerme vegano?'],
+  },
+  {
+    destination: 'act',
+    audience: ['I want to become vegan', 'Voglio diventare vegan', 'Quiero hacerme vegano'],
+    action: ['How do I put this into practice?', 'Come comincio, in pratica?', '¿Cómo lo llevo a la práctica?'],
   },
   {
     destination: 'defend',
     audience: ['I’m vegan', 'Sono vegan', 'Soy vegano'],
-    action: ['Why become an activist?', 'Perché diventare attivista', 'Por qué hacer activismo'],
+    action: ['How can I contribute to animal liberation?', 'Come posso contribuire alla liberazione animale?', '¿Cómo contribuyo a la liberación animal?'],
   },
   {
-    destination: 'defend#activist-tools',
+    destination: 'tools',
     audience: ['I’m an activist', 'Sono attivista', 'Hago activismo'],
-    action: messages.activistTools,
+    action: ['How can I become more effective?', 'Come posso fare attivismo in modo più efficace?', '¿Cómo puedo mejorar mi activismo?'],
   },
-] as const satisfies readonly { destination: string; audience: Localized; action: Localized }[]
+] as const satisfies readonly { destination: import('../types').Journey; audience: Localized; action: Localized }[]
 
 export type Message = keyof typeof messages
 export const t = (language: Language, key: Message) => local(messages[key], language)

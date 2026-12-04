@@ -1,25 +1,27 @@
-# Sus vidas les pertenecen
+# No nos pertenecen.
 
-Someone es una guía antiespecista. La especie a la que perteneces no determina cuánto importan tu dolor, tu necesidad de libertad o tu interés en seguir viviendo.
+Una gallina busca un lugar tranquilo para poner un huevo. Un pulpo explora el fondo marino y se retira cuando algo lo perturba. Para cada uno, su vida importa.
 
-El veganismo es el rechazo a la explotación animal, empezando por nuestras propias decisiones. Significa dejar de usar a los demás animales y de pagar para que los usen por nosotros.
+Someone es una guía abolicionista y antiespecista para la liberación animal. El veganismo lleva ese compromiso con la justicia a la práctica al dejar de participar en la explotación animal siempre que podamos. La pregunta empieza por el individuo cuyo cuerpo o libertad están en juego.
 
 ## understand | Comprender
 
-¿Por qué dejar de pagar para usar el cuerpo, el tiempo o la vida de otro animal? Empieza por quien sufre las consecuencias.
+Reconoce al individuo y la injusticia que sufre.
 
 ## act | Actuar
 
-Organiza tu próxima compra y tu próxima comida. Aplica el mismo criterio al comprar ropa, elegir una atracción o reservar un viaje.
+Deja de participar en su explotación.
 
 ## defend | Defender
 
-Dejar de participar cambia lo que apoyas. Una conversación o una campaña puede cambiar lo que deciden otras personas e instituciones.
+Únete a otras personas y cuestiona los sistemas que utilizan a los animales.
 
-## watch | Ver y escuchar
+## tools | Herramientas
 
-[Mira las investigaciones y escucha los debates](/watch/)
+Practica y mejora tu activismo.
 
-## history | Cuando un sistema deja de parecer inevitable
+## watch | Mira y escucha
 
-En Estados Unidos, la ley y las costumbres protegían la esclavitud. Las personas esclavizadas resistieron y quienes lograron escapar, entre ellos Frederick Douglass, lideraron la lucha abolicionista junto con otros organizadores. Incluso un sistema que se da por normal se puede cuestionar cuando las personas actúan juntas. [ABOLIZIONE]
+[Explora investigaciones y conversaciones de divulgación](/watch/)
+
+[Descubre cómo se utiliza a los animales](/animal-use/)

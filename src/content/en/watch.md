@@ -72,8 +72,8 @@ Discussions about what could justify using animals.
 **Outreach training and conversations · English audio.** Anonymous for the Voiceless publishes material on the Cube of Truth. Look for “Focus On Exploitation – the Root of This Injustice” among the examples. **The page also includes graphic footage.**
 
 - [Open Activism 101](https://cubeoftruth.com/en/activism101)
-- [Go to the advocacy guide](/defend/#conversations)
+- [Go to the advocacy guide](/tools/#conversations)
 
 ## next | What you can do now
 
-**Seen enough to decide?** [Plan your first vegan shop](/act/#getting-started). **Already vegan?** [Choose how to defend animals](/defend/#campaigns).
+**Seen enough to decide?** [Plan your first vegan shop](/act/#getting-started). **Already vegan?** [Choose how to defend animals](/defend/#contribute).

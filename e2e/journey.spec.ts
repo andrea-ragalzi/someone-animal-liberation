@@ -13,7 +13,7 @@ test('a visitor arriving at the bare root sees the edition for their browser lan
   const page = await context.newPage()
   try {
     await page.goto('/')
-    await expect(page.getByRole('heading', { level: 1, name: 'Their lives belong to them' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Someone. Not Ours.' })).toBeVisible()
     // An explicit language path is never renegotiated.
     await page.goto('/en/understand/')
     await expect(page).toHaveURL(/\/en\/understand\/$/)
@@ -33,7 +33,7 @@ test('Understand reads as one argument and ends with a decision that leads to Ac
 test('the companion animal chapter and About page are linked from every page and show their evidence', async ({ page }) => {
   await page.goto('/it/act/')
   const footer = page.getByRole('contentinfo')
-  await expect(footer.getByText(/Ultimo aggiornamento: 3 dicembre 2026/)).toBeVisible()
+  await expect(footer.getByText(/Ultimo aggiornamento: 4 dicembre 2026/)).toBeVisible()
   await footer.getByRole('link', { name: 'Il tuo gatto è qualcuno, e lo sono anche gli altri' }).click()
   await expect(page).toHaveURL(/\/it\/companions\/$/)
   await expect(page.getByRole('heading', { name: 'Che cosa dicono le prove' })).toBeVisible()
@@ -41,15 +41,16 @@ test('the companion animal chapter and About page are linked from every page and
 
   await page.goto('/en/about/')
   await expect(page.getByRole('heading', { level: 1, name: 'About Someone' })).toBeVisible()
-  await expect(page.locator('.opening-meta time')).toHaveAttribute('datetime', '2026-12-03')
+  await expect(page.locator('.opening-meta time')).toHaveAttribute('datetime', '2026-12-04')
   await expect(page.getByRole('link', { name: 'public repository on GitHub' })).toHaveAttribute('href', 'https://github.com/andrea-ragalzi/someone-animal-liberation')
   await expect(page.getByText(/not an official Anonymous for the Voiceless publication/)).toBeVisible()
 })
 
-test('Defend offers the flowchart as an optional reference with the purpose of each question', async ({ page }) => {
-  await page.goto('/en/defend/#flowchart')
+test('Tools offers the flowchart as an optional reference with the purpose of each question', async ({ page }) => {
+  await page.goto('/en/tools/#flowchart')
   const flowchart = page.locator('#flowchart + .prose')
   await expect(flowchart.locator('ol > li')).toHaveCount(10)
   await expect(flowchart.locator('ol > li').nth(8)).toContainText('So, vegan from now on?')
-  await expect(page.locator('#people-pleasing + .prose')).toContainText('Whose comfort are you protecting, and who bears the cost?')
+  await page.goto('/en/defend/#people-pleasing')
+  await expect(page.locator('#people-pleasing')).toHaveText('When politeness becomes complicity')
 })

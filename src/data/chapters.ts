@@ -1,6 +1,6 @@
 import { journeys, languages, type Language } from '../types'
 
-export const editorialPages = ['home', ...journeys, 'faq', 'watch', 'companions', 'about'] as const
+export const editorialPages = ['home', ...journeys, 'faq', 'watch', 'companions', 'about', 'directory'] as const
 export type EditorialPage = typeof editorialPages[number]
 
 const files = import.meta.glob<string>('../content/*/*.md', { eager: true, query: '?raw', import: 'default' })

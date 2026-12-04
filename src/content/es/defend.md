@@ -1,224 +1,95 @@
-# ¿Por qué hacer activismo?
+# Ya eres vegano. Ellos aún no son libres.
 
-Sus vidas les pertenecen. Hacerte vegano cambia lo que apoyas con tus propias decisiones. Por los animales que todavía sufren explotación, también puedes ayudar a otras personas e instituciones a cambiar las suyas.
+Imagina que vives en cautividad en una sociedad que considera normal lo que te ocurre. Algunas personas reconocen la injusticia y se niegan a participar. ¿Qué necesitarías que hicieran después?
 
-[Una primera acción para esta semana](#first-action) · [Herramientas para defenderlos](#activist-tools)
+## why-activism | El veganismo es un movimiento por la justicia
 
-## why-activism | El veganismo no es la meta
+Ser vegano cambia tu relación con los demás animales. El activismo ayuda a cambiar la relación de la sociedad con ellos. Una gallina explotada por sus huevos necesita que alguien cuestione las decisiones que la mantienen ahí.
 
-Cuando dejas de comprar huevos, dejas de pagar para que otros usen a las gallinas por ti. Una conversación puede ayudar a otra persona a ver qué está pagando y a encontrar una alternativa que pueda usar. Esa persona decide qué compra la próxima vez.
+**Tu veganismo no es su libertad.** Dejar de comprar huevos retira tu apoyo. Organizarte con otras personas puede cambiar lo que pide un comedor cada semana, lo que enseña una escuela o lo que acepta una comunidad. Elige una contribución que puedas mantener.
 
-Una campaña puede cambiar una compra que se repite. Si un comedor escolar compra huevos para el plato del viernes, las familias y los estudiantes pueden pedir a quien gestiona el contrato que lo sustituya por un plato vegano nutricionalmente adecuado. Quien se ocupa del contrato puede aprobar el cambio y el proveedor puede modificar sus pedidos. La decisión se aplica todas las semanas.
+## who-defend | ¿A quién defiendes?
 
-En Estados Unidos, la ley protegía la esclavitud y las costumbres hacían que pareciera normal. Las personas esclavizadas resistieron en el trabajo, escaparon y ayudaron a otras a escapar. Frederick Douglass, que había escapado de la esclavitud, habló en público y fundó un periódico abolicionista. Personas negras libres y anteriormente esclavizadas lideraron sociedades y campañas abolicionistas junto con otros aliados. Su ejemplo muestra cómo la resistencia y la organización pública pueden cuestionar una institución que la sociedad ha aprendido a aceptar. [ABOLIZIONE]
+Puedes querer a alguien que come animales, entender las costumbres con las que creció y elegir un momento en que pueda escuchar. Entender por qué participa explica su decisión. Una conversación respetuosa le da espacio para reconsiderarla. Justificar una explotación evitable contradice el principio de que la vida del animal le pertenece.
 
-Puedes contribuir con el tiempo, la energía y la seguridad de que dispones. Una conversación privada, una traducción para un grupo o una petición por escrito a quien decide una compra son distintas maneras de ayudar.
+¿Defenderías un comportamiento sexista para evitarle un mal rato a un amigo? ¿La aceptación social justifica el racismo? ¿Que la esclavitud se considerara normal la hacía aceptable? Estas comparaciones se refieren a cómo se normalizan la discriminación y la explotación. Cada historia tiene sus propias víctimas, instituciones y consecuencias. ¿Por qué pertenecer a otra especie debería facilitar que se ignoren los intereses de un individuo?
 
-## people-pleasing | ¿La comodidad de quién estás protegiendo?
+**Si tu postura protege a quien explota animales, ¿qué intereses estás priorizando?** A veces callar protege tu seguridad o mantiene abierta la posibilidad de hablar. Cuando una práctica dañina queda sin cuestionar, el animal sigue soportando las consecuencias.
 
-Muchas personas veganas conocen ese momento. Alguien en la mesa hace una broma sobre tu plato. Un familiar te pregunta si «sigues con eso». Un compañero dice que él nunca podría dejar el queso. Y tú sonríes, cambias de tema o dices que es solo una elección personal.
+## people-pleasing | Cuando la cortesía se convierte en complicidad
 
-Las razones se entienden. A nadie le gusta que le juzguen, parecer radical o disgustar a las personas que quiere. La investigación ayuda a entender esa presión. En estudios de laboratorio, quienes se habían plegado a una petición sentían antipatía hacia quien se había negado por principios, al parecer porque esa negativa sonaba a crítica implícita. Otros experimentos encontraron que la gente desprecia más a las personas vegetarianas cuando espera que la juzguen moralmente. Las personas vegetarianas y veganas cuentan que sufren prejuicios, que se sienten silenciadas y que tienen que cuidar la imagen que dan. Quienes no son veganos, por su parte, temen el estigma si cambian. Y los experimentos clásicos muestran con qué fuerza un grupo puede empujar a alguien a conformarse. [RIBELLI] [MINSON] [PREGIUDIZIO] [IMPRESSIONI] [STIGMA] [ASCH]
+- **«Es una decisión personal». «Cada cual debe decidir por sí mismo». «Hay que respetar todas las dietas».** ¿Quién se queda sin decidir cuando otras personas controlan la reproducción y la leche de una vaca para su propio beneficio?
+- **«Al menos está reduciendo el consumo».** Utilizar a menos animales puede importarles a quienes se libran. ¿Qué justifica utilizar a los demás?
+- **«Es solo un huevo». «Es un poco de queso».** Una pequeña cantidad puede depender del control del cuerpo de una gallina o de la extracción de leche de una vaca. La porción mide lo que recibe quien consume.
+- **«Los animales estaban bien tratados».** Unas condiciones mejores pueden reducir el sufrimiento. Sigue en pie la pregunta de quién controla el cuerpo y el futuro del animal.
+- **«No incomodes a la gente». «Es extremo hablar de explotación».** Elige un momento, tono y enfoque que faciliten la escucha. Pregúntate qué intereses desaparecen cuando ni siquiera se puede nombrar la práctica.
 
-Nada de esto dice qué siente una persona concreta ni por qué. Pero muestra que el impulso de callar es previsible, y que sentirlo no te hace débil.
+Puedes decir con calma: «Sé que este plato significa mucho para ti. Me gustaría encontrar una manera de prepararlo sin utilizar animales». La amabilidad y la paciencia ayudan a entender qué dificulta el cambio y a hablar con claridad de por qué importa.
 
-Lo que importa es a qué te lleva. Elegir el momento, el tono y las palabras es comunicación estratégica. Cambiar lo que dices para que la explotación parezca aceptable es otra cosa. Puede consistir en:
+## collective-change | Cómo cambian las sociedades
 
-- Presentar el veganismo como una dieta o una preferencia personal en lugar de como una respuesta a lo que les ocurre a los animales.
-- Decir «cada uno que haga lo que quiera» ante muertes que podrían evitarse.
-- Reírte de las bromas sobre los animales a los que defiendes.
-- Distanciarte de los activistas para que te vean como una de las personas razonables.
+Las decisiones privadas importan. Las instituciones también cambian mediante la presión pública organizada. En Estados Unidos, las personas esclavizadas resistieron y escaparon. Personas negras libres y anteriormente esclavizadas hablaron en público, publicaron textos y se organizaron con otros aliados. Los abolicionistas presentaron peticiones al Congreso incluso cuando sus reglas impedían considerar las que se oponían a la esclavitud. Esas acciones cuestionaron una institución respaldada por la ley y la costumbre. [ABOLIZIONE]
 
-No tienes que insultar a nadie para cuestionar lo que hace.
+Hoy puedes unirte a otras personas en torno a una petición concreta, como sustituir un plato habitual de origen animal por una comida vegana completa en el comedor. Averiguad quién decide y comprobad si el cambio acordado llega a hacerse.
 
-No tienes que convertir cada ocasión en un enfrentamiento.
+## solidarity | Hay gente con quien compartir la lucha
 
-Pero proteger la comodidad de otra persona no debería exigir fingir que la explotación de otro individuo es aceptable.
+Un pasillo del supermercado, una comida familiar o un chiste en el trabajo pueden recordarte una injusticia que otras personas dan por sentada. La rabia, la soledad, la frustración y la impotencia pueden hacer agotador repetir las mismas conversaciones, sobre todo cuando ves sufrir a los animales a menudo. Hay estudios que documentan el estigma y cómo algunas personas veganas gestionan la imagen que los demás tienen de ellas. Las experiencias varían según la persona y el contexto. [PREGIUDIZIO] [IMPRESSIONI] [STIGMA] [IDENTITA-VEGAN]
 
-**¿La comodidad de quién estás protegiendo, y quién paga el precio?**
+Un turno en un santuario, un proyecto compartido o una charla después de un acto pueden ponerte en contacto con gente que comparte tus valores. Pueden surgir amistades, nuevas habilidades y más confianza en lo que podéis conseguir juntos. La investigación relaciona la identidad compartida, la convicción moral y la confianza en lo que puede conseguir un grupo con la acción colectiva. Un ensayo de voluntariado organizado detectó beneficios sociales en un grupo concreto de personas mayores. Estos resultados no predicen cómo te sentirás en un grupo ni si encontrarás allí una comunidad. [AZIONE-COLLETTIVA] [VOLONTARIATO]
 
-Si un compañero dice que jamás renunciaría al queso, puedes responder con calma. «Entiendo que te guste. Yo no lo compro porque en muchas explotaciones lecheras separan a las vacas de sus terneros al poco de nacer. Si quieres, te enseño qué uso en su lugar». Deja que decida si quiere seguir hablando. [VITELLI]
+**Convierte el aislamiento en solidaridad.** Dale un cometido a tu rabia: cubre un turno, termina una tarea que necesita el grupo o ayuda a alguien a seguir participando. No puedes liberar a todos los animales por tu cuenta. Precisamente por eso hace falta un movimiento.
 
-Nada de esto significa que la agresividad funcione mejor. En un experimento, quienes tomaban una decisión moral inspiraban a los demás cuando su decisión no amenazaba directamente la idea que el observador tenía de sí mismo como buena persona. Un lenguaje amenazante puede provocar reactancia, el rechazo defensivo a que te digan lo que tienes que hacer. El objetivo es un activismo eficaz, no una representación de indignación: claro sobre la injusticia, respetuoso con la persona. [ISPIRAZIONE] [REATTANZA]
+## contribute | Encuentra tu manera de contribuir
 
-## first-action | Tu primera acción esta semana
+Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos del micrófono, puedes corregir subtítulos, comprobar una fuente o montar un espacio. Pregunta qué necesita el grupo ahora y cuánto tiempo lleva.
 
-Elige a alguien con quien puedas hablar con seguridad. Pregúntale si quiere saber por qué dejaste de comprar huevos. Explica en una frase qué le ocurre a una gallina cuando pone menos. Si le interesa, buscad una alternativa para un plato que ya cocine y pregúntale si quiere retomar la conversación después de su próxima compra.
+### public-action | Divulgación en la calle, manifestaciones y educación
 
-[Practica con un diálogo de ejemplo](#farmer) · [Ayuda a encontrar una alternativa](/act/#meals)
+- **Divulgación en la calle.** Habla con quienes pasan para visibilizar el uso de animales. Saber escuchar ayuda. Si estás empezando, observa un turno o ayuda con el montaje. Pregunta a [We The Free](/directory/#we-the-free) por un equipo local.
+- **Manifestaciones.** Haz visible una petición concreta. Puedes empezar preparando carteles o ayudando a orientar a la gente tras una sesión informativa. Ofrece ayuda para un acto y pregunta por el recorrido, la accesibilidad y los roles.
+- **Actividades educativas.** Ayuda a entender un problema y a encontrar una forma de actuar. Hace falta verificar fuentes y atender al público. Puedes empezar en una charla puntual o una proyección autorizada. Pregunta a un grupo local por su próxima actividad.
 
-## activist-tools | Herramientas para defenderlos
+### animal-care | Santuarios y apoyo a animales rescatados
 
-[Método y conversaciones de sensibilización](#conversations) · [Materiales de sensibilización](/watch/#outreach) · [Planifica una campaña](#campaigns) · [Haz seguimiento de los cambios](#follow-up)
+- **Voluntariado en santuarios.** Limpia espacios y ayuda con la alimentación o el mantenimiento bajo supervisión para dar a los residentes unos cuidados seguros y constantes. Pregunta por la formación inicial y los requisitos físicos. La atención directa suele requerir turnos regulares. Consulta [Farm Sanctuary](/directory/#farm-sanctuary).
+- **Apoyo a animales rescatados.** Pregunta en un refugio qué suministros o mantenimiento necesita. Una entrega puntual o una tarea administrativa a distancia pueden encajar con tu tiempo y tus habilidades. Empieza por el [buscador de santuarios](/directory/#sanctuary-finder).
 
-## conversations | Cómo mantener una conversación de sensibilización
+### campaigns-local | Campañas, organización y logística
 
-Una conversación de sensibilización no es una clase. Funciona mejor cuando la otra persona llega a sus propias conclusiones a través de preguntas que responde con honestidad.
+- **Campañas pacíficas.** Ayuda a pedir un cambio concreto a quien puede decidirlo. Puedes empezar enviando un mensaje o recogiendo respuestas. Pregunta qué se pide, a quién y cuándo vence el plazo.
+- **Organización comunitaria.** Reúne a personas en torno a un objetivo. Escuchar y cumplir lo acordado importa. Organiza una reunión con alguien con experiencia. Pregunta a un grupo local qué necesita coordinación.
+- **Logística de eventos.** Reserva espacios accesibles, prepara materiales u organiza turnos. Puedes empezar con un turno o una tarea acotada a distancia. Pide una lista de tareas y una persona de contacto.
 
-1. **Empieza con una invitación.** Pregunta si tiene un momento para hablar de cómo tratamos los humanos a los demás animales. Respeta un no.
-2. **Pon nombre a la explotación.** Explica que se usa a los animales por su carne, su leche, sus huevos y su piel, y qué significa explotar: usar a alguien para tus propios fines. Comprueba que te sigue.
-3. **Encuentra principios compartidos.** Pregunta si cree que los animales merecen respeto. Casi todo el mundo dice que sí. Esa respuesta se convierte en el punto de referencia para el resto de la conversación.
-4. **Deja que la contradicción se muestre sola.** Pregunta si se puede respetar de verdad a alguien mientras se le usa para fines que no ha elegido. Después espera. Una pregunta corta y un silencio real suelen hacer más que una larga explicación.
-5. **Distingue la dificultad de la justificación.** Cuando llegue una objeción, reconócela. Después pregunta si demuestra que explotar a un animal es correcto, o solo que cambiar requiere esfuerzo.
-6. **Vuelve a la perspectiva de la víctima.** Pregunta si aceptaría esa razón si fuera a ella a quien usaran.
-7. **Encuentra todos los obstáculos.** Pregunta «¿Hay algo más que te lo impida?» hasta que no quede nada. Ponlo a prueba: «Si eso no fuera un problema, ¿te harías vegano hoy?».
-8. **Invita a una decisión clara.** No «¿lo pensarás?», sino «¿vegano a partir de ahora?». Deja tiempo para responder. Ofrece un recurso práctico si lo necesita.
-9. **Termina con respeto cuando no funciona.** Tras dos o tres evasivas deliberadas, da las gracias y sigue adelante. Tu tiempo está mejor empleado con quien quiere conversar.
-10. **Invita a quien se hace vegano a defender a los demás.** Si decide hacerse vegano, pregúntale si también estaría dispuesto a alzar la voz por los animales y cuéntale cómo participar.
+### media-work | Investigación documental, fotografía, vídeo y redes
 
-Estos diálogos ficticios adaptan principios de una guía de estudio personal basada en la sensibilización de Anonymous for the Voiceless. Someone es un proyecto independiente. [AV-OUTREACH]
+- **Investigación documental.** Comprueba fechas, fuentes o grabaciones para que las afirmaciones se puedan verificar. Puedes empezar transcribiendo o revisando material público. Documentar sobre el terreno requiere formación y protocolos acordados. Pregunta qué tareas supervisadas ofrece el equipo.
+- **Fotografía y vídeo.** Documenta a residentes o acciones colectivas con permiso. Puedes empezar subtitulando o editando material autorizado en sesiones cortas. Pide indicaciones sobre consentimiento, contexto y publicación.
+- **Redes sociales.** Explica un tema y enlaza una acción concreta. Ayudan la escritura clara y la moderación. Puedes empezar con una publicación o un texto alternativo cuando tengas tiempo. Pregunta quién revisa los datos y responde a comentarios.
 
-### loves-animals | «Quiero a los animales y como carne»
+### skilled-work | Diseño, software, traducción, investigación y escritura
 
-**Persona:** Cuido mucho a mi perro. Nunca he pensado demasiado en la carne que compro.
+- **Diseño gráfico.** Prepara un folleto accesible o un cartel para que la gente pueda entender y participar. Empieza adaptando una plantilla a distancia y pide que revisen el resultado.
+- **Desarrollo de software.** Corrige una barrera de accesibilidad o ayuda a mantener una web. Empieza con un problema acotado y trabaja en diferido. Pregunta quién mantiene el proyecto y cómo se comprobará el resultado. Consulta [Vegan Hacktivists](/directory/#vegan-hacktivists).
+- **Traducción.** Haz accesible una guía en otra lengua. Importan la fluidez y el contexto cultural. Puedes traducir un recurso corto a distancia con revisión de alguien que domine la lengua.
+- **Investigación.** Comprueba una afirmación, averigua quién decide o resume la evidencia. Empieza por una fuente. Pregunta cómo registra el equipo las citas y la incertidumbre.
+- **Escritura.** Redacta un texto con fuentes, una guía para voluntariado o una carta con una petición. Puedes revisar una pieza breve a distancia con quien edita. Pregunta quién la va a usar.
 
-**Activista:** Cuidar a tu perro implica tomar en serio su dolor. Si un cerdo siente un dolor parecido, ¿qué razón podríamos dar para tratarlo como algo menos importante?
+### sustain-team | Recaudación de fondos y apoyo al equipo
 
-**Persona:** Supongo que conozco mejor a mi perro que a los cerdos.
+- **Recaudación.** Ayuda a cubrir un gasto concreto de cuidados o de campaña. Hacen falta organización y registros claros. Puedes colaborar en un evento o revisar unos pocos ingresos con supervisión. Pregunta cómo se explica el uso del dinero.
+- **Apoyo a otras personas activistas.** Toma notas, recibe a quienes llegan u organiza una charla al terminar un evento para repartir el trabajo. Empieza con una llamada breve o coordinando algo a distancia. Acordad límites y relevos.
 
-**Por qué puede ayudar.** La familiaridad explica la diferencia sin justificarla. Si la persona habla de las condiciones de vida, pregunta qué haría necesario matar al cerdo.
+## organizations | Encuentra organizaciones y comunidades
 
-### farmer | ¿Qué le dices a quien compra en una granja de confianza?
+Busca un grupo cuyos objetivos compartas. Pregunta cómo forma al voluntariado, gestiona los desacuerdos y hace accesibles las tareas. El [directorio](/directory/) incluye opciones presenciales y a distancia, además de buscadores para otras zonas.
 
-*Diálogo ficticio de ejemplo.*
+## first-action | Da el primer paso
 
-**Persona:** Compro huevos a un granjero que conozco. Las gallinas salen fuera y viven bien.
+Elige una tarea. Explica cuánto tiempo puedes dedicar y pregunta cómo sería tu primer turno o encargo. Por ejemplo: «Tengo dos horas al mes y puedo colaborar a distancia. ¿Hay algo que pueda probar con alguien que revise mi trabajo?»
 
-**Activista:** Salir puede mejorar sus vidas. ¿Sabes qué pasa cuando dejan de poner huevos?
+[Encuentra un equipo de divulgación](/directory/#we-the-free) · [Encuentra un proyecto a distancia](/directory/#vegan-hacktivists)
 
-**Persona:** Supongamos que se queda con ellas aunque dejen de poner.
+## activist-tools | Desarrolla tus habilidades
 
-**Activista:** Entonces tienen más seguridad. Si crías o compras gallinas para vender sus huevos, decides sobre sus vidas porque necesitas lo que producen. Si puedes cocinar sin esos huevos, ¿qué justifica decidir por ellas?
-
-**Persona:** En los pasteles no sabría qué usar.
-
-**Activista:** ¿Qué pastel sueles preparar? Si cambiamos lo que necesitas para hacerlo, puedes dejar de comprar huevos desde la próxima compra.
-
-**Por qué puede ayudar.** Reconoce la mejora y sigue el supuesto hasta el final. Si la persona se refiere a una gallina rescatada y a un huevo que nadie necesita, [habla de ese caso directamente](/understand/#happy-hen).
-
-### superiority | «Los humanos somos superiores»
-
-**Persona:** Los humanos hacemos leyes y cuidamos unos de otros. Eso tiene que darnos prioridad.
-
-**Activista:** Podemos tener deberes especiales hacia otras personas. En esta compra, ¿qué necesidad humana pesa tanto como para justificar lo que le pasa al animal?
-
-**Por qué puede ayudar.** Examina el salto de una capacidad distintiva a un permiso para actuar en este caso. Si se plantea un rescate de emergencia, reconoce el conflicto y vuelve a las opciones del caso concreto.
-
-### nutrition-concern | «Me preocupa la nutrición»
-
-**Persona:** Me dijeron que necesito carne para el hierro.
-
-**Activista:** ¿Es un consejo relacionado con un tratamiento que sigues?
-
-**Persona:** Me están controlando porque tengo el hierro bajo.
-
-**Activista:** En ese caso sigue las indicaciones del profesional que te atiende. Si quieres explorar alternativas, puedes preguntar qué alimentos te convienen.
-
-**Por qué puede ayudar.** Aclara si la barrera es médica. Ante una pregunta general, ofrece la [guía de nutrición](/act/#vitamin-b12) y explica cómo planificar la B12. Evita convertir el diálogo en una consulta.
-
-### individual-choices | «Mi compra no cambia nada»
-
-**Persona:** No van a cambiar el pedido porque yo deje un paquete en el estante.
-
-**Activista:** Es verdad que la tienda pide por lotes. ¿Y si también le pidiéramos al comedor del trabajo un plato vegano completo cada día?
-
-**Por qué puede ayudar.** Reconoce los límites del efecto individual y propone una vía colectiva con un resultado observable. Si la persona solo tiene tiempo para un cambio, ofrece un sustituto concreto.
-
-### tradition | «Es parte de nuestra tradición»
-
-**Persona:** Mi abuelo me enseñó a cocinarlo. Lo hacemos todos los años.
-
-**Activista:** ¿Qué echarías más de menos si cambiara el plato?
-
-**Persona:** Que lo hacemos entre todos.
-
-**Activista:** ¿Te gustaría probar juntos una versión que mantenga eso?
-
-**Por qué puede ayudar.** Indaga qué ofrece la tradición y si usar un animal es indispensable. Si la respuesta se refiere a una práctica religiosa, escucha qué importa y pregunta antes de sugerir un cambio.
-
-### defensive | «¿O sea que crees que soy mala persona?»
-
-**Persona:** Parece que me estás juzgando.
-
-**Activista:** Pregunto por la decisión y lo que significa para el animal. Podemos dejarlo aquí si lo prefieres.
-
-**Por qué puede ayudar.** Distingue la acción del valor personal y devuelve la posibilidad de cerrar la conversación. Si la persona quiere seguir, pregunta qué entendió y aclara ese punto.
-
-### afraid | «Estoy de acuerdo, pero me da miedo cambiar»
-
-**Persona:** Creo que está mal. No sé qué dirá mi familia.
-
-**Activista:** ¿Qué comida sería la más difícil? Podemos pensar qué llevarías y qué te gustaría decirles.
-
-**Por qué puede ayudar.** Un obstáculo concreto permite preparar una respuesta. Si la familia controla la comida, piensa con la persona qué es seguro y viable. [Consulta ejemplos para comidas en familia](/act/#shopping).
-
-### practical-barriers | «Estoy de acuerdo, pero no puedo cocinar a diario»
-
-**Persona:** Trabajo hasta tarde y solo tengo microondas.
-
-**Activista:** ¿Qué puedes comprar de camino a casa? Si encuentras legumbres cocidas y verduras congeladas, podemos pensar una comida con eso.
-
-**Por qué puede ayudar.** Comprueba qué tiene a su alcance antes de aconsejar. Si el problema es un comedor, pregunta quién decide lo que se ofrece y propón ayudar con una petición.
-
-### quiet-vegan | «Soy vegana, pero no se lo impongo a nadie»
-
-*Diálogo de ejemplo ficticio entre dos personas veganas.*
-
-**Amiga:** Llevo años siendo vegana. No creo que me corresponda decirle a nadie qué tiene que comer.
-
-**Activista:** ¿Qué te hizo hacerte vegana?
-
-**Amiga:** Vi lo que les pasa a los terneros en las granjas lecheras.
-
-**Activista:** Si tú fueras ese ternero, ¿querrías que quienes lo saben se lo callaran?
-
-**Amiga:** No. Pero no quiero ser la que da sermones.
-
-**Activista:** No tienes por qué serlo. ¿Podrías empezar simplemente por contar por qué eres vegana cuando te lo pregunten?
-
-**Por qué puede ayudar.** Parte de la propia razón de la persona, no de la culpa. Pasar del silencio a la sinceridad cuando alguien pregunta es un paso pequeño y alcanzable. Si le interesa hacer más, sugiérele [una forma de participar](#campaigns).
-
-## flowchart | El diagrama de sensibilización, pregunta a pregunta
-
-Para quienes hacen sensibilización en la calle, esta es una versión legible de la secuencia de diez preguntas que Anonymous for the Voiceless enseña en su diagrama para personas no veganas. No es una publicación oficial de AV, y la formación de AV sigue siendo el lugar para aprenderla bien. La secuencia no es un guion. Cada pregunta tiene un propósito, y conocerlo te permite adaptar las palabras a la persona que tienes delante. [AV-OUTREACH]
-
-1. **«¿Qué sientes acerca de que los humanos exploten a otros animales?»** Abre la conversación y te muestra si la persona está dispuesta a reflexionar o a la defensiva. Explica qué entiendes por explotación: usar a alguien para tus propios fines. *«Estamos mostrando algunas de las formas más comunes: animales usados por su carne, su leche, sus huevos, su piel.»*
-2. **«¿Estás de acuerdo con que los humanos deberían respetar a los demás animales?»** Establece un principio que la persona expresa con sus propias palabras. Volverás a él siempre que la conversación se desvíe.
-3. **«¿Puedes realmente respetar a los animales si los explotas por su carne, leche, huevos, piel o cualquier otro propósito?»** Saca la contradicción a la luz. Si aparece una excusa, pregunta si le parecería aceptable si la víctima fuera ella. *«Lo entiendo. Pero primero: ¿se puede respetar a alguien mientras se le explota?»*
-4. **«¿Sabes cuál es la definición original de veganismo?»** Pone los cimientos: el veganismo como principio ético contra la explotación, no como dieta ni identidad. *«¿Estás de acuerdo en que los demás animales no existen como nuestra propiedad ni como objetos?»*
-5. **«¿Conoces la mayor ventaja de vivir siendo vegano?»** Desplaza la atención del beneficio personal a la justicia. Para los animales, una persona más que representa el respeto hacia ellos. Para la persona, palabras y actos por fin coherentes.
-6. **«Si estuvieras en el lugar de tu víctima, ¿con qué rapidez necesitarías que terminara esta injusticia?»** Establece la urgencia desde la perspectiva de la víctima. Los materiales más recientes de AV la sitúan antes de las objeciones, para que cada excusa posterior pueda contrastarse con ella. Algunas versiones anteriores, como el diagrama breve en español, preguntaban antes por los obstáculos.
-7. **«¿Sientes que hay algo que te impida ser vegano desde ahora?»** Saca a la luz todos los obstáculos. Sigue preguntando si hay algo más. Comprueba la apertura: *«Si eso no fuera un problema, ¿te harías vegano hoy?»* Recuerda: preguntas si es justificable, no si es difícil.
-8. **«De ahora en adelante, ¿cuántos animales más deberían ser explotados por ti: cero o más?»** Hace concreta la consecuencia de su elección. Si responde cero, pregunta si ese número puede ser cero sin que la decisión empiece ahora.
-9. **«Entonces, ¿vegano de ahora en adelante?»** Pide una decisión clara. Después guarda silencio y deja que responda.
-10. **«¿Estás de acuerdo en que deberíamos defender activamente a los animales?»** Convierte una decisión personal en un compromiso con los demás. Cuéntale cómo puede participar.
-
-En esta web, la sección Comprender sigue el mismo razonamiento como un ensayo continuo. Como esas versiones anteriores, trata los obstáculos antes de la perspectiva de la víctima: a quien lee a solas le ayuda poner nombre primero a lo que le frena, y el experimento mental lleva después directamente a la decisión. [Lee la versión guiada](/understand/#necessity)
-
-## campaigns | Elige una acción con una petición concreta
-
-Para planificar una campaña, apunta qué compra quieres que cese y qué alternativa pides. Averigua quién firma el contrato y cuándo se renueva. Reúne apoyos entre las personas implicadas, presenta una petición con fecha y acuerda cuándo recibirás una respuesta.
-
-- **Sensibilización en la calle.** Pide a un grupo local que te deje observar un turno. Busca un enfoque claro sobre el consentimiento, la acción legal y no violenta y una puesta en común al terminar. [Anonymous for the Voiceless](https://www.cubeoftruth.com/es) organiza el Cubo de la Verdad en ciudades de todo el mundo, y [We The Free](https://activism.wtf/getinvolved) ofrece otros formatos de sensibilización y formación.
-- **Proyecciones.** Organiza una proyección en un espacio donde tengas permiso. Avisa claramente del contenido, facilita que la gente pueda salir, ofrece una opción sin imágenes explícitas y deja tiempo para preguntas prácticas. Ejemplo externo opcional: [Dominion, documental con imágenes explícitas de lesiones y matanza de animales](/watch/#dominion).
-- **Educación y redes sociales.** Responde a una pregunta habitual con una fuente y un recurso práctico. Si editas vídeos o diseñas, ofrece subtitular material, hacer gráficos accesibles o editar una explicación corta para una campaña.
-- **Software, diseño, investigación y traducción.** Pregunta qué necesita la organización. Corrige una barrera de accesibilidad, verifica el alcance de una afirmación o traduce una guía y pide a alguien que domine el idioma que la revise. [Vegan Hacktivists](https://veganhacktivists.org/) apoya a grupos de protección animal con tecnología y diseño, y [Vegan Activism](https://veganactivism.org/) reúne oportunidades según tus habilidades y tu tiempo (webs en inglés).
-- **Voluntariado en santuarios.** Pregunta qué trabajo ayuda a los animales y qué formación o continuidad requiere. Un turno de cuidados, mantenimiento o recaudación puede cubrir una necesidad real. [Fundación El Hogar](https://fundacionelhogar.org/) es un santuario de animales en España; como ejemplo internacional, conoce el [trabajo de rescate de Farm Sanctuary](https://www.farmsanctuary.org/rescue/).
-- **Incidencia institucional.** Identifica a quien decide el menú del comedor. Pide una comida vegana completa disponible a diario y a un precio comparable. Lleva ejemplos, acuerda responsables y plazos, y comprueba qué se sirve. En estudios sobre opciones vegetarianas, cambiar el menú modificó las compras en los contextos observados. Comprueba qué se sirve y qué se elige. [MENSE]
-- **Apoya organizaciones y crea comunidad.** Pregunta qué hace el grupo, cómo comprueba sus resultados y qué haría posible tu tiempo o dinero. Valora un turno regular, una comida compartida para quienes empiezan en el veganismo o apoyar a un grupo que cubre una necesidad concreta.
-
-## sustainability | Seguir sin quemarte
-
-Defender a los animales es un trabajo a largo plazo, y el agotamiento no ayuda a nadie. Colabora y acuerda responsabilidades antes del acto. Practica una conversación, pide a otra persona comentarios sobre un momento específico y acuerda cómo traspasar una tarea si necesitas parar. Elige un ritmo sostenible y tómate descansos del material que te afecte. Descansar no es traicionar a los animales: es la forma de seguir pudiendo ayudarles.
-
-Presta atención a las señales: temer cada conversación, sentir desprecio por todo el que no es vegano, dormir mal o pensar que nada de lo que haces sirve. Si aparecen, da un paso atrás, habla con personas de confianza y busca apoyo profesional si lo necesitas.
-
-Comprueba quién grabó un vídeo, dónde, cuándo y qué demuestra. Si una afirmación era errónea, corrígela donde la compartiste y avisa a quienes puedan haber confiado en ella. Pide permiso específico antes de grabar y antes de publicar, aclarando el uso y el público. Protege los datos identificativos y respeta que alguien se niegue. Pide permiso antes de mostrar imágenes explícitas, describe su contenido y permite detenerlas.
-
-### follow-up | Evalúa un resultado que importe
-
-Las apelaciones al bienestar muestran resultados prometedores en un metaanálisis de estudios que a menudo tenían seguimientos cortos o se basaban en autoinformes o intenciones. Una síntesis posterior de intervenciones que midieron el consumo al menos un día después halló un efecto combinado pequeño. Faunalytics aporta ejemplos de evaluación de exposiciones digitales únicas, comparación de tácticas y entrevistas sobre barreras. Son diseños que responden a preguntas distintas. Actitudes, intenciones y conductas sostenidas requieren medidas diferentes. El lenguaje amenazante puede aumentar la reactancia en estudios de comunicación. Habla con claridad de la práctica y deja a la persona espacio para responder. [META-BENESSERE] [META-CONSUMO] [DIGITALE] [TATTICHE] [NARRAZIONE] [REATTANZA] Los ensayos con un documental hallaron un cambio en las intenciones declaradas sin detectar un menor consumo de carne en el seguimiento. El resultado se refiere a la película y los contextos estudiados. Las imágenes pueden documentar lo ocurrido en los lugares filmados. [DOCUMENTARIO]
-
-En una conversación, pregunta si la persona podría explicar la diferencia entre unos buenos cuidados y una justificación del uso. En un evento, registra, con su consentimiento, si las personas accedieron a ayuda práctica. En una campaña, comprueba si la política acordada entró en vigor. El interés declarado y el alcance en redes son señales limitadas. Si haces un seguimiento de la conducta, que sea opcional, y pregunta por un cambio concreto a lo largo del tiempo.
-
-[Pon en práctica el plan en tu próxima campaña](#campaigns)
+[Continúa a Herramientas](/tools/)

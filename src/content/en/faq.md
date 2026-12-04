@@ -112,7 +112,7 @@ You may need time to solve a specific practical problem. You do not need time to
 
 ## one-person | One person cannot change the world.
 
-You cannot end an industry alone, but you can stop paying for it, and you can work with others to change much more. Industries respond to demand, and demand is made of individual decisions. You would not want someone to keep using you because they could not stop everyone else. [Choose a way to defend animals](/defend/#campaigns).
+You cannot end an industry alone, but you can stop paying for it, and you can work with others to change much more. Industries respond to demand, and demand is made of individual decisions. You would not want someone to keep using you because they could not stop everyone else. [Choose a way to defend animals](/defend/#contribute).
 
 ## companions | Can I feed my dog or cat a vegan diet?
 
@@ -120,7 +120,7 @@ The ethical question is real: feeding one animal usually means paying for produc
 
 ## passive-veganism | I am vegan. Isn’t that enough?
 
-Being vegan ends your participation. It does not end the exploitation of the animals who are still in those systems. Refusing to take part and failing to intervene are morally different, and not every vegan who stays silent is responsible for what happens to them. But if you recognise the injustice and have some means to challenge it, you have reasons to ask what you can do. [Veganism is not the finish line](/defend/#why-activism).
+Going vegan changes what you support. Animals still used by institutions need people to change those institutions. [Why collective action matters](/defend/#why-activism).
 
 ## social-pressure | My family and friends would be upset.
 
@@ -128,4 +128,4 @@ Their discomfort is real, and so is the animals’ situation. Only one of those 
 
 ## defend-duty | Why should I have to be an activist?
 
-No one can do everything, and activism takes many forms. But if you were the one being exploited, you would want more than people quietly stepping back. You would want someone to speak up. That can mean a conversation, a translation, a donation of skills, a request to a canteen or a shift at a sanctuary. Choose something you can sustain. [Find a way to take part](/defend/#campaigns).
+Pick something you can sustain, from a refuge shift to a translation or an hour of event setup. [Find a role that fits](/defend/#contribute).

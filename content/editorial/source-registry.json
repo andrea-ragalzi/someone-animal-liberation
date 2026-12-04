@@ -921,6 +921,10 @@
         {
           "title": "Library of Congress, Frederick Douglass Papers",
           "url": "https://www.loc.gov/collections/frederick-douglass-papers/about-this-collection/"
+        },
+        {
+          "title": "US National Archives, Guide to House Records, Chapter 14: anti-slavery petitions and the gag rule",
+          "url": "https://www.archives.gov/legislative/guide/house/chapter-14.html"
         }
       ]
     },
@@ -961,6 +965,74 @@
         {
           "title": "Boletín Oficial del Estado, Reglamento de Espectáculos Taurinos, arts. 80–84",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4945#a80"
+        }
+      ]
+    },
+    {
+      "key": "IDENTITA-VEGAN",
+      "id": "vegan-identity",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Discourse analysis of accounts of vegan identity and interactions with omnivores. It does not estimate loneliness or prevalence.",
+      "links": [
+        {
+          "title": "Buttny and Kinefuchi, Vegans’ problem stories: Negotiating vegan identity in dealing with omnivores",
+          "url": "https://doi.org/10.1177/0957926520939689"
+        }
+      ]
+    },
+    {
+      "key": "AZIONE-COLLETTIVA",
+      "id": "collective-action",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Research syntheses on social identity, perceived injustice, efficacy and moral conviction as predictors of collective action across contexts.",
+      "links": [
+        {
+          "title": "Van Zomeren, Postmes and Spears, Toward an integrative social identity model of collective action (2008)",
+          "url": "https://research.vu.nl/en/publications/43cc0d8e-767b-452f-84fd-87f973c47006"
+        },
+        {
+          "title": "Agostini and van Zomeren, Toward a comprehensive and potentially cross-cultural model of why people engage in collective action (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34855427/"
+        }
+      ]
+    },
+    {
+      "key": "VOLONTARIATO",
+      "id": "volunteering-social-connection",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Randomized structured volunteer program with older adults. Social connection findings are specific to the study population and intervention.",
+      "links": [
+        {
+          "title": "HEAL-HOA, Prosocial Engagement Reduces Loneliness Among Older Adults Through Volunteering (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12762928/"
+        }
+      ]
+    },
+    {
+      "key": "ESAURIMENTO",
+      "id": "activist-burnout",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Qualitative interviews with animal rights activists in the United States. Describes sources of burnout rather than prevalence or intervention effects.",
+      "links": [
+        {
+          "title": "Gorski, Lopresti-Goodman and Rising, The causes of activist burnout in United States animal rights activists (2019)",
+          "url": "https://doi.org/10.1080/14742837.2018.1561260"
+        }
+      ]
+    },
+    {
+      "key": "DISSONANZA",
+      "id": "animal-mind-attribution",
+      "kind": "peer-reviewed-evidence",
+      "scope": "Experiments on meat, reminders of animal suffering and attribution of mental capacity. A registered replication of Study 2 provides evidence on robustness.",
+      "links": [
+        {
+          "title": "Bastian et al., Don’t Mind Meat? The Denial of Mind to Animals Used for Human Consumption (2012)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21980158/"
+        },
+        {
+          "title": "Revisiting the Motivated Denial of Mind to Animals Used for Food: Replication Registered Report",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372778/"
         }
       ]
     }

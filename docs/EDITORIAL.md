@@ -9,7 +9,7 @@ Two versions of the Anonymous for the Voiceless (AV) outreach method were used a
 - **The personal outreach study guide** (`AV_English_Outreach_Study_Guide.pdf` and its Spanish counterpart `AV_Guia_personal_outreach_ES.pdf`), a personal adaptation of the March 2026 English flowcharts and February 2026 masterclass. It supplied the principles of exploitation, respect and contradiction, the ethical definition, the victim’s perspective, the distinction between difficulty and justification, handling genuine obstacles, a clear decision and the call to activism.
 - **The Italian ten-question flowchart for non-vegans** (short and extended versions). Its question order puts the victim’s perspective (6) before obstacles (7), as do the March 2026 English materials. The Spanish short flowchart supplied with the earlier material asks about obstacles first (6) and the victim’s perspective second (7).
 
-**How they are used.** *Understand* turns the reasoning behind the questions into ten connected essay chapters, without quizzes, answers or decision trees. It follows the obstacles-first order, because a reader alone benefits from naming what stands in the way before the thought experiment, which then leads straight into the decision. *Defend* presents the actual sequence, in the newer order, as an optional activist reference that explains the purpose of each question and notes the difference between versions. The Spanish edition quotes the wording of the Spanish AV flowchart; the Italian edition follows the Italian flowchart.
+**How they are used.** *Understand* turns the reasoning behind the questions into ten connected essay chapters, without quizzes, answers or decision trees. It follows the obstacles-first order, because a reader alone benefits from naming what stands in the way before the thought experiment, which then leads straight into the decision. *Tools* presents the annotated sequence, in the newer order, as an optional activist reference that explains the purpose of each question and notes the difference between versions. The Spanish edition quotes the wording of the Spanish AV flowchart; the Italian edition follows the Italian flowchart.
 
 **Definitions of veganism.** The guide distinguishes the history recorded by The Vegan Society (Watson, 1944; Cross, 1949), the contemporary Vegan Society wording, and AV’s shorter activist adaptation, and says which is which.
 
@@ -25,7 +25,7 @@ The review covered the twelve reference sites. These observations informed struc
 
 | Reference | Observed pattern and application |
 | --- | --- |
-| [Vienna Animal Save](https://www.viennaanimalsave.org/home-eng) | Clear first-level entry points for the ethical case, practical change and getting active. Someone puts all three routes in the homepage opening. |
+| [Vienna Animal Save](https://www.viennaanimalsave.org/home-eng) | Clear first-level entry points for the ethical case, practical change and getting active. Someone puts its audience routes in the homepage opening. |
 | [Bite Size Vegan](https://bitesizevegan.org/topics/) | Parallel paths by reader need and by subject. Someone pairs continuous reading with chapter links, search and an objection library. |
 | [Animal Ethics](https://www.animal-ethics.org/) | A taxonomy spanning sentience, ethical theories, interests and exploitation. Someone uses those distinctions to move from the individual to the system. |
 | [Cube of Truth](https://cubeoftruth.com/en) | Direct emphasis on justice, human supremacy and personal responsibility. Someone makes the diagnosis of exploitation explicit and pairs it with an immediate action. |
@@ -37,6 +37,20 @@ The review covered the twelve reference sites. These observations informed struc
 | [We The Free](https://activism.wtf/ibc) | Outreach moves from asking and listening towards a feasible next step. Someone models this in written practice examples and includes debriefing and sustainability. |
 | [Vegan Activism](https://veganactivism.org/) | Opportunities vary by activity, location and commitment. Someone offers first steps for in-person, remote and skills-based work. |
 | [vBriefings](https://vbriefings.org/topic/objections/) | Objections organised for lookup alongside supporting references. Someone keeps substantial answers directly addressable and searchable. |
+
+## Collective action and participation
+
+The directory links to organization-run volunteer pages and finders. Location identifies the geographic scope of each listing rather than the presence of a chapter in a particular city. The filters use the advertised format. Check requirements directly with the organization, especially for care shifts and skilled or local roles. Microsanctuary Resource Center is listed as a resource with its grant status, separate from open volunteer roles.
+
+Research in Defend distinguishes qualitative reports about vegan identity, collective-action predictors and results from a structured volunteering trial with older adults. Tools distinguishes moral reasoning and testable practices from measured changes in intention or behaviour. See the [source registry](../content/editorial/source-registry.json) for study scope and limitations. The historical example draws on Library of Congress records and the National Archives’ documentation of anti-slavery petitions.
+
+| Reference | Approach applied in Someone |
+| --- | --- |
+| [We The Free](https://activism.wtf/getinvolved) | Link to a local team or event and suggest an observation shift before a speaking role. |
+| [Vegan Hacktivists](https://veganhacktivists.org/about) and [Flockwork](https://flockwork.org/) | Match skilled volunteers to concrete project needs, including work done remotely. |
+| [Vegan Activism](https://veganactivism.org/) | Include several routes into advocacy and point volunteers to the group responsible for each listing. |
+
+Additional practical reference reviews are recorded in [Act research notes](act-research.md).
 
 ## Photographs
 
@@ -62,6 +76,7 @@ The following sources and licences are also indexed in the public Credits page. 
 
 | Files | Author | Licence | Source and context |
 | --- | --- | --- | --- |
+| `cube-outreach-*` | Maggie Jones | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) | [Cube of Truth, Leicester Square](https://commons.wikimedia.org/wiki/File:Cube_of_Truth,_Leicester_Square_(45702084151).jpg), London, 3 November 2018. Cropped to focus on masked participants, resized and re-encoded. |
 | `hen-cage-*` | Maqi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Battery-farm.jpg](https://commons.wikimedia.org/wiki/File:Battery-farm.jpg), hens in a battery cage |
 | `hen-dust-*` | Dave Crosby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Hen dustbathing.jpg](https://commons.wikimedia.org/wiki/File:Hen_dustbathing.jpg), Hillside Animal Sanctuary |
 | `dairy-barn-*` | Mikinisk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Holstein Friesian cows queuing for milking](https://commons.wikimedia.org/wiki/File:Holstein_Friesian_cows_queuing_for_milking_in_an_automatic_milking_system_in_Bron%C3%B3w.jpg), Bronów, Poland |

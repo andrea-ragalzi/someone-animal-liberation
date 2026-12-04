@@ -52,19 +52,9 @@ La diferencia está en qué intereses deciden. ¿La relación existe por el bien
 
 ## respect | ¿Puedes respetar a alguien mientras lo explotas?
 
-Casi todo el mundo dice que los animales merecen respeto. Pocas personas defenderían hacer daño a un animal por diversión, y muchas se conmueven ante un animal que sufre.
+Respetar a un animal implica tomar en serio sus intereses cuando chocan con los nuestros. Quien lo cría puede alimentarlo y darle atención veterinaria mientras decide cuándo se reproduce, qué ocurre con sus crías y cuándo termina su vida. El afecto puede coexistir con el control.
 
-Si tú también lo piensas, merece la pena preguntarte qué implica realmente el respeto.
-
-El respeto es más que el cariño. Es más que ofrecer a alguien mejores condiciones de vida. Respetar a alguien es tomarse en serio sus intereses, también cuando se interponen en algo que tú quieres.
-
-Puede que te importen de verdad los animales. Que alguien te importe y respetar su libertad no siempre es lo mismo.
-
-Una persona puede dar comida, refugio y atención veterinaria a un animal y, al mismo tiempo, decidir cuándo se reproduce, qué pasa con sus crías y cuándo termina su vida. Los cuidados pueden ser reales. El control también.
-
-**La pregunta no es solo cómo tratas a alguien mientras lo usas. Es qué te da derecho a usarlo.**
-
-Si respetar a un animal significa tratar su vida como suya, pagar para que esa vida se use en algo de lo que podrías prescindir es difícil de conciliar con ese respeto. Esa es la contradicción: el respeto es sincero, y las compras van en la dirección contraria.
+**¿Qué nos da derecho a tomar esas decisiones por otro individuo?** Si podemos alcanzar el objetivo sin utilizarlo, sus intereses deberían decidir.
 
 ### normalisation | Por qué la contradicción pasa desapercibida
 
@@ -168,7 +158,7 @@ Se crían, se mantienen y se usan animales en laboratorios para investigación y
 
 La propiedad legal permite comprar y vender un animal, confinarlo, decidir si se reproduce y cómo, y poner fin a su vida. La ley puede proteger algunos de sus intereses dejando intacto ese esquema de fondo.
 
-En Estados Unidos, los archivos muestran cómo la ley protegía la compraventa de personas esclavizadas. La legalidad puede hacer que una injusticia parezca normal. En [Defender](/defend/#why-activism) se explica cómo la resistencia organizada cuestionó aquel sistema. [SCHIAVITU] [FRANCIONE]
+En Estados Unidos, los archivos muestran cómo la ley protegía la compraventa de personas esclavizadas. La legalidad puede hacer que una injusticia parezca normal. En [Defender](/defend/#collective-change) se explica cómo la resistencia organizada cuestionó aquel sistema. [SCHIAVITU] [FRANCIONE]
 
 La ética feminista ofrece otro principio. La capacidad de alguien para reproducirse no da a otros derecho a controlar su reproducción. En la producción de leche y huevos, el beneficio depende precisamente de la biología reproductiva femenina. Cada opresión tiene su propia historia y sus propias víctimas. Reconocer un principio común no significa jerarquizarlas.
 
@@ -200,33 +190,15 @@ Los grupos de sensibilización suelen usar fórmulas más breves. En los materia
 
 ## beneficiaries | ¿Quién se beneficia de tu decisión?
 
-Casi todas las webs veganas empiezan por lo que ganas tú: salud, el planeta, recetas nuevas. Algunos de esos beneficios pueden ser reales. No son lo importante.
+Una gallina puede vivir y moverse por sus propios motivos. Un ternero puede conservar los vínculos que forma. Sus intereses son lo que hace que importe dejar de comprar huevos y leche.
 
-**El veganismo no trata ante todo de lo que ganas. Trata de qué explotación dejas de apoyar.**
-
-Quienes se benefician son los cerdos que no nacen en un sistema que termina en el matadero. Las gallinas que no nacen para poner hasta que las sustituyen, y sus hermanos, a los que no matan con un día de vida. Las vacas a las que no dejan preñadas para producir leche para otros. Los peces a los que no sacan del agua. Ellos son la razón.
-
-La relación entre una persona y un animal concreto no es exacta. Las tiendas y las granjas responden a la demanda por lotes, y nadie puede decir que una comida concreta haya salvado una vida concreta. Lo que está claro es la dirección: estas industrias crían y matan animales porque la gente paga por lo que producen. Dejar de pagar retira tu parte de esa demanda, y la demanda está hecha de decisiones individuales como la tuya.
-
-Hay un segundo beneficio, y no es una recompensa. Cuando dices que los animales merecen respeto, tus actos dejan de contradecir tus palabras.
+Las granjas y los comercios responden a la demanda por lotes, así que una compra no se puede asociar al destino de un individuo. Dejar de pagar retira tu parte de la demanda que sostiene la cría y la matanza. [Descubre qué puede cambiar cuando la gente se organiza](/defend/#collective-change).
 
 ## questions | ¿Qué te lo impide?
 
-Si estás de acuerdo con lo que has leído hasta aquí, puede que algo siga pareciéndote difícil. Conviene ponerle nombre con precisión, porque cada obstáculo pide una respuesta distinta.
+¿Qué tendría que cambiar para que dejaras de participar? Si otra persona decide lo que comes o la salud o el coste limitan tus opciones, empieza por lo que puedes decidir y pide ayuda con lo demás. Si te hace falta una receta o una forma de hablarlo en familia, identifica el paso concreto. Si vas a echar de menos un sabor o una tradición, pregúntate cómo conservar lo que valoras sin utilizar a un animal.
 
-- **Un obstáculo real.** Una enfermedad que limita lo que puedes comer con seguridad. Un presupuesto que no puedes estirar. Comidas que deciden otros, como un colegio, un hospital o tu familia.
-- **Una dificultad práctica.** No saber qué cocinar, dónde comprar o qué decir en una comida familiar.
-- **Una preferencia.** Que te guste el sabor de algo.
-- **Una tradición.** Un plato ligado a una fiesta, a una región o a una abuela.
-- **Una justificación moral.** Una razón que demostraría que usar al animal es realmente correcto.
-
-Puede que no sepas qué cocinar sin ingredientes animales. Es un problema práctico, y los problemas prácticos tienen solución.
-
-Pero no saber cómo sustituir un producto es distinto de demostrar que explotar a alguien está justificado. La primera pregunta es si existe una alternativa adecuada. La siguiente es si quieres usarla.
-
-**Que algo sea difícil no lo hace justo.** Las preferencias y las tradiciones importan a quienes las viven, pero no responden a la pregunta que haría el animal. Los obstáculos reales son otra cosa: merecen soluciones de verdad, y a veces la ayuda de un médico, de un dietista-nutricionista o de alguien que pueda cambiar lo que está disponible.
-
-[Empieza por tu próxima comida](/act/#getting-started) · [Encuentra respuestas a objeciones concretas](/faq/)
+[Empieza por tu próxima comida](/act/#getting-started) · [Consulta las objeciones habituales](/faq/)
 
 ## necessity | Si tú fueras la víctima
 
@@ -240,14 +212,8 @@ Una limitación real exige una respuesta concreta. Si dependes de quien prepara 
 
 ## decision | ¿Vegano a partir de ahora?
 
-Has seguido el razonamiento desde el individuo hasta el sistema. Los demás animales son alguien. Su vida les importa. Usarlos para fines que podrías cubrir de otra forma es tratarlos como algo. Tratarlos mejor no lo resuelve. El veganismo es negarse a participar.
+**A partir de ahora, ¿a cuántos animales se debería seguir explotando para ti cuando tienes una alternativa viable?**
 
-Así que la pregunta ya no es abstracta.
-
-**A partir de ahora, ¿cuántos animales deberían seguir siendo explotados por ti cuando tienes una alternativa practicable?**
-
-**¿Vegano a partir de ahora?**
-
-No es un formulario. No hay nada que firmar ni que enviar. Es una decisión que puedes tomar por tu cuenta, hoy, estés donde estés.
+Lleva la decisión a tu próxima compra, comida o salida.
 
 [Actuar — Vive de forma vegana](/act/)
