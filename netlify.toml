@@ -20,6 +20,6 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    # Permit the local JavaScript and the inline bootstrap in index.html.
+    # Permit the local JavaScript, the inline bootstrap and Umami Cloud.
     # This also prevents Netlify's injected badge from covering the mobile navigation.
-    Content-Security-Policy = "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='"
+    Content-Security-Policy = "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is"

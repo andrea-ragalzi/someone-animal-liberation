@@ -1,6 +1,6 @@
 # Privacy
 
-Andrea Ragalzi runs Someone as an independent project. The site has no accounts, contact forms, advertising, tracking scripts or cookies set by Someone.
+Andrea Ragalzi runs Someone as an independent project. The site has no accounts, contact forms, advertising or cookies set by Someone.
 
 ## browser | What stays in your browser
 
@@ -11,6 +11,12 @@ If you ask the vegan guide to remember your progress, it stores the last step an
 Netlify delivers the site and may process request information such as your IP address and requested URL to serve and secure it. See [Netlify’s privacy information](https://www.netlify.com/privacy/) and [data processing terms](https://www.netlify.com/pdf/netlify-dpa.pdf). External services have their own privacy policies. Public GitHub issues and pull requests can be read by anyone.
 
 These requests are processed to deliver and secure the site, in my legitimate interest in keeping it available. Netlify’s data processing terms describe safeguards for international transfers, including standard contractual clauses where applicable.
+
+## analytics | Site analytics
+
+When enabled on the official site, Umami Cloud helps me understand how readers find and use Someone. It counts pageviews and estimates unique visitors, with reports on referring sites, countries and other approximate location data, device types and campaign labels. It also counts clicks on reading pathways, language links, selected resources, activist groups and contact links.
+
+Analytics uses no cookies, account identifiers or session recordings. Clicks send the resource, group, pathway, language or contact channel. Search text, fragments, other URL parameters and the contents of messages are excluded. Umami uses the IP address to estimate location and generate a rotating session identifier. The raw IP address is not stored in the analytics session record. If the browser redirects to another language at the homepage, the referring site’s origin is held temporarily in the tab’s session storage and cleared after the redirect. The tracker respects the browser’s Do Not Track setting. See [Umami’s privacy policy](https://umami.is/privacy).
 
 ## contact | Correspondence and your rights
 

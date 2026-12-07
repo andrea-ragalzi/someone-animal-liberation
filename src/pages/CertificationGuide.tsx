@@ -82,8 +82,8 @@ export function CertificationGuide() {
             <summary><h3>{scheme.name}</h3></summary>
             <p>{local(scheme.summary, language)}</p>
             <div>
-              <a className="act-link" href={scheme.url}>{actText(language, 'official')}{pdf(scheme.url)}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>
-              {directory && <a className="act-link" href={directory}>{actText(language, 'officialDirectory')}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>}
+              <a className="act-link" href={scheme.url} data-resource-external={scheme.id}>{actText(language, 'official')}{pdf(scheme.url)}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>
+              {directory && <a className="act-link" href={directory} data-resource-external={scheme.resource ?? scheme.id}>{actText(language, 'officialDirectory')}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>}
             </div>
           </details>
         </li>

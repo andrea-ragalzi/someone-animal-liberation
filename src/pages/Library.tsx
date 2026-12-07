@@ -18,7 +18,7 @@ export function SourcesPage() {
     <div className="wrap page-body">
       <ol className="source-list">
         {sources.map(source => <li key={source.id} id={source.id} tabIndex={-1}>
-          {source.links.map(link => <a key={link.url} href={link.url} lang="en">{link.title}</a>)}
+          {source.links.map(link => <a key={link.url} href={link.url} lang="en" data-resource-external={source.id}>{link.title}</a>)}
         </li>)}
       </ol>
     </div>

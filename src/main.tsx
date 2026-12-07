@@ -2,6 +2,7 @@ import '@fontsource-variable/manrope/wght.css'
 import '@fontsource-variable/fraunces/wght.css'
 import './styles.css'
 import { preferredLanguage, shareableFragment } from './lib/core'
+import { rememberLandingReferrer } from './lib/analyticsReferrer'
 
 const base = import.meta.env.BASE_URL
 const renderedPath = document.getElementById('root')?.dataset.renderedPath
@@ -15,8 +16,17 @@ const clientUnavailable = (error: unknown) => {
 // so a language the reader has chosen is never overridden.
 const negotiated = window.location.pathname === base ? preferredLanguage(navigator.languages) : 'en'
 
+const websiteId: string = import.meta.env.VITE_UMAMI_WEBSITE_ID?.trim() ?? ''
+const analyticsEnabled = import.meta.env.PROD && import.meta.env.MODE === 'production'
+    && location.origin === 'https://someone-animal-liberation.netlify.app'
+    && /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i.test(websiteId)
+if (analyticsEnabled && negotiated === 'en') {
+  void import('./analytics').then(({ startAnalytics }) => startAnalytics(websiteId)).catch(() => {})
+}
+
 if (negotiated !== 'en') {
-  window.location.replace(`${base}${negotiated}/${window.location.hash}`)
+  if (analyticsEnabled) rememberLandingReferrer()
+  window.location.replace(`${base}${negotiated}/${window.location.search}${window.location.hash}`)
 } else if (needsClient) {
   void import('./client').catch(clientUnavailable)
 } else {

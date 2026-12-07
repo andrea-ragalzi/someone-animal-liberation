@@ -54,7 +54,7 @@ function QuickTools() {
       const resource = resourcesById.get(id)
       if (!resource) return null
       return <li key={id}>
-        <a href={resource.languageLinks?.[language] ?? resource.url} data-resource-external>
+        <a href={resource.languageLinks?.[language] ?? resource.url} data-resource-external={resource.id}>
           <span><strong>{local(resource.useCase, language)}</strong>
             <small>{resource.name} · {resource.languages.map(code => languageNames.of(code)).join(', ')}<span className="sr-only"> · {label('external')}</span></small></span>
           <ArrowUpRight size={18} aria-hidden />

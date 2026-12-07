@@ -1,5 +1,6 @@
-import { actRoutes } from './actGuide'
 import type { Language } from '../types'
+
+export { routes } from './routes'
 
 const pexels = { license: 'Pexels License', licenseUrl: 'https://www.pexels.com/license/' } as const
 const ccBy2 = { license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/' } as const
@@ -32,8 +33,6 @@ export const photos = [
 ] as const
 
 export type PhotoId = typeof photos[number]['id']
-
-export const routes = ['', 'understand', 'act', 'defend', 'connect', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'privacy', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const
 
 export function href(language: Language, path = '') {
   const [route, fragment] = path.split('#')

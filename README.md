@@ -24,7 +24,7 @@ npm run test:e2e
 
 Playwright tests the built site on desktop, tablet and mobile Chromium. Build before running it. To test against an existing local preview, set `PREVIEW_PORT` to its port. Use `npm run preview` to inspect the production output locally.
 
-The application has no accounts, backend, tracking, paid APIs, or runtime calls to remote services. Outbound sources are only opened by the visitor. The published guide does not write progress or answers to browser storage.
+The application has no accounts or application backend. Outbound resources are opened by the visitor. Readers can choose to remember their onboarding progress in the browser. The official production site can send usage statistics to Umami Cloud.
 
 ## Deploy
 
@@ -37,6 +37,33 @@ Set `SITE_URL` to the public origin, for example `https://someone-animal-liberat
 Visitors who open the bare root are sent to the edition matching their browser’s first supported language (Italian or Spanish; otherwise the English home stays). On Netlify this happens server-side through `public/_redirects`; on other hosts `src/main.tsx` applies the same rule in the browser. Every language link points to an explicit `/en/`, `/it/` or `/es/` path, so a language the reader has chosen is never overridden, and language selection does not use browser storage. Act keeps directory filters in a shareable URL, independently of the edition language. Readers can choose to save their last visited onboarding step locally. Guidelines and directory links are readable without JavaScript.
 
 Build output contains localized HTML per route, a custom 404 document, and locally bundled fonts and photos. Reading routes use native links and a small enhancement that preserves anchors when switching languages. Search filters the prerendered links using an index in the current language. Client-side fallback routes load the React app when needed. No edge functions or SPA rewrite are required for valid routes. Hosting documentation is available for [Netlify static routing](https://docs.netlify.com/resources/troubleshooting/request-chain/), [Vercel configuration](https://vercel.com/docs/project-configuration/vercel-json), and [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-for-github-pages).
+
+### Umami Cloud Analytics
+
+1. In Umami Cloud, add a website for `someone-animal-liberation.netlify.app`. Open the website’s tracking code and copy the UUID from `data-website-id`. [Umami tracking setup](https://docs.umami.is/docs/collect-data).
+2. In Netlify, set `VITE_UMAMI_WEBSITE_ID` to that UUID in the **Production** deploy context, with the **Builds** scope. Trigger a new production build when ready to publish. The website ID is public and is embedded in the build. Use the website ID rather than an API key. [Netlify environment variables](https://docs.netlify.com/build/configure-builds/environment-variables/).
+3. Confirm a visit and a campaign in the Umami dashboard after publishing. Visits with Do Not Track enabled or a tracker blocker might be excluded.
+
+The tracker requires a production build, a valid website ID and the exact origin `https://someone-animal-liberation.netlify.app`. Local previews, deploy previews, branch domains and mirrors do not load it. Removing the variable and rebuilding disables tracking. Session recording, identification and automatic event collection are off.
+
+Pageviews use the localized route. In-page anchors and filter changes share a pageview. Campaign links use `utm_source`, `utm_medium` and `utm_campaign`. Use public campaign labels of up to 64 characters with letters, digits, hyphens or underscores. The Instagram bio, Instagram story, WhatsApp share and street QR links can all use the bare root. The language redirect preserves these parameters.
+
+| Event | Property |
+| --- | --- |
+| `pathway-selection` | `pathway` |
+| `language-change` | `to` |
+| `external-resource-click` | `resource` |
+| `activism-group-click` | `group` |
+| `contact-click` | `channel` |
+
+Before release, run the browser check with a test ID. Playwright serves the built pages under an intercepted official origin and intercepts the tracker and analytics requests. The check does not send analytics to Umami Cloud.
+
+```sh
+export VITE_UMAMI_WEBSITE_ID=11111111-2222-4333-8444-555555555555
+npm run build
+npm run test:e2e -- e2e/analytics.spec.ts
+unset VITE_UMAMI_WEBSITE_ID
+```
 
 ## Architecture and content maintenance
 

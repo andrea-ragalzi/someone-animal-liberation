@@ -12,7 +12,7 @@ import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, directory: 14, faq: 32, watch: 13, companions: 8, about: 4, privacy: 3 }
+const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, directory: 14, faq: 32, watch: 13, companions: 8, about: 4, privacy: 4 }
 function hasAnchor(language: (typeof languages)[number], route: string, anchor: string) {
   if (route === 'resources') return sourcesById.has(anchor)
   if (route === 'act') return anchor === 'guide' || Object.hasOwn(actMoved, anchor)

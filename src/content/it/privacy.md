@@ -1,6 +1,6 @@
 # Privacy
 
-Andrea Ragalzi gestisce Someone come progetto indipendente. Il sito non ha account, moduli di contatto, pubblicità, script di tracciamento o cookie impostati da Someone.
+Andrea Ragalzi gestisce Someone come progetto indipendente. Il sito non ha account, moduli di contatto, pubblicità o cookie impostati da Someone.
 
 ## browser | Cosa resta nel browser
 
@@ -11,6 +11,12 @@ Se chiedi alla guida vegan di ricordare i progressi, questa salva nel browser l�
 Netlify ospita il sito e può trattare dati della richiesta, come l’indirizzo IP e l’URL richiesto, per fornire e proteggere il servizio. Consulta l’[informativa di Netlify](https://www.netlify.com/privacy/) e le [condizioni sul trattamento dei dati](https://www.netlify.com/pdf/netlify-dpa.pdf). I servizi esterni hanno informative proprie. Le issue e le pull request pubbliche su GitHub sono visibili a chiunque.
 
 Questi dati sono trattati per fornire e proteggere il sito, nel mio legittimo interesse a mantenerlo disponibile. Le condizioni di Netlify descrivono le garanzie per i trasferimenti internazionali, incluse, ove applicabili, le clausole contrattuali standard.
+
+## analytics | Statistiche del sito
+
+Quando è attivo sul sito ufficiale, Umami Cloud mi aiuta a capire come le persone arrivano su Someone e quali risorse usano. Conta le visualizzazioni e stima il numero di visitatori unici, con statistiche su siti di provenienza, posizione approssimativa, dispositivi e campagne. Conta anche i clic sui percorsi di lettura, sui collegamenti per cambiare lingua, su alcune risorse, sui gruppi di attivismo e sui recapiti.
+
+Le statistiche non usano cookie, identificativi di account o registrazioni delle sessioni. Per ogni clic viene indicata la risorsa, il gruppo, il percorso, la lingua o il canale di contatto. Sono esclusi il testo delle ricerche, i frammenti, gli altri parametri degli indirizzi e il contenuto dei messaggi. Umami usa l’indirizzo IP per stimare la posizione e generare un identificativo di sessione che cambia periodicamente. L’indirizzo IP originale non viene salvato nei dati della sessione analitica. Se il browser reindirizza la pagina iniziale a un’altra lingua, il dominio di provenienza viene conservato temporaneamente nella memoria di sessione della scheda e cancellato dopo il reindirizzamento. Il rilevamento rispetta l’impostazione Do Not Track del browser. Consulta l’[informativa di Umami](https://umami.is/privacy).
 
 ## contact | Corrispondenza e diritti
 

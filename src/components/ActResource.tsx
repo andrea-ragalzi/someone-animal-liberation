@@ -25,7 +25,7 @@ export function ResourceCoverage({ resource, part }: { resource: ExternalResourc
 
 export function ResourceExternalLink({ resource, action }: { resource: ExternalResource; action?: string }) {
   const language = useLang()
-  return <a className="act-link resource-external" data-resource-external
+  return <a className="act-link resource-external" data-resource-external={resource.id}
     href={resource.languageLinks?.[language] ?? resource.url}>
     {action ?? (resource.joinLabel ? local(resource.joinLabel, language) : actText(language, 'openResource').replace('{name}', resource.name))}
     <span className="sr-only"> · {actText(language, 'external')}</span>

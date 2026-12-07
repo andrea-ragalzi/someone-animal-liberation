@@ -85,8 +85,8 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
           </nav>
           <nav aria-label={t(language, 'footerLinks')}>
             <a href={href(language, 'about')}>{editorial[language].about.title}</a>
-            <a href={href(language, 'about#contribute')}>{t(language, 'contact')}</a>
-            {contact.instagram && <a href={contact.instagram}>Instagram</a>}
+            <a href={href(language, 'about#contribute')} data-analytics-contact="contact-details">{t(language, 'contact')}</a>
+            {contact.instagram && <a href={contact.instagram} data-analytics-contact="instagram">Instagram</a>}
             <a href={contact.repository}>GitHub</a>
             <a href={href(language, 'privacy')}>{editorial[language].privacy.title}</a>
             <a href={href(language, 'credits')}>{t(language, 'credits')}</a>

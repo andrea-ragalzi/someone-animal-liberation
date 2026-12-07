@@ -222,10 +222,10 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
               {page === 'defend' && section.id === 'contribute' &&
                 <DocumentaryPhoto id="cube-outreach" caption={t(language, 'photoCubeCaption')} />}
               {page === 'about' && section.id === 'contribute' && <ul className="prose contact-links">
-                {contact.email && <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}
-                {contact.instagram && <li><a href={contact.instagram}>Instagram</a></li>}
-                <li><a href={`${contact.repository}/issues/new`}>{local(['Send feedback or suggest a resource on GitHub', 'Invia un commento o suggerisci una risorsa su GitHub', 'Envía comentarios o sugiere un recurso en GitHub'], language)}</a></li>
-                <li><a href={`${contact.repository}/pulls`}>{local(['Contribute corrections or translations on GitHub', 'Contribuisci con correzioni o traduzioni su GitHub', 'Colabora con correcciones o traducciones en GitHub'], language)}</a></li>
+                {contact.email && <li><a href={`mailto:${contact.email}`} data-analytics-contact="email">{contact.email}</a></li>}
+                {contact.instagram && <li><a href={contact.instagram} data-analytics-contact="instagram">Instagram</a></li>}
+                <li><a href={`${contact.repository}/issues/new`} data-analytics-contact="github">{local(['Send feedback or suggest a resource on GitHub', 'Invia un commento o suggerisci una risorsa su GitHub', 'Envía comentarios o sugiere un recurso en GitHub'], language)}</a></li>
+                <li><a href={`${contact.repository}/pulls`} data-analytics-contact="github">{local(['Contribute corrections or translations on GitHub', 'Contribuisci con correzioni o traduzioni su GitHub', 'Colabora con correcciones o traducciones en GitHub'], language)}</a></li>
               </ul>}
               {optionalReadings.has(section.id) && subheadings}
             </ReadingSection>

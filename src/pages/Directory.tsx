@@ -52,7 +52,7 @@ export function DirectoryPage() {
             ...participation.map(key => local(directoryFilters.participation.options[key], language)),
             ...activity.map(key => local(directoryFilters.activity.options[key], language)),
           ]
-          return <li key={section.id} data-directory-listing data-activity={activity.join(' ')}
+          return <li key={section.id} data-directory-listing={section.id} data-activity={activity.join(' ')}
             data-location={location.join(' ')} data-participation={participation.join(' ')}>
             <h2 id={section.id} tabIndex={-1}>{section.title}</h2>
             <p className="directory-meta">{tags.join(' · ')}</p>

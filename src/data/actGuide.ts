@@ -1,14 +1,10 @@
 // Structure of the Act section: one registry shared by routing, navigation, search and tests.
 // Editorial text lives in src/content/{en,it,es}/act/*.md; this file holds only structure and short labels.
 import type { Localized } from '../types'
+import { actStepPath, type ActCategory, type ActDocument, type ActModule } from './routes'
 
-/** Practical categories, in the order they appear in the category grid. */
-export const actCategories = ['food', 'nutrition', 'clothing', 'cosmetics', 'home', 'leisure', 'animals', 'medicine', 'pests', 'social'] as const
-export type ActCategory = typeof actCategories[number]
-
-export const actModules = ['what-changes', 'first-shop', 'nutrition-essentials', 'labels', 'beyond-shopping', 'non-vegan-world', 'support', 'keep-going'] as const
-export type ActModule = typeof actModules[number]
-export const actStepPath = (step: ActModule) => `act/start/${step}`
+export { actCategories, actDocuments, actModules, actRoutes, actStepPath } from './routes'
+export type { ActCategory, ActDocument, ActModule } from './routes'
 
 /** Specialist resources offered after a step's guidance. Readers see resources in their own language first. */
 export const stepResources: Record<ActModule, readonly string[]> = {
@@ -24,11 +20,6 @@ export const stepResources: Record<ActModule, readonly string[]> = {
 }
 /** Where "more resources" leads from a step, as a directory category filter. */
 export const stepCategory: Partial<Record<ActModule, string>> = { 'first-shop': 'food', 'nutrition-essentials': 'nutrition', labels: 'certifications' }
-
-export const actDocuments = ['start', ...actCategories, 'certifications'] as const
-export type ActDocument = typeof actDocuments[number]
-
-export const actRoutes = ['act/resources', ...actDocuments.map(id => `act/${id}`), ...actModules.map(actStepPath)]
 
 /** Short descriptions for the category grid: what a reader will find inside. */
 export const categoryTopics: Record<ActCategory, Localized> = {
