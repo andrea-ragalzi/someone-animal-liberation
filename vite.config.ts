@@ -11,7 +11,7 @@ export default defineConfig({
         codeSplitting: {
           groups: [
             { name: 'editorial', test: /\/src\/content\/.*\.md\?raw$/ },
-            { name: 'act-data', test: /\/src\/data\/(act\/|actGuide\.ts)/ },
+            { name: 'act-data', test: /\/src\/(data\/(act\/|actGuide\.ts)|i18n\/act\.ts)/ },
           ],
         },
       },

@@ -19,6 +19,8 @@ export interface ExternalResource {
   tags?: Localized
   languages: readonly string[]
   countries?: readonly string[]
+  languageLinks?: Readonly<Record<string, string>>
+  joinLabel?: Localized
   countryLinks?: Readonly<Record<string, string>>
   regions?: readonly Region[]
   worldwide?: boolean
@@ -104,11 +106,41 @@ export const externalResources = [
     limitations: ['Based on responses from producers. Formulations can vary by market and change over time.', 'Si basa sulle risposte dei produttori. Le formulazioni possono variare per mercato e cambiare nel tempo.', 'Se basa en respuestas de productores. Las fórmulas pueden variar según el mercado y cambiar con el tiempo.'],
   }),
   reviewed({
-    id: 'challenge-22', name: 'Challenge 22', url: 'https://challenge22.com/about/', categories: ['start', 'food', 'social'],
-    languages: ['en'], worldwide: true, resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
-    useCase: ['Get help from a mentor', 'Chiedi aiuto a un mentor', 'Pide ayuda a un mentor'],
-    description: ['Free group mentoring with practical food and nutrition support.', 'Tutoraggio gratuito di gruppo con aiuto pratico su cucina e alimentazione.', 'Acompañamiento gratuito en grupo con ayuda práctica sobre cocina y nutrición.'],
-    limitations: ['Registration and group participation are required. The 22 days describe the support programme’s duration.', 'Servono iscrizione e partecipazione al gruppo. I 22 giorni indicano la durata del programma di supporto.', 'Requiere inscripción y participación en grupo. Los 22 días indican la duración del programa de apoyo.'],
+    id: 'challenge-22', name: 'Challenge 22', url: 'https://challenge22.com/', categories: ['start', 'food', 'social'],
+    languages: ['en', 'es'], languageLinks: { en: 'https://challenge22.com/', es: 'https://desafio22.com/' },
+    worldwide: true, resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['vegan mentoring mentor group dietitian help', 'mentor tutoraggio gruppo dietista aiuto', 'mentoría mentor grupo dietista ayuda'],
+    useCase: ['Ask mentors and dietitians in a group', 'Fai domande a mentor e dietisti in gruppo', 'Pregunta a mentores y dietistas en grupo'],
+    joinLabel: ['Join Challenge 22', 'Iscriviti a Challenge 22', 'Inscríbete en Desafío 22'],
+    description: ['Free group support with experienced vegan mentors and registered dietitians. Sign up with your name and email.', 'Supporto gratuito in gruppo con mentor vegan e dietisti qualificati. Iscriviti con nome ed email.', 'Apoyo gratuito en grupo con mentores veganos y dietistas registrados. Inscríbete con tu nombre y correo.'],
+    limitations: ['The form asks you to be 16 or older. Groups use Facebook or WhatsApp, depending on the edition. Dietitians give general guidance.', 'Il modulo richiede almeno 16 anni. I gruppi usano Facebook o WhatsApp secondo l’edizione. I dietisti offrono indicazioni generali.', 'El formulario pide tener 16 años o más. Los grupos usan Facebook o WhatsApp según la edición. Los dietistas dan orientación general.'],
+    sources: ['https://challenge22.com/faq/'],
+  }),
+  reviewed({
+    id: 'vegan-mentor', name: 'Vegan Outreach Mentor Program', url: 'https://veganoutreach.org/mentee-questionnaire/',
+    categories: ['start', 'social'], languages: ['en'], worldwide: true, resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['vegan mentoring one-on-one individual peer volunteer', 'mentor tutoraggio individuale volontari', 'mentoría mentor individual voluntariado'],
+    useCase: ['Ask for one-to-one vegan mentoring', 'Chiedi un tutoraggio vegan individuale', 'Pide mentoría vegana individual'],
+    joinLabel: ['Request a Vegan Outreach mentor', 'Chiedi un mentor di Vegan Outreach', 'Solicita un mentor de Vegan Outreach'],
+    description: ['Fill in the questionnaire to request an email introduction to a volunteer mentor for shopping, meals or social situations.', 'Compila il questionario per entrare in contatto via email con un mentor volontario per spesa, pasti o situazioni sociali.', 'Rellena el cuestionario para que te pongan en contacto por correo con un mentor voluntario para compras, comidas o situaciones sociales.'],
+    limitations: ['Matches depend on volunteer availability. Mentors provide peer support. For personal medical or nutritional advice, consult a qualified professional.', 'L’abbinamento dipende dalla disponibilità dei volontari. Per indicazioni mediche o nutrizionali personali, consulta un professionista qualificato.', 'La asignación depende de la disponibilidad de voluntarios. Para orientación médica o nutricional personal, consulta a profesionales cualificados.'],
+    sources: ['https://veganoutreach.org/vegan-mentorship-program/', 'https://veganoutreach.org/welcome-mentor/'],
+  }),
+  reviewed({
+    id: 'veganuary-support', name: 'Veganuary en español', url: 'https://veganuary.com/es/inscribete/',
+    categories: ['start'], languages: ['es'], regions: ['central-america', 'south-america'], countries: ['ES', 'MX'], resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
+    useCase: ['Get meal ideas and support by email in Spanish', 'Ricevi idee per i pasti e supporto via email in spagnolo', 'Recibe ideas para comidas y apoyo por correo en español'],
+    joinLabel: ['Sign up for Veganuary emails', 'Iscriviti alle email di Veganuary', 'Inscríbete a los correos de Veganuary'],
+    description: ['The free email series offers recipes and meal planning. The Spanish-language team also answers practical questions by email.', 'La serie gratuita di email propone ricette e idee per organizzare i pasti. Il team risponde in spagnolo alle domande pratiche via email.', 'La serie gratuita por correo ofrece recetas e ideas para planificar comidas. El equipo en español también responde preguntas prácticas por correo.'],
+    limitations: ['Registration involves campaign emails. This is general support without clinical advice or a dedicated mentor.', 'L’iscrizione comporta email della campagna. Il supporto è generale, senza consulenza clinica o mentor dedicato.', 'La inscripción incluye correos de la campaña. Es un apoyo general, sin asesoramiento clínico ni mentor personal.'],
+    sources: ['https://veganuary.com/es/preguntas-frecuentes/'],
+  }),
+  reviewed({
+    id: 'vegan-australia-groups', name: 'Vegan Australia', url: 'https://veganaustralia.org.au/blog/vegan-organisations-in-australia/',
+    categories: ['start', 'social'], languages: ['en'], countries: ['AU'], resourceType: 'directory', ethicalAlignment: 'vegan', access: 'free',
+    useCase: ['Meet other vegans in Australia', 'Incontra altre persone vegan in Australia', 'Conoce a otras personas veganas en Australia'],
+    description: ['Browse Australian vegan groups by state and contact a group directly about events or meeting up.', 'Cerca gruppi vegan per stato e chiedi direttamente di eventi o incontri.', 'Busca grupos veganos por estado y contacta directamente para preguntar por encuentros o actividades.'],
+    limitations: ['Free directory. Check contacts and event fees with the group. This is a community lookup, without a mentoring or clinical service.', 'Elenco gratuito. Verifica contatti e costi degli eventi con il gruppo. Serve a trovare comunità e non offre tutoraggio o consulenza sanitaria.', 'Directorio gratuito. Confirma los contactos y el coste de actividades con el grupo. Sirve para encontrar comunidades, sin mentoría ni atención sanitaria.'],
   }),
   reviewed({
     id: 'gfas', name: 'Global Federation of Animal Sanctuaries', url: 'https://sanctuaryfederation.org/find-a-sanctuary/', categories: ['leisure', 'animals'],
@@ -139,6 +171,7 @@ export const externalResources = [
   reviewed({
     id: 'te-protejo', name: 'Te Protejo', url: 'https://ongteprotejo.org/marcas-cruelty-free', categories: ['cosmetics', 'home'],
     languages: ['es'], countries: ['AR', 'BR', 'CL', 'CO', 'MX'], resourceType: 'directory', ethicalAlignment: 'animal-welfare', access: 'free',
+    tags: ['vegan cosmetics beauty makeup toiletries cruelty-free household Argentina Chile Mexico', 'cosmetici trucco bellezza cruelty-free prodotti casa Argentina Cile Messico', 'cosmética cosméticos maquillaje cruelty-free higiene hogar Argentina Chile México'],
     useCase: ['Check beauty and cleaning brands in Latin America', 'Controlla marchi di cosmetici e pulizia in America Latina', 'Comprueba marcas de cosmética y limpieza en Latinoamérica'],
     description: ['Browse brands by country, category and certifier in a Spanish-language directory.', 'Cerca per paese, categoria ed ente certificatore in un elenco in spagnolo.', 'Busca marcas por país, categoría y certificadora en un directorio en español.'],
     limitations: ['Testing status is separate from vegan ingredients. A brand’s country does not establish local availability.', 'I test sono distinti dagli ingredienti vegan. Il paese del marchio non indica dove sia disponibile.', 'La situación de las pruebas es independiente de los ingredientes veganos. El país de la marca no indica dónde se vende.'],
@@ -163,8 +196,8 @@ export const externalResources = [
     id: 'vegan-outreach-india', name: 'Vegan Outreach India', url: 'https://veganoutreach.org/vegan-advocacy-in-india/', categories: ['start', 'food', 'social'],
     languages: ['en', 'hi'], countries: ['IN'], resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
     useCase: ['Find practical support in India', 'Trova supporto pratico in India', 'Encuentra apoyo práctico en India'],
-    description: ['Find mentoring and recipe support tailored to India. The programme is offered in Hindi and English.', 'Trova tutoraggio e ricette pensate per l’India. Il programma è in hindi e inglese.', 'Encuentra mentoría y recetas pensadas para India. El programa se ofrece en hindi e inglés.'],
-    limitations: ['The programme description is in English. Participation requires signing up.', 'La descrizione è in inglese. Per partecipare serve iscriversi.', 'La descripción está en inglés. Para participar hay que inscribirse.'],
+    description: ['Vegan Outreach offers free individual mentoring and an India-focused email or WhatsApp programme in English and Hindi.', 'Vegan Outreach offre tutoraggio individuale gratuito e un programma per l’India via email o WhatsApp, in inglese e hindi.', 'Vegan Outreach ofrece mentoría individual gratuita y un programa para India por correo o WhatsApp, en inglés e hindi.'],
+    limitations: ['The programme page is in English. Participation requires signing up. The overview does not specify clinical support.', 'La pagina del programma è in inglese. Per partecipare bisogna iscriversi. La presentazione non indica un servizio clinico.', 'La página del programa está en inglés. Para participar hay que inscribirse. La presentación no indica atención clínica.'],
   }),
   reviewed({
     id: 'vegan-trademark', name: 'The Vegan Society Vegan Trademark', url: 'https://www.vegansociety.com/resources/lifestyle/shopping/trademark-search', categories: ['food', 'cosmetics', 'home', 'certifications'],

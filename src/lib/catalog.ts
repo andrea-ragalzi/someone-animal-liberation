@@ -2,7 +2,7 @@ import { certifications } from '../data/act/certifications'
 import { publishedResources } from '../data/act/resources'
 import { actText } from '../i18n/act'
 import { actContent } from '../data/actContent'
-import { actCategories, actDocuments, categoryKeywords, categoryTopics } from '../data/actGuide'
+import { actCategories, actDocuments, actModules, actStepPath, categoryKeywords, categoryTopics } from '../data/actGuide'
 import { editorial, editorialPages } from '../data/chapters'
 import { routes } from '../data/navigation'
 import { animalUseCopy } from '../i18n/animalUse'
@@ -50,7 +50,7 @@ export function actGuidanceEntries(language: Language) {
       { path, title: doc.title, category: editorial[language].act.title, description: category ? local(categoryTopics[category], language) : doc.intro,
         keywords: category ? local(categoryKeywords[category], language) : '' },
       ...doc.sections.filter(section => section.id !== 'related').map(section => ({
-        path: `${path}#${section.id}`, title: section.title, category: doc.title,
+        path: actModules.some(step => id === 'start' && step === section.id) ? `${path}/${section.id}` : `${path}#${section.id}`, title: section.title, category: doc.title,
         description: plain(section.markdown.split('\n\n')[0]).slice(0, 240), keywords: '',
       })),
       ...(id === 'certifications' ? certifications.map(scheme => ({
@@ -74,6 +74,11 @@ function actCatalog(language: Language) {
 
 export function metadata(language: Language, path: string) {
   if (path === 'act/resources') return { title: actText(language, 'directory'), description: actText(language, 'directoryIntro'), found: true }
+  const step = actModules.find(id => actStepPath(id) === path)
+  if (step) {
+    const section = actContent[language].start.sections.find(entry => entry.id === step)!
+    return { title: section.title, description: plain(section.markdown.split('\n\n')[0]), found: true }
+  }
   const actDocument = actDocuments.find(id => path === `act/${id}`)
   if (actDocument && routes.some(route => route === path)) {
     const { intro, title } = actContent[language][actDocument]

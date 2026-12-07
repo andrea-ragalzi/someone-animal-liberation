@@ -28,7 +28,7 @@ for (const resource of externalResources) {
     console.log(`Editorial review due: ${resource.id} (${resource.status}, ${resource.lastVerified})`)
     issues++
   }
-  for (const url of [resource.url, ...(resource.sources ?? []), ...Object.values(resource.countryLinks ?? {})]) queue(url, resource.id)
+  for (const url of [resource.url, ...(resource.sources ?? []), ...Object.values(resource.countryLinks ?? {}), ...Object.values(resource.languageLinks ?? {})]) queue(url, resource.id)
 }
 for (const scheme of certifications) {
   queue(scheme.url, scheme.id)

@@ -1,51 +1,78 @@
 # Primi passi
 
-Smetti di finanziare gli usi evitabili degli animali dove puoi scegliere. Parti dal prossimo pasto e dalla prossima spesa, poi applica lo stesso principio a ciò che compri o prenoti.
+Parti dalle scelte di oggi. Consulta il passo che ti serve.
 
-## first-shop | La prima spesa
+## today | Che cosa posso fare oggi?
 
-Lascia carne, pesce, latticini, uova e miele. Usa cereali, legumi, tofu e verdure. Organizza due pasti che ti piacciono, come pasta con lenticchie o pane con hummus. Controlla prima la dispensa.
+- Scegli un pasto senza carne, pesce, latticini, uova o miele. Prova riso, fagioli e verdure.
+- [Controlla l’etichetta](/act/start/labels/) di un prodotto che compri spesso.
+- Organizza una fonte affidabile di [vitamina B12](/act/start/nutrition-essentials/).
+- Scegli prodotti senza derivati animali e uscite che non usano animali.
+- Se sei in difficoltà, [trova qualcuno che ti aiuti](/act/start/support/).
+
+## what-changes | Capire che cosa cambia
+
+Vivere vegan significa rifiutare l’uso degli altri animali quando possiamo scegliere. Vale per ciò che mangiamo, indossiamo, usiamo in casa e sulla pelle, per le attività che paghiamo e per come trattiamo gli animali intorno a noi.
+
+Pensa a una scelta abituale, come comprare il pranzo o organizzare un’uscita. Cambiala da subito e applica lo stesso principio quando si presenta un’altra scelta.
+
+[Capisci il principio etico](/understand/#veganism)
+
+## first-shop | I tuoi primi pasti vegan
+
+Comincia dal negozio dove fai già la spesa. Un carrello semplice può contenere avena, riso, fagioli in scatola, lenticchie, verdure surgelate, frutta di stagione, frutta secca o semi e tofu, se lo trovi. Controlla prima la dispensa. I sostituti specialistici sono facoltativi.
+
+- **Colazione.** Avena con banana e burro di arachidi.
+- **Pranzo.** Riso, fagioli e verdure con un condimento che ti piace.
+- **Cena.** Pasta con lenticchie al pomodoro, oppure tofu e verdure con riso.
 
 [Organizza la spesa](/act/food/#shopping)
 
 ## nutrition-essentials | Le basi dell’alimentazione
 
-**Organizza una fonte affidabile di B12.** Controlla l’etichetta e decidi come ricordartene. Per i pasti di tutti i giorni, pensa a una base saziante, legumi o tofu, e verdure o frutta. Varia man mano che conosci le alternative.
+Mangia a sufficienza e varia i pasti. Includi alimenti di base come cereali o patate, fagioli o tofu, verdura, frutta, frutta secca e semi.
 
-[Organizza la tua routine di B12](/act/nutrition/#vitamin-b12)
+Assicurati una fonte affidabile di **vitamina B12** con un integratore adatto o alimenti adeguatamente fortificati consumati regolarmente. Controlla le quantità in etichetta e consulta le indicazioni qui sotto per trovare una routine che puoi mantenere.
 
-## labels | Leggere ingredienti ed etichette
+Se hai una condizione medica o ti servono indicazioni per gravidanza, allattamento o infanzia, parlane con un medico o un dietista.
 
-**Fai pratica con un prodotto che compri spesso.** Cerca un marchio vegan e poi confronta gli ingredienti con quelli di un prodotto simile. Se un ingrediente non ti è familiare, controllalo prima di usarlo. Nel frattempo puoi scegliere un alimento semplice.
+[Consulta le indicazioni sulla B12](/act/nutrition/#vitamin-b12)
 
-[Scopri come leggere un’etichetta](/act/food/#labels)
+## labels | Impara a controllare i prodotti
 
-## materials | Abbigliamento, scarpe e materiali
+Leggi gli ingredienti del prodotto preciso. Il siero proviene dal latte e il carminio (E120) dagli insetti. Ingredienti come la glicerina possono avere origini diverse. Uno strumento di ricerca può segnalare l’incertezza. Se l’origine è poco chiara, chiedi al produttore della formula attuale.
 
-**Controlla ogni parte del prossimo acquisto.** Parti dall’etichetta e guarda fodera, finiture e imbottitura. Se le tue scarpe si possono riparare, confronta il costo con quello di un nuovo paio. Quando ti servono, chiedi del modello preciso.
+La dicitura **prodotto vegan** può riguardare un solo articolo in una gamma mista. La dicitura **azienda interamente vegan** riguarda tutta la gamma coperta. **Cruelty-free** si riferisce ai test, quindi il prodotto può ancora contenere cera d’api o altri derivati. Verifica il marchio, i suoi criteri e il suo ambito.
 
-[Controlla vestiti e calzature](/act/clothing/)
+[Confronta i marchi di certificazione](/act/certifications/)
 
-## products | Cosmetici, igiene e pulizie
+## beyond-shopping | Vai oltre il cibo
 
-**Controlla due aspetti prima di sostituire un prodotto.** Cerca gli ingredienti e verifica la politica sui test. Se stai finendo il sapone, confronta le opzioni del tuo negozio e leggi che cosa copre l’eventuale certificazione.
+- **Vestiti e scarpe.** Quando ti serve qualcosa, controlla fodere, finiture e imbottiture per pelle, lana, seta o piume. Decidi a parte se tenere, riparare o riutilizzare ciò che hai. Puoi evitare nuovi acquisti di derivati animali senza rifare il guardaroba.
+- **Cosmetici e pulizie.** Controlla gli ingredienti e la politica sui test del prodotto che vuoi acquistare.
+- **Uscite e viaggi.** Scegli passeggiate, musei e osservazione rispettosa della fauna al posto di cavalcate, spettacoli o incontri con animali in cattività.
+- **Vivere con gli animali.** Sostieni la cura e l’adozione di chi ha già bisogno di una casa. Evita di pagare allevatori e commercianti.
 
-[Confronta le dichiarazioni](/act/cosmetics/#cruelty-free)
+[Abbigliamento e scarpe](/act/clothing/) · [Cosmetici](/act/cosmetics/) · [Prodotti per la casa](/act/home/) · [Tempo libero e viaggi](/act/leisure/) · [Vivere con gli animali](/act/animals/)
 
-## beyond-shopping | Scegli attività che non usano animali
+## non-vegan-world | Vivere vegan ogni giorno
 
-**Verifica che cosa finanzia la prossima uscita.** Leggi l’itinerario o il programma. Se prevede giri su animali, esibizioni o incontri organizzati, proponi un sentiero, uno spettacolo teatrale o un museo.
+- **Mangiare fuori e viaggiare.** Cerca prima i locali della zona. Chiedi di brodi, grassi di cottura e salse e verifica il menu attuale.
+- **Spesa economica.** Confronta i prezzi al peso, tieni in dispensa il necessario per un pasto veloce e compra per piatti che conosci.
+- **Pasti e feste in compagnia.** Spiega a chi ospita che cosa mangi, offri un piatto o concorda chi fa la spesa. In una casa condivisa, accordati sugli acquisti comuni.
+- **Pressione sociale.** Spesso aiuta una richiesta semplice. «Possiamo scegliere un posto dove posso fare un pasto completo?» Puoi decidere quando parlarne più a lungo.
 
-[Organizza un’uscita](/act/leisure/)
+[Famiglia, lavoro e feste](/act/social/) · [Viaggi e uscite](/act/leisure/)
 
-## non-vegan-world | Vivere vegan con gli altri
+## support | Trova qualcuno che ti aiuti
 
-**Fai una richiesta concreta prima di un pasto in compagnia.** Chiama il ristorante, proponi di portare un piatto o chiedi chi decide il menu al lavoro. Concorda un’alternativa se la prima idea non è possibile.
+Parti dalla domanda pratica che ti sta a cuore. A un mentor puoi chiedere della prima spesa, dei pasti in famiglia o di come organizzarti quando hai poche alternative. Per trovare contatti locali, scegli le risorse per paese e lingua.
 
-[Organizza pasti e feste](/act/social/)
+I programmi qui sotto offrono aiuti diversi. La durata indica come è organizzato il programma. L’impegno a evitare lo sfruttamento degli animali continua anche dopo.
 
-## keep-going | Continua a imparare e difendi gli animali
 
-**Trova un modo di aiutare oltre le scelte personali.** Cerca un gruppo locale, un turno di volontariato accessibile o un compito da fare a distanza. Metti a disposizione le capacità e il tempo che hai.
+## keep-going | Oltre le scelte individuali
 
-[Esplora Difendere](/defend/)
+Vivere senza sfruttare gli animali è essenziale. Prendere posizione per loro può cambiare ciò che succede agli altri.
+
+Puoi contrastare lo sfruttamento con le conversazioni, organizzandoti nella tua comunità o sostenendo un gruppo. Scegli un’azione adatta al tuo tempo e alla tua situazione.

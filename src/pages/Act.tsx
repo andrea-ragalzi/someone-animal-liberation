@@ -1,25 +1,27 @@
 import { useEffect } from 'react'
 import { ArrowDown, ArrowRight, ArrowUpRight, Globe2 } from 'lucide-react'
+import { ActHeading } from '../components/ActHeading'
+import { ActOnboarding } from './ActOnboarding'
 import { ActResourceCard } from '../components/ActResource'
 import { useLang } from '../components/Context'
 import { Markdown, PhotoCredit, Picture } from '../components/Editorial'
 import { publishedResources, resourcesById } from '../data/act/resources'
 import { actContent } from '../data/actContent'
-import { actCategories, actDocumentFragments, actLabels, actMoved, categoryTopics, type ActDocument } from '../data/actGuide'
+import { actCategories, actDocumentFragments, actLabels, actMoved, categoryTopics, actModules, actStepPath, type ActDocument } from '../data/actGuide'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
 import { actText } from '../i18n/act'
 import { t } from '../i18n/messages'
 import { local } from '../types'
 import { ActDirectory, ResourceSearch } from './ActDirectory'
-import { CertificationGuide } from './CertificationGuide'
+import { CertificationComparison, CertificationGuide } from './CertificationGuide'
 
 const categoryHighlights = {
   food: ['double-check-vegan', 'happycow', 'budget-recipes', 'barnivore', 'vegan-richa', 'afrovegan'],
   social: ['begin-vegan', 'veganuary-es', 'vegolosi', 'mena-recipes', 'barnivore', 'challenge-22'],
 }
 
-const shortcuts = ['double-check-vegan', 'happycow', 'vegan-fashion', 'beauty-without-bunnies', 'vegan-health']
+const shortcuts = ['double-check-vegan', 'happycow', 'barnivore', 'vegan-fashion', 'beauty-without-bunnies', 'vegan-health', 'budget-recipes']
 
 function Landing() {
   const language = useLang()
@@ -33,8 +35,8 @@ function Landing() {
           <p>{intro}</p>
           <ResourceSearch landing />
           <div className="act-entry">
-            <a className="button primary" href={href(language, 'act/start')}>{label('newVegan')} <ArrowRight size={18} aria-hidden /></a>
-            <a className="button act-secondary" href="#guide">{label('explore')} <ArrowDown size={18} aria-hidden /></a>
+            <a className="act-link" href="#quick-reference">{label('quickLinks')} <ArrowDown size={16} aria-hidden /></a>
+            <a className="act-link" href="#guide">{label('explore')} <ArrowDown size={16} aria-hidden /></a>
           </div>
         </div>
         <figure className="act-hero-photo">
@@ -47,9 +49,21 @@ function Landing() {
       {Object.entries(actMoved).map(([id, path]) => <p className="act-moved" id={id} key={id} data-destination={href(language, path)}>
         <a href={href(language, path)}>{t(language, 'redirect')}</a>
       </p>)}
+      <div className="act-paths">
+        <section>
+          <h2>{label('readyTitle')}</h2>
+          <p>{label('readyDescription')}</p>
+          <a className="button primary" href={href(language, 'act/start')}>{label('newVegan')} <ArrowRight size={18} aria-hidden /></a>
+        </section>
+        <section>
+          <h2>{label('experiencedTitle')}</h2>
+          <p>{label('experiencedDescription')}</p>
+          <a className="button act-secondary" href={href(language, 'act/resources')}>{label('exploreResources')} <ArrowRight size={18} aria-hidden /></a>
+        </section>
+      </div>
       <section aria-labelledby="quick-reference">
         <div className="act-section-heading">
-          <h2 id="quick-reference">{label('quickLinks')}</h2>
+          <h2 id="quick-reference" tabIndex={-1}>{label('quickLinks')}</h2>
           <a className="act-link" href={href(language, 'act/resources')}>{label('allResources')} <ArrowRight size={16} aria-hidden /></a>
         </div>
         <ul className="act-quick">
@@ -63,6 +77,14 @@ function Landing() {
               </a>
             </li>
           })}
+          <li><a href={href(language, 'act/resources') + '?category=home'}>
+            <span><strong>{label('householdAction')}</strong><small>{label('specialised')}</small></span>
+            <ArrowRight size={18} aria-hidden />
+          </a></li>
+          <li><a href={href(language, actStepPath('support'))}>
+            <span><strong>{label('supportAction')}</strong><small>{label('guideSupport')}</small></span>
+            <ArrowRight size={18} aria-hidden />
+          </a></li>
           <li><a href={href(language, 'act/certifications')}>
             <span><strong>{local(actLabels.certifications, language)}</strong><small>{label('glossaryHint')}</small></span>
             <ArrowRight size={18} aria-hidden />
@@ -95,24 +117,6 @@ function Landing() {
   </>
 }
 
-function DocumentHead({ title, intro, children }: { title: string; intro: string; children?: React.ReactNode }) {
-  const language = useLang()
-  return <header className="opening act-document-head">
-    <div className="wrap">
-      <nav className="act-crumbs" aria-label={actText(language, 'breadcrumbs')}>
-        <ol>
-          <li><a href={href(language)}>{actText(language, 'home')}</a></li>
-          <li><a href={href(language, 'act')}>{editorial[language].home.sections.find(section => section.id === 'act')?.title}</a></li>
-          <li aria-current="page">{title}</li>
-        </ol>
-      </nav>
-      <h1>{title}</h1>
-      <p>{intro}</p>
-      {children}
-    </div>
-  </header>
-}
-
 function ActDocumentPage({ document }: { document: ActDocument }) {
   const language = useLang()
   const doc = actContent[language][document]
@@ -124,15 +128,17 @@ function ActDocumentPage({ document }: { document: ActDocument }) {
   const directoryLink = href(language, 'act/resources') + '?category=' + document
   const related = doc.sections.find(section => section.id === 'related')
   return <>
-    <DocumentHead title={doc.title} intro={doc.intro}>
-      {resources.length > 0 && <a className="act-link" href="#specialised">{label('specialised')} <ArrowDown size={16} aria-hidden /></a>}
-    </DocumentHead>
+    <ActHeading title={doc.title} intro={doc.intro}>
+      {document === 'certifications' && <a className="act-link" href="#certification-comparison">{label('certificationSchemes')} <ArrowDown size={16} aria-hidden /></a>}
+      {resources.length > 0 && document !== 'certifications' && <a className="act-link" href="#specialised">{label('specialised')} <ArrowDown size={16} aria-hidden /></a>}
+    </ActHeading>
     <div className="wrap act-document-body">
       {Object.entries(actDocumentFragments[document] ?? {}).map(([oldId, currentId]) =>
         <p className="act-moved" key={oldId} id={oldId} data-destination={href(language, 'act/' + document + '#' + currentId)}>
           <a href={'#' + currentId}>{t(language, 'redirect')}</a>
         </p>
       )}
+      {document === 'certifications' && <CertificationComparison />}
       {doc.sections.filter(section => section !== related).map(section => <section className="act-section" key={section.id} aria-labelledby={section.id}>
         <h2 id={section.id} tabIndex={-1}>{section.title}</h2>
         <div className="prose"><Markdown>{section.markdown}</Markdown></div>
@@ -167,11 +173,13 @@ export function Act({ path }: { path: string }) {
     })
     return () => { mounted = false; dispose?.() }
   }, [path])
-  const document = path.split('/')[1] as ActDocument | 'resources' | undefined
+  const [, page, section] = path.split('/')
+  const document = page as ActDocument | 'resources' | undefined
+  const step = actModules.find(id => id === section)
   return <div className="act-hub" data-act-page>
     {document === 'resources' ? <>
-      <DocumentHead title={actText(language, 'directory')} intro={actText(language, 'directoryIntro')} />
+      <ActHeading title={actText(language, 'directory')} intro={actText(language, 'directoryIntro')} />
       <ActDirectory />
-    </> : document ? <ActDocumentPage document={document} /> : <Landing />}
+    </> : document === 'start' ? <ActOnboarding step={step} /> : document ? <ActDocumentPage document={document} /> : <Landing />}
   </div>
 }

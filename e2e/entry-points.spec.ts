@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test'
 
 const routes = {
-  it: ['Non sono vegan', 'Voglio diventare vegan', 'Sono vegan', 'Sono attivista'],
-  en: ['I’m not vegan', 'I want to become vegan', 'I’m vegan', 'I’m an activist'],
-  es: ['No soy vegano', 'Quiero hacerme vegano', 'Soy vegano', 'Hago activismo'],
+  it: ['Perché diventare vegan?', 'Vivi vegan', 'Difendi gli animali', 'Strumenti per l’attivismo'],
+  en: ['Why go vegan?', 'Live vegan', 'Stand up for animals', 'Activism tools'],
+  es: ['¿Por qué vivir de forma vegana?', 'Vive de forma vegana', 'Defiende a los animales', 'Herramientas de activismo'],
 } as const
 
 for (const [language, labels] of Object.entries(routes)) {

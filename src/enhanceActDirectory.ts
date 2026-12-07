@@ -1,4 +1,4 @@
-import { createSearch, type SearchTerms } from './lib/search'
+import { createSearch, words, type SearchTerms } from './lib/search'
 
 const pageSize = 12
 
@@ -7,6 +7,14 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
   const form = root.querySelector<HTMLFormElement>('[data-resource-search]')!
   const query = form.querySelector<HTMLInputElement>('input')!
   const fields = Array.from(controls.querySelectorAll<HTMLSelectElement>('select'))
+  const panel = root.querySelector<HTMLDetailsElement>('[data-resource-facets]')!
+  const activeFilters = root.querySelector<HTMLElement>('[data-active-filters]')!
+  const locationHint = root.querySelector<HTMLElement>('[data-resource-location]')!
+  const countryField = fields.find(field => field.name === 'country')!
+  const regionField = fields.find(field => field.name === 'region')!
+  const countryNames = Array.from(countryField.options).filter(option => option.value).map(option => ({
+    code: option.value, label: option.text, phrase: words(option.text).join(' '),
+  })).sort((a, b) => b.phrase.length - a.phrase.length)
   const status = root.querySelector<HTMLElement>('[data-resource-status]')!
   const list = root.querySelector<HTMLElement>('[data-resource-list]')!
   const reset = root.querySelector<HTMLButtonElement>('[data-resource-reset]')!
@@ -26,10 +34,15 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
     field.value = url.searchParams.get(field.name) ?? ''
     if (field.selectedIndex < 0) field.value = ''
   }
+  panel.open = location.hash === '#resource-filters' || fields.some(field => field.value)
   const localizedDestinations = entries.flatMap(({ element }) => {
-    if (!element.dataset.countryLinks) return []
+    if (!element.dataset.countryLinks && !element.dataset.languageLinks) return []
     const link = element.querySelector<HTMLAnchorElement>('[data-resource-external]')!
-    return [{ link, defaultUrl: link.href, destinations: JSON.parse(element.dataset.countryLinks) as Record<string, string> }]
+    return [{
+      link, defaultUrl: link.href,
+      countries: JSON.parse(element.dataset.countryLinks ?? '{}') as Record<string, string>,
+      languages: JSON.parse(element.dataset.languageLinks ?? '{}') as Record<string, string>,
+    }]
   })
 
   let limit = pageSize
@@ -37,8 +50,21 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
   function render() {
     const filters = Object.fromEntries(fields.map(field => [field.name, field.value]))
     const value = query.value.trim()
-    for (const { link, defaultUrl, destinations } of localizedDestinations) {
-      link.href = destinations[filters.country] ?? defaultUrl
+    const normalized = ' ' + words(value).join(' ') + ' '
+    const namedCountry = countryNames.find(country => normalized.includes(' ' + country.phrase + ' '))
+    const inferred = !filters.country && !filters.region ? namedCountry : undefined
+    const country = filters.country || inferred?.code || ''
+    const expression = namedCountry && namedCountry.code === country
+      ? normalized.replace(' ' + namedCountry.phrase + ' ', ' ')
+      : normalized
+    // "Near me" is a request for a place finder. Someone never requests the reader's location.
+    const search = expression.replace(/\b(near me|cerca de mi|vicino a me)\b/g, '').trim()
+    const activeCount = Object.values(filters).filter(Boolean).length
+    activeFilters.textContent = activeCount ? ` (${activeCount})` : ''
+    locationHint.hidden = !inferred
+    if (inferred) locationHint.textContent = locationHint.dataset.template!.replace('{country}', inferred.label)
+    for (const { link, defaultUrl, countries, languages } of localizedDestinations) {
+      link.href = languages[filters.lang] ?? countries[country] ?? defaultUrl
     }
     for (const link of document.querySelectorAll<HTMLAnchorElement>('.languages a[href]')) {
       const destination = new URL(link.href)
@@ -53,19 +79,19 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
       const data = element.dataset
       const matches = (field: string, word: string) => data[field]?.split(' ').includes(word)
       if (filters.category && !matches('category', filters.category)) return false
-      if (data.actResult === 'guidance') return Boolean(value && !filters.lang && !filters.type)
+      if (data.actResult === 'guidance') return Boolean(search && !filters.lang && !filters.type)
       if (filters.lang && !matches('lang', filters.lang)) return false
       if (filters.type && data.resourceType !== filters.type) return false
       if (data.worldwide) return true
-      if (filters.country) return matches('country', filters.country) || matches('region', countryRegions[filters.country])
+      if (country) return matches('country', country) || matches('region', countryRegions[country])
       if (filters.region === 'worldwide') return false
       return !filters.region || matches('region', filters.region)
         || data.country?.split(' ').some(code => countryRegions[code] === filters.region)
     })
-    const ranked = value ? createSearch(candidates, terms)(value) : { results: candidates, partial: false }
-    const specific = ({ element }: typeof entries[number]) => 2 * Number(Boolean(filters.country && element.dataset.country?.split(' ').includes(filters.country)))
+    const ranked = words(search).some(word => !terms.stop.split(' ').includes(word)) ? createSearch(candidates, terms)(search) : { results: candidates, partial: false }
+    const specific = ({ element }: typeof entries[number]) => 2 * Number(Boolean(country && element.dataset.country?.split(' ').includes(country)))
       || Number(Boolean(element.dataset.actResult === 'resource' && !element.dataset.worldwide))
-    const results = !value && (filters.country || filters.region) ? [...ranked.results].sort((a, b) => specific(b) - specific(a)) : ranked.results
+    const results = (!value || inferred) && (country || filters.region) ? [...ranked.results].sort((a, b) => specific(b) - specific(a)) : ranked.results
     visible = results.slice(0, limit)
     const pinned = results.find(entry => entry.element.id && '#' + entry.element.id === location.hash)
     if (pinned && !visible.includes(pinned)) visible.push(pinned)
@@ -97,8 +123,8 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
   }
   controls.addEventListener('input', event => {
     const field = event.target
-    if (field instanceof HTMLSelectElement && field.name === 'region') fields.find(select => select.name === 'country')!.value = ''
-    if (field instanceof HTMLSelectElement && field.name === 'country' && field.value) fields.find(select => select.name === 'region')!.value = ''
+    if (field instanceof HTMLSelectElement && field.name === 'region') countryField.value = ''
+    if (field instanceof HTMLSelectElement && field.name === 'country' && field.value) regionField.value = ''
     update()
   }, options)
   form.addEventListener('submit', event => {
@@ -125,5 +151,5 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
   window.addEventListener('hashchange', render, options)
   render()
   controls.hidden = false
-  if (location.hash === '#resource-filters') controls.scrollIntoView()
+  if (location.hash === '#resource-filters') panel.scrollIntoView()
 }

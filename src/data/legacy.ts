@@ -1,4 +1,4 @@
-import { actModules } from './actGuide'
+import { actStepPath, formerStepPaths } from './actGuide'
 
 // Every previously published path maps to the closest subject in the guide.
 const byDestination = {
@@ -54,4 +54,4 @@ export const legacyRoutes = new Map(Object.entries(byDestination).flatMap(([dest
   paths.map(path => [path, destination] as const),
 ))
 
-for (const step of actModules) legacyRoutes.set(`act/start/${step}`, `act/start#${step}`)
+for (const [old, step] of Object.entries(formerStepPaths)) legacyRoutes.set(`act/start/${old}`, actStepPath(step))

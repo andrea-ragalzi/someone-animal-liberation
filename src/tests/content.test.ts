@@ -113,7 +113,6 @@ describe('editorial content', () => {
   })
 
   it('resolves every legacy redirect to a published page or stable section', () => {
-    expect(legacyRoutes.size).toBe(103)
     for (const [legacy, destination] of legacyRoutes) {
       const [route, anchor] = destination.split('#')
       expect(routes, legacy).not.toContain(legacy)

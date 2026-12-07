@@ -28,7 +28,7 @@ test('Understand reads as one argument and ends with a decision that leads to Ac
   await page.locator('#decision + .prose').getByRole('link', { name: 'Actuar — Vive de forma vegana' }).click()
   await expect(page).toHaveURL(/\/es\/act\/$/)
   await page.getByRole('link', { name: 'Empieza aquí', exact: true }).click()
-  await expect(page.getByRole('heading', { name: 'Tu primera compra' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '¿Qué puedo hacer hoy?' })).toBeVisible()
 })
 
 test('the companion animal chapter and About page are linked from every page and show their evidence', async ({ page }) => {

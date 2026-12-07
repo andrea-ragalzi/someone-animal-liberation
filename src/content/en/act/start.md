@@ -1,51 +1,78 @@
 # Getting started
 
-Stop choosing avoidable uses of animals where you have a choice. Start with your next meal and shopping trip, then apply the same principle to everything you buy or book.
+Start with the choices you make today. Open any step when it helps.
 
-## first-shop | Your first grocery shop
+## today | What should I do today?
 
-Skip meat, fish, dairy, eggs and honey. Use staples such as grains, beans, lentils, tofu and vegetables. Plan two meals you already like, such as pasta with lentils or toast with hummus. Check what is already in your cupboard.
+- Pick your next meal without meat, fish, dairy, eggs or honey. Try rice, beans and vegetables.
+- [Check the label](/act/start/labels/) on one thing you buy often.
+- Plan a reliable source of [vitamin B12](/act/start/nutrition-essentials/).
+- Choose animal-free products and skip outings that use animals.
+- If you’re stuck, [find human support](/act/start/support/).
+
+## what-changes | Understand what changes
+
+Veganism means rejecting the use of other animals where we have a choice. That applies to what we eat, wear, use at home and put on our bodies, as well as activities we pay for and how we treat the animals around us.
+
+Think of one choice you make regularly, such as buying lunch or planning a day out. Change that choice now, then use the same principle the next time something comes up.
+
+[Understand the ethical principle](/understand/#veganism)
+
+## first-shop | Your first vegan meals
+
+Start at the shop you already use. A simple basket might contain oats, rice, canned beans, lentils, frozen vegetables, seasonal fruit, nuts or seeds and tofu if available. Check what is in your cupboard first. Specialty substitutes are optional.
+
+- **Breakfast.** Oats with banana and peanut butter.
+- **Lunch.** Rice, beans and vegetables with a seasoning you like.
+- **Dinner.** Lentils in tomato sauce over pasta, or tofu and vegetables with rice.
 
 [Plan your grocery shop](/act/food/#shopping)
 
-## nutrition-essentials | Food and nutrition essentials
+## nutrition-essentials | Nutrition essentials
 
-**Set up a reliable source of B12.** Check the label and decide how you will remember it. For your regular meals, think of a filling staple, beans or tofu, and vegetables or fruit. Add variety as you get to know your options.
+Eat enough and vary your meals. Include staples like grains or potatoes, beans or tofu, vegetables and fruit, and foods such as nuts and seeds.
 
-[Set up your B12 routine](/act/nutrition/#vitamin-b12)
+Set up a reliable source of **vitamin B12** with an appropriate supplement or regularly eaten, adequately fortified foods. Check amounts on labels and use the specialist guidance below to plan a routine you can keep.
 
-## labels | Read ingredients and labels
+If you have a medical condition or need guidance for pregnancy, breastfeeding or childhood, ask a qualified clinician or registered dietitian.
 
-**Practise on a product you buy often.** Look for a vegan mark, then compare the ingredients with a similar product. If an ingredient is unfamiliar, look it up before using it. Plain staples can be an easy alternative while you check.
+[Read the B12 guidance](/act/nutrition/#vitamin-b12)
 
-[See how to read a label](/act/food/#labels)
+## labels | Learn to check products
 
-## materials | Clothing, footwear and materials
+Read the ingredient list on the exact product. Whey comes from milk and carmine (E120) comes from insects. Ingredients like glycerine can come from different sources. An ingredient checker can flag uncertainty. Ask the maker about the current formula when its origin is unclear.
 
-**Check every part of your next purchase.** Start with the label and look at the lining, trim and filling. If your shoes can be repaired, compare that cost with a replacement. When you need a pair, ask about the exact model.
+A **vegan product** claim may apply to one item in a mixed range. A **fully vegan company** claim covers the whole range in scope. **Cruelty-free** refers to testing, so beeswax or other animal ingredients may still be present. Check the mark, its published criteria and what it covers.
 
-[Check clothing and footwear](/act/clothing/)
+[Compare certification labels](/act/certifications/)
 
-## products | Cosmetics, hygiene and cleaning
+## beyond-shopping | Go beyond food
 
-**Check two claims before replacing a product.** Look up the ingredients and the testing policy. If your soap is running out, compare the ordinary options in your shop and read what any certification covers.
+- **Clothes and shoes.** When you need something, check linings, trims and fillings for leather, wool, silk or down. Decide separately whether to keep, repair or repurpose what you own. You can avoid new animal-derived purchases without replacing your whole wardrobe.
+- **Cosmetics and cleaning.** Check ingredients and testing policies for the exact replacement you need.
+- **Outings and travel.** Choose walks, museums or respectful wildlife observation in place of rides, shows and captive encounters.
+- **Living with animals.** Support care and adoption for animals already in need. Avoid paying breeders or traders.
 
-[Compare the claims](/act/cosmetics/#cruelty-free)
+[Clothing and shoes](/act/clothing/) · [Cosmetics](/act/cosmetics/) · [Household products](/act/home/) · [Leisure and travel](/act/leisure/) · [Living with animals](/act/animals/)
 
-## beyond-shopping | Choose leisure without animal use
+## non-vegan-world | Live vegan in everyday situations
 
-**Check what your next outing pays for.** Read the itinerary for a tour or event. If it includes an animal ride, show or staged encounter, suggest a trail, a theatre performance or a museum instead.
+- **Eating out and travelling.** Look up the area beforehand. Ask about stocks, cooking fats and sauces, then confirm the current menu.
+- **Shopping on a budget.** Compare staples by weight, keep a quick meal in the cupboard and buy for dishes you already know.
+- **Shared meals and celebrations.** Tell the host what you can eat, offer a dish or agree who shops. In a shared home, agree what you’ll buy together.
+- **Social pressure.** A simple request often helps. “Could we pick a place where I can get a full meal?” You can choose when to have the longer conversation.
 
-[Plan an outing](/act/leisure/)
+[Family, work and celebrations](/act/social/) · [Travel and outings](/act/leisure/)
 
-## non-vegan-world | Living vegan with others
+## support | Find human support
 
-**Make one specific request before a shared meal.** Call the restaurant, offer to bring a dish or ask who plans a work menu. Agree on a fallback if the first option is unavailable.
+Start with the practical question you need help with. You can ask a mentor about your first shop, meals with family or what to do when options are limited. For local contacts, choose resources by country and language.
 
-[Plan meals and celebrations](/act/social/)
+The programmes below offer different kinds of support. A programme’s length describes its format. The commitment to avoid exploiting animals continues after it ends.
 
-## keep-going | Keep learning and stand up for animals
 
-**Find one way to help beyond your own choices.** Look for a local group, an accessible volunteer shift or a task you can do remotely. Bring the skills and time you actually have.
+## keep-going | Beyond individual choices
 
-[Explore Defend](/defend/)
+Living without exploiting animals is essential. Standing up for them can help change what happens to others.
+
+You can oppose exploitation through conversations, community organising or supporting a group. Choose an action that fits your time and circumstances.

@@ -18,7 +18,7 @@ const byLabel = (a: [string, string], b: [string, string]) => a[1].localeCompare
 export function ResourceSearch({ landing = false }: { landing?: boolean }) {
   const language = useLang()
   const id = landing ? 'act-query' : 'act-resource-query'
-  return <form action={href(language, 'act/resources')} className="act-search" role="search" data-resource-search>
+  return <form action={href(language, landing ? 'act/resources#resource-results' : 'act/resources')} className="act-search" role="search" data-resource-search>
     <label htmlFor={id}>{actText(language, landing ? 'searchGuide' : 'searchDirectory')}</label>
     <div className="act-search-field">
       <input className="field" id={id} type="search" name="q" maxLength={120} required={landing} placeholder={actText(language, 'searchExample')} />
@@ -44,27 +44,31 @@ export function ActDirectory() {
   const guidance = actGuidanceEntries(language)
   return <div className="wrap act-directory" data-act-directory
     data-search-terms={JSON.stringify(searchTerms(language))} data-country-regions={JSON.stringify(countryRegions)}>
-    <div id="resource-filters" data-resource-controls hidden>
+    <div data-resource-controls hidden>
       <ResourceSearch />
-      <fieldset className="act-filter-fields">
-        <legend>{label('filters')}</legend>
-        <div>
-          <Filter name="region" label={label('region')} any={label('anyLocation')} options={[
-            ['worldwide', label('worldwide')], ...regions.map((code): [string, string] => [code, local(regionNames[code], language)]),
-          ]} />
-          <Filter name="country" label={label('country')} any={label('anyCountry')}
-            options={Object.keys(countryRegions).map((code): [string, string] => [code, countryNames.of(code)!]).sort(byLabel)} />
-          <Filter name="lang" label={label('resourceLanguage')} any={label('all')}
-            options={destinationLanguages.map((code): [string, string] => [code, languageNames.of(code)!]).sort(byLabel)} />
-          <Filter name="category" label={label('category')} any={label('all')}
-            options={filterCategories.map(code => [code, local(actLabels[code], language)])} />
-          <Filter name="type" label={label('resourceType')} any={label('all')}
-            options={resourceTypes.map(code => [code, local(typeNames[code], language)])} />
-        </div>
-      </fieldset>
+      <details className="act-filter-panel" id="resource-filters" data-resource-facets>
+        <summary>{label('filters')}<span data-active-filters /></summary>
+        <fieldset className="act-filter-fields">
+          <legend className="sr-only">{label('filters')}</legend>
+          <div>
+            <Filter name="region" label={label('region')} any={label('anyLocation')} options={[
+              ['worldwide', label('worldwide')], ...regions.map((code): [string, string] => [code, local(regionNames[code], language)]),
+            ]} />
+            <Filter name="country" label={label('country')} any={label('anyCountry')}
+              options={Object.keys(countryRegions).map((code): [string, string] => [code, countryNames.of(code)!]).sort(byLabel)} />
+            <Filter name="lang" label={label('resourceLanguage')} any={label('all')}
+              options={destinationLanguages.map((code): [string, string] => [code, languageNames.of(code)!]).sort(byLabel)} />
+            <Filter name="category" label={label('category')} any={label('all')}
+              options={filterCategories.map(code => [code, local(actLabels[code], language)])} />
+            <Filter name="type" label={label('resourceType')} any={label('all')}
+              options={resourceTypes.map(code => [code, local(typeNames[code], language)])} />
+          </div>
+        </fieldset>
+      </details>
       <button className="act-link" type="button" data-resource-reset hidden>{label('reset')}</button>
     </div>
-    <h2 id="resource-results">{label('results')}</h2>
+    <h2 id="resource-results" tabIndex={-1}>{label('results')}</h2>
+    <p className="resource-coverage" data-resource-location data-template={label('queryLocation')} hidden />
     <p role="status" data-resource-status data-count={label('count')} data-empty={label('noResults')} data-partial={label('partMatches')} />
     <ul className="act-resource-grid" aria-labelledby="resource-results" data-resource-list>
       {publishedResources.map(resource => <ActResourceCard directory key={resource.id} resource={resource} />)}
@@ -72,6 +76,7 @@ export function ActDirectory() {
         data-act-result="guidance" data-title={entry.title} data-description={entry.description} data-keywords={entry.keywords}
         data-category={entry.path.split('/')[1].split('#')[0]}>
         <h3><a href={href(language, entry.path)}>{entry.title}</a></h3>
+        <p className="resource-provider">{label('actGuidance')}</p>
         <p>{entry.description}</p>
       </li>)}
     </ul>

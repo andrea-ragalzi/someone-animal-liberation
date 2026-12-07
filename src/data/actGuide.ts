@@ -6,13 +6,25 @@ import type { Localized } from '../types'
 export const actCategories = ['food', 'nutrition', 'clothing', 'cosmetics', 'home', 'leisure', 'animals', 'medicine', 'pests', 'social'] as const
 export type ActCategory = typeof actCategories[number]
 
-/** Getting-started sections, in reading order. The IDs also support links to former step pages. */
-export const actModules = ['first-shop', 'nutrition-essentials', 'labels', 'materials', 'products', 'beyond-shopping', 'non-vegan-world', 'keep-going'] as const
+export const actModules = ['what-changes', 'first-shop', 'nutrition-essentials', 'labels', 'beyond-shopping', 'non-vegan-world', 'support', 'keep-going'] as const
+export type ActModule = typeof actModules[number]
+export const actStepPath = (step: ActModule) => `act/start/${step}`
+
+export const stepResources: Record<ActModule, readonly string[]> = {
+  'what-changes': [],
+  'first-shop': ['budget-recipes', 'vegan-richa'],
+  'nutrition-essentials': ['b12-guide', 'vegan-health', 'nhs-vegan-diet'],
+  labels: ['double-check-vegan', 'vegan-trademark'],
+  'beyond-shopping': ['vegan-fashion', 'beauty-without-bunnies', 'faada'],
+  'non-vegan-world': ['happycow', 'budget-recipes'],
+  support: ['challenge-22', 'vegan-mentor', 'veganuary-support', 'vegan-outreach-india', 'vegan-australia-groups'],
+  'keep-going': [],
+}
 
 export const actDocuments = ['start', ...actCategories, 'certifications'] as const
 export type ActDocument = typeof actDocuments[number]
 
-export const actRoutes = ['act/resources', ...actDocuments.map(id => `act/${id}`)]
+export const actRoutes = ['act/resources', ...actDocuments.map(id => `act/${id}`), ...actModules.map(actStepPath)]
 
 /** Short descriptions for the category grid: what a reader will find inside. */
 export const categoryTopics: Record<ActCategory, Localized> = {
@@ -74,7 +86,7 @@ export const actMoved: Record<string, string> = {
   shopping: 'act/food#eating-out',
   constraints: 'act/nutrition#constraints',
   'beyond-the-kitchen': 'act#guide',
-  'further-reading': 'act/start#keep-going',
+  'further-reading': actStepPath('keep-going'),
   'vitamin-b12': 'act/nutrition#vitamin-b12',
   'nutrition-details': 'act/nutrition#nutrients',
 }
@@ -84,3 +96,5 @@ export const actDocumentFragments: Partial<Record<ActDocument, Record<string, st
   nutrition: { sources: 'specialised' },
   pests: { sources: 'specialised' },
 }
+
+export const formerStepPaths: Record<string, ActModule> = { materials: 'beyond-shopping', products: 'beyond-shopping' }

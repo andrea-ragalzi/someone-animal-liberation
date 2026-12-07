@@ -1,11 +1,15 @@
 import type { Localized } from '../../types'
 
+type TestingScope = 'controlled' | 'varies' | 'written' | 'material' | 'cutoff' | 'since2009' | 'manufacturer' | 'fiveYears'
 type Certification = {
   id: string
   name: string
   url: string
   directory?: string
   summary: Localized
+  animalIngredients: boolean
+  scope: 'product' | 'company' | 'both'
+  testing: TestingScope
 }
 
 export const certificationsVerified = '2026-12-07'
@@ -13,6 +17,7 @@ export const certificationsVerified = '2026-12-07'
 export const certifications: Certification[] = [
   {
     id: 'vegan-trademark', name: 'The Vegan Society Vegan Trademark',
+    animalIngredients: false, scope: 'product', testing: 'controlled',
     url: 'https://www.vegansociety.com/trademark/vegan-trademark-standards',
     directory: 'https://www.vegansociety.com/resources/lifestyle/shopping/trademark-search',
     summary: [
@@ -23,6 +28,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'v-label', name: 'V-Label Vegan',
+    animalIngredients: false, scope: 'product', testing: 'varies',
     url: 'https://www.v-label.com/wp-content/uploads/2026/09/int-v-label-criteria-v0203-en.pdf',
     directory: 'https://www.v-label.com/general-information/licensed-products/',
     summary: [
@@ -33,6 +39,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta', name: 'PETA Global Animal Test-Free',
+    animalIngredients: true, scope: 'company', testing: 'written',
     url: 'https://crueltyfree.peta.org/faq/',
     directory: 'https://crueltyfree.peta.org/',
     summary: [
@@ -43,6 +50,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta-vegan', name: 'PETA Global Animal Test-Free and Vegan',
+    animalIngredients: false, scope: 'company', testing: 'written',
     url: 'https://crueltyfree.peta.org/faq/',
     directory: 'https://crueltyfree.peta.org/vegan-companies/',
     summary: [
@@ -53,6 +61,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta-fashion', name: 'PETA-Approved Vegan',
+    animalIngredients: false, scope: 'both', testing: 'material',
     url: 'https://petaapprovedvegan.peta.org/faqs/',
     directory: 'https://petaapprovedvegan.peta.org/search-peta-approved-vegan/',
     summary: [
@@ -63,6 +72,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'leaping-bunny', name: 'Leaping Bunny',
+    animalIngredients: true, scope: 'company', testing: 'cutoff',
     url: 'https://www.leapingbunny.org/Web/content/standard.aspx',
     directory: 'https://www.leapingbunny.org/Web/Shopping-Guide/Brands.aspx',
     summary: [
@@ -73,6 +83,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'vegan-action', name: 'Vegan Action Certified Vegan',
+    animalIngredients: false, scope: 'product', testing: 'since2009',
     url: 'https://vegan.org/certification/certification-process',
     directory: 'https://vegan.org/certified-products',
     summary: [
@@ -83,6 +94,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'vegan-australia', name: 'Vegan Australia Certified',
+    animalIngredients: false, scope: 'product', testing: 'manufacturer',
     url: 'https://veganaustralia.org.au/certification/certification-standard/',
     directory: 'https://veganaustralia.org.au/certification/certified-products/',
     summary: [
@@ -93,6 +105,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'svb', name: 'SVB Selo Vegano',
+    animalIngredients: false, scope: 'product', testing: 'fiveYears',
     url: 'https://sites.svb.org.br/faq-sociedade-vegetariana-brasileira/',
     directory: 'https://svb.org.br/selovegano/produtos-selo-vegano/alimentos/',
     summary: [
@@ -103,6 +116,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'veganok', name: 'VEGANOK',
+    animalIngredients: false, scope: 'product', testing: 'controlled',
     url: 'https://www.veganok.com/docs/v2-disciplinare-veganok-consultabile.pdf',
     summary: [
       'Italy-based product mark. The programme checks documents and labels for animal inputs and requires a testing commitment within the applicant’s control. Separate third-party verification is optional. Look for the named third-party certifier on the label.',
@@ -112,6 +126,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'icea-vegan', name: 'ICEA Vegan',
+    animalIngredients: false, scope: 'product', testing: 'varies',
     url: 'https://icea.bio/certificazioni/prodotti-vegetariani-e-vegani/',
     summary: [
       'Italy-based product certification with separate vegan and vegetarian criteria. The vegan scheme excludes animal components. ICEA reviews composition and uses site inspections and surveillance. Verify any applicable animal-testing requirements with the certifier.',

@@ -87,23 +87,23 @@ const messages = {
 export const readerRoutes = [
   {
     destination: 'understand',
-    audience: ['I’m not vegan', 'Non sono vegan', 'No soy vegano'],
-    action: ['Why should I become vegan?', 'Perché diventare vegan?', '¿Por qué hacerme vegano?'],
+    audience: ['Why go vegan?', 'Perché diventare vegan?', '¿Por qué vivir de forma vegana?'],
+    action: ['Why using animals is unjust.', 'Perché usare animali è ingiusto.', 'Por qué usar animales es injusto.'],
   },
   {
     destination: 'act',
-    audience: ['I want to become vegan', 'Voglio diventare vegan', 'Quiero hacerme vegano'],
-    action: ['How do I put this into practice?', 'Come comincio, in pratica?', '¿Cómo lo llevo a la práctica?'],
+    audience: ['Live vegan', 'Vivi vegan', 'Vive de forma vegana'],
+    action: ['First steps and practical resources.', 'Primi passi e risorse pratiche.', 'Primeros pasos y recursos prácticos.'],
   },
   {
     destination: 'defend',
-    audience: ['I’m vegan', 'Sono vegan', 'Soy vegano'],
-    action: ['How can I contribute to animal liberation?', 'Come posso contribuire alla liberazione animale?', '¿Cómo contribuyo a la liberación animal?'],
+    audience: ['Stand up for animals', 'Difendi gli animali', 'Defiende a los animales'],
+    action: ['Find a way to help.', 'Trova come contribuire.', 'Encuentra cómo ayudar.'],
   },
   {
     destination: 'tools',
-    audience: ['I’m an activist', 'Sono attivista', 'Hago activismo'],
-    action: ['How can I become more effective?', 'Come posso fare attivismo in modo più efficace?', '¿Cómo puedo mejorar mi activismo?'],
+    audience: ['Activism tools', 'Strumenti per l’attivismo', 'Herramientas de activismo'],
+    action: ['Dialogue and campaigns.', 'Dialoghi e campagne.', 'Diálogos y campañas.'],
   },
 ] as const satisfies readonly { destination: import('../types').Journey; audience: Localized; action: Localized }[]
 

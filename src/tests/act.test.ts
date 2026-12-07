@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { actCategories, actDocuments, actModules, actRoutes } from '../data/actGuide'
+import { actCategories, actDocuments, actModules, actRoutes, stepResources } from '../data/actGuide'
 import { actContent } from '../data/actContent'
 import { externalResources, countryRegions, publishedResources } from '../data/act/resources'
 import { routes } from '../data/navigation'
@@ -11,7 +11,7 @@ import { languages } from '../types'
 describe('Act resource hub', () => {
   it('publishes the same routes and section anchors in each language', () => {
     for (const language of languages) {
-      expect(actContent[language].start.sections.map(section => section.id)).toEqual(actModules)
+      expect(actContent[language].start.sections.map(section => section.id)).toEqual(['today', ...actModules])
       for (const id of actDocuments) {
         const document = actContent[language][id]
         expect(document.intro).toBeTruthy()
@@ -38,6 +38,9 @@ describe('Act resource hub', () => {
         expect(values).toHaveLength(languages.length)
         for (const value of values) expect(value.trim()).not.toBe('')
       }
+    }
+    for (const ids of Object.values(stepResources)) {
+      for (const id of ids) expect(externalResources.some(resource => resource.id === id), id).toBe(true)
     }
     for (const category of actCategories) {
       expect(publishedResources.some(resource => resource.categories.includes(category))).toBe(true)

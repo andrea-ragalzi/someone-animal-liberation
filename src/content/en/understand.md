@@ -198,7 +198,7 @@ Farms and shops respond to demand in batches, so a single purchase cannot be map
 
 What would have to change for you to stop taking part? If someone else decides what you eat, or health or cost limits what you can choose, start with what you control and ask for help with the rest. If you need a recipe or a way to talk to your family, name the practical step. If what you would miss is a taste or a tradition, ask how to keep what you value without using an animal.
 
-[Start with your next meal](/act/start/#first-shop) · [Find answers to specific objections](/faq/)
+[Start with your next meal](/act/start/first-shop/) · [Find answers to specific objections](/faq/)
 
 ## necessity | If you were the victim
 

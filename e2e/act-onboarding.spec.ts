@@ -1,0 +1,43 @@
+import { expect, test } from '@playwright/test'
+
+test('a new vegan can act today, skip to human support and resume later', async ({ page }) => {
+  await page.goto('/en/act/')
+  await page.getByRole('link', { name: 'Start here', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'What should I do today?' })).toBeVisible()
+  await page.getByRole('link', { name: /^find human support$/i }).first().click()
+  await expect(page).toHaveURL('/en/act/start/support/')
+  await expect(page.getByText('Step 7 of 8', { exact: true })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Join Challenge 22/ })).toHaveAttribute('href', /^https:\/\/challenge22.com\//)
+  expect(await page.evaluate(() => localStorage.length)).toBe(0)
+  await page.getByRole('button', { name: 'Save my place' }).click()
+  await expect(page.getByRole('status')).toHaveText('Place saved on this device.')
+  await page.getByRole('link', { name: /Next: Beyond individual choices/ }).click()
+  await expect(page.getByRole('link', { name: 'Continue to Defend' })).toBeVisible()
+  await page.goto('/en/act/start/')
+  await expect(page.getByRole('link', { name: 'Resume guide' })).toHaveAttribute('href', '/en/act/start/keep-going/')
+})
+
+test('an Italian reader can move directly between topics and open nutrition guidance', async ({ page }) => {
+  await page.goto('/it/act/start/first-shop/')
+  await expect(page.getByRole('heading', { name: 'I tuoi primi pasti vegan', level: 1 })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Cucina piatti economici/ })).toHaveAttribute('href', 'https://plantbasedonabudget.com/recipes/')
+  const overview = page.locator('[data-step-overview]')
+  if ((await overview.getAttribute('open')) === null) await overview.locator('summary').click()
+  await expect(overview.getByRole('link', { name: 'I tuoi primi pasti vegan' })).toHaveAttribute('aria-current', 'step')
+  await overview.getByRole('link', { name: 'Le basi dell’alimentazione' }).click()
+  await expect(page.getByText('Passo 3 di 8')).toBeVisible()
+  await expect(page.getByRole('link', { name: /Consulta indicazioni nutrizionali/ })).toHaveAttribute('href', 'https://veganhealth.org/tips-for-new-vegans/')
+  await page.getByRole('button', { name: 'Salva il passo' }).click()
+  await page.goto('/it/act/start/')
+  await page.getByRole('button', { name: 'Dimentica il passo salvato' }).click()
+  await expect(page.getByRole('link', { name: 'Riprendi la guida' })).toBeHidden()
+})
+
+test('certification comparison links straight to official standards', async ({ page }) => {
+  await page.goto('/en/act/certifications/')
+  const table = page.getByRole('table')
+  await expect(table.getByRole('row', { name: /Leaping Bunny.*Allowed.*Fixed cut-off/ })).toBeVisible()
+  await expect(table.getByRole('row', { name: /The Vegan Society Vegan Trademark.*Excluded.*Product/ })).toBeVisible()
+  await table.getByRole('link', { name: 'Leaping Bunny', exact: true }).click()
+  await expect(page.locator('#leaping-bunny').getByRole('link', { name: /Official criteria/ })).toHaveAttribute('href', 'https://www.leapingbunny.org/Web/content/standard.aspx')
+})

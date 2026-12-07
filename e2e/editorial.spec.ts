@@ -29,10 +29,10 @@ test('Act guidance and external resources work without scripts alongside graphic
   try {
     await page.goto('/en/act/#recipes')
     await page.locator('#recipes a').click()
-    await expect(page.getByRole('heading', { name: 'Plant-Based on a Budget', exact: true })).toBeVisible()
+    await expect(page.locator('#budget-recipes')).toBeVisible()
     await page.goto('/en/act/resources/')
     await expect(page.getByRole('searchbox')).toBeHidden()
-    await expect(page.getByRole('heading', { name: 'HappyCow', exact: true })).toBeVisible()
+    await expect(page.locator('#happycow')).toBeVisible()
     await page.goto('/en/act/nutrition/')
     await expect(page.locator('#vitamin-b12')).toBeVisible()
 
