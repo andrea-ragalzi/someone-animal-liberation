@@ -1,21 +1,6 @@
 import { normalizeSearch } from './lib/core'
 
 export function enhanceAct() {
-  // Revealing the controls and loading fonts can move an initial deep link on small screens.
-  const hash = window.location.hash
-  const destination = document.getElementById(hash.slice(1))
-  if (destination) {
-    const align = () => {
-      void document.fonts.ready.then(() => requestAnimationFrame(() => {
-        if (window.location.hash !== hash) return
-        const { top } = destination.getBoundingClientRect()
-        if (top < 48 || top > window.innerHeight * 0.75) destination.scrollIntoView()
-      }))
-    }
-    if (document.readyState === 'complete') align()
-    else window.addEventListener('load', align, { once: true })
-  }
-
   const controls = document.querySelector<HTMLElement>('[data-act-controls]')
   const status = document.querySelector<HTMLElement>('[data-act-status]')
   if (controls && status) {
@@ -70,4 +55,71 @@ export function enhanceAct() {
     save()
   })
   clear.hidden = false
+}
+
+export function enhanceActPage() {
+  const root = document.querySelector<HTMLElement>('[data-act-page]')
+  if (!root) return
+  const listeners = new AbortController()
+  const options = { signal: listeners.signal }
+  const controls = root.querySelector<HTMLElement>('[data-reference-filter]')
+  let revealTarget: (target: HTMLElement) => void = () => {}
+  if (controls) {
+    const query = controls.querySelector<HTMLInputElement>('[name="query"]')!
+    const category = controls.querySelector<HTMLSelectElement>('[name="category"]')!
+    const status = controls.querySelector<HTMLSelectElement>('[name="status"]')!
+    const count = controls.querySelector<HTMLElement>('[data-reference-count]')!
+    const groups = Array.from(root.querySelectorAll<HTMLElement>('[data-reference-group]'))
+    const terms = (input: string) => normalizeSearch(input).replace(/\be[\s-]+(?=\d)/g, 'e').match(/[a-z0-9]+/g) ?? []
+    const entries = Array.from(root.querySelectorAll<HTMLDetailsElement>('[data-reference]'), element => ({
+      element,
+      words: terms(element.dataset.keywords!),
+      categories: element.dataset.categories!.split(' '),
+    }))
+    const update = () => {
+      const tokens = terms(query.value)
+      let visible = 0
+      for (const { element, words, categories } of entries) {
+        const match = (!category.value || categories.includes(category.value))
+          && (!status.value || element.dataset.status === status.value)
+          && tokens.every(token => words.some(word => word.startsWith(token)))
+        element.hidden = !match
+        if (match) visible++
+      }
+      for (const group of groups) group.hidden = !group.querySelector('[data-reference]:not([hidden])')
+      count.textContent = visible
+        ? count.dataset.template!.replace('{n}', String(visible)).replace('{total}', String(entries.length))
+        : count.dataset.empty!
+    }
+    revealTarget = target => {
+      if (!target.closest('[hidden]')) return
+      query.value = category.value = status.value = ''
+      update()
+    }
+    controls.addEventListener('input', update, options)
+    update()
+    controls.hidden = false
+  }
+
+  const followFragment = () => {
+    const target = document.getElementById(location.hash.slice(1))
+    if (!target || !root.contains(target)) return
+    if (target.dataset.destination) {
+      window.location.replace(target.dataset.destination)
+      return
+    }
+    revealTarget(target)
+    const details = target.closest('details')
+    if (details) details.open = true
+    if (target.id === 'guide' || target.id === 'act-situations') return
+    void document.fonts.ready.then(() => requestAnimationFrame(() => {
+      if (listeners.signal.aborted || location.hash !== '#' + target.id) return
+      const { top } = target.getBoundingClientRect()
+      if (top < 0 || top > window.innerHeight * .75) target.scrollIntoView()
+    }))
+  }
+  followFragment()
+  window.addEventListener('hashchange', followFragment, options)
+  if (root.querySelector('[data-act-controls]')) enhanceAct()
+  return () => listeners.abort()
 }

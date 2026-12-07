@@ -8,7 +8,7 @@ Something being natural does not make it right. Nature tells you what happens; i
 
 ## omnivores | Humans are omnivores.
 
-Being able to digest something is not a reason to take a life for it. Humans can eat a wide range of foods, which is exactly why most of us have a choice. Major dietetic bodies consider a well-planned vegan diet adequate for adults, with reliable vitamin B12. If you can meet your needs another way, an animal does not need to lose their life because your body can digest theirs. [NHS] [DGE] [Read the nutrition guidance](/act/#vitamin-b12).
+Being able to digest something is not a reason to take a life for it. Humans can eat a wide range of foods, which is exactly why most of us have a choice. Major dietetic bodies consider a well-planned vegan diet adequate for adults, with reliable vitamin B12. If you can meet your needs another way, an animal does not need to lose their life because your body can digest theirs. [NHS] [DGE] [Read the nutrition guidance](/act/nutrition/#vitamin-b12).
 
 ## predation | Lions eat other animals.
 
@@ -32,7 +32,7 @@ Some animals die in plant farming, and that deserves attention. It does not just
 
 ## tradition | We have always done it.
 
-How long something has been done tells you its age, not whether it is right. Many traditions have changed when people recognised who they harmed. A tradition can carry memory, family and belonging, and those things matter. Most of them can survive a change of ingredients. The animal has no stake in your tradition, only in their life. [Talk about shared meals](/act/#shopping).
+How long something has been done tells you its age, not whether it is right. Many traditions have changed when people recognised who they harmed. A tradition can carry memory, family and belonging, and those things matter. Most of them can survive a change of ingredients. The animal has no stake in your tradition, only in their life. [Talk about shared meals](/act/social/#housemates).
 
 ## personal-choice | It is a personal choice.
 
@@ -60,7 +60,7 @@ If the hens were bought to supply eggs, the purchase supported a hatchery system
 
 ## milk-and-eggs | Why give up milk and eggs too?
 
-Because they depend on the same exploitation as meat, and often end at the same slaughterhouse. Milk follows a birth; commercial dairy controls cows’ reproduction, separates many calves early and sends cows to slaughter when yields decline. Egg production involves breeding, the killing of male chicks and the slaughter of hens. Practices vary, but none of them makes controlling another individual’s reproduction your right. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Find replacements for familiar meals](/act/#meals).
+Because they depend on the same exploitation as meat, and often end at the same slaughterhouse. Milk follows a birth; commercial dairy controls cows’ reproduction, separates many calves early and sends cows to slaughter when yields decline. Egg production involves breeding, the killing of male chicks and the slaughter of hens. Practices vary, but none of them makes controlling another individual’s reproduction your right. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Find replacements for familiar meals](/act/food/#meals).
 
 ## eating-animals | What if the animals would never exist without farming?
 
@@ -76,11 +76,11 @@ Vegetarianism leaves out the slaughter you see, while still paying for much of t
 
 ## reduction | Is reducing consumption enough?
 
-Reducing is better for the animals than not reducing, but the animals you still pay for are still used. If someone stopped hitting you on most days of the week, you would not call that justice. Someone with real barriers may need to change some things first. Once an alternative is feasible, the ethical question applies to the remaining use too. [Make the commitment](/act/#this-week).
+Reducing is better for the animals than not reducing, but the animals you still pay for are still used. If someone stopped hitting you on most days of the week, you would not call that justice. Someone with real barriers may need to change some things first. Once an alternative is feasible, the ethical question applies to the remaining use too. [Make the commitment](/act/start/).
 
 ## medical | I have a medical condition.
 
-A genuine medical constraint is a real barrier, and it deserves a real solution rather than dismissal. Keep following your treatment. Many conditions can be managed with a well-planned vegan diet, and a doctor or registered dietitian can help you adapt it to your needs. If a specific animal product turns out to be necessary for you, that necessity covers that product, not everything else you could change. [Read about health and access constraints](/act/#constraints).
+A genuine medical constraint is a real barrier, and it deserves a real solution rather than dismissal. Keep following your treatment. Many conditions can be managed with a well-planned vegan diet, and a doctor or registered dietitian can help you adapt it to your needs. If a specific animal product turns out to be necessary for you, that necessity covers that product, not everything else you could change. [Read about health and access constraints](/act/nutrition/#constraints).
 
 ## medication | What about medication?
 
@@ -88,7 +88,7 @@ Take the medicine you need. Veganism asks you to avoid exploitation where possib
 
 ## costs | Is veganism expensive?
 
-Often it is cheaper, though it depends on what you buy and where. Beans, lentils, oats, rice, pasta, potatoes and frozen vegetables are among the cheapest foods in most shops. Specialist substitutes can be expensive and are optional. A low price per portion may still assume money up front, time, storage and cooking equipment. Compare an actual week of meals, and include B12. [Use the budget meal guide](/act/#meals).
+Often it is cheaper, though it depends on what you buy and where. Beans, lentils, oats, rice, pasta, potatoes and frozen vegetables are among the cheapest foods in most shops. Specialist substitutes can be expensive and are optional. A low price per portion may still assume money up front, time, storage and cooking equipment. Compare an actual week of meals, and include B12. [Use the budget meal guide](/act/food/#meals).
 
 ## access | Can everyone become vegan?
 
@@ -100,7 +100,7 @@ The circumstances of a community with no alternatives do not describe your super
 
 ## diet | Is veganism a diet?
 
-No. Veganism is an ethical position against exploiting animals; a plant-based diet is one consequence of it. Someone can eat only plants for their health and still buy wool or attend a circus. Ethical veganism concerns what we are prepared to do to animals wherever a practicable alternative exists. [VEGANISMO] [Look beyond food](/act/#beyond-the-kitchen).
+No. Veganism is an ethical position against exploiting animals; a plant-based diet is one consequence of it. Someone can eat only plants for their health and still buy wool or attend a circus. Ethical veganism concerns what we are prepared to do to animals wherever a practicable alternative exists. [VEGANISMO] [Look beyond food](/act/#guide).
 
 ## perfection | Nobody can be perfect.
 
@@ -124,7 +124,7 @@ Going vegan changes what you support. Animals still used by institutions need pe
 
 ## social-pressure | My family and friends would be upset.
 
-Their discomfort is real, and so is the animals’ situation. Only one of those can be changed by a conversation. You can be kind, patient and willing to compromise on many things: when you talk about it, how, and what you cook together. What you cannot do is make the animal’s life part of the compromise. [STIGMA] [Plan for family meals](/act/#shopping) · [Whose comfort are you protecting?](/defend/#people-pleasing)
+Their discomfort is real, and so is the animals’ situation. Only one of those can be changed by a conversation. You can be kind, patient and willing to compromise on many things: when you talk about it, how, and what you cook together. What you cannot do is make the animal’s life part of the compromise. [STIGMA] [Plan for family meals](/act/social/#housemates) · [Whose comfort are you protecting?](/defend/#people-pleasing)
 
 ## defend-duty | Why should I have to be an activist?
 

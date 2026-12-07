@@ -1,4 +1,9 @@
 import { describe, expect, it } from 'vitest'
+import { brands } from '../data/act/brands'
+import { certifications } from '../data/act/certifications'
+import { ingredients } from '../data/act/ingredients'
+import { actContent } from '../data/actContent'
+import { actDocuments, actMoved, actQuickLinks } from '../data/actGuide'
 import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
 import { directoryListings } from '../data/directory'
@@ -8,7 +13,19 @@ import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 5, understand: 31, act: 14, defend: 15, tools: 18, directory: 13, faq: 32, watch: 13, companions: 8, about: 4 }
+const sectionCounts = { home: 5, understand: 31, act: 0, defend: 15, tools: 18, directory: 13, faq: 32, watch: 13, companions: 8, about: 4 }
+function hasAnchor(language: (typeof languages)[number], route: string, anchor: string) {
+  if (route === 'resources') return sourcesById.has(anchor)
+  if (route === 'act') return anchor === 'guide' || Object.hasOwn(actMoved, anchor)
+  if (route === 'act/ingredients') return ingredients.some(item => item.id === anchor)
+  if (route === 'act/certifications') return certifications.some(item => item.id === anchor)
+  if (route === 'act/brands') return brands.some(item => item.id === anchor || item.categories[0] === anchor)
+  const document = actDocuments.find(id => route === 'act/' + id)
+  if (document) return actContent[language][document].sections.some(section => section.id === anchor)
+  const page = editorialPages.find(id => id === route)
+  return page !== undefined && editorial[language][page].sections.some(section => section.id === anchor)
+}
+
 const linksIn = (markdown: string) => [...markdown.matchAll(/\]\((\/[^)]+|#[^)]+)\)/g)].map(match => match[1])
 const citationsIn = (markdown: string) => [...markdown.matchAll(citationPattern)].map(match => match[1])
 
@@ -44,14 +61,35 @@ describe('editorial content', () => {
           const destination = route ? route.replace(/^\/|\/$/g, '') : page
           expect(metadata(language, destination).found, link).toBe(true)
           if (anchor) {
-            const target = editorialPages.find(page => page === destination)
-            const found = destination === 'resources' ? sourcesById.has(anchor)
-              : target && editorial[language][target].sections.some(section => section.id === anchor)
-            expect(found, link).toBe(true)
+            expect(hasAnchor(language, destination, anchor), link).toBe(true)
           }
         }
       }
       expect(editorial[language].home.sections.map(section => section.id)).toEqual([...journeys, 'watch'])
+    }
+  })
+
+  it('checks published Act destinations, source keys and translation parity', () => {
+    for (const language of languages) {
+      function checkLinks(links: string[]) {
+        for (const link of links) {
+          const [route, anchor] = link.replace(/^\//, '').split('#')
+          const destination = route.replace(/\/$/, '')
+          expect(metadata(language, destination).found, link).toBe(true)
+          if (anchor) expect(hasAnchor(language, destination, anchor), link).toBe(true)
+        }
+      }
+      checkLinks([...Object.values(actMoved), ...actQuickLinks.map(link => link.path)])
+      for (const id of actDocuments) {
+        const document = actContent[language][id]
+        const baseline = actContent.en[id]
+        const body = [document.intro, ...document.sections.map(section => section.markdown)].join('\n')
+        const master = [baseline.intro, ...baseline.sections.map(section => section.markdown)].join('\n')
+        expect(linksIn(body), id).toEqual(linksIn(master))
+        expect(citationsIn(body), id).toEqual(citationsIn(master))
+        for (const key of citationsIn(body)) expect(sourcesByKey.has(key), key).toBe(true)
+        checkLinks(linksIn(body).map(link => link.startsWith('#') ? `act/${id}${link}` : link))
+      }
     }
   })
 
@@ -77,15 +115,13 @@ describe('editorial content', () => {
   })
 
   it('resolves every legacy redirect to a published page or stable section', () => {
-    expect(legacyRoutes.size).toBe(91)
+    expect(legacyRoutes.size).toBe(90)
     for (const [legacy, destination] of legacyRoutes) {
       const [route, anchor] = destination.split('#')
       expect(routes, legacy).not.toContain(legacy)
       expect(metadata('en', route).found, legacy).toBe(true)
       if (!anchor) continue
-      const page = editorialPages.find(page => page === route)
-      const found = route === 'resources' ? sourcesById.has(anchor) : page && editorial.en[page].sections.some(section => section.id === anchor)
-      expect(found, `${legacy} -> ${destination}`).toBe(true)
+      expect(hasAnchor('en', route, anchor), `${legacy} -> ${destination}`).toBe(true)
     }
   })
 
@@ -99,17 +135,15 @@ describe('editorial content', () => {
   })
 
   it('cites every source in the registry somewhere in the guide', () => {
-    const body = languages.flatMap(language => editorialPages.flatMap(page => {
-      const { intro, sections } = editorial[language][page]
-      return [intro, ...sections.map(section => section.markdown)]
-    })).join('\n')
+    const body = languages.flatMap(language => [...Object.values(editorial[language]), ...Object.values(actContent[language])]
+      .flatMap(({ intro, sections }) => [intro, ...sections.map(section => section.markdown)])).join('\n')
     const cited = new Set(citationsIn(body))
     const unused = sources.map(source => source.key).filter(key => !cited.has(key))
     expect(unused).toEqual([])
   })
 
   it('finds an unaccented query in translated content and ranks the B12 section first', () => {
-    expect(findEntries(catalog('es'), 'vitamina b12')[0]?.path).toBe('act#vitamin-b12')
+    expect(findEntries(catalog('es'), 'vitamina b12')[0]?.path).toBe('act/nutrition#vitamin-b12')
     expect(findEntries(catalog('it'), 'coscienza').some(result => result.path === 'understand#sentience')).toBe(true)
     expect(findEntries(catalog('en'), 'qqqqq')).toEqual([])
   })

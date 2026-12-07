@@ -1,7 +1,9 @@
 import { useEffect, useRef } from 'react'
 import { href, photos } from '../data/navigation'
 import { Picture } from '../components/Editorial'
+import { searchTerms } from '../data/searchSynonyms'
 import { sources } from '../data/sources'
+import { actText } from '../i18n/act'
 import { t } from '../i18n/messages'
 import { catalog } from '../lib/catalog'
 import { enhanceSearch } from '../enhanceSearch'
@@ -57,10 +59,11 @@ export function SearchPage() {
   return <>
     <PageIntro title={t(language, 'search')} />
     <div className="wrap page-body">
-      <div className="search-guide" ref={search}>
+      <div className="search-guide" ref={search} data-search-terms={JSON.stringify(searchTerms(language))}>
         <div data-search-control hidden>
-          <label htmlFor="guide-search">{t(language, 'searchLabel')}</label>
-          <input id="guide-search" className="field" type="search" />
+          <label htmlFor="guide-search" data-act-label={actText(language, 'searchGuide')}>{t(language, 'searchLabel')}</label>
+          <input id="guide-search" className="field" type="search" maxLength={120} />
+          <a className="act-link" href={href(language, 'search')} data-search-site hidden>{actText(language, 'siteSearch')}</a>
         </div>
         <div className="search-loading">
           <p className="sr-only" role="status">{t(language, 'searchLoading')}</p>
@@ -70,12 +73,15 @@ export function SearchPage() {
           </div>
         </div>
         <p role="status" data-search-count data-empty={t(language, 'empty')}>{entries.length || t(language, 'empty')}</p>
-        <ul className="search-results">
-          {entries.map(result => <li key={result.path} data-description={result.description} data-body={result.body}>
+        <button type="button" className="act-link" data-search-suggestion data-label={actText(language, 'suggestion')} hidden />
+        <ul className="search-results" data-partial={actText(language, 'partMatches')}>
+          {entries.map(result => <li key={result.path} data-body={'body' in result ? result.body : undefined}
+            data-keywords={'keywords' in result ? result.keywords : undefined} data-exact={'exactKeywords' in result || undefined} data-scope={result.path.startsWith('act/') ? 'act' : undefined}>
             <a href={href(language, result.path)}>
               {result.title}
             </a>
             <p>{result.category}</p>
+            <p className="search-snippet">{result.description}</p>
           </li>)}
         </ul>
       </div>

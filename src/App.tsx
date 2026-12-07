@@ -6,6 +6,7 @@ import { Layout } from './components/Layout'
 import { legacyRoutes } from './data/legacy'
 import { href, routes } from './data/navigation'
 import { t } from './i18n/messages'
+import { Act } from './pages/Act'
 import { DirectoryPage } from './pages/Directory'
 import { Home, JourneyPage } from './pages/Journey'
 import { CreditsPage, SearchPage, SourcesPage } from './pages/Library'
@@ -32,19 +33,19 @@ function LocalizedPage({ AnimalUsePage }: { AnimalUsePage?: ComponentType }) {
   switch (route) {
     case '': page = <Home />; break
     case 'understand':
-    case 'act':
     case 'defend':
     case 'tools':
     case 'faq':
     case 'watch':
     case 'companions':
     case 'about': page = <JourneyPage page={route} />; break
+    case 'act': page = <Act path={route} />; break
     case 'directory': page = <DirectoryPage />; break
     case 'animal-use': page = AnimalUsePage ? <AnimalUsePage /> : <NotFound />; break
     case 'resources': page = <SourcesPage />; break
     case 'credits': page = <CreditsPage />; break
     case 'search': page = <SearchPage />; break
-    default: page = legacy !== undefined ? <Redirect language={lang} destination={legacy} /> : <NotFound />
+    default: page = route?.startsWith('act/') ? <Act path={route} /> : legacy !== undefined ? <Redirect language={lang} destination={legacy} /> : <NotFound />
   }
 
   return <LanguageContext.Provider value={lang}>

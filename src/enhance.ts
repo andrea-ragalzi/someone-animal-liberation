@@ -16,9 +16,8 @@ function announce(message: string) {
 function orientation() {
   const bar = $('.progress span')
   const article = $('.reading')
-  const links = $$<HTMLAnchorElement>('.section-index a, .jump a')
+  const links = $$<HTMLAnchorElement>('.section-index a')
   const headings = links.map(link => document.getElementById(link.hash.slice(1))).filter((heading): heading is HTMLElement => !!heading)
-  const jump = $('.jump ul')
   if (!article || (!bar && !links.length)) return
   let frame = 0
   let current: HTMLAnchorElement | undefined
@@ -37,7 +36,6 @@ function orientation() {
     current = link
     if (!link) return
     link.setAttribute('aria-current', 'location')
-    if (jump && jump.contains(link)) jump.scrollTo({ left: link.offsetLeft - (jump.clientWidth - link.offsetWidth) / 2 })
   }
   const schedule = () => { if (!frame) frame = window.requestAnimationFrame(update) }
   window.addEventListener('scroll', schedule, { passive: true })

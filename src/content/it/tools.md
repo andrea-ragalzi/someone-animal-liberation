@@ -54,7 +54,7 @@ Questi dialoghi immaginari adattano i principi di una guida di studio personale 
 
 **Attivista:** Allora continua a seguire le indicazioni di chi ti ha in cura. Se vuoi valutare delle alternative, puoi chiedere quali alimenti sono adatti al tuo caso.
 
-**Perché può aiutare.** Verifica se l’ostacolo è medico. Per un dubbio generico condividi la [guida all’alimentazione](/act/#vitamin-b12) e spiega come pianificare la B12. Non trasformare il dialogo in una visita medica.
+**Perché può aiutare.** Verifica se l’ostacolo è medico. Per un dubbio generico condividi la [guida all’alimentazione](/act/nutrition/#vitamin-b12) e spiega come pianificare la B12. Non trasformare il dialogo in una visita medica.
 
 ### individual-choices | «La mia spesa non cambia nulla»
 
@@ -90,7 +90,7 @@ Questi dialoghi immaginari adattano i principi di una guida di studio personale 
 
 **Attivista:** Quale pasto sarebbe il più difficile? Possiamo pensare insieme a che cosa portare e a che cosa vorresti dire.
 
-**Perché può aiutare.** A un ostacolo preciso ci si può preparare. Se è la famiglia a decidere che cosa si mangia, ragiona con la persona su ciò che è sicuro e praticabile. [Vedi gli esempi per i pasti in famiglia](/act/#shopping).
+**Perché può aiutare.** A un ostacolo preciso ci si può preparare. Se è la famiglia a decidere che cosa si mangia, ragiona con la persona su ciò che è sicuro e praticabile. [Vedi gli esempi per i pasti in famiglia](/act/social/#housemates).
 
 ### practical-barriers | «Sono d’accordo, ma non posso cucinare ogni giorno»
 

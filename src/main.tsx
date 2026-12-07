@@ -21,13 +21,11 @@ if (negotiated !== 'en') {
 } else if (needsClient) {
   void import('./client').catch(clientUnavailable)
 } else {
-  const languageLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('.languages a[href]'), link => ({
-    link,
-    destination: link.getAttribute('href')!,
-  }))
   const updateLanguageLinks = () => {
-    const fragment = shareableFragment(window.location.hash)
-    for (const { link, destination } of languageLinks) link.setAttribute('href', destination + fragment)
+    const fragment = shareableFragment(location.hash)
+    for (const link of document.querySelectorAll('.languages a[href]')) {
+      link.setAttribute('href', link.getAttribute('href')!.split('#')[0] + fragment)
+    }
   }
   updateLanguageLinks()
   window.addEventListener('hashchange', updateLanguageLinks)
@@ -35,6 +33,6 @@ if (negotiated !== 'en') {
   const search = document.querySelector<HTMLElement>('.search-guide')
   if (search) void import('./enhanceSearch').then(({ enhanceSearch }) => enhanceSearch(search)).catch(clientUnavailable)
   if (path.endsWith('/directory')) void import('./enhanceDirectory').then(({ enhanceDirectory }) => enhanceDirectory()).catch(clientUnavailable)
-  if (path.endsWith('/act')) void import('./enhanceAct').then(({ enhanceAct }) => enhanceAct()).catch(clientUnavailable)
+  if (document.querySelector('[data-act-page]')) void import('./enhanceAct').then(({ enhanceActPage }) => enhanceActPage()).catch(clientUnavailable)
   if (path.endsWith('/animal-use')) void import('./enhanceAnimalUse').then(({ enhanceAnimalUse }) => enhanceAnimalUse())
 }

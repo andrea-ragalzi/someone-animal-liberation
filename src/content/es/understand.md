@@ -198,7 +198,7 @@ Las granjas y los comercios responden a la demanda por lotes, así que una compr
 
 ¿Qué tendría que cambiar para que dejaras de participar? Si otra persona decide lo que comes o la salud o el coste limitan tus opciones, empieza por lo que puedes decidir y pide ayuda con lo demás. Si te hace falta una receta o una forma de hablarlo en familia, identifica el paso concreto. Si vas a echar de menos un sabor o una tradición, pregúntate cómo conservar lo que valoras sin utilizar a un animal.
 
-[Empieza por tu próxima comida](/act/#getting-started) · [Consulta las objeciones habituales](/faq/)
+[Empieza por tu próxima comida](/act/start/first-shop/) · [Consulta las objeciones habituales](/faq/)
 
 ## necessity | Si tú fueras la víctima
 

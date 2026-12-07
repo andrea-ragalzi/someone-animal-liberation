@@ -8,7 +8,7 @@ Che una cosa sia naturale non la rende giusta. La natura ti dice che cosa accade
 
 ## omnivores | Gli esseri umani sono onnivori.
 
-Poter digerire qualcosa non è una ragione per togliere una vita. Gli esseri umani possono mangiare moltissimi alimenti, ed è proprio per questo che quasi tutti abbiamo una scelta. Le principali istituzioni di nutrizione considerano adeguata per gli adulti un’alimentazione vegana ben pianificata, con una fonte affidabile di vitamina B12. Se puoi soddisfare i tuoi bisogni in altro modo, un animale non deve perdere la vita perché il tuo corpo è in grado di digerire il suo. [NHS] [DGE] [Leggi le indicazioni sulla nutrizione](/act/#vitamin-b12).
+Poter digerire qualcosa non è una ragione per togliere una vita. Gli esseri umani possono mangiare moltissimi alimenti, ed è proprio per questo che quasi tutti abbiamo una scelta. Le principali istituzioni di nutrizione considerano adeguata per gli adulti un’alimentazione vegana ben pianificata, con una fonte affidabile di vitamina B12. Se puoi soddisfare i tuoi bisogni in altro modo, un animale non deve perdere la vita perché il tuo corpo è in grado di digerire il suo. [NHS] [DGE] [Leggi le indicazioni sulla nutrizione](/act/nutrition/#vitamin-b12).
 
 ## predation | I leoni mangiano altri animali.
 
@@ -32,7 +32,7 @@ Alcuni animali muoiono nell’agricoltura vegetale, e la cosa merita attenzione.
 
 ## tradition | Si è sempre fatto così.
 
-Da quanto tempo si fa una cosa ti dice quanto è vecchia, non se è giusta. Molte tradizioni sono cambiate quando le persone hanno riconosciuto a chi facevano del male. Una tradizione può custodire memoria, famiglia e appartenenza, e queste cose contano. Quasi sempre sopravvivono a un cambio di ingredienti. All’animale non interessa la tua tradizione: gli interessa la sua vita. [Parla dei pasti in compagnia](/act/#shopping).
+Da quanto tempo si fa una cosa ti dice quanto è vecchia, non se è giusta. Molte tradizioni sono cambiate quando le persone hanno riconosciuto a chi facevano del male. Una tradizione può custodire memoria, famiglia e appartenenza, e queste cose contano. Quasi sempre sopravvivono a un cambio di ingredienti. All’animale non interessa la tua tradizione: gli interessa la sua vita. [Parla dei pasti in compagnia](/act/social/#housemates).
 
 ## personal-choice | È una scelta personale.
 
@@ -60,7 +60,7 @@ Se le galline sono state comprate per avere uova, quell’acquisto ha sostenuto 
 
 ## milk-and-eggs | Perché rinunciare anche a latte e uova?
 
-Perché dipendono dallo stesso sfruttamento della carne, e spesso finiscono nello stesso macello. Il latte segue una nascita: l’industria lattiero-casearia controlla la riproduzione delle mucche, separa presto molti vitelli e manda le mucche al macello quando producono meno. La produzione di uova comporta selezione, uccisione dei pulcini maschi e macellazione delle galline. Le pratiche variano, ma nessuna rende un tuo diritto controllare la riproduzione di un altro individuo. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Trova sostituti per i piatti che conosci](/act/#meals).
+Perché dipendono dallo stesso sfruttamento della carne, e spesso finiscono nello stesso macello. Il latte segue una nascita: l’industria lattiero-casearia controlla la riproduzione delle mucche, separa presto molti vitelli e manda le mucche al macello quando producono meno. La produzione di uova comporta selezione, uccisione dei pulcini maschi e macellazione delle galline. Le pratiche variano, ma nessuna rende un tuo diritto controllare la riproduzione di un altro individuo. [VITELLI] [LATTE] [OVAIOLE] [PULCINI] [Trova sostituti per i piatti che conosci](/act/food/#meals).
 
 ## eating-animals | E se senza allevamento questi animali non esistessero?
 
@@ -76,11 +76,11 @@ Il vegetarismo esclude la macellazione che vedi, ma continua a pagare buona part
 
 ## reduction | Ridurre i consumi basta?
 
-Ridurre è meglio che non ridurre, per gli animali, ma quelli per cui continui a pagare vengono ancora usati. Se qualcuno smettesse di picchiarti quasi tutti i giorni della settimana, non lo chiameresti giustizia. Chi ha ostacoli reali può aver bisogno di cambiare alcune cose prima di altre. Quando un’alternativa è praticabile, la domanda etica vale anche per l’uso che resta. [Prendi l’impegno](/act/#this-week).
+Ridurre è meglio che non ridurre, per gli animali, ma quelli per cui continui a pagare vengono ancora usati. Se qualcuno smettesse di picchiarti quasi tutti i giorni della settimana, non lo chiameresti giustizia. Chi ha ostacoli reali può aver bisogno di cambiare alcune cose prima di altre. Quando un’alternativa è praticabile, la domanda etica vale anche per l’uso che resta. [Prendi l’impegno](/act/start/).
 
 ## medical | Ho una condizione medica.
 
-Un vincolo medico reale è un ostacolo vero, e merita una soluzione vera, non di essere liquidato. Continua le tue cure. Molte condizioni si possono gestire con un’alimentazione vegana ben pianificata, e un medico o un dietista possono aiutarti ad adattarla alle tue esigenze. Se un certo prodotto animale risultasse davvero necessario per te, quella necessità riguarda quel prodotto, non tutto il resto che potresti cambiare. [Leggi dei vincoli di salute e di accesso](/act/#constraints).
+Un vincolo medico reale è un ostacolo vero, e merita una soluzione vera, non di essere liquidato. Continua le tue cure. Molte condizioni si possono gestire con un’alimentazione vegana ben pianificata, e un medico o un dietista possono aiutarti ad adattarla alle tue esigenze. Se un certo prodotto animale risultasse davvero necessario per te, quella necessità riguarda quel prodotto, non tutto il resto che potresti cambiare. [Leggi dei vincoli di salute e di accesso](/act/nutrition/#constraints).
 
 ## medication | E i farmaci?
 
@@ -88,7 +88,7 @@ Prendi i farmaci di cui hai bisogno. Il veganismo chiede di evitare lo sfruttame
 
 ## costs | Il veganismo costa caro?
 
-Spesso costa meno, anche se dipende da che cosa compri e dove. Legumi, lenticchie, avena, riso, pasta, patate e verdure surgelate sono tra gli alimenti più economici in quasi tutti i negozi. I sostituti specifici possono essere cari e sono facoltativi. Un prezzo basso a porzione può comunque presupporre soldi da anticipare, tempo, spazio per conservare e strumenti per cucinare. Confronta una settimana reale di pasti, B12 compresa. [Usa la guida ai pasti economici](/act/#meals).
+Spesso costa meno, anche se dipende da che cosa compri e dove. Legumi, lenticchie, avena, riso, pasta, patate e verdure surgelate sono tra gli alimenti più economici in quasi tutti i negozi. I sostituti specifici possono essere cari e sono facoltativi. Un prezzo basso a porzione può comunque presupporre soldi da anticipare, tempo, spazio per conservare e strumenti per cucinare. Confronta una settimana reale di pasti, B12 compresa. [Usa la guida ai pasti economici](/act/food/#meals).
 
 ## access | Tutti possono diventare vegan?
 
@@ -100,7 +100,7 @@ Le condizioni di una comunità senza alternative non descrivono il tuo supermerc
 
 ## diet | Il veganismo è una dieta?
 
-No. Il veganismo è una posizione etica contro lo sfruttamento degli animali; un’alimentazione vegetale ne è una conseguenza. Si può mangiare solo vegetale per la salute e comprare comunque la lana o andare al circo. Il veganismo etico riguarda ciò che siamo disposti a fare agli animali ogni volta che esiste un’alternativa praticabile. [VEGANISMO] [Guarda oltre il cibo](/act/#beyond-the-kitchen).
+No. Il veganismo è una posizione etica contro lo sfruttamento degli animali; un’alimentazione vegetale ne è una conseguenza. Si può mangiare solo vegetale per la salute e comprare comunque la lana o andare al circo. Il veganismo etico riguarda ciò che siamo disposti a fare agli animali ogni volta che esiste un’alternativa praticabile. [VEGANISMO] [Guarda oltre il cibo](/act/#guide).
 
 ## perfection | Nessuno è perfetto.
 
@@ -124,7 +124,7 @@ Diventare vegan cambia ciò che sostieni. Gli animali che continuano a essere sf
 
 ## social-pressure | La mia famiglia e i miei amici ci rimarrebbero male.
 
-Il loro disagio è reale, e lo è anche la situazione degli animali. Solo una delle due cose si risolve con una conversazione. Puoi essere gentile, paziente e disposto a scendere a compromessi su molte cose: quando parlarne, come, che cosa cucinare insieme. Quello che non puoi fare è mettere la vita dell’animale nel compromesso. [STIGMA] [Organizza i pasti in famiglia](/act/#shopping) · [Il comfort di chi stai proteggendo?](/defend/#people-pleasing)
+Il loro disagio è reale, e lo è anche la situazione degli animali. Solo una delle due cose si risolve con una conversazione. Puoi essere gentile, paziente e disposto a scendere a compromessi su molte cose: quando parlarne, come, che cosa cucinare insieme. Quello che non puoi fare è mettere la vita dell’animale nel compromesso. [STIGMA] [Organizza i pasti in famiglia](/act/social/#housemates) · [Il comfort di chi stai proteggendo?](/defend/#people-pleasing)
 
 ## defend-duty | Perché dovrei fare attivismo?
 

@@ -51,7 +51,7 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
         <nav className="primary-nav" aria-label={t(language, 'menu')}>
           <ul>
             {pageLinks.map(page => <li key={page}>
-              <a href={href(language, page)} aria-current={path === page ? 'page' : undefined}>
+              <a href={href(language, page)} aria-current={path === page ? 'page' : page === 'act' && path.startsWith('act/') ? 'location' : undefined}>
                 {page === 'faq'
                   ? <><span className="sr-only">{pageTitle(page)}</span><span aria-hidden="true">{t(language, 'faqShort')}</span></>
                   : pageTitle(page)}

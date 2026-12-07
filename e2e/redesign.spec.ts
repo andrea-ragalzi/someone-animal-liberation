@@ -30,12 +30,13 @@ test('a practice exchange can be found and copied with its direct link', async (
   expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\/en\/tools\/#tradition$/)
 })
 
-test('the Act jump bar follows the section being read', async ({ page }) => {
+test('Act offers a direct route from the practical guide to nutrition', async ({ page }) => {
   await page.goto('/en/act/')
-  const jump = page.getByRole('navigation', { name: 'On this page' })
-  await jump.getByRole('link', { name: 'B12 & nutrients' }).click()
-  await expect(page).toHaveURL(/#vitamin-b12$/)
-  await expect(jump.getByRole('link', { name: 'B12 & nutrients' })).toHaveAttribute('aria-current', 'location')
+  await page.getByRole('link', { name: 'Explore the practical guide' }).click()
+  await expect(page.getByRole('heading', { name: 'Explore the practical guide' })).toBeInViewport()
+  await page.getByRole('link', { name: /^Nutrition/ }).click()
+  await expect(page).toHaveURL('/en/act/nutrition/')
+  await expect(page.getByRole('heading', { name: /^You need vitamin B12/ })).toBeVisible()
   await expect(page.locator('#vitamin-b12')).toBeInViewport()
 })
 

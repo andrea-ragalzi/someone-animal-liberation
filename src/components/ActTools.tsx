@@ -1,5 +1,6 @@
+import { href } from '../data/navigation'
 import { useLang } from './Context'
-import { groceries, meals, recipes, recipeKinds, swaps } from '../data/act'
+import { groceries, meals, recipes, recipeKinds, swaps } from '../data/act/food'
 import { local, type Localized } from '../types'
 
 const credits = {
@@ -50,7 +51,7 @@ export function GroceryList() {
     <ul className="act-check-items">
       {Object.entries(groceries).map(([id, item]) => <li key={id}>
         <label><input type="checkbox" data-grocery={id} />{local(item, language)}</label>
-        {id === 'b12' && <a href="#vitamin-b12">{local(['B12 guide','Guida alla B12','Guía sobre la B12'], language)}</a>}
+        {id === 'b12' && <a href={href(language, 'act/nutrition#vitamin-b12')}>{local(['B12 guide','Guida alla B12','Guía sobre la B12'], language)}</a>}
       </li>)}
     </ul>
     <button className="act-clear" type="button" data-grocery-clear hidden>{local(['Clear checklist','Azzera la lista','Borrar selección'], language)}</button>

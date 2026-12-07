@@ -1035,6 +1035,28 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372778/"
         }
       ]
+    },
+    {
+      "key": "FSA-ALLERGENS",
+      "id": "fsa-allergen-labels",
+      "links": [
+        {
+          "title": "Food Standards Agency, best practice on food allergen labelling",
+          "url": "https://www.food.gov.uk/print/pdf/node/22186"
+        }
+      ],
+      "kind": "guidance"
+    },
+    {
+      "key": "SPS-EXCIPIENTS",
+      "id": "sps-medicine-excipients",
+      "links": [
+        {
+          "title": "NHS Specialist Pharmacy Service, avoiding animal contents within medicines",
+          "url": "https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/"
+        }
+      ],
+      "kind": "guidance"
     }
   ],
   "researchQueue": [

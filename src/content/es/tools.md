@@ -54,7 +54,7 @@ Estos diálogos ficticios adaptan principios de una guía de estudio personal ba
 
 **Activista:** En ese caso sigue las indicaciones del profesional que te atiende. Si quieres explorar alternativas, puedes preguntar qué alimentos te convienen.
 
-**Por qué puede ayudar.** Aclara si la barrera es médica. Ante una pregunta general, ofrece la [guía de nutrición](/act/#vitamin-b12) y explica cómo planificar la B12. Evita convertir el diálogo en una consulta.
+**Por qué puede ayudar.** Aclara si la barrera es médica. Ante una pregunta general, ofrece la [guía de nutrición](/act/nutrition/#vitamin-b12) y explica cómo planificar la B12. Evita convertir el diálogo en una consulta.
 
 ### individual-choices | «Mi compra no cambia nada»
 
@@ -90,7 +90,7 @@ Estos diálogos ficticios adaptan principios de una guía de estudio personal ba
 
 **Activista:** ¿Qué comida sería la más difícil? Podemos pensar qué llevarías y qué te gustaría decirles.
 
-**Por qué puede ayudar.** Un obstáculo concreto permite preparar una respuesta. Si la familia controla la comida, piensa con la persona qué es seguro y viable. [Consulta ejemplos para comidas en familia](/act/#shopping).
+**Por qué puede ayudar.** Un obstáculo concreto permite preparar una respuesta. Si la familia controla la comida, piensa con la persona qué es seguro y viable. [Consulta ejemplos para comidas en familia](/act/social/#housemates).
 
 ### practical-barriers | «Estoy de acuerdo, pero no puedo cocinar a diario»
 

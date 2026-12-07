@@ -28,9 +28,11 @@ test('Act meals are readable and optional nutrition detail and graphic evidence 
   const page = await browser.newPage({ javaScriptEnabled: false, baseURL })
   try {
     await page.goto('/en/act/#recipes')
+    await page.locator('#recipes a').click()
     await expect(page.getByRole('heading', { name: 'Chickpea wrap' })).toBeVisible()
     await expect(page.getByLabel('Maximum time')).toBeHidden()
-    const detail = page.locator('summary:has(#nutrition-details) + .prose')
+    await page.goto('/en/act/nutrition/')
+    const detail = page.locator('#nutrients + .prose')
     await expect(detail).toBeHidden()
     await page.locator('summary').filter({ hasText: 'Other nutrients and individual needs' }).focus()
     await page.keyboard.press('Enter')

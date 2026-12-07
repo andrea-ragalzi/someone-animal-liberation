@@ -9,7 +9,10 @@ export default defineConfig({
     rolldownOptions: {
       output: {
         codeSplitting: {
-          groups: [{ name: 'editorial', test: /\/src\/content\/.*\.md\?raw$/ }],
+          groups: [
+            { name: 'editorial', test: /\/src\/content\/.*\.md\?raw$/ },
+            { name: 'act-data', test: /\/src\/data\/(act\/|actGuide\.ts)/ },
+          ],
         },
       },
     },

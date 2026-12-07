@@ -1,3 +1,4 @@
+import { actRoutes } from './actGuide'
 import type { Language } from '../types'
 
 const pexels = { license: 'Pexels License', licenseUrl: 'https://www.pexels.com/license/' } as const
@@ -32,7 +33,7 @@ export const photos = [
 
 export type PhotoId = typeof photos[number]['id']
 
-export const routes = ['', 'understand', 'act', 'defend', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'animal-use', 'resources', 'credits', 'search'] as const
+export const routes = ['', 'understand', 'act', 'defend', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const
 
 export function href(language: Language, path = '') {
   const [route, fragment] = path.split('#')

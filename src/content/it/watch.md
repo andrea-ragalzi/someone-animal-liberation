@@ -40,7 +40,7 @@ Interventi sull’uso degli animali e sulla liberazione animale.
 
 ### yourofsky | The Most Important Speech You Will Ever Hear
 
-**Discorso · Georgia Tech, 2010 · Inglese, con traduzioni.** Gary Yourofsky espone le sue ragioni a favore della liberazione animale. Il discorso contiene filmati espliciti di sfruttamento e uccisione. ADAPTT elenca anche le versioni sottotitolate in italiano e spagnolo. Le affermazioni su salute e nutrizione risalgono all’epoca del discorso: per le decisioni di oggi, consulta [la guida all’alimentazione](/act/#vitamin-b12).\
+**Discorso · Georgia Tech, 2010 · Inglese, con traduzioni.** Gary Yourofsky espone le sue ragioni a favore della liberazione animale. Il discorso contiene filmati espliciti di sfruttamento e uccisione. ADAPTT elenca anche le versioni sottotitolate in italiano e spagnolo. Le affermazioni su salute e nutrizione risalgono all’epoca del discorso: per le decisioni di oggi, consulta [la guida all’alimentazione](/act/nutrition/#vitamin-b12).\
 [Guarda il discorso e cerca le traduzioni su ADAPTT](https://www.adaptt.org/resources/videos-and-advertisements/)
 
 ## debates | Dibattiti
@@ -67,4 +67,4 @@ Confronti su che cosa possa giustificare l’uso degli animali.
 
 ## next | Che cosa puoi fare adesso
 
-**Hai già visto abbastanza per decidere?** [Prepara la tua prima spesa vegan](/act/#getting-started). **Se sei già vegan**, [scegli come difendere gli animali](/defend/#contribute).
+**Hai già visto abbastanza per decidere?** [Prepara la tua prima spesa vegan](/act/start/first-shop/). **Se sei già vegan**, [scegli come difendere gli animali](/defend/#contribute).

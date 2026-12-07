@@ -54,7 +54,7 @@ These fictional exchanges adapt principles from a personal study guide based on 
 
 **Advocate:** In that case, keep following your clinician’s advice. If you want to explore options, you can ask for advice on which foods would work for you.
 
-**Why this can help.** It checks whether the barrier is medical. For a general question, offer the [nutrition guide](/act/#vitamin-b12) and explain B12 planning. Avoid treating the conversation as a consultation.
+**Why this can help.** It checks whether the barrier is medical. For a general question, offer the [nutrition guide](/act/nutrition/#vitamin-b12) and explain B12 planning. Avoid treating the conversation as a consultation.
 
 ### individual-choices | “My shopping makes no difference”
 
@@ -90,7 +90,7 @@ These fictional exchanges adapt principles from a personal study guide based on 
 
 **Advocate:** Which meal would be hardest? We could plan what to bring and what you’d like to tell them.
 
-**Why this can help.** A named obstacle can be planned for. If the family controls the food, work with the person on what’s safe and feasible. [See examples for family meals](/act/#shopping).
+**Why this can help.** A named obstacle can be planned for. If the family controls the food, work with the person on what’s safe and feasible. [See examples for family meals](/act/social/#housemates).
 
 ### practical-barriers | “I agree, but I can’t cook every day”
 

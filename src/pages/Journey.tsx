@@ -1,6 +1,4 @@
 import { useEffect } from 'react'
-import { actNav } from '../data/act'
-import { GroceryList, MealGallery, RecipeFinder, SwapGuide } from '../components/ActTools'
 import { editorial, type EditorialPage } from '../data/chapters'
 import { href, type PhotoId } from '../data/navigation'
 import { readerRoutes, t } from '../i18n/messages'
@@ -11,7 +9,7 @@ import { editorialUpdated } from '../data/site'
 import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
-type ReadingPage = Exclude<EditorialPage, 'home' | 'directory'>
+type ReadingPage = Exclude<EditorialPage, 'home' | 'directory' | 'act'>
 
 export function Home() {
   const language = useLang()
@@ -96,13 +94,8 @@ const documentaryPairs: Partial<Record<string, readonly [PhotoId, PhotoId][]>> =
 // Detailed or practical material the reader can open on demand.
 const optionalReadings = new Set([
   'aquatic-scale', 'ownership', 'consent-language', 'definition-history', 'evidence-details',
-  'nutrition-details', 'constraints', 'meal-more',
   'public-action', 'animal-care', 'campaigns-local', 'media-work', 'skilled-work', 'sustain-team',
 ])
-const actTools: Record<string, React.ComponentType> = {
-  meals: MealGallery, recipes: RecipeFinder, groceries: GroceryList, alternatives: SwapGuide,
-}
-
 function ShareTools({ section }: { section: Section }) {
   const language = useLang()
   return <div className="share" hidden>
@@ -155,15 +148,14 @@ function Filter({ label, items }: { label: string; items: string }) {
   </div>
 }
 
-const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pair', act: 'goats', defend: 'herd' }
-const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', act: 'defend', companions: 'defend', about: 'understand' }
+const openings: Partial<Record<ReadingPage, PhotoId>> = { understand: 'sheep-pair', defend: 'herd' }
+const nextPage: Partial<Record<ReadingPage, Journey>> = { faq: 'act', watch: 'understand', companions: 'defend', about: 'understand' }
 
 export function JourneyPage({ page }: { page: ReadingPage }) {
   // Prerendered pages are enhanced by main.tsx. The client fallback mounts the same guide in development.
   useEffect(() => {
     let mounted = true
     void import('../enhance').then(({ enhance }) => { if (mounted) enhance() })
-    if (page === 'act') void import('../enhanceAct').then(({ enhanceAct }) => { if (mounted) enhanceAct() })
     return () => { mounted = false }
   }, [page])
 
@@ -200,42 +192,28 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </div>
     </header>
 
-    {page === 'act'
-      ? <nav className="jump" aria-label={contents}>
-        <ul className="wrap">{Object.entries(actNav).map(([id, label]) => <li key={id}>
-          <a href={`#${id}`}>{local(label, language)}</a>
-        </li>)}</ul>
-      </nav>
-      : <details className="section-index-mobile wrap">
-        <summary>{contents}</summary>
-        <nav aria-label={contents}>{sectionLinks}</nav>
-      </details>}
+    <details className="section-index-mobile wrap">
+      <summary>{contents}</summary>
+      <nav aria-label={contents}>{sectionLinks}</nav>
+    </details>
 
     <div className="wrap reading-layout">
-      {page !== 'act' && <nav className="section-index" aria-label={contents}>
+      <nav className="section-index" aria-label={contents}>
         <p>{contents}</p>
         {sectionLinks}
-      </nav>}
+      </nav>
       <article className={`reading page-${page}`} aria-label={title}>
         {moved.map(section => <p key={section.id} id={section.id} className="moved-chapter">
           <a href={href(language, `tools#${section.id}`)}>{section.title} · {t(language, 'activistTools')}</a>
         </p>)}
         {intro && <div className="prose standfirst"><Markdown>{intro}</Markdown></div>}
-        {page === 'act' && <div className="act-quick-links">
-          {['meals', 'recipes', 'groceries', 'labels'].map(id => <a href={`#${id}`} key={id}>{local(actNav[id], language)}</a>)}
-        </div>}
         {page === 'faq' && <Filter label={t(language, 'filterFaq')} items=".page-faq > .reading-chapter" />}
         {chapters.map(({ section, subsections }) => {
-          const ActTool = page === 'act' ? actTools[section.id] : undefined
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))
           const subheadings = subsections.map(subsection => <ReadingSection key={subsection.id} section={subsection}
             shareable={page === 'tools' && speakers.length > 0} speakers={speakers} />)
           return <div className={`reading-chapter chapter-${section.id}`} key={section.id}>
             <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers}>
-              {page === 'act' && section.id === 'alternatives' && <Filter
-                label={local(['Find a replacement','Cerca un’alternativa','Busca una alternativa'], language)}
-                items=".act-swaps > div" />}
-              {ActTool && <ActTool />}
               {page === 'defend' && section.id === 'contribute' &&
                 <DocumentaryPhoto id="cube-outreach" caption={t(language, 'photoCubeCaption')} />}
               {optionalReadings.has(section.id) && subheadings}
@@ -252,11 +230,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       <a className="wrap next-link" href={href(language, next.id)}>
         <span className="next-label">{t(language, 'next')}</span>
         <span className="next-title">{next.title}</span>
-        <span className="next-summary">{page === 'act' ? local([
-          'Animals are still being exploited. Find out how to stand with them and challenge the system that uses them.',
-          'Gli animali continuano a essere sfruttati. Scopri come stare dalla loro parte e contrastare il sistema che li usa.',
-          'Los animales siguen siendo explotados. Descubre cómo ponerte de su lado y enfrentarte al sistema que los utiliza.',
-        ], language) : next.markdown}</span>
+        <span className="next-summary">{next.markdown}</span>
       </a>
     </div>}
   </div>

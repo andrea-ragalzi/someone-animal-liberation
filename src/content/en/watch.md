@@ -45,7 +45,7 @@ Speeches on the use and liberation of animals.
 
 ### yourofsky | The Most Important Speech You Will Ever Hear
 
-**Speech · Georgia Tech, 2010 · English audio.** Gary Yourofsky makes his case for animal liberation. **Contains graphic footage of animal exploitation and killing.** ADAPTT lists versions with Italian and Spanish subtitles. The health and nutrition claims date from the time of the talk. For decisions today, consult [the nutrition guide](/act/#vitamin-b12).
+**Speech · Georgia Tech, 2010 · English audio.** Gary Yourofsky makes his case for animal liberation. **Contains graphic footage of animal exploitation and killing.** ADAPTT lists versions with Italian and Spanish subtitles. The health and nutrition claims date from the time of the talk. For decisions today, consult [the nutrition guide](/act/nutrition/#vitamin-b12).
 
 [Watch the speech and find translations at ADAPTT](https://www.adaptt.org/resources/videos-and-advertisements/)
 
@@ -76,4 +76,4 @@ Discussions about what could justify using animals.
 
 ## next | What you can do now
 
-**Seen enough to decide?** [Plan your first vegan shop](/act/#getting-started). **Already vegan?** [Choose how to defend animals](/defend/#contribute).
+**Seen enough to decide?** [Plan your first vegan shop](/act/start/first-shop/). **Already vegan?** [Choose how to defend animals](/defend/#contribute).

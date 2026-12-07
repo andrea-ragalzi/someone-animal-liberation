@@ -1,16 +1,4 @@
-import type { Localized } from '../types'
-
-export const actNav: Record<string, Localized> = {
-  meals: ['Familiar meals', 'Piatti di sempre', 'Platos de siempre'],
-  recipes: ['Cook today', 'Cucina oggi', 'Cocina hoy'],
-  alternatives: ['Swaps', 'Alternative', 'Alternativas'],
-  groceries: ['Shopping', 'Spesa', 'Compra'],
-  labels: ['Labels', 'Etichette', 'Etiquetas'],
-  shopping: ['Out and about', 'Fuori casa', 'Fuera de casa'],
-  'beyond-the-kitchen': ['Beyond food', 'Oltre il cibo', 'Más allá de la comida'],
-  'further-reading': ['Support', 'Supporto', 'Apoyo'],
-  'vitamin-b12': ['B12 & nutrients', 'B12 e nutrienti', 'B12 y nutrientes'],
-}
+import type { Localized } from '../../types'
 
 export const groceries: Record<string, Localized> = {
   grains: ['Pasta, rice or bread', 'Pasta, riso o pane', 'Pasta, arroz o pan'],
