@@ -1,3 +1,3 @@
 # Vivi secondo i tuoi principi.
 
-Hai capito perché. Ora scopri come.
+Un aiuto pratico per il primo giorno da vegan e per tutti quelli che seguono.

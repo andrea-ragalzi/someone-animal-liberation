@@ -16,7 +16,7 @@ test('readers can follow the guide from the opening through the practical list',
   await expect(page.locator('main form, main input, main [role=radio]')).toHaveCount(0)
   await page.locator('#decision + .prose').getByRole('link', { name: 'Agire — Vivi vegan' }).click()
   await expect(page).toHaveURL(/\/it\/act\/$/)
-  await page.getByRole('link', { name: 'Inizia qui', exact: true }).click()
+  await page.getByRole('link', { name: 'Inizia la guida', exact: true }).click()
   await page.getByRole('link', { name: 'I tuoi primi pasti vegan', exact: true }).click()
   await page.getByRole('link', { name: 'Organizza la spesa', exact: true }).click()
   await expect(page.locator('#shopping')).toBeInViewport()

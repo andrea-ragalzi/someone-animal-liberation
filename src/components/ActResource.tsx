@@ -18,8 +18,9 @@ function coverage(resource: ExternalResource, language: Language) {
   return [geography, resource.languages.map(code => languages.of(code)).join(', ')]
 }
 
-export function ResourceCoverage({ resource }: { resource: ExternalResource }) {
-  return coverage(resource, useLang()).join(' · ')
+export function ResourceCoverage({ resource, part }: { resource: ExternalResource; part?: 'geography' | 'languages' }) {
+  const [geography, languages] = coverage(resource, useLang())
+  return part === 'geography' ? geography : part === 'languages' ? languages : `${geography} · ${languages}`
 }
 
 export function ResourceExternalLink({ resource, action }: { resource: ExternalResource; action?: string }) {

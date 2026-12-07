@@ -2,8 +2,10 @@ import { expect, test } from '@playwright/test'
 
 test('Spanish readers can discover resources for Argentina independently of destination language', async ({ page }) => {
   await page.goto('/es/act/')
-  await page.getByRole('link', { name: 'Recursos por lugar' }).click()
-  await page.getByRole('combobox', { name: 'País', exact: true }).selectOption('AR')
+  const finder = page.getByRole('region', { name: /Recursos donde vives/ })
+  await finder.getByRole('combobox', { name: 'País', exact: true }).selectOption('AR')
+  await finder.getByRole('button', { name: /Muestra los recursos/ }).click()
+  await expect(page).toHaveURL(/\/es\/act\/resources\/\?country=AR/)
   await expect(page.locator('#happycow')).toBeVisible()
   await expect(page.locator('#barnivore')).toBeVisible()
   await expect(page.locator('#happycow').getByRole('link', { name: /Sitio externo/ })).toHaveAttribute('href', 'https://www.happycow.net/south_america/argentina/')
@@ -52,10 +54,10 @@ test('intent search finds local cosmetics and restaurants without location permi
 
 test('shoppers reach the ingredient and fashion tools through the quick links', async ({ page }) => {
   await page.goto('/en/act/')
-  await page.getByRole('link', { name: 'Quick tools', exact: true }).click()
   const tools = page.getByRole('region', { name: 'Quick tools' })
   await expect(tools.getByRole('link', { name: /Check an ingredient/ })).toHaveAttribute('href', 'https://doublecheckvegan.com/')
   await expect(tools.getByRole('link', { name: /fully vegan shoes and clothing/ })).toHaveAttribute('href', 'https://veganfashionrepository.com/vegan-fashion-brands/')
   await expect(tools.getByRole('link', { name: /fully vegan cosmetics/ })).toHaveAttribute('href', 'https://crueltyfree.peta.org/vegan-companies/')
-  await expect(tools.getByRole('link', { name: /Find vegan household/ })).toHaveAttribute('href', '/en/act/resources/?category=home')
+  await expect(tools.getByRole('link', { name: /Find vegan cleaning and household/ })).toHaveAttribute('href', 'https://crueltyfree.peta.org/product-type/household-care/')
+  await expect(tools.getByRole('link', { name: /Vegan or cruelty-free/ })).toHaveAttribute('href', '/en/act/certifications/')
 })

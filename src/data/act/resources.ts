@@ -7,7 +7,7 @@ export type Region = typeof regions[number]
 export const countryRegions: Record<string, Region> = {
   AR: 'south-america', AU: 'oceania', BR: 'south-america', CA: 'north-america',
   CL: 'south-america', CO: 'south-america', CR: 'central-america', DE: 'europe',
-  ES: 'europe', GB: 'europe', IN: 'asia', IT: 'europe', JP: 'asia', MX: 'north-america',
+  EG: 'middle-east', ES: 'europe', FR: 'europe', GB: 'europe', IN: 'asia', IT: 'europe', JP: 'asia', MX: 'north-america',
   NZ: 'oceania', US: 'north-america', ZA: 'africa', AE: 'middle-east',
 }
 
@@ -21,6 +21,12 @@ export interface ExternalResource {
   countries?: readonly string[]
   languageLinks?: Readonly<Record<string, string>>
   joinLabel?: Localized
+  /** Support programmes: what kind of help, through which channel. Shown in the onboarding comparison. */
+  supportFormat?: Localized
+  /** Support programmes: contact with people (mentors, groups) or a guided email series. */
+  supportMode?: 'people' | 'email'
+  /** Support programmes: who can join and what signing up involves. */
+  requirements?: Localized
   countryLinks?: Readonly<Record<string, string>>
   regions?: readonly Region[]
   worldwide?: boolean
@@ -113,7 +119,9 @@ export const externalResources = [
     useCase: ['Ask mentors and dietitians in a group', 'Fai domande a mentor e dietisti in gruppo', 'Pregunta a mentores y dietistas en grupo'],
     joinLabel: ['Join Challenge 22', 'Iscriviti a Challenge 22', 'Inscríbete en Desafío 22'],
     description: ['Free group support with experienced vegan mentors and registered dietitians. Sign up with your name and email.', 'Supporto gratuito in gruppo con mentor vegan e dietisti qualificati. Iscriviti con nome ed email.', 'Apoyo gratuito en grupo con mentores veganos y dietistas registrados. Inscríbete con tu nombre y correo.'],
-    limitations: ['The form asks you to be 16 or older. Groups use Facebook or WhatsApp, depending on the edition. Dietitians give general guidance.', 'Il modulo richiede almeno 16 anni. I gruppi usano Facebook o WhatsApp secondo l’edizione. I dietisti offrono indicazioni generali.', 'El formulario pide tener 16 años o más. Los grupos usan Facebook o WhatsApp según la edición. Los dietistas dan orientación general.'],
+    supportMode: 'people', supportFormat: ['Facebook group or WhatsApp group with mentors and registered dietitians. You can ask for a personal mentor.', 'Gruppo Facebook o WhatsApp con mentor e dietisti qualificati. Puoi chiedere un mentor personale.', 'Grupo de Facebook o de WhatsApp con mentores y dietistas registrados. Puedes pedir un mentor personal.'],
+    requirements: ['16 or older. Name and email.', 'Almeno 16 anni. Nome ed email.', '16 años o más. Nombre y correo.'],
+    limitations: ['Framed as a 22-day challenge. Partner organisations run further editions in other languages, linked from the Challenge 22 site. Dietitians give general guidance.', 'È presentato come una sfida di 22 giorni. Organizzazioni partner gestiscono altre edizioni in altre lingue, elencate sul sito di Challenge 22. I dietisti offrono indicazioni generali.', 'Se presenta como un reto de 22 días. Organizaciones asociadas gestionan otras ediciones en otros idiomas, enlazadas desde el sitio de Challenge 22. Los dietistas dan orientación general.'],
     sources: ['https://challenge22.com/faq/'],
   }),
   reviewed({
@@ -123,23 +131,32 @@ export const externalResources = [
     useCase: ['Ask for one-to-one vegan mentoring', 'Chiedi un tutoraggio vegan individuale', 'Pide mentoría vegana individual'],
     joinLabel: ['Request a Vegan Outreach mentor', 'Chiedi un mentor di Vegan Outreach', 'Solicita un mentor de Vegan Outreach'],
     description: ['Fill in the questionnaire to request an email introduction to a volunteer mentor for shopping, meals or social situations.', 'Compila il questionario per entrare in contatto via email con un mentor volontario per spesa, pasti o situazioni sociali.', 'Rellena el cuestionario para que te pongan en contacto por correo con un mentor voluntario para compras, comidas o situaciones sociales.'],
+    supportMode: 'people', supportFormat: ['One-to-one email contact with a volunteer mentor.', 'Contatto individuale via email con un mentor volontario.', 'Contacto individual por correo con un mentor voluntario.'],
+    requirements: ['Fill in an online questionnaire. Mentors volunteer in about 40 countries.', 'Compila un questionario online. I mentor sono volontari in circa 40 paesi.', 'Rellena un cuestionario en línea. Hay mentores voluntarios en unos 40 países.'],
     limitations: ['Matches depend on volunteer availability. Mentors provide peer support. For personal medical or nutritional advice, consult a qualified professional.', 'L’abbinamento dipende dalla disponibilità dei volontari. Per indicazioni mediche o nutrizionali personali, consulta un professionista qualificato.', 'La asignación depende de la disponibilidad de voluntarios. Para orientación médica o nutricional personal, consulta a profesionales cualificados.'],
     sources: ['https://veganoutreach.org/vegan-mentorship-program/', 'https://veganoutreach.org/welcome-mentor/'],
   }),
   reviewed({
-    id: 'veganuary-support', name: 'Veganuary en español', url: 'https://veganuary.com/es/inscribete/',
-    categories: ['start'], languages: ['es'], regions: ['central-america', 'south-america'], countries: ['ES', 'MX'], resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
-    useCase: ['Get meal ideas and support by email in Spanish', 'Ricevi idee per i pasti e supporto via email in spagnolo', 'Recibe ideas para comidas y apoyo por correo en español'],
+    id: 'veganuary-support', name: 'Veganuary', url: 'https://veganuary.com/try-vegan/',
+    languageLinks: { en: 'https://veganuary.com/try-vegan/', es: 'https://veganuary.com/es/inscribete/', de: 'https://veganuary.com/de/jetzt-mitmachen/', pt: 'https://veganuary.com/pt-br/' },
+    categories: ['start'], languages: ['en', 'es', 'de', 'pt'], worldwide: true, resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['email coaching meal plan support', 'email consigli piano pasti supporto', 'correos consejos plan de comidas apoyo'],
+    useCase: ['Get daily coaching emails in your language', 'Ricevi email quotidiane di accompagnamento nella tua lingua', 'Recibe correos diarios de acompañamiento en tu idioma'],
     joinLabel: ['Sign up for Veganuary emails', 'Iscriviti alle email di Veganuary', 'Inscríbete a los correos de Veganuary'],
-    description: ['The free email series offers recipes and meal planning. The Spanish-language team also answers practical questions by email.', 'La serie gratuita di email propone ricette e idee per organizzare i pasti. Il team risponde in spagnolo alle domande pratiche via email.', 'La serie gratuita por correo ofrece recetas e ideas para planificar comidas. El equipo en español también responde preguntas prácticas por correo.'],
-    limitations: ['Registration involves campaign emails. This is general support without clinical advice or a dedicated mentor.', 'L’iscrizione comporta email della campagna. Il supporto è generale, senza consulenza clinica o mentor dedicato.', 'La inscripción incluye correos de la campaña. Es un apoyo general, sin asesoramiento clínico ni mentor personal.'],
-    sources: ['https://veganuary.com/es/preguntas-frecuentes/'],
+    description: ['A free series of daily emails with recipes, meal plans and practical tips. Editions in English, Spanish, German and Brazilian Portuguese.', 'Una serie gratuita di email quotidiane con ricette, piani pasti e consigli pratici. Edizioni in inglese, spagnolo, tedesco e portoghese brasiliano.', 'Una serie gratuita de correos diarios con recetas, planes de comidas y consejos prácticos. Ediciones en inglés, español, alemán y portugués de Brasil.'],
+    supportMode: 'email', supportFormat: ['Email series with recipes and tips. No personal mentor.', 'Serie di email con ricette e consigli. Nessun mentor personale.', 'Serie de correos con recetas y consejos. Sin mentor personal.'],
+    requirements: ['Email address. You can start now or on 1 January.', 'Indirizzo email. Puoi iniziare subito o dal 1° gennaio.', 'Correo electrónico. Puedes empezar ya o el 1 de enero.'],
+    limitations: ['Framed as a one-month plant-based challenge. Registration includes campaign emails. General guidance, without clinical advice.', 'È presentato come una sfida alimentare di un mese. L’iscrizione comprende email della campagna. Indicazioni generali, senza consulenza clinica.', 'Se presenta como un reto alimentario de un mes. La inscripción incluye correos de la campaña. Orientación general, sin asesoramiento clínico.'],
+    sources: ['https://veganuary.com/choose-your-language/'],
   }),
   reviewed({
     id: 'vegan-australia-groups', name: 'Vegan Australia', url: 'https://veganaustralia.org.au/blog/vegan-organisations-in-australia/',
     categories: ['start', 'social'], languages: ['en'], countries: ['AU'], resourceType: 'directory', ethicalAlignment: 'vegan', access: 'free',
     useCase: ['Meet other vegans in Australia', 'Incontra altre persone vegan in Australia', 'Conoce a otras personas veganas en Australia'],
+    joinLabel: ['Find a group in Australia', 'Trova un gruppo in Australia', 'Encuentra un grupo en Australia'],
     description: ['Browse Australian vegan groups by state and contact a group directly about events or meeting up.', 'Cerca gruppi vegan per stato e chiedi direttamente di eventi o incontri.', 'Busca grupos veganos por estado y contacta directamente para preguntar por encuentros o actividades.'],
+    supportMode: 'people', supportFormat: ['Local groups you contact directly for events and meet-ups.', 'Gruppi locali da contattare direttamente per eventi e incontri.', 'Grupos locales a los que escribes directamente para actividades y encuentros.'],
+    requirements: ['None. Contact the group.', 'Nessuno. Contatta il gruppo.', 'Ninguno. Escribe al grupo.'],
     limitations: ['Free directory. Check contacts and event fees with the group. This is a community lookup, without a mentoring or clinical service.', 'Elenco gratuito. Verifica contatti e costi degli eventi con il gruppo. Serve a trovare comunità e non offre tutoraggio o consulenza sanitaria.', 'Directorio gratuito. Confirma los contactos y el coste de actividades con el grupo. Sirve para encontrar comunidades, sin mentoría ni atención sanitaria.'],
   }),
   reviewed({
@@ -196,7 +213,10 @@ export const externalResources = [
     id: 'vegan-outreach-india', name: 'Vegan Outreach India', url: 'https://veganoutreach.org/vegan-advocacy-in-india/', categories: ['start', 'food', 'social'],
     languages: ['en', 'hi'], countries: ['IN'], resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
     useCase: ['Find practical support in India', 'Trova supporto pratico in India', 'Encuentra apoyo práctico en India'],
+    joinLabel: ['Join Vegan Outreach India', 'Iscriviti a Vegan Outreach India', 'Inscríbete en Vegan Outreach India'],
     description: ['Vegan Outreach offers free individual mentoring and an India-focused email or WhatsApp programme in English and Hindi.', 'Vegan Outreach offre tutoraggio individuale gratuito e un programma per l’India via email o WhatsApp, in inglese e hindi.', 'Vegan Outreach ofrece mentoría individual gratuita y un programa para India por correo o WhatsApp, en inglés e hindi.'],
+    supportMode: 'people', supportFormat: ['Weekly emails or WhatsApp messages, plus a free mentor on request.', 'Email settimanali o messaggi WhatsApp, più un mentor gratuito su richiesta.', 'Correos semanales o mensajes de WhatsApp, y un mentor gratuito si lo pides.'],
+    requirements: ['Sign up online.', 'Iscrizione online.', 'Inscripción en línea.'],
     limitations: ['The programme page is in English. Participation requires signing up. The overview does not specify clinical support.', 'La pagina del programma è in inglese. Per partecipare bisogna iscriversi. La presentazione non indica un servizio clinico.', 'La página del programa está en inglés. Para participar hay que inscribirse. La presentación no indica atención clínica.'],
   }),
   reviewed({
@@ -282,7 +302,7 @@ export const externalResources = [
     limitations: ['Household tips. For stinging species, heavy infestations or disease risks, consult qualified local help.', 'Consigli domestici. Per specie che pungono, infestazioni importanti o rischi di malattie, chiedi aiuto qualificato sul posto.', 'Consejos domésticos. Para especies que pican, infestaciones graves o riesgos de enfermedad, busca ayuda especializada local.'],
   }),
   reviewed({
-    id: 'veganuary-es', name: 'Veganuary en español', url: 'https://veganuary.com/es/recetas/', categories: ['food', 'social', 'start'],
+    id: 'veganuary-es', name: 'Veganuary – Recetas', url: 'https://veganuary.com/es/recetas/', categories: ['food', 'social', 'start'],
     languages: ['es'], regions: ['south-america', 'central-america'], countries: ['MX', 'ES'], resourceType: 'guide', ethicalAlignment: 'vegan', access: 'free',
     tags: ['Latinoamérica recetas económicas guiso', 'Latinoamérica ricette economiche', 'Latinoamérica recetas económicas guiso'],
     useCase: ['Find recipes and meal ideas in Spanish', 'Trova ricette e idee per i pasti in spagnolo', 'Encuentra recetas e ideas para comidas en español'],
@@ -371,6 +391,109 @@ export const externalResources = [
     useCase: ['Plan a vegan Christmas meal', 'Organizza un pasto vegan per Natale', 'Organiza una comida vegana de Navidad'],
     description: ['Find Spanish-language ideas for a celebration menu, from starters to desserts.', 'Trova idee in spagnolo per un menu delle feste, dagli antipasti ai dolci.', 'Encuentra ideas en español para un menú festivo, desde entrantes hasta postres.'],
     limitations: ['This is a recipe collection. Check the ingredients in packaged items and substitutes.', 'È una raccolta di ricette. Verifica gli ingredienti di prodotti confezionati e sostituti.', 'Es un recetario. Comprueba los ingredientes de productos envasados y sustitutos.'],
+  }),
+  reviewed({
+    id: 'vegan-discovery-tour', name: 'Vegan Discovery Tour', url: 'https://www.vegandiscoverytour.it/',
+    categories: ['start', 'food'], languages: ['it'], countries: ['IT'], resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['email guided course Italian', 'email percorso guidato corso italiano', 'correo curso guiado italiano'],
+    useCase: ['Follow a guided email course in Italian', 'Segui un percorso guidato via email in italiano', 'Sigue un curso guiado por correo en italiano'],
+    joinLabel: ['Join the Vegan Discovery Tour', 'Iscriviti al Vegan Discovery Tour', 'Inscríbete en el Vegan Discovery Tour'],
+    description: ['Twenty daily emails on cooking, health and animals, for people who have decided to go vegan or want to learn more. Run by the VeganHome network.', 'Venti email quotidiane su cucina, salute e animali, per chi ha deciso di diventare vegan o vuole saperne di più. A cura della rete VeganHome.', 'Veinte correos diarios sobre cocina, salud y animales, para quienes han decidido hacerse veganos o quieren saber más. De la red VeganHome.'],
+    supportMode: 'email', supportFormat: ['Email course in 20 steps. No personal mentor.', 'Percorso via email in 20 passi. Nessun mentor personale.', 'Curso por correo en 20 pasos. Sin mentor personal.'],
+    requirements: ['Email address and a password for the course account.', 'Indirizzo email e una password per l’account del percorso.', 'Correo electrónico y una contraseña para la cuenta del curso.'],
+    limitations: ['Italian only. You can unsubscribe at any time.', 'Solo in italiano. Puoi cancellarti in qualsiasi momento.', 'Solo en italiano. Puedes darte de baja cuando quieras.'],
+    sources: ['https://www.veganhome.it/'],
+  }),
+  reviewed({
+    id: 'veggie-challenge', name: 'Veggie Challenge (L214)', url: 'https://vegan-pratique.fr/veggie-challenge/',
+    categories: ['start'], languages: ['fr'], countries: ['FR'], resourceType: 'support', ethicalAlignment: 'plant-based', access: 'free',
+    tags: ['email French challenge', 'email francese sfida', 'correo francés reto'],
+    useCase: ['Get daily tips and recipes in French', 'Ricevi consigli e ricette quotidiane in francese', 'Recibe consejos y recetas diarias en francés'],
+    joinLabel: ['Join the Veggie Challenge', 'Iscriviti al Veggie Challenge', 'Inscríbete en el Veggie Challenge'],
+    description: ['A morning email for 21 days with practical tips and recipes from Vegan Pratique.', 'Un’email ogni mattina per 21 giorni con consigli pratici e ricette di Vegan Pratique.', 'Un correo cada mañana durante 21 días con consejos prácticos y recetas de Vegan Pratique.'],
+    supportMode: 'email', supportFormat: ['Daily email series. No personal mentor.', 'Serie di email quotidiane. Nessun mentor personale.', 'Serie de correos diarios. Sin mentor personal.'],
+    requirements: ['Email address.', 'Indirizzo email.', 'Correo electrónico.'],
+    limitations: ['French only. Framed as a 21-day food challenge.', 'Solo in francese. È presentato come una sfida alimentare di 21 giorni.', 'Solo en francés. Se presenta como un reto alimentario de 21 días.'],
+  }),
+  reviewed({
+    id: 'vegan-taste-week', name: 'Vegan Taste Week', url: 'https://www.vegan-taste-week.de/',
+    categories: ['start', 'food'], languages: ['de'], countries: ['DE'], resourceType: 'support', ethicalAlignment: 'plant-based', access: 'free',
+    tags: ['email German recipes', 'email tedesco ricette', 'correo alemán recetas'],
+    useCase: ['Get a week of recipes by email in German', 'Ricevi una settimana di ricette via email in tedesco', 'Recibe una semana de recetas por correo en alemán'],
+    joinLabel: ['Join Vegan Taste Week', 'Iscriviti a Vegan Taste Week', 'Inscríbete en Vegan Taste Week'],
+    description: ['One recipe email a day for seven days, then a monthly newsletter. Run by the Albert Schweitzer Foundation.', 'Un’email con una ricetta al giorno per sette giorni, poi una newsletter mensile. A cura della Albert Schweitzer Foundation.', 'Un correo con una receta al día durante siete días y después un boletín mensual. De la Albert Schweitzer Foundation.'],
+    supportMode: 'email', supportFormat: ['Email series and a moderated Facebook group. No one-to-one support.', 'Serie di email e un gruppo Facebook moderato. Nessun supporto individuale.', 'Serie de correos y un grupo de Facebook moderado. Sin apoyo individual.'],
+    requirements: ['Email address.', 'Indirizzo email.', 'Correo electrónico.'],
+    limitations: ['German only. The organisation campaigns for animal welfare reforms as well as plant-based eating.', 'Solo in tedesco. L’organizzazione promuove riforme per il benessere animale oltre all’alimentazione vegetale.', 'Solo en alemán. La organización promueve reformas de bienestar animal además de la alimentación vegetal.'],
+    sources: ['https://albertschweitzerfoundation.org/campaigns/vegan-taste-week'],
+  }),
+  reviewed({
+    id: 'vegan-pratique', name: 'Vegan Pratique', url: 'https://vegan-pratique.fr/recettes/', categories: ['food'],
+    languages: ['fr'], worldwide: true, resourceType: 'guide', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['recipes French cheap everyday', 'ricette francese economiche', 'recetas francés baratas'],
+    useCase: ['Find vegan recipes in French', 'Trova ricette vegan in francese', 'Encuentra recetas veganas en francés'],
+    description: ['More than 700 recipes, searchable by category, season and difficulty.', 'Oltre 700 ricette, da cercare per categoria, stagione e difficoltà.', 'Más de 700 recetas, por categoría, temporada y dificultad.'],
+    limitations: ['French only. Check packaged ingredients in your country.', 'Solo in francese. Verifica gli ingredienti confezionati nel tuo paese.', 'Solo en francés. Comprueba los ingredientes envasados en tu país.'],
+  }),
+  reviewed({
+    id: 'vegan-pratique-b12', name: 'Vegan Pratique – Vitamine B12', url: 'https://vegan-pratique.fr/conseils-nutrition-vegetalienne/la-vitamine-b12/', categories: ['nutrition'],
+    languages: ['fr'], worldwide: true, resourceType: 'guide', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['vitamin b12 supplement dose French', 'vitamina b12 integratore dose francese', 'vitamina b12 suplemento dosis francés'],
+    useCase: ['Read about vitamin B12 in French', 'Leggi della vitamina B12 in francese', 'Lee sobre la vitamina B12 en francés'],
+    description: ['Explains why B12 matters and gives daily or weekly supplement options.', 'Spiega perché la B12 è importante e indica opzioni di integrazione quotidiane o settimanali.', 'Explica por qué importa la B12 y da opciones de suplementación diarias o semanales.'],
+    limitations: ['General guidance. Ask a clinician about deficiency, pregnancy or medical conditions.', 'Indicazioni generali. Per carenze, gravidanza o condizioni mediche chiedi a un medico.', 'Orientación general. Consulta a un profesional sanitario si hay déficit, embarazo o enfermedades.'],
+  }),
+  reviewed({
+    id: 'ssnv-b12', name: 'SSNV – Vitamina B12', url: 'https://www.scienzavegetariana.it/nutrizione/b12_approfondimenti.html', categories: ['nutrition'],
+    languages: ['it'], countries: ['IT'], resourceType: 'scientific-reference', ethicalAlignment: 'neutral', access: 'free',
+    tags: ['vitamin b12 supplement dose Italian', 'vitamina b12 integratore dose integrazione', 'vitamina b12 suplemento dosis italiano'],
+    useCase: ['Read about vitamin B12 in Italian', 'Approfondisci la vitamina B12 in italiano', 'Lee sobre la vitamina B12 en italiano'],
+    description: ['The Italian Scientific Society of Vegetarian Nutrition explains B12 needs, tests and supplement schedules. Revised in June 2026.', 'La Società Scientifica di Nutrizione Vegetariana spiega fabbisogno, esami e schemi di integrazione della B12. Revisione di giugno 2026.', 'La Sociedad Científica Italiana de Nutrición Vegetariana explica necesidades, análisis y pautas de suplementación de B12. Revisado en junio de 2026.'],
+    limitations: ['Detailed technical article. Ask a clinician about deficiency, pregnancy or medical conditions.', 'Articolo tecnico e dettagliato. Per carenze, gravidanza o condizioni mediche chiedi a un medico.', 'Artículo técnico y detallado. Consulta a un profesional sanitario si hay déficit, embarazo o enfermedades.'],
+  }),
+  reviewed({
+    id: 'ivu-nutrition', name: 'International Vegetarian Union – Vegan nutrition guide', url: 'https://ivu.org/nutrition/nutritional-guide/guide-for-non-healthcare-professionals.html',
+    languageLinks: { pt: 'https://ivu.org/nutrition/medicine-and-nutrition/37-ivu-vegan-guide-for-adults-other-languanges/2288-guia-de-nutricao-vegana-para-adultos-da-uniao-vegetariana-internacional-ivu-versao-para-profissionais-de-saude.html' },
+    categories: ['nutrition'], languages: ['en', 'pt'], worldwide: true, resourceType: 'scientific-reference', ethicalAlignment: 'plant-based', access: 'free',
+    tags: ['vitamin b12 protein iron calcium iodine omega Portuguese', 'vitamina b12 proteine ferro calcio iodio omega portoghese', 'vitamina b12 proteínas hierro calcio yodo omega portugués'],
+    useCase: ['Read a complete adult nutrition guide', 'Leggi una guida completa all’alimentazione per adulti', 'Lee una guía completa de nutrición para adultos'],
+    description: ['A nutrient-by-nutrient guide for adults, with a version for the public in English and a version for health professionals in Portuguese.', 'Una guida per adulti, nutriente per nutriente, con una versione per il pubblico in inglese e una per professionisti sanitari in portoghese.', 'Una guía para adultos, nutriente por nutriente, con una versión para el público en inglés y otra para profesionales sanitarios en portugués.'],
+    limitations: ['The Portuguese edition is written for health professionals. Life stages need separate guidance.', 'L’edizione portoghese è scritta per professionisti sanitari. Le fasi della vita richiedono indicazioni specifiche.', 'La edición en portugués está escrita para profesionales sanitarios. Las etapas de la vida requieren orientación específica.'],
+  }),
+  reviewed({
+    id: 'svb-health', name: 'Sociedade Vegetariana Brasileira – Saúde', url: 'https://svb.org.br/vegetarianismo-e-veganismo/saude/', categories: ['nutrition'],
+    languages: ['pt'], countries: ['BR'], resourceType: 'guide', ethicalAlignment: 'plant-based', access: 'free',
+    tags: ['vitamin b12 health Portuguese Brazil', 'vitamina b12 salute portoghese Brasile', 'vitamina b12 salud portugués Brasil'],
+    useCase: ['Read nutrition basics in Portuguese', 'Leggi le basi dell’alimentazione in portoghese', 'Lee lo básico de nutrición en portugués'],
+    description: ['Health and nutrition pages from the Brazilian Vegetarian Society, including vitamin B12 supplementation.', 'Pagine su salute e alimentazione della Società Vegetariana Brasiliana, compresa l’integrazione di vitamina B12.', 'Páginas de salud y nutrición de la Sociedad Vegetariana Brasileña, incluida la suplementación de vitamina B12.'],
+    limitations: ['Covers vegetarian as well as vegan diets. No doses are given. Ask a clinician for an individual plan.', 'Riguarda diete vegetariane oltre che vegane. Non indica dosi. Chiedi a un medico un piano personale.', 'Abarca dietas vegetarianas además de veganas. No indica dosis. Pide un plan personal a un profesional sanitario.'],
+  }),
+  reviewed({
+    id: 'mevs-arabic', name: 'Middle East Vegan Society (العربية)', url: 'https://www.ar.middleeastvegansociety.org/',
+    categories: ['start', 'social'], languages: ['ar'], regions: ['middle-east'], countries: ['EG', 'AE'], resourceType: 'guide', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['Arabic Islam MENA community advice', 'arabo Islam MENA comunità consigli', 'árabe Islam MENA comunidad consejos'],
+    useCase: ['Read vegan guidance in Arabic', 'Leggi indicazioni vegan in arabo', 'Lee orientación vegana en árabe'],
+    description: ['The Arabic edition of the Middle East Vegan Society, with articles, a section on veganism and Islam, and a contact for local advice.', 'L’edizione araba della Middle East Vegan Society, con articoli, una sezione su veganismo e Islam e un contatto per consigli locali.', 'La edición árabe de la Middle East Vegan Society, con artículos, una sección sobre veganismo e islam y un contacto para consejos locales.'],
+    limitations: ['Fewer practical tools than the English site. Country guides are in English.', 'Meno strumenti pratici del sito inglese. Le guide per paese sono in inglese.', 'Menos herramientas prácticas que el sitio en inglés. Las guías por país están en inglés.'],
+    sources: ['https://www.middleeastvegansociety.org/egypt'],
+  }),
+  reviewed({
+    id: 'argentina-vegan-attribute', name: 'ANMAT – Productos con atributo vegano', url: 'https://www.argentina.gob.ar/anmat/regulados/alimentos/atributo-vegano/productos-con-atributo-vegano',
+    categories: ['food', 'certifications'], languages: ['es'], countries: ['AR'], resourceType: 'certification', ethicalAlignment: 'neutral', access: 'free',
+    tags: ['Argentina official vegan label packaged food products', 'Argentina etichetta vegan ufficiale prodotti alimentari confezionati', 'Argentina sello vegano oficial productos alimentos envasados'],
+    useCase: ['Check foods with Argentina’s official vegan label', 'Controlla gli alimenti con l’etichetta vegan ufficiale argentina', 'Consulta los alimentos con el atributo vegano oficial de Argentina'],
+    description: ['Search the national register of packaged foods authorised to carry the “vegano” attribute. Products must contain no animal ingredients or derivatives.', 'Cerca nel registro nazionale degli alimenti confezionati autorizzati a riportare l’attributo “vegano”. I prodotti non devono contenere ingredienti o derivati animali.', 'Busca en el registro nacional de alimentos envasados autorizados a usar el atributo “vegano”. Los productos no deben contener ingredientes ni derivados animales.'],
+    limitations: ['Covers packaged foods only, and only those registered for the attribute. The criteria do not mention animal testing.', 'Riguarda solo alimenti confezionati registrati per l’attributo. I criteri non parlano di test sugli animali.', 'Solo abarca alimentos envasados registrados para el atributo. Los criterios no mencionan pruebas en animales.'],
+    sources: ['https://www.argentina.gob.ar/senasa/alimentos/atributo-vegano', 'https://www.argentina.gob.ar/anmat/regulados/alimentos/atributo-vegano/certificadoras-reconocidas'],
+  }),
+  reviewed({
+    id: 'peta-household', name: 'PETA Beauty Without Bunnies – Household', url: 'https://crueltyfree.peta.org/product-type/household-care/', categories: ['home'],
+    languages: ['en'], worldwide: true, resourceType: 'directory', ethicalAlignment: 'animal-rights', access: 'free',
+    tags: ['household cleaning cleaner detergent laundry dish soap vegan', 'casa pulizia detersivo bucato piatti vegan', 'hogar limpieza detergente colada lavavajillas vegano'],
+    useCase: ['Find vegan cleaning and household products', 'Trova prodotti vegan per la pulizia e la casa', 'Encuentra productos veganos de limpieza y hogar'],
+    description: ['Browse cleaning and household brands. Choose “Vegan companies” to show only brands that avoid animal ingredients as well as tests.', 'Esplora i marchi per la pulizia e la casa. Scegli “Vegan companies” per vedere solo i marchi senza ingredienti animali né test.', 'Explora marcas de limpieza y hogar. Elige “Vegan companies” para ver solo las marcas sin ingredientes animales ni pruebas.'],
+    limitations: ['The default view also lists brands that only meet the testing policy. Listings rely on written assurances.', 'La vista predefinita include anche marchi che rispettano solo la politica sui test. Le iscrizioni si basano su impegni scritti.', 'La vista predeterminada también incluye marcas que solo cumplen la política de pruebas. Las fichas se basan en garantías escritas.'],
+    sources: ['https://crueltyfree.peta.org/vegan-companies/'],
   }),
 ]
 

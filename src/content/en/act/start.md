@@ -20,21 +20,13 @@ Think of one choice you make regularly, such as buying lunch or planning a day o
 
 ## first-shop | Your first vegan meals
 
-Start at the shop you already use. A simple basket might contain oats, rice, canned beans, lentils, frozen vegetables, seasonal fruit, nuts or seeds and tofu if available. Check what is in your cupboard first. Specialty substitutes are optional.
-
-- **Breakfast.** Oats with banana and peanut butter.
-- **Lunch.** Rice, beans and vegetables with a seasoning you like.
-- **Dinner.** Lentils in tomato sauce over pasta, or tofu and vegetables with rice.
+Start at the shop you already use and check your cupboard first. The basket below is built from familiar, affordable staples. You don’t need specialist products to eat well as a vegan.
 
 [Plan your grocery shop](/act/food/#shopping)
 
 ## nutrition-essentials | Nutrition essentials
 
-Eat enough and vary your meals. Include staples like grains or potatoes, beans or tofu, vegetables and fruit, and foods such as nuts and seeds.
-
-Set up a reliable source of **vitamin B12** with an appropriate supplement or regularly eaten, adequately fortified foods. Check amounts on labels and use the specialist guidance below to plan a routine you can keep.
-
-If you have a medical condition or need guidance for pregnancy, breastfeeding or childhood, ask a qualified clinician or registered dietitian.
+Vegan nutrition is mostly ordinary eating. One thing needs planning from day one: a reliable source of **vitamin B12**, from a supplement or adequately fortified foods. Everything else can wait until you’re ready to read more.
 
 [Read the B12 guidance](/act/nutrition/#vitamin-b12)
 
@@ -48,19 +40,13 @@ A **vegan product** claim may apply to one item in a mixed range. A **fully vega
 
 ## beyond-shopping | Go beyond food
 
-- **Clothes and shoes.** When you need something, check linings, trims and fillings for leather, wool, silk or down. Decide separately whether to keep, repair or repurpose what you own. You can avoid new animal-derived purchases without replacing your whole wardrobe.
-- **Cosmetics and cleaning.** Check ingredients and testing policies for the exact replacement you need.
-- **Outings and travel.** Choose walks, museums or respectful wildlife observation in place of rides, shows and captive encounters.
-- **Living with animals.** Support care and adoption for animals already in need. Avoid paying breeders or traders.
+The same principle applies beyond the kitchen: avoid new purchases and activities that use animals when you have a choice. Decide separately whether to keep, repair or repurpose what you already own. You don’t need to replace your whole wardrobe.
 
 [Clothing and shoes](/act/clothing/) · [Cosmetics](/act/cosmetics/) · [Household products](/act/home/) · [Leisure and travel](/act/leisure/) · [Living with animals](/act/animals/)
 
 ## non-vegan-world | Live vegan in everyday situations
 
-- **Eating out and travelling.** Look up the area beforehand. Ask about stocks, cooking fats and sauces, then confirm the current menu.
-- **Shopping on a budget.** Compare staples by weight, keep a quick meal in the cupboard and buy for dishes you already know.
-- **Shared meals and celebrations.** Tell the host what you can eat, offer a dish or agree who shops. In a shared home, agree what you’ll buy together.
-- **Social pressure.** A simple request often helps. “Could we pick a place where I can get a full meal?” You can choose when to have the longer conversation.
+Most situations need a little planning and a clear, friendly request. When someone pushes back, a simple line often helps: “Could we pick a place where I can get a full meal?” You can choose when to have the longer conversation.
 
 [Family, work and celebrations](/act/social/) · [Travel and outings](/act/leisure/)
 
@@ -73,6 +59,6 @@ The programmes below offer different kinds of support. A programme’s length de
 
 ## keep-going | Beyond individual choices
 
-Living without exploiting animals is essential. Standing up for them can help change what happens to others.
+Refusing to take part in animal exploitation and opposing it in society are distinct responsibilities. The first is about your own choices. The second is about the system that keeps exploiting others.
 
 You can oppose exploitation through conversations, community organising or supporting a group. Choose an action that fits your time and circumstances.

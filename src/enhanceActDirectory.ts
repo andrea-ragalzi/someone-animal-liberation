@@ -22,6 +22,8 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
   const options = { signal: listeners.signal }
   const countryRegions: Record<string, string> = JSON.parse(root.dataset.countryRegions!)
   const terms: SearchTerms = JSON.parse(root.dataset.searchTerms!)
+  const stop = terms.stop.split(' ')
+  const soft = terms.soft.split(' ')
   const entries = Array.from(list.querySelectorAll<HTMLElement>('[data-act-result]'), element => ({
     element,
     title: element.dataset.title!,
@@ -88,10 +90,13 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
       return !filters.region || matches('region', filters.region)
         || data.country?.split(' ').some(code => countryRegions[code] === filters.region)
     })
-    const ranked = words(search).some(word => !terms.stop.split(' ').includes(word)) ? createSearch(candidates, terms)(search) : { results: candidates, partial: false }
+    const meaningful = words(search).filter(word => !stop.includes(word))
+    // A query made only of generic words plus a place ("vegan products in Argentina") asks for everything there.
+    const locationOnly = Boolean(country || filters.region) && meaningful.every(word => soft.includes(word))
+    const ranked = meaningful.length && !locationOnly ? createSearch(candidates, terms)(search) : { results: candidates, partial: false }
     const specific = ({ element }: typeof entries[number]) => 2 * Number(Boolean(country && element.dataset.country?.split(' ').includes(country)))
       || Number(Boolean(element.dataset.actResult === 'resource' && !element.dataset.worldwide))
-    const results = (!value || inferred) && (country || filters.region) ? [...ranked.results].sort((a, b) => specific(b) - specific(a)) : ranked.results
+    const results = (!value || inferred || locationOnly) && (country || filters.region) ? [...ranked.results].sort((a, b) => specific(b) - specific(a)) : ranked.results
     visible = results.slice(0, limit)
     const pinned = results.find(entry => entry.element.id && '#' + entry.element.id === location.hash)
     if (pinned && !visible.includes(pinned)) visible.push(pinned)

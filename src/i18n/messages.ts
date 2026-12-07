@@ -92,8 +92,8 @@ export const readerRoutes = [
   },
   {
     destination: 'act',
-    audience: ['Live vegan', 'Vivi vegan', 'Vive de forma vegana'],
-    action: ['First steps and practical resources.', 'Primi passi e risorse pratiche.', 'Primeros pasos y recursos prácticos.'],
+    audience: ['Become vegan. Live vegan.', 'Diventa vegan. Vivi vegan.', 'Vive de forma vegana'],
+    action: ['A guide for your first steps, tools for every day after.', 'Una guida per i primi passi, strumenti per tutti i giorni.', 'Una guía para empezar y herramientas para cada día.'],
   },
   {
     destination: 'defend',

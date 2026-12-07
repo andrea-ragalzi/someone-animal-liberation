@@ -10,6 +10,8 @@ if (site && (!['http:', 'https:'].includes(site.protocol) || site.pathname !== '
   throw new Error('SITE_URL must be an http or https origin. Set the subdirectory separately with BASE_PATH.')
 }
 const absolute = (route: string) => site ? new URL(`${base}${route}`, site).href : `${base}${route}`
+// Netlify exposes the commit as COMMIT_REF; other hosts can set BUILD_ID.
+const build = (process.env.COMMIT_REF || process.env.BUILD_ID || '').slice(0, 12)
 const escape = (value: string) => value.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]!)
 const template = await readFile('dist/index.html', 'utf8')
 const fontAssets = (await readdir('dist/assets')).filter(file => /^(manrope|fraunces)-latin-wght-normal-.+\.woff2$/.test(file))
@@ -61,6 +63,8 @@ try {
         `<link rel="canonical" href="${escape(url)}" />`,
         indexable(route) ? alternates : '',
         `<meta name="robots" content="${indexable(route) ? 'index' : 'noindex'},follow" />`,
+        // Identifies the deployed revision, so reviews of different editions can confirm they saw the same build.
+        build ? `<meta name="build" content="${escape(build)}" />` : '',
         `<meta property="og:url" content="${escape(url)}" />`,
         `<meta property="og:image" content="${escape(absolute(`og-${language}.jpg`))}" />`,
         `<meta property="og:image:type" content="image/jpeg" />`,

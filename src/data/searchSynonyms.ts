@@ -19,7 +19,10 @@ const byLanguage: Record<Language, string[]> = {
     'jacket jackets coat coats puffer parka',
     'toothpaste dentifrice',
     'makeup cosmetics cosmetic beauty',
-    'mentor mentorship mentoring',
+    'mentor mentorship mentoring buddy',
+    'help support supporter community group groups',
+    'household home cleaning cleaner cleaners',
+    'toiletries skincare hygiene',
     'meals meal recipes recipe cooking',
     'medication medications medicine medicines drug drugs pill pills tablet tablets capsule capsules prescription',
     'christmas xmas holiday holidays festive easter thanksgiving',
@@ -34,7 +37,7 @@ const byLanguage: Record<Language, string[]> = {
     'milk dairy',
     'egg eggs',
     'supplement supplements',
-    'detergent detergents laundry',
+    'detergent detergents laundry washing',
     'mouse mice rodent rodents rat rats',
     'insect insects bug bugs',
     'wedding weddings',
@@ -57,6 +60,9 @@ const byLanguage: Record<Language, string[]> = {
     'dentifricio dentifrici',
     'trucco trucchi makeup cosmetici cosmetico',
     'mentor mentore tutor tutoraggio',
+    'pasto pasti piatto piatti ricetta ricette cucinare',
+    'aiuto supporto sostegno comunita gruppo',
+    'casa pulizia pulizie domestico',
     'farmaco farmaci medicina medicinali medicine pillola pillole compresse capsule ricetta',
     'natale feste festivita pasqua',
     'gatto gatti gattino felino',
@@ -67,7 +73,7 @@ const byLanguage: Record<Language, string[]> = {
     'latte latticini',
     'uovo uova',
     'integratore integratori',
-    'detersivo detersivi bucato',
+    'detersivo detersivi bucato lavatrice',
     'topo topi roditore roditori ratto ratti',
     'insetto insetti',
     'matrimonio nozze',
@@ -87,9 +93,12 @@ const byLanguage: Record<Language, string[]> = {
     'zapato zapatos calzado zapatilla zapatillas bota botas sandalia sandalias',
     'ropa prenda prendas moda',
     'chaqueta chaquetas abrigo abrigos plumifero parka',
-    'dentifrico dientes',
+    'dentifrico dientes dental',
+    'ayuda comunidad grupo',
+    'hogar limpieza limpiar casa',
     'maquillaje cosmeticos cosmetica',
     'mentor mentoria apoyo acompanamiento',
+    'comida comidas plato platos receta recetas cocinar',
     'medicamento medicamentos medicina medicinas farmaco farmacos pastilla pastillas comprimidos capsulas receta',
     'navidad fiestas pascua',
     'gato gatos gatito felino',
@@ -129,5 +138,8 @@ export const stopWords: Record<Language, string> = {
 
 /** Words that are useful for ranking but should not exclude results that omit them. */
 export const softWords = 'vegan vegans vegana vegano veganas veganos vegane vegani veganism veganismo'
+  // Generic shopping words narrow nothing on their own: "vegan products in Argentina" is a location request.
+  + ' product products prodotto prodotti producto productos brand brands marca marche marchi marcas'
+  + ' find buy where trova trovare comprare dove encuentra encontrar comprar donde'
 
 export const searchTerms = (language: Language) => ({ stop: stopWords[language], soft: softWords, groups: synonymGroups(language) })

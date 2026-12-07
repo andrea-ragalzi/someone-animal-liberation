@@ -20,21 +20,13 @@ Pensa a una scelta abituale, come comprare il pranzo o organizzare un’uscita. 
 
 ## first-shop | I tuoi primi pasti vegan
 
-Comincia dal negozio dove fai già la spesa. Un carrello semplice può contenere avena, riso, fagioli in scatola, lenticchie, verdure surgelate, frutta di stagione, frutta secca o semi e tofu, se lo trovi. Controlla prima la dispensa. I sostituti specialistici sono facoltativi.
-
-- **Colazione.** Avena con banana e burro di arachidi.
-- **Pranzo.** Riso, fagioli e verdure con un condimento che ti piace.
-- **Cena.** Pasta con lenticchie al pomodoro, oppure tofu e verdure con riso.
+Comincia dal negozio dove fai già la spesa e controlla prima la dispensa. Il carrello qui sotto è fatto di alimenti comuni ed economici. Per mangiare bene da vegan non servono prodotti specialistici.
 
 [Organizza la spesa](/act/food/#shopping)
 
 ## nutrition-essentials | Le basi dell’alimentazione
 
-Mangia a sufficienza e varia i pasti. Includi alimenti di base come cereali o patate, fagioli o tofu, verdura, frutta, frutta secca e semi.
-
-Assicurati una fonte affidabile di **vitamina B12** con un integratore adatto o alimenti adeguatamente fortificati consumati regolarmente. Controlla le quantità in etichetta e consulta le indicazioni qui sotto per trovare una routine che puoi mantenere.
-
-Se hai una condizione medica o ti servono indicazioni per gravidanza, allattamento o infanzia, parlane con un medico o un dietista.
+Mangiare vegan è soprattutto mangiare normalmente. Una cosa va organizzata dal primo giorno: una fonte affidabile di **vitamina B12**, con un integratore o alimenti adeguatamente arricchiti. Il resto può aspettare finché non vorrai approfondire.
 
 [Consulta le indicazioni sulla B12](/act/nutrition/#vitamin-b12)
 
@@ -48,19 +40,13 @@ La dicitura **prodotto vegan** può riguardare un solo articolo in una gamma mis
 
 ## beyond-shopping | Vai oltre il cibo
 
-- **Vestiti e scarpe.** Quando ti serve qualcosa, controlla fodere, finiture e imbottiture per pelle, lana, seta o piume. Decidi a parte se tenere, riparare o riutilizzare ciò che hai. Puoi evitare nuovi acquisti di derivati animali senza rifare il guardaroba.
-- **Cosmetici e pulizie.** Controlla gli ingredienti e la politica sui test del prodotto che vuoi acquistare.
-- **Uscite e viaggi.** Scegli passeggiate, musei e osservazione rispettosa della fauna al posto di cavalcate, spettacoli o incontri con animali in cattività.
-- **Vivere con gli animali.** Sostieni la cura e l’adozione di chi ha già bisogno di una casa. Evita di pagare allevatori e commercianti.
+Lo stesso principio vale oltre la cucina: quando puoi scegliere, evita nuovi acquisti e attività che usano animali. Decidi a parte se tenere, riparare o riutilizzare ciò che hai già. Non serve rifare tutto il guardaroba.
 
 [Abbigliamento e scarpe](/act/clothing/) · [Cosmetici](/act/cosmetics/) · [Prodotti per la casa](/act/home/) · [Tempo libero e viaggi](/act/leisure/) · [Vivere con gli animali](/act/animals/)
 
 ## non-vegan-world | Vivere vegan ogni giorno
 
-- **Mangiare fuori e viaggiare.** Cerca prima i locali della zona. Chiedi di brodi, grassi di cottura e salse e verifica il menu attuale.
-- **Spesa economica.** Confronta i prezzi al peso, tieni in dispensa il necessario per un pasto veloce e compra per piatti che conosci.
-- **Pasti e feste in compagnia.** Spiega a chi ospita che cosa mangi, offri un piatto o concorda chi fa la spesa. In una casa condivisa, accordati sugli acquisti comuni.
-- **Pressione sociale.** Spesso aiuta una richiesta semplice. «Possiamo scegliere un posto dove posso fare un pasto completo?» Puoi decidere quando parlarne più a lungo.
+Quasi ogni situazione richiede solo un po’ di organizzazione e una richiesta chiara e cordiale. Se qualcuno insiste, spesso basta una frase semplice: «Possiamo scegliere un posto dove posso fare un pasto completo?» Puoi decidere tu quando parlarne più a lungo.
 
 [Famiglia, lavoro e feste](/act/social/) · [Viaggi e uscite](/act/leisure/)
 
@@ -73,6 +59,6 @@ I programmi qui sotto offrono aiuti diversi. La durata indica come è organizzat
 
 ## keep-going | Oltre le scelte individuali
 
-Vivere senza sfruttare gli animali è essenziale. Prendere posizione per loro può cambiare ciò che succede agli altri.
+Rifiutare di partecipare allo sfruttamento animale e opporsi a esso nella società sono responsabilità distinte. La prima riguarda le tue scelte. La seconda riguarda il sistema che continua a sfruttare altri animali.
 
 Puoi contrastare lo sfruttamento con le conversazioni, organizzandoti nella tua comunità o sostenendo un gruppo. Scegli un’azione adatta al tuo tempo e alla tua situazione.

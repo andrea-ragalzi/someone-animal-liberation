@@ -1,11 +1,15 @@
 import type { Localized } from '../../types'
 
-type TestingScope = 'controlled' | 'varies' | 'written' | 'material' | 'cutoff' | 'since2009' | 'manufacturer' | 'fiveYears'
+type TestingScope = 'controlled' | 'varies' | 'suppliers' | 'material' | 'cutoff' | 'since2009' | 'manufacturer' | 'fiveYears'
+type Verification = 'documents' | 'audits' | 'written' | 'monitoring' | 'inspections'
 type Certification = {
   id: string
   name: string
   url: string
+  /** Official directory: the registry entry in src/data/act/resources.ts when one exists, so its URL lives in one place. */
+  resource?: string
   directory?: string
+  verification: Verification
   summary: Localized
   animalIngredients: boolean
   scope: 'product' | 'company' | 'both'
@@ -17,9 +21,9 @@ export const certificationsVerified = '2026-12-07'
 export const certifications: Certification[] = [
   {
     id: 'vegan-trademark', name: 'The Vegan Society Vegan Trademark',
-    animalIngredients: false, scope: 'product', testing: 'controlled',
+    animalIngredients: false, scope: 'product', testing: 'controlled', verification: 'documents',
     url: 'https://www.vegansociety.com/trademark/vegan-trademark-standards',
-    directory: 'https://www.vegansociety.com/resources/lifestyle/shopping/trademark-search',
+    resource: 'vegan-trademark',
     summary: [
       'International product registration, renewed yearly. The certifier checks ingredients and production with suppliers. Animal derivatives and tests initiated by, on behalf of or under the control of the applicant are excluded. Mixed brands and incidental cross-contact are possible.',
       'Registrazione internazionale del prodotto, rinnovata ogni anno. L’ente verifica ingredienti e produzione con i fornitori. Esclude derivati animali e test decisi, commissionati o controllati dal richiedente. Sono possibili marchi con gamme miste e contaminazioni accidentali.',
@@ -28,7 +32,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'v-label', name: 'V-Label Vegan',
-    animalIngredients: false, scope: 'product', testing: 'varies',
+    animalIngredients: false, scope: 'product', testing: 'varies', verification: 'audits',
     url: 'https://www.v-label.com/wp-content/uploads/2026/09/int-v-label-criteria-v0203-en.pdf',
     directory: 'https://www.v-label.com/general-information/licensed-products/',
     summary: [
@@ -39,7 +43,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta', name: 'PETA Global Animal Test-Free',
-    animalIngredients: true, scope: 'company', testing: 'written',
+    animalIngredients: true, scope: 'company', testing: 'suppliers', verification: 'written',
     url: 'https://crueltyfree.peta.org/faq/',
     directory: 'https://crueltyfree.peta.org/',
     summary: [
@@ -50,9 +54,9 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta-vegan', name: 'PETA Global Animal Test-Free and Vegan',
-    animalIngredients: false, scope: 'company', testing: 'written',
+    animalIngredients: false, scope: 'company', testing: 'suppliers', verification: 'written',
     url: 'https://crueltyfree.peta.org/faq/',
-    directory: 'https://crueltyfree.peta.org/vegan-companies/',
+    resource: 'beauty-without-bunnies',
     summary: [
       'The international Beauty Without Bunnies designation with written assurances on animal testing and no animal ingredients across the listed company or brand’s range. Check which brand is listed in a group with several brands.',
       'Qualifica internazionale Beauty Without Bunnies con garanzie scritte sui test e sull’assenza di ingredienti animali in tutta la gamma dell’azienda o del marchio indicato. Nei gruppi con più marchi verifica quale è in elenco.',
@@ -61,7 +65,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'peta-fashion', name: 'PETA-Approved Vegan',
-    animalIngredients: false, scope: 'both', testing: 'material',
+    animalIngredients: false, scope: 'both', testing: 'material', verification: 'written',
     url: 'https://petaapprovedvegan.peta.org/faqs/',
     directory: 'https://petaapprovedvegan.peta.org/search-peta-approved-vegan/',
     summary: [
@@ -72,9 +76,9 @@ export const certifications: Certification[] = [
   },
   {
     id: 'leaping-bunny', name: 'Leaping Bunny',
-    animalIngredients: true, scope: 'company', testing: 'cutoff',
+    animalIngredients: true, scope: 'company', testing: 'cutoff', verification: 'monitoring',
     url: 'https://www.leapingbunny.org/Web/content/standard.aspx',
-    directory: 'https://www.leapingbunny.org/Web/Shopping-Guide/Brands.aspx',
+    resource: 'leaping-bunny-us',
     summary: [
       'The US and Canadian company-level programme uses a fixed testing cut-off, supplier monitoring and possible audits. Animal ingredients are allowed. Cruelty Free International operates a separate international approval programme with monitoring and independent audits.',
       'Il programma per aziende di Stati Uniti e Canada usa una data limite per i test, il monitoraggio dei fornitori e possibili audit. Ammette ingredienti animali. Cruelty Free International gestisce un programma internazionale distinto con monitoraggio e audit indipendenti.',
@@ -83,9 +87,9 @@ export const certifications: Certification[] = [
   },
   {
     id: 'vegan-action', name: 'Vegan Action Certified Vegan',
-    animalIngredients: false, scope: 'product', testing: 'since2009',
+    animalIngredients: false, scope: 'product', testing: 'since2009', verification: 'documents',
     url: 'https://vegan.org/certification/certification-process',
-    directory: 'https://vegan.org/certified-products',
+    resource: 'vegan-action',
     summary: [
       'Product certification for eligible companies in the US and its territories, Canada, Australia and New Zealand. Vegan Action checks ingredient and supplier documents, rules out animal inputs and applies testing restrictions, requiring supplier documentation of no ingredient testing since 2009.',
       'Certificazione per prodotto per aziende ammesse negli Stati Uniti e territori, Canada, Australia e Nuova Zelanda. Vegan Action verifica documenti di ingredienti e fornitori, esclude sostanze animali e limita i test, richiedendo documenti dei fornitori che attestino l’assenza di test sugli ingredienti dal 2009.',
@@ -94,9 +98,9 @@ export const certifications: Certification[] = [
   },
   {
     id: 'vegan-australia', name: 'Vegan Australia Certified',
-    animalIngredients: false, scope: 'product', testing: 'manufacturer',
+    animalIngredients: false, scope: 'product', testing: 'manufacturer', verification: 'documents',
     url: 'https://veganaustralia.org.au/certification/certification-standard/',
-    directory: 'https://veganaustralia.org.au/certification/certified-products/',
+    resource: 'vegan-australia',
     summary: [
       'Australian product and menu-item standard. It requires traceability for ambiguous ingredients, excludes animal inputs in covered production and bars testing by manufacturers and related entities. Certification is usually renewed annually. Shared facilities may be used with precautions.',
       'Norma australiana per prodotti e piatti del menu. Richiede tracciabilità per gli ingredienti ambigui, esclude sostanze animali nella produzione coperta e vieta test di produttori ed entità collegate. Il rinnovo è in genere annuale. Ammette strutture condivise con precauzioni.',
@@ -105,9 +109,9 @@ export const certifications: Certification[] = [
   },
   {
     id: 'svb', name: 'SVB Selo Vegano',
-    animalIngredients: false, scope: 'product', testing: 'fiveYears',
+    animalIngredients: false, scope: 'product', testing: 'fiveYears', verification: 'documents',
     url: 'https://sites.svb.org.br/faq-sociedade-vegetariana-brasileira/',
-    directory: 'https://svb.org.br/selovegano/produtos-selo-vegano/alimentos/',
+    resource: 'svb',
     summary: [
       'Brazilian product certification for food and other goods. SVB reviews ingredients and production, excludes animal inputs and checks testing by manufacturers and suppliers, with a minimum five-year testing window. Incidental traces and mixed companies are possible.',
       'Certificazione brasiliana per alimenti e altri prodotti. SVB esamina ingredienti e produzione, esclude sostanze animali e verifica i test di produttori e fornitori, con periodo minimo di cinque anni. Sono possibili tracce accidentali e aziende con gamme miste.',
@@ -116,7 +120,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'veganok', name: 'VEGANOK',
-    animalIngredients: false, scope: 'product', testing: 'controlled',
+    animalIngredients: false, scope: 'product', testing: 'controlled', verification: 'documents',
     url: 'https://www.veganok.com/docs/v2-disciplinare-veganok-consultabile.pdf',
     summary: [
       'Italy-based product mark. The programme checks documents and labels for animal inputs and requires a testing commitment within the applicant’s control. Separate third-party verification is optional. Look for the named third-party certifier on the label.',
@@ -126,7 +130,7 @@ export const certifications: Certification[] = [
   },
   {
     id: 'icea-vegan', name: 'ICEA Vegan',
-    animalIngredients: false, scope: 'product', testing: 'varies',
+    animalIngredients: false, scope: 'product', testing: 'varies', verification: 'inspections',
     url: 'https://icea.bio/certificazioni/prodotti-vegetariani-e-vegani/',
     summary: [
       'Italy-based product certification with separate vegan and vegetarian criteria. The vegan scheme excludes animal components. ICEA reviews composition and uses site inspections and surveillance. Verify any applicable animal-testing requirements with the certifier.',

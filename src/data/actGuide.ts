@@ -10,16 +10,20 @@ export const actModules = ['what-changes', 'first-shop', 'nutrition-essentials',
 export type ActModule = typeof actModules[number]
 export const actStepPath = (step: ActModule) => `act/start/${step}`
 
+/** Specialist resources offered after a step's guidance. Readers see resources in their own language first. */
 export const stepResources: Record<ActModule, readonly string[]> = {
   'what-changes': [],
-  'first-shop': ['budget-recipes', 'vegan-richa'],
-  'nutrition-essentials': ['b12-guide', 'vegan-health', 'nhs-vegan-diet'],
+  'first-shop': ['budget-recipes', 'veganuary-es', 'vegolosi', 'vegan-pratique', 'vegan-richa'],
+  'nutrition-essentials': ['b12-guide', 'vegan-health', 'ssnv-b12', 'vegan-pratique-b12', 'ivu-nutrition', 'svb-health', 'nhs-vegan-diet', 'dge'],
   labels: ['double-check-vegan', 'vegan-trademark'],
-  'beyond-shopping': ['vegan-fashion', 'beauty-without-bunnies', 'faada'],
-  'non-vegan-world': ['happycow', 'budget-recipes'],
-  support: ['challenge-22', 'vegan-mentor', 'veganuary-support', 'vegan-outreach-india', 'vegan-australia-groups'],
+  'beyond-shopping': ['vegan-fashion', 'beauty-without-bunnies', 'peta-household', 'faada'],
+  // Scenarios and the support comparison carry their own resources.
+  'non-vegan-world': [],
+  support: [],
   'keep-going': [],
 }
+/** Where "more resources" leads from a step, as a directory category filter. */
+export const stepCategory: Partial<Record<ActModule, string>> = { 'first-shop': 'food', 'nutrition-essentials': 'nutrition', labels: 'certifications' }
 
 export const actDocuments = ['start', ...actCategories, 'certifications'] as const
 export type ActDocument = typeof actDocuments[number]

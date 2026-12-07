@@ -33,51 +33,79 @@ export function enhanceActPage() {
   return () => listeners.abort()
 }
 
+const lastStepKey = 'someone-act-last-step'
+const visitedKey = 'someone-act-visited'
+
+/**
+ * Guide progress lives only in this browser and only after the reader asks for it ("Remember my progress").
+ * It records familiarity with the guide (the last step opened and steps already read), never a score.
+ * Storage is shared by every edition, so switching language keeps the same step and progress.
+ */
 function enhanceOnboarding(root: HTMLElement, signal: AbortSignal) {
-  const storageKey = 'someone-act-last-step'
   const step = root.querySelector<HTMLElement>('[data-onboarding-step]')
   const overview = root.querySelector<HTMLDetailsElement>('[data-step-overview]')
   if (overview && window.matchMedia('(min-width: 64rem)').matches) overview.open = true
 
   try {
-    const saved = localStorage.getItem(storageKey)
+    const readVisited = (): string[] => {
+      try { return JSON.parse(localStorage.getItem(visitedKey) ?? '[]') } catch { return [] }
+    }
+    const showVisited = () => {
+      const visited = readVisited()
+      for (const item of root.querySelectorAll<HTMLElement>('[data-step-item]')) {
+        const read = visited.includes(item.dataset.stepItem!)
+        item.classList.toggle('is-visited', read)
+        item.querySelector<HTMLElement>('[data-step-visited]')!.hidden = !read
+      }
+    }
+
     if (step) {
+      const id = step.dataset.onboardingStep!
       const button = root.querySelector<HTMLButtonElement>('[data-save-step]')!
       const status = root.querySelector<HTMLElement>('[data-step-save-status]')!
-      const save = () => {
-        if (button.getAttribute('aria-disabled') === 'true') return
+      const remember = () => {
         try {
-          localStorage.setItem(storageKey, step.dataset.onboardingStep!)
+          localStorage.setItem(lastStepKey, id)
+          localStorage.setItem(visitedKey, JSON.stringify([...new Set([...readVisited(), id])]))
           status.textContent = status.dataset.label!
           // Keep the focus target in place after deliberate activation.
           button.hidden = document.activeElement !== button
           button.setAttribute('aria-disabled', 'true')
+          showVisited()
         } catch { button.hidden = true }
       }
-      if (saved) save()
+      if (localStorage.getItem(lastStepKey)) remember()
       else button.hidden = false
-      button.addEventListener('click', save, { signal })
+      button.addEventListener('click', () => {
+        if (button.getAttribute('aria-disabled') !== 'true') remember()
+      }, { signal })
       return
     }
 
-    const resumeControls = root.querySelector<HTMLElement>('[data-resume-controls]')
-    if (!resumeControls) return
-    const resume = resumeControls.querySelector<HTMLAnchorElement>('[data-resume]')!
-    const links = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-step-link]'))
-    const updateResume = () => {
-      const savedStep = localStorage.getItem(storageKey)
-      const savedLink = links.find(link => link.dataset.stepLink === savedStep)
-      resumeControls.hidden = !savedLink
-      if (savedLink) resume.setAttribute('href', savedLink.getAttribute('href')!)
+    showVisited()
+    for (const controls of root.querySelectorAll<HTMLElement>('[data-resume-controls]')) {
+      const resume = controls.querySelector<HTMLAnchorElement>('[data-resume]')!
+      const steps: Record<string, [string, string]> = JSON.parse(controls.dataset.steps!)
+      const update = () => {
+        const saved = steps[localStorage.getItem(lastStepKey) ?? '']
+        controls.hidden = !saved
+        if (!saved) return
+        resume.setAttribute('href', saved[0])
+        resume.textContent = resume.dataset.template!.replace('{step}', saved[1])
+      }
+      update()
+      window.addEventListener('pageshow', event => {
+        if (event.persisted) { update(); showVisited() }
+      }, { signal })
+      controls.querySelector('[data-forget]')?.addEventListener('click', () => {
+        try {
+          localStorage.removeItem(lastStepKey)
+          localStorage.removeItem(visitedKey)
+        } catch { /* The guide remains available. */ }
+        for (const other of root.querySelectorAll<HTMLElement>('[data-resume-controls]')) other.hidden = true
+        showVisited()
+        controls.parentElement?.querySelector<HTMLElement>('a.button')?.focus()
+      }, { signal })
     }
-    updateResume()
-    window.addEventListener('pageshow', event => {
-      if (event.persisted) updateResume()
-    }, { signal })
-    resumeControls.querySelector('[data-forget]')?.addEventListener('click', () => {
-      try { localStorage.removeItem(storageKey) } catch { /* The guide remains available. */ }
-      resumeControls.hidden = true
-      root.querySelector<HTMLElement>('.act-onboarding-actions > a')?.focus()
-    }, { signal })
   } catch { /* Browsers without storage can still open every step. */ }
 }

@@ -6,7 +6,7 @@ Se usa a los animales como fuente de ingredientes y en pruebas. Verifica ambos a
 
 La mención cruelty-free se refiere a las pruebas en animales y su alcance varía según el programa. El producto puede contener cera de abeja, lanolina o carmín. Una declaración sobre los ingredientes dice poco sobre la política de pruebas de la marca. Busca los criterios publicados, a quién se aplican y quién los verifica. [COSMETICI]
 
-## toothpaste | Dentífrico vegano
+## toothpaste | Pasta de dientes vegana
 
 Al comprar dentífrico, conserva las características que te haya recomendado tu dentista. Revisa la fórmula exacta. Si el origen de la glicerina o los aromas no está claro, pregunta al fabricante y comprueba por separado su política de pruebas.
 

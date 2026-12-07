@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test'
 
 const routes = {
-  it: ['Perché diventare vegan?', 'Vivi vegan', 'Difendi gli animali', 'Strumenti per l’attivismo'],
-  en: ['Why go vegan?', 'Live vegan', 'Stand up for animals', 'Activism tools'],
+  it: ['Perché diventare vegan?', 'Diventa vegan. Vivi vegan.', 'Difendi gli animali', 'Strumenti per l’attivismo'],
+  en: ['Why go vegan?', 'Become vegan. Live vegan.', 'Stand up for animals', 'Activism tools'],
   es: ['¿Por qué vivir de forma vegana?', 'Vive de forma vegana', 'Defiende a los animales', 'Herramientas de activismo'],
 } as const
 

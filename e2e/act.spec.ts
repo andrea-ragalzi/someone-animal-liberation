@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 
 test('a new vegan in Spain plans a shop, checks B12, and finds Spanish-language support', async ({ page }) => {
   await page.goto('/es/act/')
-  await page.getByRole('link', { name: 'Empieza aquí', exact: true }).click()
+  await page.getByRole('link', { name: 'Empieza la guía', exact: true }).click()
   await expect(page.getByRole('heading', { name: '¿Qué puedo hacer hoy?' })).toBeVisible()
   await page.getByRole('link', { name: 'Lo básico de nutrición', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Lo básico de nutrición' })).toBeVisible()

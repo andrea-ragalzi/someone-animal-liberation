@@ -12,6 +12,11 @@ const fold = (value: string) => normalizeSearch(value)
   .replace(/\bcruelty[\s-]+free\b/g, 'crueltyfree')
 export const words = (value: string) => fold(value).match(/[a-z0-9]+/g) ?? []
 
+// Light folding of plural and gender endings shared by English, Italian and Spanish, so "mentores" meets
+// "mentor", "baratas" meets "barato" and "economici" meets "economico". Short words keep their exact form
+// ("pasta" never meets "pasti"). Codes with digits never reach it. Kept compact: it ships on reading pages.
+export const stem = (word: string) => (word.length < 4 ? word : word.replace(/e?s$/, '')).replace(/(?<=.{5})[aeio]$/, '')
+
 const fields = [['title', 10], ['keywords', 7], ['description', 3], ['body', 1]] as const
 
 function distance(a: string, b: string, limit: number) {
@@ -30,18 +35,19 @@ function distance(a: string, b: string, limit: number) {
   return previous[b.length]
 }
 
-const typoLimit = (token: string) => token.length >= 8 ? 2 : token.length >= 5 ? 1 : 0
-
 /** How well one query word matches a list of words, from 0 (no match) to 1 (exact). */
 function wordScore(token: string, list: readonly string[], fuzzy: boolean) {
   let best = 0
   const exact = /\d/.test(token)
-  const limit = fuzzy && !exact ? typoLimit(token) : 0
+  // Typos tolerated: none for short words, one from five letters, two from eight.
+  const limit = fuzzy && !exact ? +(token.length > 4) + +(token.length > 7) : 0
   for (const word of list) {
     if (word === token) return 1
     if (exact) continue
-    if (token.length >= 2 && word.startsWith(token)) best = Math.max(best, token.length >= 4 ? .85 : .6)
-    else if (limit && best < .5 && distance(token, word, limit) <= limit) best = .5
+    // Same stem, then prefix, then a small typo. The first-letter check spares the regular expressions on most words.
+    best = Math.max(best, word[0] === token[0] && stem(token) === stem(word) ? .9
+      : token.length > 1 && word.startsWith(token) ? token.length > 3 ? .85 : .6
+      : limit && best < .5 && distance(token, word, limit) <= limit ? .5 : 0)
   }
   return best
 }
@@ -54,8 +60,10 @@ export function createSearch<T extends Searchable>(entries: T[], terms: SearchTe
   const synonyms = new Map<string, string[]>()
   for (const group of terms.groups) {
     const forms = words(group)
-    for (const form of forms) synonyms.set(form, [...new Set([...(synonyms.get(form) ?? []), ...forms])])
+    // Repeated forms are harmless: each variant keeps its best score.
+    for (const key of forms.map(stem)) synonyms.set(key, [...synonyms.get(key) ?? [], ...forms])
   }
+  const variants = (token: string) => [token, ...synonyms.get(stem(token)) ?? []]
   const prepared = entries.map(entry => ({
     entry,
     words: { title: words(entry.title), keywords: words(entry.keywords ?? ''), description: words(entry.description), body: words(entry.body ?? '') },
@@ -65,7 +73,7 @@ export function createSearch<T extends Searchable>(entries: T[], terms: SearchTe
 
   function tokenScore(token: string, item: typeof prepared[number]) {
     let best = 0
-    for (const variant of synonyms.get(token) ?? [token]) {
+    for (const variant of variants(token)) {
       const factor = variant === token ? 1 : .9
       for (const [field, weight] of fields) {
         const score = wordScore(variant, item.words[field], field === 'title' || field === 'keywords') * weight * factor

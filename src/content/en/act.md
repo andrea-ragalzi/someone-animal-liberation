@@ -1,3 +1,3 @@
 # Live by your principles.
 
-You understand why. Now discover how.
+Practical help for your first vegan day, and for every day after.

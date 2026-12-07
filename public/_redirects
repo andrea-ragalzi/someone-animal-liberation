@@ -4,3 +4,21 @@
 # the same rule in the browser on hosts without server-side language redirects.
 /  /it/  302!  Language=it
 /  /es/  302!  Language=es
+
+# Section paths typed without a language (/act/, /act/start/support/) reach the reader's edition
+# instead of a 404. Explicit /en/, /it/ and /es/ paths are never redirected.
+/act/*  /it/act/:splat  302  Language=it
+/act/*  /es/act/:splat  302  Language=es
+/act/*  /en/act/:splat  302
+/understand/*  /it/understand/:splat  302  Language=it
+/understand/*  /es/understand/:splat  302  Language=es
+/understand/*  /en/understand/:splat  302
+/defend/*  /it/defend/:splat  302  Language=it
+/defend/*  /es/defend/:splat  302  Language=es
+/defend/*  /en/defend/:splat  302
+/tools/*  /it/tools/:splat  302  Language=it
+/tools/*  /es/tools/:splat  302  Language=es
+/tools/*  /en/tools/:splat  302
+/faq/*  /it/faq/:splat  302  Language=it
+/faq/*  /es/faq/:splat  302  Language=es
+/faq/*  /en/faq/:splat  302

@@ -20,21 +20,13 @@ Piensa en una decisión habitual, como comprar el almuerzo o planear una salida.
 
 ## first-shop | Tus primeras comidas veganas
 
-Empieza en la tienda de siempre. Una cesta sencilla puede incluir avena, arroz, frijoles en conserva, lentejas, verduras congeladas, fruta de temporada, frutos secos o semillas y tofu si lo encuentras. Revisa antes la despensa. Los sustitutos especializados son opcionales.
-
-- **Desayuno.** Avena con banana y crema de cacahuate.
-- **Almuerzo.** Arroz, frijoles y verduras con tu condimento favorito.
-- **Cena.** Pasta con lentejas y tomate, o tofu y verduras con arroz.
+Empieza en la tienda de siempre y revisa antes la despensa. La cesta de abajo está hecha con alimentos habituales y económicos. No necesitas productos especializados para comer bien siendo vegano.
 
 [Organiza la compra](/act/food/#shopping)
 
 ## nutrition-essentials | Lo básico de nutrición
 
-Come lo suficiente y prepara comidas variadas. Incluye cereales o papas, legumbres o tofu, verduras, fruta, frutos secos y semillas.
-
-Asegura una fuente fiable de **vitamina B12** con un suplemento adecuado o alimentos suficientemente enriquecidos que consumas con regularidad. Revisa las cantidades y consulta los recursos especializados para planear una rutina que puedas mantener.
-
-Si tienes una condición médica o necesitas orientación sobre embarazo, lactancia o infancia, consulta a profesionales de la salud o la nutrición.
+Comer de forma vegana es, sobre todo, comer con normalidad. Hay una cosa que conviene organizar desde el primer día: una fuente fiable de **vitamina B12**, con un suplemento o alimentos adecuadamente enriquecidos. Lo demás puede esperar hasta que quieras profundizar.
 
 [Consulta las pautas sobre B12](/act/nutrition/#vitamin-b12)
 
@@ -48,19 +40,13 @@ La declaración de **producto vegano** puede referirse a un solo artículo de un
 
 ## beyond-shopping | Ve más allá de la comida
 
-- **Ropa y calzado.** Cuando necesites algo, revisa si los forros, adornos y rellenos contienen cuero, lana, seda o plumón. Decide aparte si conservas, reparas o reutilizas lo que tienes. Puedes evitar nuevas compras con derivados animales sin cambiar todo el armario.
-- **Cosmética y limpieza.** Comprueba los ingredientes y la política de pruebas del producto concreto que necesitas.
-- **Salidas y viajes.** Elige paseos, museos u observación respetuosa de fauna en lugar de montas, espectáculos o encuentros con animales cautivos.
-- **Convivencia con animales.** Apoya el cuidado y la adopción de animales que ya necesitan un hogar. Evita pagar a criadores y comerciantes.
+El mismo principio vale fuera de la cocina: cuando puedas elegir, evita nuevas compras y actividades que usan animales. Decide aparte si conservas, reparas o reutilizas lo que ya tienes. No hace falta cambiar todo el armario.
 
 [Ropa y calzado](/act/clothing/) · [Cosmética](/act/cosmetics/) · [Productos para el hogar](/act/home/) · [Ocio y viajes](/act/leisure/) · [Convivir con animales](/act/animals/)
 
 ## non-vegan-world | Vivir de forma vegana en el día a día
 
-- **Comer fuera y viajar.** Busca sitios de la zona. Pregunta por los caldos, grasas y salsas y confirma la carta actual.
-- **Comprar con poco presupuesto.** Compara los básicos por peso, ten a mano ingredientes para una comida rápida y compra para platos que ya conozcas.
-- **Compartir comidas y celebraciones.** Explica a quien invita qué comes, ofrece un plato o acuerda quién hace la compra. Si comparten casa, acuerden qué comprar en común.
-- **Presión social.** Una petición sencilla puede ayudar. «¿Podemos elegir un lugar donde pueda pedir una comida completa?» Decide tú cuándo continuar la conversación.
+Casi todas las situaciones requieren solo algo de planificación y una petición clara y amable. Si alguien insiste, una frase sencilla suele bastar: «¿Podemos elegir un lugar donde pueda pedir una comida completa?» Tú decides cuándo continuar la conversación.
 
 [Familia, trabajo y celebraciones](/act/social/) · [Viajes y salidas](/act/leisure/)
 
@@ -73,6 +59,6 @@ Los programas de abajo ofrecen distintos tipos de ayuda. Su duración describe e
 
 ## keep-going | Más allá de las decisiones individuales
 
-Vivir sin explotar animales es esencial. Defenderlos puede cambiar lo que les ocurre a otros.
+Negarse a participar en la explotación animal y oponerse a ella en la sociedad son responsabilidades distintas. La primera tiene que ver con tus decisiones. La segunda, con el sistema que sigue explotando a otros animales.
 
 Puedes oponerte a la explotación conversando, organizándote en tu comunidad o apoyando a un grupo. Elige una acción que encaje con tu tiempo y tus circunstancias.

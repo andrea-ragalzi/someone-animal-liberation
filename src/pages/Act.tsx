@@ -1,27 +1,96 @@
 import { useEffect } from 'react'
-import { ArrowDown, ArrowRight, ArrowUpRight, Globe2 } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react'
 import { ActHeading } from '../components/ActHeading'
-import { ActOnboarding } from './ActOnboarding'
-import { ActResourceCard } from '../components/ActResource'
+import { ActOnboarding, ResumeControls } from './ActOnboarding'
+import { ActResourceCard, displayNames } from '../components/ActResource'
+import { byReaderLanguage, supportLanguageSummary } from '../components/ActVisuals'
 import { useLang } from '../components/Context'
 import { Markdown, PhotoCredit, Picture } from '../components/Editorial'
-import { publishedResources, resourcesById } from '../data/act/resources'
+import { countryRegions, publishedResources, resourcesById } from '../data/act/resources'
 import { actContent } from '../data/actContent'
 import { actCategories, actDocumentFragments, actLabels, actMoved, categoryTopics, actModules, actStepPath, type ActDocument } from '../data/actGuide'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
 import { actText } from '../i18n/act'
 import { t } from '../i18n/messages'
-import { local } from '../types'
+import { local, type Language } from '../types'
 import { ActDirectory, ResourceSearch } from './ActDirectory'
-import { CertificationComparison, CertificationGuide } from './CertificationGuide'
+import { CertificationComparison, CertificationGlance, CertificationGuide } from './CertificationGuide'
 
 const categoryHighlights = {
   food: ['double-check-vegan', 'happycow', 'budget-recipes', 'barnivore', 'vegan-richa', 'afrovegan'],
   social: ['begin-vegan', 'veganuary-es', 'vegolosi', 'mena-recipes', 'barnivore', 'challenge-22'],
 }
 
-const shortcuts = ['double-check-vegan', 'happycow', 'barnivore', 'vegan-fashion', 'beauty-without-bunnies', 'vegan-health', 'budget-recipes']
+type Shortcut = { resource: string | Partial<Record<Language, string>> } | { path: string; title: Parameters<typeof actText>[1] | 'certifications' | 'nutrition' }
+
+/** Everyday tasks, labelled by what the reader wants to do. One external tool where one clearly does the job. */
+const shortcuts: Shortcut[] = [
+  { resource: 'double-check-vegan' },
+  { resource: 'happycow' },
+  { resource: 'barnivore' },
+  { resource: 'vegan-fashion' },
+  { resource: 'beauty-without-bunnies' },
+  { resource: 'peta-household' },
+  { path: 'act/certifications', title: 'glanceTitle' },
+  { path: 'act/nutrition', title: 'nutrition' },
+  { resource: { en: 'budget-recipes', it: 'vegolosi', es: 'veganuary-es' } },
+]
+
+function QuickTools() {
+  const language = useLang()
+  const label = (key: Parameters<typeof actText>[1]) => actText(language, key)
+  const languageNames = displayNames(language, 'language')
+  return <ul className="act-quick">
+    {shortcuts.map(shortcut => {
+      if ('path' in shortcut) {
+        const title = shortcut.title === 'nutrition' || shortcut.title === 'certifications' ? local(actLabels[shortcut.title], language) : label(shortcut.title)
+        return <li key={shortcut.path}><a href={href(language, shortcut.path)}>
+          <span><strong>{title}</strong><small>{label('actGuidance')}</small></span>
+          <ArrowRight size={18} aria-hidden />
+        </a></li>
+      }
+      const id = typeof shortcut.resource === 'string' ? shortcut.resource : shortcut.resource[language] ?? shortcut.resource.en!
+      const resource = resourcesById.get(id)
+      if (!resource) return null
+      return <li key={id}>
+        <a href={resource.languageLinks?.[language] ?? resource.url} data-resource-external>
+          <span><strong>{local(resource.useCase, language)}</strong>
+            <small>{resource.name} · {resource.languages.map(code => languageNames.of(code)).join(', ')}<span className="sr-only"> · {label('external')}</span></small></span>
+          <ArrowUpRight size={18} aria-hidden />
+        </a>
+      </li>
+    })}
+  </ul>
+}
+
+function LocationFinder() {
+  const language = useLang()
+  const label = (key: Parameters<typeof actText>[1]) => actText(language, key)
+  const countries = displayNames(language, 'region')
+  const languageNames = displayNames(language, 'language')
+  const resourceLanguages = [...new Set(publishedResources.flatMap(resource => resource.languages))]
+  const sorted = (entries: [string, string][]) => entries.sort((a, b) => a[1].localeCompare(b[1], language))
+  return <section className="act-location" aria-labelledby="act-location-title">
+    <h2 id="act-location-title">{label('locationTitle')}</h2>
+    <p>{label('locationText')}</p>
+    <form action={href(language, 'act/resources') + '#resource-results'} className="act-location-form">
+      <label>{label('country')}
+        <select className="field" name="country">
+          <option value="">{label('anyCountry')}</option>
+          {sorted(Object.keys(countryRegions).map(code => [code, countries.of(code)!])).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+        </select>
+      </label>
+      <label>{label('resourceLanguage')}
+        <select className="field" name="lang">
+          <option value="">{label('anyLanguage')}</option>
+          {sorted(resourceLanguages.map(code => [code, languageNames.of(code)!])).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+        </select>
+      </label>
+      <button className="button act-secondary" type="submit">{label('locationSubmit')} <ArrowRight size={18} aria-hidden /></button>
+    </form>
+  </section>
+}
 
 function Landing() {
   const language = useLang()
@@ -34,10 +103,6 @@ function Landing() {
           <h1>{title}</h1>
           <p>{intro}</p>
           <ResourceSearch landing />
-          <div className="act-entry">
-            <a className="act-link" href="#quick-reference">{label('quickLinks')} <ArrowDown size={16} aria-hidden /></a>
-            <a className="act-link" href="#guide">{label('explore')} <ArrowDown size={16} aria-hidden /></a>
-          </div>
         </div>
         <figure className="act-hero-photo">
           <Picture id="goats" sizes="(min-width: 64rem) 32vw, 36vw" />
@@ -49,16 +114,22 @@ function Landing() {
       {Object.entries(actMoved).map(([id, path]) => <p className="act-moved" id={id} key={id} data-destination={href(language, path)}>
         <a href={href(language, path)}>{t(language, 'redirect')}</a>
       </p>)}
-      <div className="act-paths">
-        <section>
-          <h2>{label('readyTitle')}</h2>
-          <p>{label('readyDescription')}</p>
-          <a className="button primary" href={href(language, 'act/start')}>{label('newVegan')} <ArrowRight size={18} aria-hidden /></a>
+      <div className="act-intents">
+        <section className="act-intent-start" aria-labelledby="intent-start">
+          <h2 id="intent-start">{label('intentStartTitle')}</h2>
+          <p>{label('intentStartText')}</p>
+          <div className="act-onboarding-actions">
+            <a className="button primary" href={href(language, 'act/start')}>{label('intentStartAction')} <ArrowRight size={18} aria-hidden /></a>
+            <ResumeControls />
+          </div>
         </section>
-        <section>
-          <h2>{label('experiencedTitle')}</h2>
-          <p>{label('experiencedDescription')}</p>
-          <a className="button act-secondary" href={href(language, 'act/resources')}>{label('exploreResources')} <ArrowRight size={18} aria-hidden /></a>
+        <section className="act-intent-help" aria-labelledby="intent-help">
+          <MessageCircle size={24} strokeWidth={1.5} aria-hidden />
+          <div>
+            <h2 id="intent-help">{label('intentHelpTitle')}</h2>
+            <p>{label('intentHelpText').replace('{languages}', supportLanguageSummary(language))}</p>
+            <a className="act-link" href={href(language, actStepPath('support')) + '#visual-support'}>{label('intentHelpAction')} <ArrowRight size={16} aria-hidden /></a>
+          </div>
         </section>
       </div>
       <section aria-labelledby="quick-reference">
@@ -66,47 +137,21 @@ function Landing() {
           <h2 id="quick-reference" tabIndex={-1}>{label('quickLinks')}</h2>
           <a className="act-link" href={href(language, 'act/resources')}>{label('allResources')} <ArrowRight size={16} aria-hidden /></a>
         </div>
-        <ul className="act-quick">
-          {shortcuts.map(id => {
-            const resource = resourcesById.get(id)
-            if (!resource) return null
-            return <li key={id}>
-              <a href={resource.url}>
-                <span><strong>{local(resource.useCase, language)}</strong><small>{resource.name}<span className="sr-only"> · {label('external')}</span></small></span>
-                <ArrowUpRight size={18} aria-hidden />
-              </a>
-            </li>
-          })}
-          <li><a href={href(language, 'act/resources') + '?category=home'}>
-            <span><strong>{label('householdAction')}</strong><small>{label('specialised')}</small></span>
-            <ArrowRight size={18} aria-hidden />
-          </a></li>
-          <li><a href={href(language, actStepPath('support'))}>
-            <span><strong>{label('supportAction')}</strong><small>{label('guideSupport')}</small></span>
-            <ArrowRight size={18} aria-hidden />
-          </a></li>
-          <li><a href={href(language, 'act/certifications')}>
-            <span><strong>{local(actLabels.certifications, language)}</strong><small>{label('glossaryHint')}</small></span>
-            <ArrowRight size={18} aria-hidden />
-          </a></li>
-        </ul>
-      </section>
-      <section className="act-location" aria-labelledby="act-location-title">
-        <Globe2 size={26} strokeWidth={1.5} aria-hidden />
-        <div><h2 id="act-location-title">{label('location')}</h2><p>{label('locationNote')}</p></div>
-        <a className="button act-secondary" href={href(language, 'act/resources#resource-filters')}>{label('location')} <ArrowRight size={18} aria-hidden /></a>
+        <p className="act-section-lead">{label('quickIntro')}</p>
+        <QuickTools />
       </section>
       <section aria-labelledby="guide">
         <h2 id="guide" tabIndex={-1}>{label('explore')}</h2>
         <ul className="act-categories">
           {actCategories.map(category => <li key={category}>
             <a href={href(language, 'act/' + category)}>
-              <div><h3>{local(actLabels[category], language)}</h3><p>{local(categoryTopics[category], language)}</p></div>
-              <ArrowRight size={18} aria-hidden />
+              <h3>{local(actLabels[category], language)}</h3>
+              <p>{local(categoryTopics[category], language)}</p>
             </a>
           </li>)}
         </ul>
       </section>
+      <LocationFinder />
     </div>
     <div className="next-step">
       <a className="wrap next-link" href={href(language, 'defend')}>
@@ -124,7 +169,7 @@ function ActDocumentPage({ document }: { document: ActDocument }) {
   const resources = publishedResources.filter(resource => resource.categories.includes(document))
   const highlightIds = document === 'food' || document === 'social' ? categoryHighlights[document] : []
   const selected = highlightIds.flatMap(id => resources.filter(resource => resource.id === id))
-  const highlights = selected.length ? selected : resources
+  const highlights = [...(selected.length ? selected : resources)].sort(byReaderLanguage(language))
   const directoryLink = href(language, 'act/resources') + '?category=' + document
   const related = doc.sections.find(section => section.id === 'related')
   return <>
@@ -138,7 +183,7 @@ function ActDocumentPage({ document }: { document: ActDocument }) {
           <a href={'#' + currentId}>{t(language, 'redirect')}</a>
         </p>
       )}
-      {document === 'certifications' && <CertificationComparison />}
+      {document === 'certifications' && <><CertificationGlance /><CertificationComparison /></>}
       {doc.sections.filter(section => section !== related).map(section => <section className="act-section" key={section.id} aria-labelledby={section.id}>
         <h2 id={section.id} tabIndex={-1}>{section.title}</h2>
         <div className="prose"><Markdown>{section.markdown}</Markdown></div>

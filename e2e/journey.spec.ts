@@ -27,7 +27,7 @@ test('Understand reads as one argument and ends with a decision that leads to Ac
   await expect(page.locator('main :is(input, select, textarea, [role=radio], [role=checkbox])')).toHaveCount(0)
   await page.locator('#decision + .prose').getByRole('link', { name: 'Actuar — Vive de forma vegana' }).click()
   await expect(page).toHaveURL(/\/es\/act\/$/)
-  await page.getByRole('link', { name: 'Empieza aquí', exact: true }).click()
+  await page.getByRole('link', { name: 'Empieza la guía', exact: true }).click()
   await expect(page.getByRole('heading', { name: '¿Qué puedo hacer hoy?' })).toBeVisible()
 })
 
