@@ -1,12 +1,12 @@
 # Primeros pasos
 
-Deja de apoyar los usos evitables de animales donde puedas elegir. Estos ocho pasos te ayudan a poner la decisión en práctica. Empieza por el principio o abre el paso que necesites.
+Deja de financiar los usos evitables de animales donde puedas elegir. Empieza por tu próxima comida y compra, y aplica el mismo principio a lo que compras o reservas.
 
 ## first-shop | Tu primera compra
 
-**Organiza dos comidas que ya te gusten.** Apunta qué necesitas y compra donde sueles hacerlo. Prueba pasta con lentejas y tomate o pan con hummus y pimientos. Mira primero en la despensa para comprar solo lo necesario.
+Evita carne, pescado, lácteos, huevos y miel. Usa cereales, frijoles, lentejas, tofu y verduras. Planea dos platos que ya te gusten, como pasta con lentejas o tostadas con hummus. Revisa primero la despensa.
 
-[Abre la lista de la compra](/act/food/#shopping)
+[Organiza la compra](/act/food/#shopping)
 
 ## nutrition-essentials | Lo básico de nutrición
 
@@ -49,5 +49,3 @@ Deja de apoyar los usos evitables de animales donde puedas elegir. Estos ocho pa
 **Busca una forma de ayudar más allá de tus propias decisiones.** Busca un grupo local, un turno de voluntariado accesible o una tarea a distancia. Aporta las habilidades y el tiempo que de verdad tienes.
 
 [Explora Defender](/defend/)
-
-Para dudas prácticas, [Challenge 22](https://challenge22.com/about/) ofrece mentoría gratuita en línea. En España, la [Unión Vegetariana Española](https://unionvegetariana.org/) publica recursos de alimentación en español. En Italia, [IoScelgoVeg de LAV](https://www.ioscelgoveg.it/) ofrece recetas y guías en italiano. Para actuar con otras personas, consulta el [directorio de grupos](/directory/).

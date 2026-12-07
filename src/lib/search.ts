@@ -3,7 +3,7 @@
 // and falls back to partial matches with a spelling suggestion when nothing matches every word.
 import { normalizeSearch } from './core'
 
-export type Searchable = { title: string; description: string; body?: string; keywords?: string; exactKeywords?: boolean }
+export type Searchable = { title: string; description: string; body?: string; keywords?: string }
 
 const fold = (value: string) => normalizeSearch(value)
   .replace(/\be[\s-]+(\d{3,4}[a-z]?)\b/g, 'e$1')
@@ -60,7 +60,6 @@ export function createSearch<T extends Searchable>(entries: T[], terms: SearchTe
     entry,
     words: { title: words(entry.title), keywords: words(entry.keywords ?? ''), description: words(entry.description), body: words(entry.body ?? '') },
     phrase: fold(entry.title),
-    aliases: entry.exactKeywords ? entry.keywords?.split(',').map(fold) : undefined,
   }))
   const vocabulary = [...new Set(prepared.flatMap(item => [...item.words.title, ...item.words.keywords]))].filter(word => word.length > 3)
 
@@ -92,7 +91,7 @@ export function createSearch<T extends Searchable>(entries: T[], terms: SearchTe
       })
       const matched = scores.filter(Boolean).length
       const bonus = optional.reduce((total, token) => total + tokenScore(token, item) * .2, 0)
-        + (item.phrase === phrase || item.aliases?.includes(phrase) ? 25 : item.phrase.startsWith(phrase) ? 8 : 0)
+        + (item.phrase === phrase ? 25 : item.phrase.startsWith(phrase) ? 8 : 0)
       return { item, matched, score: scores.reduce((total, score) => total + score, 0) + bonus }
     })
     const complete = scored.filter(result => result.matched === needed.length)

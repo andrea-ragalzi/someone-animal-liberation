@@ -1,6 +1,6 @@
 # Vida social y tradiciones
 
-Haz un plan concreto para las comidas compartidas, las celebraciones y las decisiones en casa. Di qué necesitas con tiempo para que los demás puedan organizarse.
+Las relaciones y tradiciones pueden continuar sin que los animales paguen el precio. Planifica con quienes comparten comidas y celebraciones contigo.
 
 ## housemates | Comidas familiares, citas y convivencia
 

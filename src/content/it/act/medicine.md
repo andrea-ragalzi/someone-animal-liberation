@@ -8,7 +8,7 @@ Porta nome esatto, dosaggio, forma e produttore del farmaco. Una capsula può co
 
 ## talk | Che cosa chiedere al farmacista
 
-Chiedi: «Può controllare gli eccipienti e se esiste un equivalente adatto a me?». Fai verificare sicurezza, disponibilità e costi al farmacista o al medico. In Italia consulta la [banca dati AIFA](https://medicinali.aifa.gov.it/), in Spagna [AEMPS CIMA](https://cima.aemps.es/cima/publico/home.html) e nel Regno Unito il [servizio farmaceutico specialistico NHS](https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/).
+Chiedi: «Può controllare gli eccipienti e se esiste un equivalente adatto a me?». Fai verificare sicurezza, disponibilità e costi al farmacista o al medico.
 
 ## testing | Test, vaccini e terapie urgenti
 

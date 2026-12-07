@@ -32,8 +32,8 @@ test('a practice exchange can be found and copied with its direct link', async (
 
 test('Act offers a direct route from the practical guide to nutrition', async ({ page }) => {
   await page.goto('/en/act/')
-  await page.getByRole('link', { name: 'Explore the practical guide' }).click()
-  await expect(page.getByRole('heading', { name: 'Explore the practical guide' })).toBeInViewport()
+  await page.getByRole('link', { name: 'Explore by category' }).click()
+  await expect(page.getByRole('heading', { name: 'Explore by category' })).toBeInViewport()
   await page.getByRole('link', { name: /^Nutrition/ }).click()
   await expect(page).toHaveURL('/en/act/nutrition/')
   await expect(page.getByRole('heading', { name: /^You need vitamin B12/ })).toBeVisible()

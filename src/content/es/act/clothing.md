@@ -1,6 +1,6 @@
 # Ropa y calzado
 
-Antes de sustituir zapatos, ropa o accesorios, comprueba los materiales de cada parte. Reparar y reutilizar puede ahorrarte una compra.
+Se toma la piel, el pelo y las plumas de animales para vestirnos. Elige materiales que los dejen fuera de la cadena de suministro.
 
 ## materials | Cuero, lana, seda, piel y plumón
 
@@ -18,4 +18,4 @@ No hace falta tirarlo todo. Decide si aprovechar, adaptar o dar salida a lo que 
 
 Para el etiquetado de calzado en la UE, consulta la [directiva europea sobre materiales del calzado](https://eur-lex.europa.eu/eli/dir/1994/11/oj).
 
-[Consulta los materiales](/act/ingredients/) · [Explora marcas de calzado](/act/brands/#clothing)
+[Etiquetas de alimentos](/act/food/#labels) · [Guía de certificaciones](/act/certifications/)

@@ -61,7 +61,7 @@ export function SearchPage() {
     <div className="wrap page-body">
       <div className="search-guide" ref={search} data-search-terms={JSON.stringify(searchTerms(language))}>
         <div data-search-control hidden>
-          <label htmlFor="guide-search" data-act-label={actText(language, 'searchGuide')}>{t(language, 'searchLabel')}</label>
+          <label htmlFor="guide-search">{t(language, 'searchLabel')}</label>
           <input id="guide-search" className="field" type="search" maxLength={120} />
           <a className="act-link" href={href(language, 'search')} data-search-site hidden>{actText(language, 'siteSearch')}</a>
         </div>
@@ -76,7 +76,7 @@ export function SearchPage() {
         <button type="button" className="act-link" data-search-suggestion data-label={actText(language, 'suggestion')} hidden />
         <ul className="search-results" data-partial={actText(language, 'partMatches')}>
           {entries.map(result => <li key={result.path} data-body={'body' in result ? result.body : undefined}
-            data-keywords={'keywords' in result ? result.keywords : undefined} data-exact={'exactKeywords' in result || undefined} data-scope={result.path.startsWith('act/') ? 'act' : undefined}>
+            data-keywords={'keywords' in result ? result.keywords : undefined} data-scope={result.path.startsWith('act/') ? 'act' : undefined}>
             <a href={href(language, result.path)}>
               {result.title}
             </a>

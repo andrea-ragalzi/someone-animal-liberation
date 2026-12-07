@@ -1,6 +1,6 @@
 # Cosmetics & personal care
 
-Check ingredients and animal testing separately when replacing makeup, shampoo, soap, toothpaste, deodorant or skincare.
+Animals are used both as sources of ingredients and in testing. Check both when you replace something.
 
 ## cruelty-free | Vegan and cruelty-free
 
@@ -16,4 +16,4 @@ Start with the product you are about to finish. Check lipstick for carmine or be
 
 ## related | Compare claims and ingredients
 
-[Certification guide](/act/certifications/) · [Ingredient checker](/act/ingredients/) · [Cosmetics brands](/act/brands/#cosmetics)
+[Certification guide](/act/certifications/) · [Household products](/act/home/)

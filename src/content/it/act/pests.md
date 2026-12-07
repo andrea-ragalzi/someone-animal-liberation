@@ -14,6 +14,6 @@ Usa zanzariere e svuota i contenitori con acqua stagnante dove si riproducono le
 
 Chiedi un piano di gestione integrata che inizi da esclusione e rimozione di ciò che attira i roditori. Evita trappole a colla e veleni di routine, che possono colpire altri animali. Il rilascio altrove può causare sofferenza ed essere soggetto a restrizioni locali. In caso di contaminazione o rischio sanitario chiedi subito indicazioni all’autorità sanitaria o a un servizio qualificato.
 
-## sources | Risorse sulla prevenzione
+## related | Risorse correlate
 
-[CDC: gestione integrata](https://www.cdc.gov/environmental-health-services/php/vector-control-resources/what-is-ipm.html) · [CDC: chiudere gli accessi](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html)
+[Vivere con gli animali](/act/animals/#animal-in-need)

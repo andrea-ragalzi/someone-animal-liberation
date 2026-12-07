@@ -15,7 +15,6 @@ export function enhanceSearch(search: HTMLElement) {
     description: item.lastElementChild!.textContent,
     body: item.dataset.body,
     keywords: item.dataset.keywords,
-    exactKeywords: item.hasAttribute('data-exact'),
   }))
   const candidates = scoped ? entries.filter(entry => entry.item.dataset.scope === 'act') : entries
   const rank = createSearch(candidates, JSON.parse(search.dataset.searchTerms!) as SearchTerms)
@@ -40,11 +39,7 @@ export function enhanceSearch(search: HTMLElement) {
     history.replaceState(null, '', url)
     if (scoped) site.search = query ? 'q=' + encodeURIComponent(query) : ''
   }
-  if (scoped) {
-    const label = input.labels![0]
-    label.textContent = label.dataset.actLabel!
-    site.hidden = false
-  }
+  site.hidden = !scoped
   input.value = (url.searchParams.get('q') ?? input.value).slice(0, input.maxLength)
   input.addEventListener('input', update, options)
   input.addEventListener('keydown', event => {

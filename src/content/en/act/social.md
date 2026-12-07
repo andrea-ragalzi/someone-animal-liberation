@@ -1,6 +1,6 @@
 # Social life & traditions
 
-Make a specific plan for shared meals, celebrations and household decisions. Say what you need early enough that others can act on it.
+Relationships and traditions can carry on without asking animals to bear their cost. Plan with the people you share meals and occasions with.
 
 ## housemates | Family meals, dating and housemates
 

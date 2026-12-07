@@ -1,6 +1,6 @@
 # Cosmetici e igiene personale
 
-Quando sostituisci trucchi, shampoo, sapone, dentifricio, deodorante o creme, controlla separatamente ingredienti e test sugli animali.
+Gli animali sono usati sia come fonti di ingredienti sia nei test. Controlla entrambi quando sostituisci un prodotto.
 
 ## cruelty-free | Vegan e cruelty-free
 
@@ -16,4 +16,4 @@ Parti dal prodotto che stai per finire. Nel rossetto cerca carminio o cera d’a
 
 ## related | Confronta dichiarazioni e ingredienti
 
-[Guida alle certificazioni](/act/certifications/) · [Controllo ingredienti](/act/ingredients/) · [Marchi di cosmetici](/act/brands/#cosmetics)
+[Guida alle certificazioni](/act/certifications/) · [Prodotti di casa](/act/home/)

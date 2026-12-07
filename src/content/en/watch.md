@@ -76,4 +76,4 @@ Discussions about what could justify using animals.
 
 ## next | What you can do now
 
-**Seen enough to decide?** [Plan your first vegan shop](/act/start/first-shop/). **Already vegan?** [Choose how to defend animals](/defend/#contribute).
+**Seen enough to decide?** [Plan your first vegan shop](/act/start/#first-shop). **Already vegan?** [Choose how to defend animals](/defend/#contribute).

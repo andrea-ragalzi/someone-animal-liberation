@@ -1,50 +1,40 @@
-import { useEffect, type ReactNode } from 'react'
-import { ArrowDown, ArrowRight, Search } from 'lucide-react'
-import { GroceryList, MealGallery, RecipeFinder, SwapGuide } from '../components/ActTools'
+import { useEffect } from 'react'
+import { ArrowDown, ArrowRight, ArrowUpRight, Globe2 } from 'lucide-react'
+import { ActResourceCard } from '../components/ActResource'
 import { useLang } from '../components/Context'
 import { Markdown, PhotoCredit, Picture } from '../components/Editorial'
-import { actContent, chaptersOf, objectiveOf, type ActSection } from '../data/actContent'
-import {
-  actCategories, actLabels, actModules, actMoved, actQuickLinks, categoryTopics,
-  type ActCategory, type ActDocument,
-} from '../data/actGuide'
+import { publishedResources, resourcesById } from '../data/act/resources'
+import { actContent } from '../data/actContent'
+import { actCategories, actDocumentFragments, actLabels, actMoved, categoryTopics, type ActDocument } from '../data/actGuide'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
 import { actText } from '../i18n/act'
 import { t } from '../i18n/messages'
 import { local } from '../types'
-import { ActReferences } from './ActReferences'
+import { ActDirectory, ResourceSearch } from './ActDirectory'
+import { CertificationGuide } from './CertificationGuide'
 
-const foodTools: Record<string, () => ReactNode> = {
-  meals: MealGallery, recipes: RecipeFinder, shopping: GroceryList, swaps: SwapGuide,
+const categoryHighlights = {
+  food: ['double-check-vegan', 'happycow', 'budget-recipes', 'barnivore', 'vegan-richa', 'afrovegan'],
+  social: ['begin-vegan', 'veganuary-es', 'vegolosi', 'mena-recipes', 'barnivore', 'challenge-22'],
 }
 
-function Arrow({ down = false }: { down?: boolean }) {
-  const Icon = down ? ArrowDown : ArrowRight
-  return <Icon size={18} strokeWidth={1.75} aria-hidden />
-}
+const shortcuts = ['double-check-vegan', 'happycow', 'vegan-fashion', 'beauty-without-bunnies', 'vegan-health']
 
 function Landing() {
   const language = useLang()
+  const label = (key: Parameters<typeof actText>[1]) => actText(language, key)
   const { title, intro } = editorial[language].act
-  const situations = actContent[language].situations.sections
   return <>
     <header className="act-hero opening">
       <div className="wrap act-hero-layout">
         <div>
           <h1>{title}</h1>
           <p>{intro}</p>
-          <form action={href(language, 'search')} className="act-search" role="search">
-            <label htmlFor="act-query">{actText(language, 'searchGuide')}</label>
-            <div className="act-search-field">
-              <input className="field" id="act-query" type="search" name="q" maxLength={120} required placeholder={actText(language, 'searchExample')} />
-              <input type="hidden" name="scope" value="act" />
-              <button className="button primary" type="submit" aria-label={t(language, 'search')}><Search size={20} aria-hidden /></button>
-            </div>
-          </form>
+          <ResourceSearch landing />
           <div className="act-entry">
-            <a className="button primary" href={href(language, 'act/start')}>{actText(language, 'newVegan')} <Arrow /></a>
-            <a className="button act-secondary" href="#guide">{actText(language, 'explore')} <Arrow down /></a>
+            <a className="button primary" href={href(language, 'act/start')}>{label('newVegan')} <ArrowRight size={18} aria-hidden /></a>
+            <a className="button act-secondary" href="#guide">{label('explore')} <ArrowDown size={18} aria-hidden /></a>
           </div>
         </div>
         <figure className="act-hero-photo">
@@ -58,153 +48,130 @@ function Landing() {
         <a href={href(language, path)}>{t(language, 'redirect')}</a>
       </p>)}
       <section aria-labelledby="quick-reference">
-        <h2 id="quick-reference">{actText(language, 'quickLinks')}</h2>
+        <div className="act-section-heading">
+          <h2 id="quick-reference">{label('quickLinks')}</h2>
+          <a className="act-link" href={href(language, 'act/resources')}>{label('allResources')} <ArrowRight size={16} aria-hidden /></a>
+        </div>
         <ul className="act-quick">
-          {actQuickLinks.map(({ path, label, note }) => <li key={path}>
-            <a href={href(language, path)}><strong>{local(label, language)}</strong><span>{local(note, language)}</span></a>
-          </li>)}
+          {shortcuts.map(id => {
+            const resource = resourcesById.get(id)
+            if (!resource) return null
+            return <li key={id}>
+              <a href={resource.url}>
+                <span><strong>{local(resource.useCase, language)}</strong><small>{resource.name}<span className="sr-only"> · {label('external')}</span></small></span>
+                <ArrowUpRight size={18} aria-hidden />
+              </a>
+            </li>
+          })}
+          <li><a href={href(language, 'act/certifications')}>
+            <span><strong>{local(actLabels.certifications, language)}</strong><small>{label('glossaryHint')}</small></span>
+            <ArrowRight size={18} aria-hidden />
+          </a></li>
         </ul>
       </section>
+      <section className="act-location" aria-labelledby="act-location-title">
+        <Globe2 size={26} strokeWidth={1.5} aria-hidden />
+        <div><h2 id="act-location-title">{label('location')}</h2><p>{label('locationNote')}</p></div>
+        <a className="button act-secondary" href={href(language, 'act/resources#resource-filters')}>{label('location')} <ArrowRight size={18} aria-hidden /></a>
+      </section>
       <section aria-labelledby="guide">
-        <h2 id="guide" tabIndex={-1}>{actText(language, 'explore')}</h2>
+        <h2 id="guide" tabIndex={-1}>{label('explore')}</h2>
         <ul className="act-categories">
           {actCategories.map(category => <li key={category}>
             <a href={href(language, 'act/' + category)}>
               <div><h3>{local(actLabels[category], language)}</h3><p>{local(categoryTopics[category], language)}</p></div>
-              <Arrow />
+              <ArrowRight size={18} aria-hidden />
             </a>
           </li>)}
         </ul>
       </section>
-      <section aria-labelledby="act-situations">
-        <h2 id="act-situations">{actText(language, 'situations')}</h2>
-        <ul className="act-situations">
-          {situations.slice(0, 6).map(({ id, title }) => <li key={id}>
-            <a href={href(language, 'act/situations#' + id)}>{title} <Arrow /></a>
-          </li>)}
-        </ul>
-        <a className="act-link" href={href(language, 'act/situations')}>{actText(language, 'allSituations')}</a>
-      </section>
     </div>
     <div className="next-step">
       <a className="wrap next-link" href={href(language, 'defend')}>
-        <span className="next-title">{actText(language, 'defend')}</span>
-        <span className="next-summary">{actText(language, 'defendIntro')}</span>
+        <span className="next-title">{label('defend')}</span>
+        <span className="next-summary">{label('defendIntro')}</span>
       </a>
     </div>
   </>
 }
 
-function Contents({ sections }: { sections: ActSection[] }) {
+function DocumentHead({ title, intro, children }: { title: string; intro: string; children?: React.ReactNode }) {
   const language = useLang()
-  return <details className="act-contents">
-    <summary>{t(language, 'contents')}</summary>
-    <nav aria-label={t(language, 'contents')}>
-      <ul>{sections.map(({ id, title }) => <li key={id}><a href={'#' + id}>{title}</a></li>)}</ul>
-    </nav>
-  </details>
+  return <header className="opening act-document-head">
+    <div className="wrap">
+      <nav className="act-crumbs" aria-label={actText(language, 'breadcrumbs')}>
+        <ol>
+          <li><a href={href(language)}>{actText(language, 'home')}</a></li>
+          <li><a href={href(language, 'act')}>{editorial[language].home.sections.find(section => section.id === 'act')?.title}</a></li>
+          <li aria-current="page">{title}</li>
+        </ol>
+      </nav>
+      <h1>{title}</h1>
+      <p>{intro}</p>
+      {children}
+    </div>
+  </header>
 }
 
-function DocumentSection({ section, document }: { section: ActSection; document: ActDocument }) {
-  const language = useLang()
-  const { id, title, markdown } = section
-  const Tool = document === 'food' ? foodTools[id] : undefined
-  if (section.level === 3 || (document === 'nutrition' && (id === 'constraints' || id === 'nutrients'))) {
-    return <details className="editorial-disclosure act-disclosure">
-      <summary id={id}>{title}</summary>
-      <div className="prose"><Markdown>{markdown}</Markdown></div>
-    </details>
-  }
-  return <section className="act-section" aria-labelledby={id}>
-    <h2 id={id} tabIndex={-1}>{title}</h2>
-    <div className="prose"><Markdown>{markdown}</Markdown></div>
-    {document === 'food' && id === 'swaps' && <div className="filter" data-filter=".act-swaps > div" hidden>
-      <label htmlFor="act-swap">{actText(language, 'replacement')}</label>
-      <input id="act-swap" className="field" type="search" />
-      <p className="filter-status" role="status" data-template={t(language, 'filterCount')} data-empty={t(language, 'filterEmpty')} />
-    </div>}
-    {Tool && <Tool />}
-  </section>
-}
-
-function Breadcrumbs({ trail, title }: { trail: { title: string; path: string }[]; title: string }) {
-  const language = useLang()
-  return <nav className="act-crumbs" aria-label={actText(language, 'breadcrumbs')}>
-    <ol>
-      <li><a href={href(language)}>{actText(language, 'home')}</a></li>
-      <li><a href={href(language, 'act')}>{editorial[language].home.sections.find(section => section.id === 'act')?.title}</a></li>
-      {trail.map(item => <li key={item.path}><a href={href(language, item.path)}>{item.title}</a></li>)}
-      <li aria-current="page">{title}</li>
-    </ol>
-  </nav>
-}
-
-function ActDocumentPage({ document, module }: { document: ActDocument; module?: string }) {
+function ActDocumentPage({ document }: { document: ActDocument }) {
   const language = useLang()
   const doc = actContent[language][document]
-  const step = document === 'start' ? doc.sections.find(section => section.id === module) : undefined
-  const index = step ? doc.sections.indexOf(step) : -1
-  const next = index >= 0 ? doc.sections[index + 1] : undefined
-  const title = step?.title ?? doc.title
-  const category = actCategories.find(id => id === document)
+  const label = (key: Parameters<typeof actText>[1]) => actText(language, key)
+  const resources = publishedResources.filter(resource => resource.categories.includes(document))
+  const highlightIds = document === 'food' || document === 'social' ? categoryHighlights[document] : []
+  const selected = highlightIds.flatMap(id => resources.filter(resource => resource.id === id))
+  const highlights = selected.length ? selected : resources
+  const directoryLink = href(language, 'act/resources') + '?category=' + document
+  const related = doc.sections.find(section => section.id === 'related')
   return <>
-    <header className="opening act-document-head">
-      <div className="wrap">
-        <Breadcrumbs title={title} trail={step ? [{ title: doc.title, path: 'act/start' }] : []} />
-        {step && <p className="act-step">{actText(language, 'step').replace('{n}', String(index + 1)).replace('{total}', String(actModules.length))}</p>}
-        <h1>{title}</h1>
-        {!step && <p>{doc.intro}</p>}
-        {document === 'start' && !step && <a className="button primary" href={href(language, 'act/start/' + actModules[0])}>
-          {actText(language, 'startFirst')} <Arrow />
-        </a>}
-      </div>
-    </header>
+    <DocumentHead title={doc.title} intro={doc.intro}>
+      {resources.length > 0 && <a className="act-link" href="#specialised">{label('specialised')} <ArrowDown size={16} aria-hidden /></a>}
+    </DocumentHead>
     <div className="wrap act-document-body">
-      {step ? <>
-        <div className="prose"><Markdown>{step.markdown}</Markdown></div>
-        <nav className="act-pager" aria-label={actText(language, 'moduleList')}>
-          <a href={href(language, 'act/start')}>{actText(language, 'moduleList')}</a>
-          {next && <a className="button primary" href={href(language, 'act/start/' + next.id)}>{actText(language, 'nextStep')} <Arrow /></a>}
-        </nav>
-      </> : document === 'start' ? <ol className="act-modules">
-        {doc.sections.map(section => <li key={section.id}>
-          <a href={href(language, 'act/start/' + section.id)}>{section.title}</a>
-          <p>{objectiveOf(section.markdown)}</p>
-        </li>)}
-      </ol> : document === 'ingredients' || document === 'brands' || document === 'certifications'
-        ? <ActReferences kind={document} />
-        : <>
-          {doc.sections.length > 4 && <Contents sections={doc.sections} />}
-          {chaptersOf(doc.sections).map(({ section, subsections }) => <div key={section.id}>
-            <DocumentSection section={section} document={document} />
-            {subsections.map(child => <DocumentSection key={child.id} section={child} document={document} />)}
-          </div>)}
-        </>}
-      {category && <CategoryFooter category={category} />}
+      {Object.entries(actDocumentFragments[document] ?? {}).map(([oldId, currentId]) =>
+        <p className="act-moved" key={oldId} id={oldId} data-destination={href(language, 'act/' + document + '#' + currentId)}>
+          <a href={'#' + currentId}>{t(language, 'redirect')}</a>
+        </p>
+      )}
+      {doc.sections.filter(section => section !== related).map(section => <section className="act-section" key={section.id} aria-labelledby={section.id}>
+        <h2 id={section.id} tabIndex={-1}>{section.title}</h2>
+        <div className="prose"><Markdown>{section.markdown}</Markdown></div>
+      </section>)}
+      {document === 'certifications' && <CertificationGuide />}
+      {resources.length > 0 && <section className="act-section act-specialised" aria-labelledby="specialised">
+        <h2 id="specialised" tabIndex={-1}>{label('specialised')}</h2>
+        <ul className="act-resource-grid">
+          {highlights.map(resource => <ActResourceCard key={resource.id} resource={resource} />)}
+        </ul>
+        {highlights.length < resources.length && <a className="act-link" href={directoryLink}>{label('allCategoryResources')} <ArrowRight size={16} aria-hidden /></a>}
+      </section>}
+      {related && <section className="act-section" aria-labelledby="related">
+        <h2 id="related" tabIndex={-1}>{label('related')}</h2>
+        <div className="prose"><Markdown>{related.markdown}</Markdown></div>
+      </section>}
+      <nav className="act-pager" aria-label={label('related')}>
+        <a href={href(language, 'act#guide')}>{label('explore')}</a>
+        <a href={href(language, 'act/resources')}>{label('allResources')} <ArrowRight size={16} aria-hidden /></a>
+      </nav>
     </div>
   </>
 }
 
-function CategoryFooter({ category }: { category: ActCategory }) {
-  const language = useLang()
-  const index = actCategories.indexOf(category)
-  const next = actCategories[index + 1]
-  return <nav className="act-pager" aria-label={actText(language, 'explore')}>
-    <a href={href(language, 'act#guide')}>{actText(language, 'explore')}</a>
-    {next && <a href={href(language, 'act/' + next)}>{local(actLabels[next], language)} <Arrow /></a>}
-  </nav>
-}
-
 export function Act({ path }: { path: string }) {
+  const language = useLang()
   useEffect(() => {
-    let mounted = true
     let dispose: (() => void) | undefined
+    let mounted = true
     void import('../enhanceAct').then(({ enhanceActPage }) => {
       if (mounted) dispose = enhanceActPage()
     })
-    if (path === 'act/food') void import('../enhance').then(mod => { if (mounted) mod.enhance() })
     return () => { mounted = false; dispose?.() }
   }, [path])
-  const [, document, module] = path.split('/')
-  return <div className="act-hub" data-act-page>{document ? <ActDocumentPage document={document as ActDocument} module={module} /> : <Landing />}</div>
+  const document = path.split('/')[1] as ActDocument | 'resources' | undefined
+  return <div className="act-hub" data-act-page>
+    {document === 'resources' ? <>
+      <DocumentHead title={actText(language, 'directory')} intro={actText(language, 'directoryIntro')} />
+      <ActDirectory />
+    </> : document ? <ActDocumentPage document={document} /> : <Landing />}
+  </div>
 }

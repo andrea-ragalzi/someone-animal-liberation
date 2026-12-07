@@ -14,7 +14,7 @@ Antes de reservar, pregunta si habrá paseos a caballo, camello o elefante, bañ
 
 ## sanctuaries | Santuarios de animales
 
-Pregunta de dónde vienen los residentes, si el centro los cría o vende y si pueden apartarse de las visitas. Una visita centrada en el cuidado no depende de paseos, espectáculos ni fotos con ellos. Consulta las [normas GFAS](https://sanctuaryfederation.org/accreditation/standards/) y el [buscador de santuarios](https://sanctuaryfederation.org/find-a-sanctuary/).
+Pregunta de dónde vienen los residentes, si el centro los cría o vende y si pueden apartarse de las visitas. Una visita centrada en el cuidado no depende de paseos, espectáculos ni fotos con ellos.
 
 ## related | Organiza tu próxima salida
 

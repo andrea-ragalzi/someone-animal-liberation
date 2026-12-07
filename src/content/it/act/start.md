@@ -1,12 +1,12 @@
 # Primi passi
 
-Smetti di sostenere gli usi evitabili degli animali dove puoi scegliere. Questi otto passaggi ti aiutano a mettere in pratica la decisione. Parti dall’inizio o apri quello che ti serve.
+Smetti di finanziare gli usi evitabili degli animali dove puoi scegliere. Parti dal prossimo pasto e dalla prossima spesa, poi applica lo stesso principio a ciò che compri o prenoti.
 
 ## first-shop | La prima spesa
 
-**Organizza due pasti che ti piacciono già.** Scrivi cosa serve e fai la spesa dove vai di solito. Prova pasta con lenticchie e pomodoro, oppure pane con hummus e peperoni. Guarda prima in dispensa per comprare solo il necessario.
+Lascia carne, pesce, latticini, uova e miele. Usa cereali, legumi, tofu e verdure. Organizza due pasti che ti piacciono, come pasta con lenticchie o pane con hummus. Controlla prima la dispensa.
 
-[Apri la lista della spesa](/act/food/#shopping)
+[Organizza la spesa](/act/food/#shopping)
 
 ## nutrition-essentials | Le basi dell’alimentazione
 
@@ -49,5 +49,3 @@ Smetti di sostenere gli usi evitabili degli animali dove puoi scegliere. Questi 
 **Trova un modo di aiutare oltre le scelte personali.** Cerca un gruppo locale, un turno di volontariato accessibile o un compito da fare a distanza. Metti a disposizione le capacità e il tempo che hai.
 
 [Esplora Difendere](/defend/)
-
-Per i dubbi pratici, [Challenge 22](https://challenge22.com/about/) offre tutoraggio online gratuito. In Italia, [IoScelgoVeg di LAV](https://www.ioscelgoveg.it/) propone ricette e guide in italiano. In Spagna, l’[Unión Vegetariana Española](https://unionvegetariana.org/) pubblica risorse sull’alimentazione in spagnolo. Per agire insieme ad altre persone, consulta l’[elenco dei gruppi](/directory/).

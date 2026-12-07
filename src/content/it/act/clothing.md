@@ -1,6 +1,6 @@
 # Abbigliamento e scarpe
 
-Prima di sostituire scarpe, vestiti o accessori, controlla il materiale di ogni parte. Riparare e riutilizzare può evitarti un acquisto.
+Pelle, pelo e piume vengono sottratti agli animali per vestirci. Scegli materiali che li lascino fuori dalla filiera.
 
 ## materials | Pelle, lana, seta, pelliccia e piuma
 
@@ -18,4 +18,4 @@ Non serve buttare via tutto. Decidi se usare, riadattare o cedere quello che hai
 
 Per le etichette delle calzature nell’UE, consulta la [direttiva europea sui materiali delle calzature](https://eur-lex.europa.eu/eli/dir/1994/11/oj).
 
-[Controlla i materiali](/act/ingredients/) · [Esplora i marchi di calzature](/act/brands/#clothing)
+[Etichette alimentari](/act/food/#labels) · [Guida alle certificazioni](/act/certifications/)

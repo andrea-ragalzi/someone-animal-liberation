@@ -19,3 +19,7 @@ Ofrece un lugar seguro donde retirarse, movimiento y compañía adecuados al ind
 ## animal-in-need | Un animal en apuros
 
 Mantén la distancia si el animal está herido, asustado o en medio del tráfico. Comunica la ubicación exacta y lo que ves a una protectora, veterinario o centro de recuperación. Sigue sus instrucciones antes de moverlo o darle comida. En España consulta el centro de recuperación de tu comunidad autónoma. En Italia busca el CRAS de la zona a través de la región.
+
+## related | Recursos relacionados
+
+[El capítulo sobre convivencia](/companions/) · [Santuarios y visitas](/act/leisure/#sanctuaries) · [Conflictos con la fauna silvestre](/act/pests/)

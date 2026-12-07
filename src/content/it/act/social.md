@@ -1,6 +1,6 @@
 # Vita sociale e tradizioni
 
-Prepara un piano concreto per pasti, feste e decisioni in casa. Di’ di che cosa hai bisogno in tempo perché gli altri possano organizzarsi.
+Relazioni e tradizioni possono continuare senza farne pagare il costo agli animali. Organizzati con chi condivide pasti e occasioni con te.
 
 ## housemates | Pasti in famiglia, relazioni e coinquilini
 

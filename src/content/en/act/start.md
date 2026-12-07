@@ -1,12 +1,12 @@
 # Getting started
 
-Stop choosing avoidable uses of animals where you have a choice. These eight steps help you put that decision into practice. Start at the beginning or open the step you need.
+Stop choosing avoidable uses of animals where you have a choice. Start with your next meal and shopping trip, then apply the same principle to everything you buy or book.
 
 ## first-shop | Your first grocery shop
 
-**Plan two meals you already like.** Write down what you need for both, then shop where you usually do. Try pasta with lentils and tomatoes or toast with hummus and peppers. Check the cupboard first so you only buy what you need.
+Skip meat, fish, dairy, eggs and honey. Use staples such as grains, beans, lentils, tofu and vegetables. Plan two meals you already like, such as pasta with lentils or toast with hummus. Check what is already in your cupboard.
 
-[Open the shopping checklist](/act/food/#shopping)
+[Plan your grocery shop](/act/food/#shopping)
 
 ## nutrition-essentials | Food and nutrition essentials
 
@@ -49,5 +49,3 @@ Stop choosing avoidable uses of animals where you have a choice. These eight ste
 **Find one way to help beyond your own choices.** Look for a local group, an accessible volunteer shift or a task you can do remotely. Bring the skills and time you actually have.
 
 [Explore Defend](/defend/)
-
-For help with practical questions, [Challenge 22](https://challenge22.com/about/) offers free online mentoring. In Italy, [LAV’s IoScelgoVeg](https://www.ioscelgoveg.it/) has recipes and guidance in Italian. In Spain, the [Unión Vegetariana Española](https://unionvegetariana.org/) offers food resources in Spanish. To act with others, browse the [group directory](/directory/).

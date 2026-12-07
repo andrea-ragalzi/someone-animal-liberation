@@ -1,6 +1,6 @@
 # Hogar y limpieza
 
-Comprueba lo que repones a menudo y los materiales de las compras más grandes. Empieza por lo que realmente necesitas.
+Los derivados animales y las pruebas pueden formar parte de los productos del hogar. Comprueba lo que realmente necesitas reponer.
 
 ## cleaning | Limpieza y colada
 
@@ -16,4 +16,4 @@ Busca velas de cera vegetal o mineral y comprueba los aditivos y las fragancias.
 
 ## related | Referencias para el hogar
 
-[Marcas para el hogar](/act/brands/#home) · [Criterios de certificación](/act/certifications/) · [Consulta un material](/act/ingredients/)
+[Guía de certificaciones](/act/certifications/) · [Cosmética](/act/cosmetics/)

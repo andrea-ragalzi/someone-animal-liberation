@@ -1,3 +1,5 @@
+import { actModules } from './actGuide'
+
 // Every previously published path maps to the closest subject in the guide.
 const byDestination = {
   'understand#perspective': ['understand/individuality', 'understand/relationships'],
@@ -12,13 +14,16 @@ const byDestination = {
   'understand#necessity': ['understand/necessity', 'understand/responsibility', 'dialogues/avoidable-harm', 'experiments/avoidable'],
   '': ['progress'],
   'understand#veganism': ['understand/veganism'],
+  'act/resources#double-check-vegan': ['act/ingredients'],
+  'act/resources#vegan-fashion': ['act/brands'],
+  'act/certifications': ['act/glossary'],
+  'act#guide': ['act/beyond-the-kitchen', 'act/situations', 'act/questions'],
   'act/start': ['act/getting-started', 'checklist'],
   'act/food#meals': ['act/replacements', 'act/affordable-meals', 'resources/cost'],
   'act/nutrition#vitamin-b12': ['act/vitamin-b12'],
   'act/food#eating-out': ['act/shopping'],
   'act/leisure#travel': ['act/travel'],
   'act/social#housemates': ['act/family-and-friends'],
-  'act#guide': ['act/beyond-the-kitchen'],
   'defend#why-activism': ['defend/why-activism'],
   'tools#conversations': ['defend/conversations', 'defend/difficult-conversations', 'defend/arguments', 'simulator', 'simulator/agrees', 'simulator/curious', 'simulator/defensive', 'simulator/indifferent', 'simulator/nutrition-focused', 'simulator/philosophical', 'simulator/traditional-farming', 'simulator/vegetarian'],
   'tools#campaigns': ['defend/campaigns', 'outreach'],
@@ -48,3 +53,5 @@ const byDestination = {
 export const legacyRoutes = new Map(Object.entries(byDestination).flatMap(([destination, paths]) =>
   paths.map(path => [path, destination] as const),
 ))
+
+for (const step of actModules) legacyRoutes.set(`act/start/${step}`, `act/start#${step}`)

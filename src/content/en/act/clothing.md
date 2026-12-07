@@ -1,6 +1,6 @@
 # Clothing & footwear
 
-Check what each part is made of before replacing shoes, clothes or accessories. Repair and reuse can spare you an unnecessary purchase.
+Animals’ skin, hair and feathers are taken for clothing. Choose materials that leave them out of the supply chain.
 
 ## materials | Leather, wool, silk, fur and down
 
@@ -18,4 +18,4 @@ There is no need to throw everything away. Decide whether to use, repurpose or p
 
 For EU footwear labels, see the [EU directive on labelling footwear materials](https://eur-lex.europa.eu/eli/dir/1994/11/oj).
 
-[Look up materials](/act/ingredients/) · [Browse footwear brands](/act/brands/#clothing)
+[Food labels](/act/food/#labels) · [Certification guide](/act/certifications/)

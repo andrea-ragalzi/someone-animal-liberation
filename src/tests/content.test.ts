@@ -1,9 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { brands } from '../data/act/brands'
 import { certifications } from '../data/act/certifications'
-import { ingredients } from '../data/act/ingredients'
+import { resourcesById } from '../data/act/resources'
 import { actContent } from '../data/actContent'
-import { actDocuments, actMoved, actQuickLinks } from '../data/actGuide'
+import { actDocuments, actMoved } from '../data/actGuide'
 import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
 import { directoryListings } from '../data/directory'
@@ -17,11 +16,10 @@ const sectionCounts = { home: 5, understand: 31, act: 0, defend: 15, tools: 18, 
 function hasAnchor(language: (typeof languages)[number], route: string, anchor: string) {
   if (route === 'resources') return sourcesById.has(anchor)
   if (route === 'act') return anchor === 'guide' || Object.hasOwn(actMoved, anchor)
-  if (route === 'act/ingredients') return ingredients.some(item => item.id === anchor)
-  if (route === 'act/certifications') return certifications.some(item => item.id === anchor)
-  if (route === 'act/brands') return brands.some(item => item.id === anchor || item.categories[0] === anchor)
+  if (route === 'act/resources') return resourcesById.has(anchor) || anchor === 'resource-filters'
+  if (route === 'act/certifications') return certifications.some(item => item.id === anchor) || actContent[language].certifications.sections.some(section => section.id === anchor)
   const document = actDocuments.find(id => route === 'act/' + id)
-  if (document) return actContent[language][document].sections.some(section => section.id === anchor)
+  if (document) return anchor === 'specialised' || actContent[language][document].sections.some(section => section.id === anchor)
   const page = editorialPages.find(id => id === route)
   return page !== undefined && editorial[language][page].sections.some(section => section.id === anchor)
 }
@@ -79,7 +77,7 @@ describe('editorial content', () => {
           if (anchor) expect(hasAnchor(language, destination, anchor), link).toBe(true)
         }
       }
-      checkLinks([...Object.values(actMoved), ...actQuickLinks.map(link => link.path)])
+      checkLinks(Object.values(actMoved))
       for (const id of actDocuments) {
         const document = actContent[language][id]
         const baseline = actContent.en[id]
@@ -115,7 +113,7 @@ describe('editorial content', () => {
   })
 
   it('resolves every legacy redirect to a published page or stable section', () => {
-    expect(legacyRoutes.size).toBe(90)
+    expect(legacyRoutes.size).toBe(103)
     for (const [legacy, destination] of legacyRoutes) {
       const [route, anchor] = destination.split('#')
       expect(routes, legacy).not.toContain(legacy)

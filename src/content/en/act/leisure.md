@@ -14,7 +14,7 @@ Before booking, ask whether the activity includes riding horses, camels or eleph
 
 ## sanctuaries | Animal sanctuaries
 
-Ask where the residents came from, whether the organisation breeds or sells them, and whether they can retreat from visitors. A care-first visit never depends on a ride, a performance or a selfie with an animal. Use the [GFAS standards](https://sanctuaryfederation.org/accreditation/standards/) and [sanctuary finder](https://sanctuaryfederation.org/find-a-sanctuary/) to check claims.
+Ask where the residents came from, whether the organisation breeds or sells them, and whether they can retreat from visitors. A care-first visit never depends on a ride, a performance or a selfie with an animal.
 
 ## related | Plan your next outing
 

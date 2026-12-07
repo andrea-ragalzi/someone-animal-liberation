@@ -198,7 +198,7 @@ Allevamenti e negozi rispondono alla domanda per lotti, quindi non possiamo coll
 
 Che cosa dovrebbe cambiare perché tu possa smettere di partecipare? Se altri decidono che cosa mangi, o se salute e costi limitano le tue scelte, parti da ciò che controlli e chiedi aiuto per il resto. Se ti serve una ricetta o un modo per parlarne in famiglia, individua il passo concreto. Se ti mancherebbe un sapore o una tradizione, chiediti come conservare ciò a cui tieni senza usare un animale.
 
-[Inizia dal prossimo pasto](/act/start/first-shop/) · [Trova risposte alle obiezioni](/faq/)
+[Inizia dal prossimo pasto](/act/start/#first-shop) · [Trova risposte alle obiezioni](/faq/)
 
 ## necessity | Se fossi tu la vittima
 

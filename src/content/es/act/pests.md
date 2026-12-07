@@ -14,6 +14,6 @@ Usa mosquiteras y vacía recipientes con agua estancada donde se crían los mosq
 
 Pide un plan de gestión integrada que empiece por el cierre de accesos y la retirada de lo que atrae a los roedores. Evita las trampas adhesivas y los venenos de rutina, que pueden dañar a otros animales. La reubicación puede causar sufrimiento y estar restringida localmente. Ante contaminación o riesgo sanitario, consulta pronto a la autoridad sanitaria o a un servicio cualificado.
 
-## sources | Recursos de prevención
+## related | Recursos relacionados
 
-[CDC: gestión integrada](https://www.cdc.gov/environmental-health-services/php/vector-control-resources/what-is-ipm.html) · [CDC: sellar los accesos](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html)
+[Convivir con animales](/act/animals/#animal-in-need)

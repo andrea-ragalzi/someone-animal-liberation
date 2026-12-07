@@ -1,3 +1,3 @@
 # Vive según tus principios.
 
-Los animales son alguien, no algo. Lleva ese principio a tus decisiones cotidianas.
+Orientación práctica y recursos fiables para vivir sin explotar a los animales.

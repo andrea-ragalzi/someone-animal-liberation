@@ -76,4 +76,4 @@ Conversaciones sobre qué podría justificar el uso de animales.
 
 ## next | Qué puedes hacer ahora
 
-**¿Ya has visto suficiente para decidir?** [Prepara tu primera compra vegana](/act/start/first-shop/). **¿Ya vives de forma vegana?** [Elige cómo defender a los animales](/defend/#contribute).
+**¿Ya has visto suficiente para decidir?** [Prepara tu primera compra vegana](/act/start/#first-shop). **¿Ya vives de forma vegana?** [Elige cómo defender a los animales](/defend/#contribute).

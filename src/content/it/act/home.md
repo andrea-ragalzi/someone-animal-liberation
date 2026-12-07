@@ -1,6 +1,6 @@
 # Casa e pulizie
 
-Controlla quello che sostituisci regolarmente e i materiali degli acquisti più importanti. Parti da quello che ti serve davvero.
+I derivati animali e i test possono entrare nella filiera dei prodotti di casa. Controlla ciò che ti serve davvero sostituire.
 
 ## cleaning | Pulizia e bucato
 
@@ -16,4 +16,4 @@ Cerca candele di cera vegetale o minerale e verifica additivi e profumi. Chiedi 
 
 ## related | Riferimenti per la casa
 
-[Marchi per la casa](/act/brands/#home) · [Criteri di certificazione](/act/certifications/) · [Controlla un materiale](/act/ingredients/)
+[Guida alle certificazioni](/act/certifications/) · [Cosmetici](/act/cosmetics/)

@@ -21,3 +21,7 @@ Offri un posto sicuro dove ritirarsi, movimento e compagnia adatti all’individ
 Mantieni le distanze se l’animale è ferito, spaventato o in mezzo al traffico. Comunica posizione esatta e condizioni a un rifugio, veterinario o centro di recupero. Segui le indicazioni prima di spostarlo o dargli cibo. In Italia cerca il CRAS di competenza attraverso la Regione. In Spagna consulta il centro di recupero della comunità autonoma.
 
 [Esempio di indicazioni locali: Città metropolitana di Venezia](https://www.provincia.venezia.it/uffici-servizi/soccorso-fauna-selvatica-informazioni-utili)
+
+## related | Risorse correlate
+
+[Il capitolo sugli animali con cui viviamo](/companions/) · [Rifugi e visite](/act/leisure/#sanctuaries) · [Conflitti con la fauna selvatica](/act/pests/)

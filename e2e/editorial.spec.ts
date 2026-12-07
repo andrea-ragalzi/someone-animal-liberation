@@ -24,19 +24,17 @@ test('a shared dairy chapter opens at the same section across languages', async 
   await expect(page.getByRole('heading', { name: 'El huevo y la gallina que lo pone' })).toBeFocused()
 })
 
-test('Act meals are readable and optional nutrition detail and graphic evidence can be revealed without scripts', async ({ browser, baseURL }) => {
+test('Act guidance and external resources work without scripts alongside graphic evidence disclosures', async ({ browser, baseURL }) => {
   const page = await browser.newPage({ javaScriptEnabled: false, baseURL })
   try {
     await page.goto('/en/act/#recipes')
     await page.locator('#recipes a').click()
-    await expect(page.getByRole('heading', { name: 'Chickpea wrap' })).toBeVisible()
-    await expect(page.getByLabel('Maximum time')).toBeHidden()
+    await expect(page.getByRole('heading', { name: 'Plant-Based on a Budget', exact: true })).toBeVisible()
+    await page.goto('/en/act/resources/')
+    await expect(page.getByRole('searchbox')).toBeHidden()
+    await expect(page.getByRole('heading', { name: 'HappyCow', exact: true })).toBeVisible()
     await page.goto('/en/act/nutrition/')
-    const detail = page.locator('#nutrients + .prose')
-    await expect(detail).toBeHidden()
-    await page.locator('summary').filter({ hasText: 'Other nutrients and individual needs' }).focus()
-    await page.keyboard.press('Enter')
-    await expect(detail).toBeVisible()
+    await expect(page.locator('#vitamin-b12')).toBeVisible()
 
     await page.goto('/en/understand/#eggs')
     const warning = page.getByText('Graphic photograph of an injured hen', { exact: true })

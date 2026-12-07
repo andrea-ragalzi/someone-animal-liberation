@@ -14,6 +14,6 @@ Use screens and empty standing water in containers where mosquitoes can breed. O
 
 Ask for an integrated pest management plan that starts with exclusion and removing attractants. Avoid glue traps and routine poison, which can harm other animals. Relocation can cause suffering and may be restricted locally. If contamination or public health is a concern, get advice promptly from your health authority or a qualified service.
 
-## sources | Prevention resources
+## related | Related resources
 
-[CDC: integrated pest management](https://www.cdc.gov/environmental-health-services/php/vector-control-resources/what-is-ipm.html) · [CDC: sealing entry points](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html)
+[Living with animals](/act/animals/#animal-in-need)

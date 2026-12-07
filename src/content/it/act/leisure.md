@@ -14,7 +14,7 @@ Prima di prenotare, chiedi se l’attività prevede giri a cavallo, su cammelli 
 
 ## sanctuaries | Rifugi per animali
 
-Chiedi da dove provengono gli animali, se la struttura li fa riprodurre o li vende e se possono ritirarsi quando ci sono visitatori. Una visita che mette al centro le cure non dipende da giri, spettacoli o selfie con loro. Consulta gli [standard GFAS](https://sanctuaryfederation.org/accreditation/standards/) e l’[elenco dei rifugi](https://sanctuaryfederation.org/find-a-sanctuary/).
+Chiedi da dove provengono gli animali, se la struttura li fa riprodurre o li vende e se possono ritirarsi quando ci sono visitatori. Una visita che mette al centro le cure non dipende da giri, spettacoli o selfie con loro.
 
 ## related | Organizza la prossima uscita
 

@@ -1,6 +1,6 @@
 # Home & household
 
-Check the products you replace regularly and the materials used in larger purchases. Start with the items you actually need.
+Animal derivatives and animal testing can enter the supply chain for everyday household products. Check what you actually need to replace.
 
 ## cleaning | Cleaning and laundry
 
@@ -16,4 +16,4 @@ Look for candles made with plant or mineral wax, and check additives and fragran
 
 ## related | Household references
 
-[Household brands](/act/brands/#home) · [Certification criteria](/act/certifications/) · [Look up a material](/act/ingredients/)
+[Certification guide](/act/certifications/) · [Cosmetics](/act/cosmetics/)

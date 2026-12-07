@@ -17,7 +17,8 @@
     "lint": "eslint .",
     "test": "vitest run src/tests",
     "test:e2e": "playwright test",
-    "validate": "vitest run src/tests/content.test.ts"
+    "validate": "vitest run src/tests/content.test.ts",
+    "check:act-links": "tsx scripts/check-act-links.ts"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",

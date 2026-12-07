@@ -8,7 +8,7 @@ Lleva el nombre exacto, dosis, presentación y fabricante. Una cápsula puede ll
 
 ## talk | Qué preguntar en la farmacia
 
-Pregunta: «¿Puedes comprobar los excipientes y si hay un equivalente adecuado para mí?». Deja que el personal sanitario compruebe la seguridad, la disponibilidad y el coste. En España consulta [AEMPS CIMA](https://cima.aemps.es/cima/publico/home.html), en Italia la [base de datos de AIFA](https://medicinali.aifa.gov.it/) y en el Reino Unido el [servicio farmacéutico especializado del NHS](https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/).
+Pregunta: «¿Puedes comprobar los excipientes y si hay un equivalente adecuado para mí?». Deja que el personal sanitario compruebe la seguridad, la disponibilidad y el coste.
 
 ## testing | Pruebas, vacunas y tratamientos urgentes
 

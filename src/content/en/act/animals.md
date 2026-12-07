@@ -21,3 +21,7 @@ Provide safe retreat, movement and company suited to the individual. Let them in
 Keep your distance if an animal is injured, frightened or in traffic. Tell a local rescue, vet or wildlife rehabilitator the exact location and what you can see. Follow their instructions before moving or feeding the animal. In Italy look for the local CRAS through your regional authority. In Spain look for your autonomous community’s wildlife recovery centre.
 
 [Local guidance example: metropolitan Venice](https://www.provincia.venezia.it/uffici-servizi/soccorso-fauna-selvatica-informazioni-utili)
+
+## related | Related resources
+
+[The companion animal chapter](/companions/) · [Sanctuaries and visits](/act/leisure/#sanctuaries) · [Wildlife conflicts](/act/pests/)

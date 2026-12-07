@@ -1,6 +1,6 @@
 # Cosmética e higiene
 
-Al reponer el maquillaje, el champú, el jabón, el dentífrico, el desodorante o las cremas, comprueba por separado los ingredientes y las pruebas en animales.
+Se usa a los animales como fuente de ingredientes y en pruebas. Verifica ambos aspectos al sustituir un producto.
 
 ## cruelty-free | Vegano y cruelty-free
 
@@ -16,4 +16,4 @@ Empieza por el producto que estás a punto de terminar. Busca carmín o cera de 
 
 ## related | Compara declaraciones e ingredientes
 
-[Guía de certificaciones](/act/certifications/) · [Comprobador de ingredientes](/act/ingredients/) · [Marcas de cosmética](/act/brands/#cosmetics)
+[Guía de certificaciones](/act/certifications/) · [Productos para el hogar](/act/home/)

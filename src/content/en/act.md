@@ -1,3 +1,3 @@
 # Live by your principles.
 
-Animals are someone, not something. Put that principle into practice in everyday life.
+Practical guidance and trusted resources for living without exploiting animals.

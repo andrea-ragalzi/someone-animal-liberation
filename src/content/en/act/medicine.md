@@ -8,7 +8,7 @@ Bring the exact medicine name, strength, form and manufacturer. A capsule can us
 
 ## talk | What to ask your pharmacist
 
-Ask, “Can you check this product’s excipients and whether an equivalent is appropriate for me?” Let the clinician or pharmacist verify safety, supply and cost. In Italy consult the [AIFA medicines database](https://medicinali.aifa.gov.it/). In Spain use [AEMPS CIMA](https://cima.aemps.es/cima/publico/home.html). In the UK, see [NHS Specialist Pharmacy Service](https://sps.nhs.uk/articles/avoiding-animal-contents-within-medicines/).
+Ask, “Can you check this product’s excipients and whether an equivalent is appropriate for me?” Let the clinician or pharmacist verify safety, supply and cost.
 
 ## testing | Testing, vaccines and urgent treatment
 

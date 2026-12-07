@@ -1,6 +1,6 @@
-import { brands } from '../data/act/brands'
 import { certifications } from '../data/act/certifications'
-import { ingredients } from '../data/act/ingredients'
+import { publishedResources } from '../data/act/resources'
+import { actText } from '../i18n/act'
 import { actContent } from '../data/actContent'
 import { actCategories, actDocuments, categoryKeywords, categoryTopics } from '../data/actGuide'
 import { editorial, editorialPages } from '../data/chapters'
@@ -40,41 +40,44 @@ export function catalog(language: Language) {
 
 }
 
-function actCatalog(language: Language) {
+export function actGuidanceEntries(language: Language) {
   const docs = actContent[language]
-  const sections = actDocuments.flatMap(id => {
+  return actDocuments.flatMap(id => {
     const doc = docs[id]
     const path = `act/${id}`
     const category = actCategories.find(category => category === id)
     return [
       { path, title: doc.title, category: editorial[language].act.title, description: category ? local(categoryTopics[category], language) : doc.intro,
         keywords: category ? local(categoryKeywords[category], language) : '' },
-      ...doc.sections.map(section => ({
-        path: id === 'start' ? `${path}/${section.id}` : `${path}#${section.id}`,
-        title: section.title, category: doc.title, description: plain(section.markdown.split('\n\n')[0]), body: plain(section.markdown.split('\n\n').slice(1).join('\n\n')),
+      ...doc.sections.filter(section => section.id !== 'related').map(section => ({
+        path: `${path}#${section.id}`, title: section.title, category: doc.title,
+        description: plain(section.markdown.split('\n\n')[0]).slice(0, 240), keywords: '',
       })),
+      ...(id === 'certifications' ? certifications.map(scheme => ({
+        path: `${path}#${scheme.id}`, title: scheme.name, category: doc.title,
+        description: local(scheme.summary, language), keywords: doc.title,
+      })) : []),
     ]
   })
+}
+
+function actCatalog(language: Language) {
   return [
-    ...sections,
-    ...ingredients.map(item => ({
-      path: `act/ingredients#${item.id}`, title: local(item.name, language) + (item.e ? ' · ' + item.e : ''), category: docs.ingredients.title,
-      description: local(item.note, language), keywords: item.aliases.join(', '), exactKeywords: true,
+    ...actGuidanceEntries(language),
+    ...publishedResources.map(resource => ({
+      path: `act/resources#${resource.id}`, title: local(resource.useCase, language) + " · " + resource.name, category: actText(language, "directory"),
+      description: local(resource.description, language),
+      keywords: local(resource.useCase, language) + ' ' + (resource.tags ? local(resource.tags, language) : ''),
     })),
-    ...brands.map(item => ({ path: `act/brands#${item.id}`, title: item.name, category: docs.brands.title,
-      description: local(item.products, language), keywords: local(item.products, language) })),
-    ...certifications.map(item => ({ path: `act/certifications#${item.id}`, title: item.name, category: docs.certifications.title,
-      description: local(item.watch, language), keywords: local(item.owner, language) })),
   ]
 }
 
 export function metadata(language: Language, path: string) {
-  const [, actPage, module] = path.split('/')
-  const actDocument = path.startsWith('act/') ? actDocuments.find(id => id === actPage) : undefined
+  if (path === 'act/resources') return { title: actText(language, 'directory'), description: actText(language, 'directoryIntro'), found: true }
+  const actDocument = actDocuments.find(id => path === `act/${id}`)
   if (actDocument && routes.some(route => route === path)) {
-    const { intro, title, sections } = actContent[language][actDocument]
-    const step = module ? sections.find(section => section.id === module) : undefined
-    return { title: step?.title ?? title, description: plain(step?.markdown.split('\n\n')[0] ?? intro), found: true }
+    const { intro, title } = actContent[language][actDocument]
+    return { title, description: plain(intro), found: true }
   }
   const key = !path ? 'home' : editorialPages.find(page => page === path)
   if (key) {
