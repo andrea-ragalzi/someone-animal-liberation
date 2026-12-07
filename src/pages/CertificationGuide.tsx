@@ -34,7 +34,19 @@ export function CertificationComparison() {
   return <section className="act-section act-certification-summary" aria-labelledby="certification-comparison">
     <h2 id="certification-comparison" tabIndex={-1}>{label('certificationSchemes')}</h2>
     <p>{label('claimSummary')}</p>
-    <div className="act-table-scroll" tabIndex={0} role="region" aria-labelledby="certification-comparison">
+    {/* Phones get one stacked entry per scheme; the table needs width to compare columns. */}
+    <ul className="act-comparison-cards">
+      {certifications.map(scheme => <li key={scheme.id}>
+        <h3><a href={'#' + scheme.id}>{scheme.name}</a></h3>
+        <dl>
+          <div><dt>{label('compareIngredients')}</dt><dd className={scheme.animalIngredients ? 'is-allowed' : undefined}>{label(scheme.animalIngredients ? 'ingredientsAllowed' : 'ingredientsExcluded')}</dd></div>
+          <div><dt>{label('compareTesting')}</dt><dd>{label(scheme.testing)}</dd></div>
+          <div><dt>{label('compareScope')}</dt><dd>{label(scheme.scope)}</dd></div>
+          <div><dt>{label('compareVerification')}</dt><dd>{label(scheme.verification)}</dd></div>
+        </dl>
+      </li>)}
+    </ul>
+    <div className="act-table-wide">
       <table className="act-comparison">
         <thead><tr>
           <th scope="col">{label('compareMark')}</th>
@@ -63,13 +75,17 @@ export function CertificationGuide() {
     <ul className="act-schemes">
       {certifications.map(scheme => {
         const directory = directoryOf(scheme)
-        return <li id={scheme.id} key={scheme.id} tabIndex={-1}>
-          <h3>{scheme.name}</h3>
-          <p>{local(scheme.summary, language)}</p>
-          <div>
-            <a className="act-link" href={scheme.url}>{actText(language, 'official')}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>
-            {directory && <a className="act-link" href={directory}>{actText(language, 'officialDirectory')}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>}
-          </div>
+        const pdf = (url: string) => url.endsWith('.pdf') ? ` (${actText(language, 'pdf')})` : ''
+        return <li key={scheme.id}>
+          {/* Collapsed by default to keep the page scannable; links from the comparison open the entry. */}
+          <details id={scheme.id} tabIndex={-1}>
+            <summary><h3>{scheme.name}</h3></summary>
+            <p>{local(scheme.summary, language)}</p>
+            <div>
+              <a className="act-link" href={scheme.url}>{actText(language, 'official')}{pdf(scheme.url)}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>
+              {directory && <a className="act-link" href={directory}>{actText(language, 'officialDirectory')}<span className="sr-only"> · {scheme.name}</span> <ArrowUpRight size={16} aria-hidden /></a>}
+            </div>
+          </details>
         </li>
       })}
     </ul>

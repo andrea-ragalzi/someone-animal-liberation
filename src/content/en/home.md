@@ -16,9 +16,13 @@ Stop participating in their exploitation.
 
 Find others and challenge the systems that use animals.
 
-## tools | Tools
+## connect | Connect
 
-Practise and improve your advocacy.
+Meet people, find groups and events.
+
+## tools | Tools & Resources
+
+Find guides, resources and answers.
 
 ## watch | Watch & Listen
 

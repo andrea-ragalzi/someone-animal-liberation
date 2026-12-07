@@ -17,9 +17,14 @@ const useLabel = () => {
   return (key: Key) => actText(language, key)
 }
 
-/** Resources available in the reader's language come first; the editorial order is kept otherwise and nothing is hidden. */
+/**
+ * Resources in the reader's language come first, then English (the most widely read second language),
+ * then the rest. The editorial order is kept within each group and nothing is hidden.
+ */
+const languageRank = (resource: ExternalResource, language: Language) =>
+  resource.languages.includes(language) ? 2 : resource.languages.includes('en') ? 1 : 0
 export const byReaderLanguage = (language: Language) => (a: ExternalResource, b: ExternalResource) =>
-  Number(b.languages.includes(language)) - Number(a.languages.includes(language))
+  languageRank(b, language) - languageRank(a, language)
 
 /** Lucide has no tofu icon; a plain block drawn in the same stroke style keeps the six groups consistent. */
 function Block({ size = 22, strokeWidth = 1.6 }: { size?: number; strokeWidth?: number }) {
@@ -69,24 +74,23 @@ function Meals() {
 function Nutrition() {
   const language = useLang()
   const label = useLabel()
-  return <section className="act-visual act-nutrition" aria-labelledby="visual-nutrition">
-    <h2 id="visual-nutrition" className="sr-only">{label('nutritionNowTitle')}</h2>
-    <div className="act-nutrition-now">
-      <h3>{label('nutritionNowTitle')}</h3>
+  return <div className="act-visual act-nutrition">
+    <section className="act-nutrition-now" aria-labelledby="visual-nutrition">
+      <h2 id="visual-nutrition">{label('nutritionNowTitle')}</h2>
       <ul>
         {nutritionNow.map(item => <li key={item.id} className={item.key ? 'is-key' : undefined}>
           <strong>{local(item.title, language)}</strong>
           <span>{local(item.text, language)}</span>
         </li>)}
       </ul>
-    </div>
-    <div className="act-nutrition-later">
-      <h3>{label('nutritionLaterTitle')}</h3>
+    </section>
+    <section className="act-nutrition-later" aria-labelledby="visual-nutrition-later">
+      <h2 id="visual-nutrition-later">{label('nutritionLaterTitle')}</h2>
       <ul>{nutritionLater.map((item, index) => <li key={index}>{local(item, language)}</li>)}</ul>
       <a className="act-link" href={href(language, 'act/nutrition')}>{label('nutritionLaterAction')} <ArrowRight size={16} aria-hidden /></a>
-    </div>
+    </section>
     <p className="act-visual-note">{label('nutritionClinician')}</p>
-  </section>
+  </div>
 }
 
 function Seal({ kind }: { kind: 'vegan' | 'cruelty-free' }) {
@@ -168,7 +172,7 @@ function Scenarios() {
           <h3>{local(scenario.title, language)}</h3>
           <ul>{scenario.tips.map((tip, index) => <li key={index}>{local(tip, language)}</li>)}</ul>
           {resource && <ResourceExternalLink resource={resource} action={local(resource.useCase, language)} />}
-          {scenario.path && <a className="act-link" href={href(language, scenario.path)}>{label('scenarioMore')} <ArrowRight size={16} aria-hidden /></a>}
+          {scenario.path && <a className="act-link" href={href(language, scenario.path)}>{label('scenarioMore')}<span className="sr-only">: {local(scenario.title, language)}</span> <ArrowRight size={16} aria-hidden /></a>}
         </li>
       })}
     </ul>
@@ -208,14 +212,28 @@ function SupportProgramme({ resource }: { resource: ExternalResource }) {
   </li>
 }
 
+const supportModes = ['people', 'email', 'local'] as const
+const modeLabels = { people: 'supportPeople', email: 'supportEmail', local: 'supportLocal' } as const
+
 function SupportComparison() {
   const language = useLang()
   const label = useLabel()
   const programmes = supportProgrammes(language)
+  const languageNames = displayNames(language, 'language')
   return <section className="act-visual act-support" aria-labelledby="visual-support">
     <h2 id="visual-support" tabIndex={-1}>{label('supportCompare')}</h2>
-    {(['people', 'email'] as const).map(mode => <section key={mode} aria-labelledby={'support-' + mode}>
-      <h3 id={'support-' + mode}>{label(mode === 'people' ? 'supportPeople' : 'supportEmail')}</h3>
+    {/* A scannable index first: on phones the full comparison is long. */}
+    <table className="act-support-summary">
+      <caption>{label('supportSummary')}</caption>
+      <thead><tr><th scope="col">{label('compareMark')}</th><th scope="col">{label('supportFormat')}</th><th scope="col">{label('supportLanguages')}</th></tr></thead>
+      <tbody>{supportModes.flatMap(mode => programmes.filter(resource => resource.supportMode === mode)).map(resource => <tr key={resource.id}>
+        <th scope="row"><a href={'#support-' + resource.id}>{resource.name}</a></th>
+        <td>{label(modeLabels[resource.supportMode!])}</td>
+        <td>{resource.languages.map(code => languageNames.of(code)).join(', ')}</td>
+      </tr>)}</tbody>
+    </table>
+    {supportModes.map(mode => <section key={mode} aria-labelledby={'support-' + mode}>
+      <h3 id={'support-' + mode}>{label(modeLabels[mode])}</h3>
       <ul>{programmes.filter(resource => resource.supportMode === mode).map(resource => <SupportProgramme key={resource.id} resource={resource} />)}</ul>
     </section>)}
     <a className="act-link" href={href(language, 'act/resources') + '?type=support#resource-filters'}>{label('filterSupport')} <ArrowRight size={16} aria-hidden /></a>

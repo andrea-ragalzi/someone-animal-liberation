@@ -22,3 +22,6 @@
 /faq/*  /it/faq/:splat  302  Language=it
 /faq/*  /es/faq/:splat  302  Language=es
 /faq/*  /en/faq/:splat  302
+/connect/*  /it/connect/:splat  302  Language=it
+/connect/*  /es/connect/:splat  302  Language=es
+/connect/*  /en/connect/:splat  302

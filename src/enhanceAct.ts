@@ -68,8 +68,9 @@ function enhanceOnboarding(root: HTMLElement, signal: AbortSignal) {
           localStorage.setItem(lastStepKey, id)
           localStorage.setItem(visitedKey, JSON.stringify([...new Set([...readVisited(), id])]))
           status.textContent = status.dataset.label!
-          // Keep the focus target in place after deliberate activation.
+          // Keep the focus target in place after deliberate activation, now showing the saved state.
           button.hidden = document.activeElement !== button
+          button.textContent = button.dataset.saved!
           button.setAttribute('aria-disabled', 'true')
           showVisited()
         } catch { button.hidden = true }
@@ -86,9 +87,19 @@ function enhanceOnboarding(root: HTMLElement, signal: AbortSignal) {
     for (const controls of root.querySelectorAll<HTMLElement>('[data-resume-controls]')) {
       const resume = controls.querySelector<HTMLAnchorElement>('[data-resume]')!
       const steps: Record<string, [string, string]> = JSON.parse(controls.dataset.steps!)
+      const actions = controls.parentElement!
+      const start = actions.querySelector<HTMLAnchorElement>(':scope > a.button')!
       const update = () => {
         const saved = steps[localStorage.getItem(lastStepKey) ?? '']
         controls.hidden = !saved
+        // A returning reader's next action is to continue: it becomes the primary button, before "Start".
+        resume.classList.toggle('button', Boolean(saved))
+        resume.classList.toggle('primary', Boolean(saved))
+        resume.classList.toggle('act-link', !saved)
+        start.classList.toggle('primary', !saved)
+        start.classList.toggle('act-secondary', Boolean(saved))
+        if (saved) actions.prepend(controls)
+        else actions.prepend(start)
         if (!saved) return
         resume.setAttribute('href', saved[0])
         resume.textContent = resume.dataset.template!.replace('{step}', saved[1])
@@ -102,9 +113,9 @@ function enhanceOnboarding(root: HTMLElement, signal: AbortSignal) {
           localStorage.removeItem(lastStepKey)
           localStorage.removeItem(visitedKey)
         } catch { /* The guide remains available. */ }
-        for (const other of root.querySelectorAll<HTMLElement>('[data-resume-controls]')) other.hidden = true
+        update()
         showVisited()
-        controls.parentElement?.querySelector<HTMLElement>('a.button')?.focus()
+        start.focus()
       }, { signal })
     }
   } catch { /* Browsers without storage can still open every step. */ }

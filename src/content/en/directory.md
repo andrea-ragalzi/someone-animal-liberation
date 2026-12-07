@@ -70,6 +70,12 @@ International finder for accredited or verified sanctuaries, including farmed an
 
 [Search for a sanctuary](https://sanctuaryfederation.org/find-a-sanctuary/)
 
+## frente-antiespecista | Frente Antiespecista
+
+An antispeciesist collective organized horizontally and based in Seville, Spain. It runs campaigns, peaceful protests and educational activities. You can also contribute remotely. On its site, you can select your interests and how much time you have to see suggested ways to help.
+
+[Explore ways to take part (Spanish)](https://frente-antiespecista.pages.dev/#participa)
+
 ## igualdad-animal | Igualdad Animal España
 
 Investigations, public education and campaigns on practices in animal farming, including welfare reforms. The Spanish Defensores Animales program offers online actions for new and experienced volunteers. Sign up through the Spanish team.

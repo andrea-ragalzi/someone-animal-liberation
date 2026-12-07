@@ -19,7 +19,7 @@ import { CertificationComparison, CertificationGlance, CertificationGuide } from
 
 const categoryHighlights = {
   food: ['double-check-vegan', 'happycow', 'budget-recipes', 'barnivore', 'vegan-richa', 'afrovegan'],
-  social: ['begin-vegan', 'veganuary-es', 'vegolosi', 'mena-recipes', 'barnivore', 'challenge-22'],
+  social: ['veganmondo', 'begin-vegan', 'veganuary-es', 'vegolosi', 'mena-recipes', 'barnivore', 'challenge-22'],
 }
 
 type Shortcut = { resource: string | Partial<Record<Language, string>> } | { path: string; title: Parameters<typeof actText>[1] | 'certifications' | 'nutrition' }
@@ -74,7 +74,7 @@ function LocationFinder() {
   return <section className="act-location" aria-labelledby="act-location-title">
     <h2 id="act-location-title">{label('locationTitle')}</h2>
     <p>{label('locationText')}</p>
-    <form action={href(language, 'act/resources') + '#resource-results'} className="act-location-form">
+    <form action={href(language, 'act/resources') + '#resource-filters'} className="act-location-form">
       <label>{label('country')}
         <select className="field" name="country">
           <option value="">{label('anyCountry')}</option>
@@ -96,12 +96,23 @@ function Landing() {
   const language = useLang()
   const label = (key: Parameters<typeof actText>[1]) => actText(language, key)
   const { title, intro } = editorial[language].act
+  const mentorLanguage = language === 'es' ? 'es' : 'en'
+  const mentor = resourcesById.get(language === 'es' ? 'challenge-22' : 'vegan-mentor')!
   return <>
     <header className="act-hero opening">
       <div className="wrap act-hero-layout">
         <div>
           <h1>{title}</h1>
           <p>{intro}</p>
+          <section className="act-intent-start" aria-labelledby="intent-start">
+            <h2 id="intent-start">{label('intentStartTitle')}</h2>
+            <p>{label('intentStartText')}</p>
+            <div className="act-onboarding-actions">
+              <a className="button primary" href={href(language, 'act/start')}>{label('intentStartAction')} <ArrowRight size={18} aria-hidden /></a>
+              <a className="act-link" href={href(language, 'act/resources')}>{label('allResources')}</a>
+              <ResumeControls />
+            </div>
+          </section>
           <ResourceSearch landing />
         </div>
         <figure className="act-hero-photo">
@@ -114,29 +125,22 @@ function Landing() {
       {Object.entries(actMoved).map(([id, path]) => <p className="act-moved" id={id} key={id} data-destination={href(language, path)}>
         <a href={href(language, path)}>{t(language, 'redirect')}</a>
       </p>)}
-      <div className="act-intents">
-        <section className="act-intent-start" aria-labelledby="intent-start">
-          <h2 id="intent-start">{label('intentStartTitle')}</h2>
-          <p>{label('intentStartText')}</p>
-          <div className="act-onboarding-actions">
-            <a className="button primary" href={href(language, 'act/start')}>{label('intentStartAction')} <ArrowRight size={18} aria-hidden /></a>
-            <ResumeControls />
-          </div>
-        </section>
-        <section className="act-intent-help" aria-labelledby="intent-help">
-          <MessageCircle size={24} strokeWidth={1.5} aria-hidden />
-          <div>
-            <h2 id="intent-help">{label('intentHelpTitle')}</h2>
-            <p>{label('intentHelpText').replace('{languages}', supportLanguageSummary(language))}</p>
+      <section className="act-intent-help" aria-labelledby="intent-help">
+        <MessageCircle size={24} strokeWidth={1.5} aria-hidden />
+        <div>
+          <h2 id="intent-help">{label('intentHelpTitle')}</h2>
+          <p>{label('intentHelpText').replace('{languages}', supportLanguageSummary(language))}</p>
+          <div className="resource-actions">
+            <a className="act-link" href={mentor.languageLinks?.[language] ?? mentor.url}>
+              {local(mentor.joinLabel!, language)} ({displayNames(language, 'language').of(mentorLanguage)})
+              <ArrowUpRight size={16} aria-hidden />
+            </a>
             <a className="act-link" href={href(language, actStepPath('support')) + '#visual-support'}>{label('intentHelpAction')} <ArrowRight size={16} aria-hidden /></a>
           </div>
-        </section>
-      </div>
-      <section aria-labelledby="quick-reference">
-        <div className="act-section-heading">
-          <h2 id="quick-reference" tabIndex={-1}>{label('quickLinks')}</h2>
-          <a className="act-link" href={href(language, 'act/resources')}>{label('allResources')} <ArrowRight size={16} aria-hidden /></a>
         </div>
+      </section>
+      <section aria-labelledby="quick-reference">
+        <h2 id="quick-reference" tabIndex={-1}>{label('quickLinks')}</h2>
         <p className="act-section-lead">{label('quickIntro')}</p>
         <QuickTools />
       </section>

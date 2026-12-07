@@ -1,6 +1,14 @@
-# Strumenti per l’attivismo
+# Strumenti e risorse
 
-Esercitati nei dialoghi, organizza una campagna e verifica che cosa cambia per gli animali. Parti dal compito che hai davanti.
+Trova risorse pratiche per vivere vegan, strumenti per l’attivismo e le fonti della guida.
+
+## find-resources | Trova una risorsa
+
+[Cerca risorse pratiche vegan](/act/resources/) per la spesa, i pasti, la nutrizione e altro.
+
+[Consulta la guida per iniziare](/act/start/), le [domande frequenti](/faq/) o le [fonti della guida](/resources/).
+
+[Esplora il catalogo degli usi degli animali](/animal-use/), i [documentari e le conversazioni](/watch/) o il [capitolo sugli animali da compagnia](/companions/).
 
 ## conversations | Come condurre una conversazione di sensibilizzazione
 

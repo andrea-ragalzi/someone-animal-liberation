@@ -34,6 +34,8 @@ function LocalizedPage({ AnimalUsePage }: { AnimalUsePage?: ComponentType }) {
     case '': page = <Home />; break
     case 'understand':
     case 'defend':
+    case 'connect':
+    case 'privacy':
     case 'tools':
     case 'faq':
     case 'watch':

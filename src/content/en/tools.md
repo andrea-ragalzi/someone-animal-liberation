@@ -1,6 +1,14 @@
-# Tools for animal advocates
+# Tools & Resources
 
-Practise outreach, plan a campaign and check what changes for animals. Start with the task you’re working on.
+Find practical resources for living vegan, references for outreach and sources behind the guide.
+
+## find-resources | Find a resource
+
+[Search practical vegan resources](/act/resources/) for shopping, meals, nutrition and more.
+
+[Browse the vegan starter guide](/act/start/), [frequently asked questions](/faq/) or [the evidence behind the guide](/resources/).
+
+[Explore the animal-use catalogue](/animal-use/), [documentaries and outreach recordings](/watch/), or the [companion animals chapter](/companions/).
 
 ## conversations | How to have an outreach conversation
 

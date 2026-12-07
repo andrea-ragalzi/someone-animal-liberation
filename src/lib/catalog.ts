@@ -87,6 +87,7 @@ export function metadata(language: Language, path: string) {
   const key = !path ? 'home' : editorialPages.find(page => page === path)
   if (key) {
     const { title, intro, sections } = editorial[language][key]
+    if (key === 'understand') return { title, description: t(language, 'understandDescription'), found: true }
     if (key === 'home') return { title, description: t(language, 'summary'), found: true }
     const first = (intro || sections[0].markdown).split('\n\n')[0]
     const description = plain(first).replace(/(?<=[.!?]) .*/s, '')

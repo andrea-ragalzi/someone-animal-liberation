@@ -1,11 +1,12 @@
 import { ArrowUpRight, Search } from 'lucide-react'
 import { ActResourceCard, displayNames } from '../components/ActResource'
+import { byReaderLanguage } from '../components/ActVisuals'
 import { useLang } from '../components/Context'
 import { actCategories, actLabels } from '../data/actGuide'
 import { countryRegions, publishedResources, regions, resourceTypes } from '../data/act/resources'
 import { href } from '../data/navigation'
 import { searchTerms } from '../data/searchSynonyms'
-import { repository } from '../data/site'
+import { contact } from '../data/site'
 import { actText, regionNames, typeNames } from '../i18n/act'
 import { t } from '../i18n/messages'
 import { actGuidanceEntries } from '../lib/catalog'
@@ -71,7 +72,8 @@ export function ActDirectory() {
     <p className="resource-coverage" data-resource-location data-template={label('queryLocation')} hidden />
     <p role="status" data-resource-status data-count={label('count')} data-empty={label('noResults')} data-partial={label('partMatches')} />
     <ul className="act-resource-grid" aria-labelledby="resource-results" data-resource-list>
-      {publishedResources.map(resource => <ActResourceCard directory key={resource.id} resource={resource} />)}
+      {/* Without a query, resources in the reader's language lead; the others follow, never hidden. */}
+      {[...publishedResources].sort(byReaderLanguage(language)).map(resource => <ActResourceCard directory key={resource.id} resource={resource} />)}
       {guidance.map(entry => <li key={entry.path} className="act-resource act-guidance-result" hidden
         data-act-result="guidance" data-title={entry.title} data-description={entry.description} data-keywords={entry.keywords}
         data-category={entry.path.split('/')[1].split('#')[0]}>
@@ -83,7 +85,7 @@ export function ActDirectory() {
     <button className="button act-secondary" type="button" data-resource-more hidden>{label('showMore')}</button>
     <div className="act-directory-note">
       <p>{label('editorialNote')}</p>
-      <a className="act-link" href={repository + '/issues/new?title=Act%20resource%20feedback'}>{label('feedback')} <ArrowUpRight size={16} aria-hidden /></a>
+      <a className="act-link" href={contact.repository + '/issues/new?title=Act%20resource%20feedback'}>{label('feedback')} <ArrowUpRight size={16} aria-hidden /></a>
     </div>
   </div>
 }

@@ -1,28 +1,21 @@
 # Sobre Someone
 
-Someone es una guía independiente y sin ánimo de lucro sobre veganismo ético y liberación animal. Existe para ayudar a las personas a reconocer a los demás animales como individuos, dejar de participar en su explotación y defenderlos.
+Soy Andrea, activista por los derechos de los animales e ingeniero de software. Creé Someone porque quería una guía que pudiera compartir después de una conversación en la calle, un lugar para seguir pensando en lo que les ocurre a los animales y encontrar un siguiente paso concreto.
 
 ## independent | Un proyecto independiente
 
-Someone no está dirigido ni financiado por ninguna organización, ni vinculado a ninguna. No vende nada, no tiene publicidad, no pide donaciones y no rastrea a quienes lo visitan. La web no hace peticiones a servicios de terceros; los enlaces externos solo se abren si tú decides abrirlos.
+Someone es mi proyecto independiente antiespecista y de liberación animal. Quiero que te ayude a [reconocer la explotación animal](/understand/), [hacerte vegano](/act/), [encontrar tu comunidad](/connect/) y [actuar por los animales](/defend/).
 
-La guía toma como referencia editorial el método de sensibilización de Anonymous for the Voiceless, incluidos sus diagramas para conversar con personas no veganas. Someone no es una publicación oficial de Anonymous for the Voiceless, y nada de lo que aparece aquí habla en nombre de esa organización ni de ninguna otra. [AV-OUTREACH]
+El trabajo de concienciación de Anonymous for the Voiceless es una referencia editorial. Los enlaces a otros proyectos u organizaciones no implican necesariamente afiliación ni respaldo. [AV-OUTREACH]
 
-## position | Postura ética
+## position | ¿Por qué Someone?
 
-Someone adopta una postura abolicionista: los demás animales son individuos cuya vida les pertenece, y usarlos para fines que podríamos cubrir de otra forma es una injusticia, por bien que se les trate. El veganismo se presenta como el rechazo ético de esa explotación, no como una dieta, un plan de salud, una estrategia ambiental ni una identidad.
+Los animales son alguien, no algo. Una gallina que busca un sitio tranquilo para poner un huevo tiene intereses propios. Elegí el nombre porque quiero que la guía empiece por ella y por cada animal cuya vida tratamos como si estuviera a nuestra disposición.
 
-La guía critica prácticas y argumentos, no personas. Se toma en serio las limitaciones médicas, económicas y de acceso reales, y no hace excepciones con ninguna práctica por ser habitual, ni siquiera entre veganos.
+## sources | Fuentes y fotografías
 
-## sources | Cómo se usan las fuentes
+Puedes consultar las [fuentes](/resources/) para comprobar las afirmaciones y encontrar a los autores y las licencias en los [créditos fotográficos](/credits/).
 
-- **Las pruebas se citan.** Las afirmaciones de hecho enlazan con la [lista pública de fuentes](/resources/). Cada fuente se registra con su alcance y sus limitaciones, y la guía intenta mantener visible la incertidumbre en lugar de esconderla.
-- **No se inventa nada.** No hay estadísticas, citas ni testimonios animales inventados. Los experimentos mentales y los diálogos de ejemplo se identifican como tales.
-- **Ética y pruebas se mantienen separadas.** Cuando la guía plantea un argumento ético, lo dice. Cuando la investigación es limitada o discutida, también lo dice.
-- **Las fotografías son reales y tienen licencia.** Cada imagen se acredita con su autor y su licencia en la página de [créditos fotográficos](/credits/). El material explícito nunca se muestra sin aviso y sin que decidas abrirlo.
+## contribute | Contacto y contribuciones
 
-## contribute | Cómo colaborar
-
-Someone es de código abierto. Las correcciones, las mejores fuentes, las revisiones de traducción y los avisos de accesibilidad son bienvenidos en el [repositorio público de GitHub](https://github.com/andrea-ragalzi/someone-animal-liberation). Abre una incidencia para señalar un problema o proponer un cambio, o envía una solicitud de cambios (pull request). Incluye una fuente para cualquier corrección de hecho.
-
-La guía está escrita en inglés, italiano y español. Cada edición busca sonar natural en su idioma en lugar de traducirse palabra por palabra, así que los comentarios de hablantes nativos son especialmente útiles.
+Agradezco los comentarios, las sugerencias de recursos, las correcciones, la ayuda con las traducciones y las propuestas de colaboración. Si señalas un error factual, incluye una fuente.

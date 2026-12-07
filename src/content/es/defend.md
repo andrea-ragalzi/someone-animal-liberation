@@ -2,6 +2,12 @@
 
 Imagina que vives en cautividad en una sociedad que considera normal lo que te ocurre. Algunas personas reconocen la injusticia y se niegan a participar. ¿Qué necesitarías que hicieran después?
 
+## independent-action | Actúa por tu cuenta
+
+Si actúas por tu cuenta, elige un cambio concreto que puedas pedir esta semana. Pide a quien decide el menú del comedor de tu escuela o trabajo que sustituya un plato habitual de origen animal por una comida vegana completa. Explica por qué, haz una petición concreta y acuerda cuándo retomar la conversación.
+
+[Usa la guía para planificar campañas](/tools/#campaigns) o [practica una conversación de concienciación](/tools/#conversations).
+
 ## why-activism | El veganismo es un movimiento por la justicia
 
 Ser vegano cambia tu relación con los demás animales. El activismo ayuda a cambiar la relación de la sociedad con ellos. Una gallina explotada por sus huevos necesita que alguien cuestione las decisiones que la mantienen ahí.
@@ -83,6 +89,8 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 ## organizations | Encuentra organizaciones y comunidades
 
 Busca un grupo cuyos objetivos compartas. Pregunta cómo forma al voluntariado, gestiona los desacuerdos y hace accesibles las tareas. El [directorio](/directory/) incluye opciones presenciales y a distancia, además de buscadores para otras zonas.
+
+¿Estás en Sevilla o buscas una forma de colaborar a distancia? Descubre cómo [participar con el Frente Antiespecista](/directory/#frente-antiespecista).
 
 ## first-action | Da el primer paso
 

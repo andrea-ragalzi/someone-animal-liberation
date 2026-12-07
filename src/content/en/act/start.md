@@ -4,7 +4,7 @@ Start with the choices you make today. Open any step when it helps.
 
 ## today | What should I do today?
 
-- Pick your next meal without meat, fish, dairy, eggs or honey. Try rice, beans and vegetables.
+- Pick your next meal without meat, fish, dairy, eggs or honey. Try rice, beans and vegetables, and [plan a first shop](/act/start/first-shop/).
 - [Check the label](/act/start/labels/) on one thing you buy often.
 - Plan a reliable source of [vitamin B12](/act/start/nutrition-essentials/).
 - Choose animal-free products and skip outings that use animals.
@@ -18,7 +18,7 @@ Think of one choice you make regularly, such as buying lunch or planning a day o
 
 [Understand the ethical principle](/understand/#veganism)
 
-## first-shop | Your first vegan meals
+## first-shop | Your first shop and meals
 
 Start at the shop you already use and check your cupboard first. The basket below is built from familiar, affordable staples. You don’t need specialist products to eat well as a vegan.
 
@@ -26,7 +26,7 @@ Start at the shop you already use and check your cupboard first. The basket belo
 
 ## nutrition-essentials | Nutrition essentials
 
-Vegan nutrition is mostly ordinary eating. One thing needs planning from day one: a reliable source of **vitamin B12**, from a supplement or adequately fortified foods. Everything else can wait until you’re ready to read more.
+Vegan nutrition is mostly ordinary eating. From day one, set up a reliable source of **vitamin B12**, from a supplement or adequately fortified foods. Check the iodine and vitamin D advice for where you live. The rest can wait until you want to read more.
 
 [Read the B12 guidance](/act/nutrition/#vitamin-b12)
 

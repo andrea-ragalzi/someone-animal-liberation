@@ -24,7 +24,7 @@ export interface ExternalResource {
   /** Support programmes: what kind of help, through which channel. Shown in the onboarding comparison. */
   supportFormat?: Localized
   /** Support programmes: contact with people (mentors, groups) or a guided email series. */
-  supportMode?: 'people' | 'email'
+  supportMode?: 'people' | 'email' | 'local'
   /** Support programmes: who can join and what signing up involves. */
   requirements?: Localized
   countryLinks?: Readonly<Record<string, string>>
@@ -46,6 +46,15 @@ const reviewed = (resource: Omit<ExternalResource, 'status' | 'lastVerified'>): 
   ({ ...resource, status: 'verified', lastVerified: '2026-12-07' })
 
 export const externalResources = [
+  reviewed({
+    id: 'veganmondo', name: 'VeganMondo', url: 'https://veganmondo.com/', categories: ['social'],
+    languages: ['en'], countries: ['ES', 'IT', 'DE', 'FR', 'GB', 'US'],
+    resourceType: 'directory', ethicalAlignment: 'vegan', access: 'free',
+    tags: ['local community meetups Malaga Seville Rome Barcelona', 'comunità locale incontri Malaga Siviglia Roma Barcellona', 'comunidad local quedadas Málaga Sevilla Roma Barcelona'],
+    useCase: ['Find vegan communities near you', 'Trova comunità vegan vicino a te', 'Encuentra comunidades veganas cerca de ti'],
+    description: ['Explore vegan communities, activities and fully vegan places in cities including Málaga, Seville, Rome and Barcelona.', 'Scopri comunità, attività e luoghi al 100% vegan in città come Málaga, Siviglia, Roma e Barcellona.', 'Descubre comunidades, actividades y lugares 100 % veganos en ciudades como Málaga, Sevilla, Roma y Barcelona.'],
+    limitations: ['Free and ad-free. Coverage varies by city.', 'Gratuito e senza pubblicità. La copertura varia da città a città.', 'Gratis y sin publicidad. La cobertura varía según la ciudad.'],
+  }),
   reviewed({
     id: 'happycow', name: 'HappyCow', url: 'https://www.happycow.net/', categories: ['food', 'leisure'],
     languages: ['en'], worldwide: true, resourceType: 'directory', ethicalAlignment: 'plant-based', access: 'freemium',
@@ -117,7 +126,7 @@ export const externalResources = [
     worldwide: true, resourceType: 'support', ethicalAlignment: 'vegan', access: 'free',
     tags: ['vegan mentoring mentor group dietitian help', 'mentor tutoraggio gruppo dietista aiuto', 'mentoría mentor grupo dietista ayuda'],
     useCase: ['Ask mentors and dietitians in a group', 'Fai domande a mentor e dietisti in gruppo', 'Pregunta a mentores y dietistas en grupo'],
-    joinLabel: ['Join Challenge 22', 'Iscriviti a Challenge 22', 'Inscríbete en Desafío 22'],
+    joinLabel: ['Join Challenge 22', 'Iscriviti a Challenge 22', 'Inscríbete en Challenge 22 (Desafío 22)'],
     description: ['Free group support with experienced vegan mentors and registered dietitians. Sign up with your name and email.', 'Supporto gratuito in gruppo con mentor vegan e dietisti qualificati. Iscriviti con nome ed email.', 'Apoyo gratuito en grupo con mentores veganos y dietistas registrados. Inscríbete con tu nombre y correo.'],
     supportMode: 'people', supportFormat: ['Facebook group or WhatsApp group with mentors and registered dietitians. You can ask for a personal mentor.', 'Gruppo Facebook o WhatsApp con mentor e dietisti qualificati. Puoi chiedere un mentor personale.', 'Grupo de Facebook o de WhatsApp con mentores y dietistas registrados. Puedes pedir un mentor personal.'],
     requirements: ['16 or older. Name and email.', 'Almeno 16 anni. Nome ed email.', '16 años o más. Nombre y correo.'],
@@ -155,7 +164,7 @@ export const externalResources = [
     useCase: ['Meet other vegans in Australia', 'Incontra altre persone vegan in Australia', 'Conoce a otras personas veganas en Australia'],
     joinLabel: ['Find a group in Australia', 'Trova un gruppo in Australia', 'Encuentra un grupo en Australia'],
     description: ['Browse Australian vegan groups by state and contact a group directly about events or meeting up.', 'Cerca gruppi vegan per stato e chiedi direttamente di eventi o incontri.', 'Busca grupos veganos por estado y contacta directamente para preguntar por encuentros o actividades.'],
-    supportMode: 'people', supportFormat: ['Local groups you contact directly for events and meet-ups.', 'Gruppi locali da contattare direttamente per eventi e incontri.', 'Grupos locales a los que escribes directamente para actividades y encuentros.'],
+    supportMode: 'local', supportFormat: ['Local groups you contact directly for events and meet-ups.', 'Gruppi locali da contattare direttamente per eventi e incontri.', 'Grupos locales a los que escribes directamente para actividades y encuentros.'],
     requirements: ['None. Contact the group.', 'Nessuno. Contatta il gruppo.', 'Ninguno. Escribe al grupo.'],
     limitations: ['Free directory. Check contacts and event fees with the group. This is a community lookup, without a mentoring or clinical service.', 'Elenco gratuito. Verifica contatti e costi degli eventi con il gruppo. Serve a trovare comunità e non offre tutoraggio o consulenza sanitaria.', 'Directorio gratuito. Confirma los contactos y el coste de actividades con el grupo. Sirve para encontrar comunidades, sin mentoría ni atención sanitaria.'],
   }),

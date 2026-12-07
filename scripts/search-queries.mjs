@@ -1,3 +1,5 @@
+// Search QA helper: runs realistic Act queries in a real browser, in every edition, and prints the top results.
+// Usage: node scripts/search-queries.mjs [base-url]   (requires a running preview server, default http://127.0.0.1:4173)
 import { chromium } from 'playwright-core'
 const base = process.argv[2] || 'http://127.0.0.1:4173'
 const queries = {

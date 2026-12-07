@@ -16,7 +16,7 @@ export const basket: { id: 'legumes' | 'grains' | 'vegetables' | 'fruit' | 'nuts
   { id: 'nuts', name: ['Nuts and seeds', 'Frutta secca e semi', 'Frutos secos y semillas'],
     examples: ['Peanut butter, sunflower seeds, walnuts', 'Burro di arachidi, semi di girasole, noci', 'Crema de cacahuate o maní, semillas de girasol, nueces'] },
   { id: 'soya', name: ['Tofu and soya', 'Tofu e soia', 'Tofu y soja'],
-    examples: ['Tofu, dried soya mince, a fortified soya drink', 'Tofu, granulare di soia, bevanda di soia arricchita', 'Tofu, soja texturizada, bebida de soja enriquecida'] },
+    examples: ['Tofu, dried soya mince, a fortified soya drink', 'Tofu, granulare di soia, bevanda di soia fortificata', 'Tofu, soja texturizada, bebida de soja enriquecida'] },
 ]
 
 export const meals: { id: 'breakfast' | 'lunch' | 'dinner'; name: Localized; parts: Localized[] }[] = [
@@ -30,15 +30,17 @@ export const meals: { id: 'breakfast' | 'lunch' | 'dinner'; name: Localized; par
 
 export const nutritionNow: { id: string; title: Localized; text: Localized; key?: true }[] = [
   { id: 'b12', key: true, title: ['A reliable source of vitamin B12', 'Una fonte affidabile di vitamina B12', 'Una fuente fiable de vitamina B12'],
-    text: ['Take a B12 supplement or eat adequately fortified foods regularly. This is the one nutrient to plan from the start.', 'Assumi un integratore di B12 o alimenti adeguatamente arricchiti con regolarità. È l’unico nutriente da organizzare fin dall’inizio.', 'Toma un suplemento de B12 o alimentos adecuadamente enriquecidos con regularidad. Es el único nutriente que conviene planificar desde el principio.'] },
+    text: ['Take a B12 supplement or eat adequately fortified foods regularly. This is the one you can’t skip.', 'Assumi con regolarità un integratore di B12 o alimenti adeguatamente fortificati. È quella a cui non puoi rinunciare.', 'Toma con regularidad un suplemento de B12 o alimentos adecuadamente enriquecidos. Es la que no puedes saltarte.'] },
+  { id: 'local', title: ['Iodine and vitamin D', 'Iodio e vitamina D', 'Yodo y vitamina D'],
+    text: ['Check the advice where you live. Many people need a source of iodine, such as iodised salt or a supplement, and vitamin D in darker months.', 'Verifica le indicazioni del tuo paese. Molte persone hanno bisogno di una fonte di iodio, come il sale iodato o un integratore, e di vitamina D nei mesi più bui.', 'Consulta las recomendaciones de tu país. Muchas personas necesitan una fuente de yodo, como la sal yodada o un suplemento, y vitamina D en los meses con menos luz.'] },
   { id: 'enough', title: ['Enough food, with variety', 'Mangiare a sufficienza, variando', 'Comer lo suficiente, con variedad'],
     text: ['Eat until you are satisfied. Combine beans or tofu, grains, vegetables, fruit, nuts and seeds across the day.', 'Mangia fino a sazietà. Durante la giornata combina legumi o tofu, cereali, verdura, frutta, frutta secca e semi.', 'Come hasta saciarte. A lo largo del día combina legumbres o tofu, cereales, verduras, fruta, frutos secos y semillas.'] },
 ]
 
 export const nutritionLater: Localized[] = [
-  ['Iodine and vitamin D', 'Iodio e vitamina D', 'Yodo y vitamina D'],
   ['Calcium and omega-3 fats', 'Calcio e grassi omega-3', 'Calcio y grasas omega-3'],
-  ['Iron and protein for sport', 'Ferro e proteine per lo sport', 'Hierro y proteínas para el deporte'],
+  ['Iron and protein', 'Ferro e proteine', 'Hierro y proteínas'],
+  ['Sport', 'Sport', 'Deporte'],
   ['Pregnancy, children and older age', 'Gravidanza, infanzia e terza età', 'Embarazo, infancia y edad avanzada'],
 ]
 
@@ -149,7 +151,7 @@ export const scenarios: { id: 'restaurant' | 'budget' | 'travel' | 'home' | 'cel
     ] },
   { id: 'home', title: ['Living with non-vegans', 'Vivere con chi non è vegan', 'Convivir con personas no veganas'], path: 'act/social#housemates',
     tips: [
-      ['Agree on shared staples and your own shelf if it helps.', 'Accordatevi sugli alimenti comuni e, se serve, su uno scaffale tuo.', 'Acordad los básicos comunes y, si ayuda, una balda propia.'],
+      ['Agree on shared staples and your own shelf if it helps.', 'Accordati su quali alimenti condividere e, se serve, tieni uno scaffale tuo.', 'Acuerda qué básicos se comparten y, si ayuda, ten un estante propio.'],
       ['Cook dishes everyone already likes: pasta, curries, chilli, soups.', 'Cucina piatti che piacciono già a tutti: pasta, curry, chili, zuppe.', 'Cocina platos que ya gustan a todos: pasta, curry, chili, sopas.'],
       ['Explain your reasons when someone asks, not at every meal.', 'Spiega le tue ragioni quando te lo chiedono, non a ogni pasto.', 'Explica tus motivos cuando te pregunten, no en cada comida.'],
     ] },

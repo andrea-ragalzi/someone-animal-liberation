@@ -16,3 +16,10 @@
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Permit the local JavaScript and the inline bootstrap in index.html.
+    # This also prevents Netlify's injected badge from covering the mobile navigation.
+    Content-Security-Policy = "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='"

@@ -1,0 +1,17 @@
+# Privacy
+
+Andrea Ragalzi runs Someone as an independent project. The site has no accounts, contact forms, advertising, tracking scripts or cookies set by Someone.
+
+## browser | What stays in your browser
+
+If you ask the vegan guide to remember your progress, it stores the last step and the steps you’ve read in this browser. You can clear them using the guide’s forget control or by clearing this site’s data in your browser. The guide does not send saved progress to a server. Search and filters run in your browser. Filter settings in a page URL can be included if you share that URL.
+
+## hosting | Hosting and external services
+
+Netlify delivers the site and may process request information such as your IP address and requested URL to serve and secure it. See [Netlify’s privacy information](https://www.netlify.com/privacy/) and [data processing terms](https://www.netlify.com/pdf/netlify-dpa.pdf). External services have their own privacy policies. Public GitHub issues and pull requests can be read by anyone.
+
+These requests are processed to deliver and secure the site, in my legitimate interest in keeping it available. Netlify’s data processing terms describe safeguards for international transfers, including standard contractual clauses where applicable.
+
+## contact | Correspondence and your rights
+
+If you contact me, I use the information you provide to respond and handle your request. I use correspondence in my legitimate interest in handling enquiries and keep it for as long as needed to reply and follow up. For privacy enquiries, use the [contact details](/about/#contribute). Where applicable, you may request access, correction, erasure or restriction of processing, object to processing or complain to your data protection authority. In Italy this is the [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/).

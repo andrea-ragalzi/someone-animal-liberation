@@ -1,4 +1,5 @@
-import { ArrowLeft, ArrowRight, MessageCircle } from 'lucide-react'
+import { ArrowLeft, ArrowRight, MessageCircle, Wrench } from 'lucide-react'
+import { PageShare } from '../components/PageShare'
 import { ActHeading } from '../components/ActHeading'
 import { ResourceCoverage, ResourceExternalLink } from '../components/ActResource'
 import { StepVisual, byReaderLanguage } from '../components/ActVisuals'
@@ -22,8 +23,8 @@ function StepList({ step }: { step?: ActModule }) {
       <a href={href(language, actStepPath(id))} id={step ? undefined : id}
         data-step-link={id} aria-current={id === step ? 'step' : undefined}>
         {sections.find(section => section.id === id)!.title}
-        {/* Revealed by enhance for steps already opened, once the reader asks the guide to remember. */}
-        <span className="act-step-visited" data-step-visited hidden><span className="sr-only"> ({label('guideVisited')})</span></span>
+        {/* Revealed by enhance for steps already opened, once the reader asks the guide to remember; shown as a ✓ marker. */}
+        <span className="sr-only" data-step-visited hidden> ({label('guideVisited')})</span>
       </a>
     </li>)}
   </ol>
@@ -46,7 +47,7 @@ function GuideOverview() {
   const { sections, title, intro } = actContent[language].start
   const today = sections.find(section => section.id === 'today')!
   return <>
-    <ActHeading title={title} intro={intro} />
+    <ActHeading title={title} intro={intro}><PageShare path="act/start" /></ActHeading>
     <div className="wrap act-onboarding-layout">
       <section aria-labelledby="today" className="act-today">
         <h2 id="today" tabIndex={-1}>{today.title}</h2>
@@ -127,9 +128,10 @@ export function ActOnboarding({ step }: { step?: ActModule }) {
           </a>}
         </nav>
         <div className="act-step-footer">
-          <button type="button" className="act-link" data-save-step hidden>{label('guideRemember')}</button>
+          <button type="button" className="act-link" data-save-step data-saved={label('guideSavedButton')} hidden>{label('guideRemember')}</button>
           <p className="resource-coverage" role="status" data-step-save-status data-label={label('guideRemembered')} />
           {step !== 'support' && <a className="act-help-link" href={href(language, actStepPath('support'))}><MessageCircle size={18} aria-hidden /> {label('guideHelp')}</a>}
+          <a className="act-help-link" href={href(language, 'act') + '#quick-reference'}><Wrench size={18} aria-hidden /> {label('guideTools')}</a>
         </div>
       </div>
     </div>

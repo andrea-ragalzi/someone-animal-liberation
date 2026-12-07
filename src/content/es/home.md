@@ -16,9 +16,13 @@ Deja de participar en su explotación.
 
 Únete a otras personas y cuestiona los sistemas que utilizan a los animales.
 
-## tools | Herramientas
+## connect | Comunidad
 
-Practica y mejora tu activismo.
+Conoce gente y encuentra grupos y eventos.
+
+## tools | Herramientas y recursos
+
+Encuentra guías, recursos y respuestas.
 
 ## watch | Mira y escucha
 

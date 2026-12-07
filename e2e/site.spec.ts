@@ -17,7 +17,7 @@ test('readers can follow the guide from the opening through the practical list',
   await page.locator('#decision + .prose').getByRole('link', { name: 'Agire — Vivi vegan' }).click()
   await expect(page).toHaveURL(/\/it\/act\/$/)
   await page.getByRole('link', { name: 'Inizia la guida', exact: true }).click()
-  await page.getByRole('link', { name: 'I tuoi primi pasti vegan', exact: true }).click()
+  await page.getByRole('link', { name: 'La prima spesa e i primi pasti', exact: true }).click()
   await page.getByRole('link', { name: 'Organizza la spesa', exact: true }).click()
   await expect(page.locator('#shopping')).toBeInViewport()
   await page.getByRole('navigation', { name: 'Percorso di navigazione' }).getByRole('link', { name: 'Agire' }).click()
@@ -26,8 +26,7 @@ test('readers can follow the guide from the opening through the practical list',
   await expect(page.locator('#solidarity')).toBeVisible()
   await page.locator('#activist-tools + .prose').getByRole('link').click()
   await expect(page.getByText('Dialogo d’esempio.', { exact: true })).toBeVisible()
-  const mainNavigation = page.getByRole('navigation', { name: 'Navigazione principale' })
-  await mainNavigation.getByRole('link', { name: 'Domande frequenti' }).click()
+  await page.getByRole('link', { name: 'domande frequenti', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Compro solo da allevamenti locali.' })).toBeVisible()
   await expect(page.getByRole('textbox')).toHaveCount(0)
   await page.getByRole('link', { name: 'Considera il caso della gallina del contadino', exact: true }).click()
@@ -79,7 +78,7 @@ test('keyboard users can skip the header and follow a citation to its full refer
 
 for (const language of ['en', 'it', 'es']) {
   test(`primary screens fit the viewport and pass automated accessibility checks in ${language}`, async ({ page }) => {
-    for (const route of ['', 'understand/', 'act/', 'defend/', 'tools/', 'directory/', 'faq/', 'watch/', 'companions/', 'about/', 'resources/', 'credits/', 'search/']) {
+    for (const route of ['', 'understand/', 'act/', 'defend/', 'connect/', 'tools/', 'directory/', 'faq/', 'watch/', 'companions/', 'about/', 'privacy/', 'act/start/', 'resources/', 'credits/', 'search/']) {
       const url = `/${language}/${route}`
       await page.goto(url)
       await expect(page.locator('html')).toHaveAttribute('lang', language)

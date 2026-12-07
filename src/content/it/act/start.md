@@ -4,13 +4,13 @@ Parti dalle scelte di oggi. Consulta il passo che ti serve.
 
 ## today | Che cosa posso fare oggi?
 
-- Scegli un pasto senza carne, pesce, latticini, uova o miele. Prova riso, fagioli e verdure.
+- Scegli un pasto senza carne, pesce, latticini, uova o miele. Prova riso, fagioli e verdure, e [organizza la prima spesa](/act/start/first-shop/).
 - [Controlla l’etichetta](/act/start/labels/) di un prodotto che compri spesso.
 - Organizza una fonte affidabile di [vitamina B12](/act/start/nutrition-essentials/).
 - Scegli prodotti senza derivati animali e uscite che non usano animali.
 - Se sei in difficoltà, [trova qualcuno che ti aiuti](/act/start/support/).
 
-## what-changes | Capire che cosa cambia
+## what-changes | Capisci che cosa cambia
 
 Vivere vegan significa rifiutare l’uso degli altri animali quando possiamo scegliere. Vale per ciò che mangiamo, indossiamo, usiamo in casa e sulla pelle, per le attività che paghiamo e per come trattiamo gli animali intorno a noi.
 
@@ -18,7 +18,7 @@ Pensa a una scelta abituale, come comprare il pranzo o organizzare un’uscita. 
 
 [Capisci il principio etico](/understand/#veganism)
 
-## first-shop | I tuoi primi pasti vegan
+## first-shop | La prima spesa e i primi pasti
 
 Comincia dal negozio dove fai già la spesa e controlla prima la dispensa. Il carrello qui sotto è fatto di alimenti comuni ed economici. Per mangiare bene da vegan non servono prodotti specialistici.
 
@@ -26,7 +26,7 @@ Comincia dal negozio dove fai già la spesa e controlla prima la dispensa. Il ca
 
 ## nutrition-essentials | Le basi dell’alimentazione
 
-Mangiare vegan è soprattutto mangiare normalmente. Una cosa va organizzata dal primo giorno: una fonte affidabile di **vitamina B12**, con un integratore o alimenti adeguatamente arricchiti. Il resto può aspettare finché non vorrai approfondire.
+Mangiare vegan è soprattutto mangiare normalmente. Dal primo giorno assicurati una fonte affidabile di **vitamina B12**, con un integratore o alimenti adeguatamente fortificati. Verifica le indicazioni su iodio e vitamina D del tuo paese. Il resto può aspettare finché non vorrai approfondire.
 
 [Consulta le indicazioni sulla B12](/act/nutrition/#vitamin-b12)
 
@@ -44,7 +44,7 @@ Lo stesso principio vale oltre la cucina: quando puoi scegliere, evita nuovi acq
 
 [Abbigliamento e scarpe](/act/clothing/) · [Cosmetici](/act/cosmetics/) · [Prodotti per la casa](/act/home/) · [Tempo libero e viaggi](/act/leisure/) · [Vivere con gli animali](/act/animals/)
 
-## non-vegan-world | Vivere vegan ogni giorno
+## non-vegan-world | Vivi vegan ogni giorno
 
 Quasi ogni situazione richiede solo un po’ di organizzazione e una richiesta chiara e cordiale. Se qualcuno insiste, spesso basta una frase semplice: «Possiamo scegliere un posto dove posso fare un pasto completo?» Puoi decidere tu quando parlarne più a lungo.
 

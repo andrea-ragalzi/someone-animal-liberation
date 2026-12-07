@@ -2,7 +2,7 @@
 
 **Their lives belong to them.**
 
-Someone is an independent educational guide to ethical veganism, antispeciesism and animal liberation. It starts from the individual animal whose life is at stake and follows three stages: **Understand** exploitation, **Act** by going vegan, and **Defend** other animals. The homepage links directly to the case for going vegan, the case for activism, and outreach and campaign tools. All routes are available in English, Italian and Spanish.
+Someone is an independent educational guide to ethical veganism, antispeciesism and animal liberation. It starts from the individual animal whose life is at stake. **Understand** explains exploitation, **Act** helps readers become and live vegan, **Defend** offers ways to take action, **Connect** helps readers find people and events, and **Tools & Resources** links to practical and advocacy references. All routes are available in English, Italian and Spanish.
 
 - Website: <https://someone-animal-liberation.netlify.app>
 - Repository: <https://github.com/andrea-ragalzi/someone-animal-liberation>
@@ -43,7 +43,7 @@ Build output contains localized HTML per route, a custom 404 document, and local
 - `src/content/{en,it,es}/` holds the top-level editorial pages. Act’s guide and onboarding documents are in the `act/` subdirectory of each edition. Start each file with `# Page title`, then use `## stable-id | Section title` for chapters and `### stable-id | Subsection title` for linked subsections. Ordinary Markdown subheadings use no ID. Use the same ordered IDs across languages so shared headings survive language changes. Use Markdown for introductions, including contextual links and citations. Media entries use the same subsection format, and their order may vary by edition while section IDs stay shared.
 - Add source records to `content/editorial/source-registry.json` before using their bracketed keys in Markdown. The renderer turns those keys into numbered links to the bibliography. For internal links, use a language-neutral path such as `/act/food/#meals` or a local fragment such as `#meals`.
 - `src/data/legacy.ts` maps old addresses to their current destinations. `scripts/static.ts` writes localized HTML and redirect files after Vite emits browser bundles. Redirects also work on static hosting without JavaScript.
-- `src/data/site.ts` holds `editorialUpdated`, the date of the last meaningful editorial review, shown in the footer and on About. Update it when published content changes.
+- `src/data/site.ts` holds the public contact configuration and `editorialUpdated`, the date of the last meaningful editorial review, shown in the footer and on About. Update it when published content changes.
 - Run `npm run validate` after editorial changes. It checks localized structure, source keys, link destinations and legacy redirects. Run the full build and browser suite before publishing.
 
 For the Act route and data model, see the [Act research and maintenance notes](docs/act-research.md). Before further editorial expansion, run the [five-minute usability test](docs/USABILITY-TEST.md). See the [contributor checklist](content/editorial/content-review-checklist.md), [editorial and asset provenance](docs/EDITORIAL.md) and the [design notes](DESIGN.md).

@@ -70,6 +70,12 @@ Elenco internazionale di rifugi accreditati o verificati, compresi quelli per an
 
 [Cerca un rifugio](https://sanctuaryfederation.org/find-a-sanctuary/)
 
+## frente-antiespecista | Frente Antiespecista
+
+Collettivo antispecista orizzontale con sede a Siviglia, in Spagna. Organizza campagne, proteste pacifiche e attività di formazione. Puoi contribuire anche a distanza. Sul sito puoi indicare i tuoi interessi e il tempo che hai a disposizione per ricevere suggerimenti su come dare una mano.
+
+[Scopri come partecipare (in spagnolo)](https://frente-antiespecista.pages.dev/#participa)
+
 ## igualdad-animal | Igualdad Animal España
 
 Inchieste, sensibilizzazione e campagne sulle pratiche degli allevamenti, comprese riforme per il benessere animale. Il programma spagnolo Defensores Animales propone azioni online a persone con o senza esperienza. Iscriviti tramite il gruppo spagnolo.

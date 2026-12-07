@@ -5,7 +5,7 @@ import { normalizeSearch } from './lib/core'
 const $ = <T extends Element = HTMLElement>(selector: string, root: ParentNode = document) => root.querySelector<T>(selector)
 const $$ = <T extends Element = HTMLElement>(selector: string, root: ParentNode = document) => Array.from(root.querySelectorAll<T>(selector))
 
-function announce(message: string) {
+export function announce(message: string) {
   const region = $('#announcer')
   if (!region) return
   region.textContent = ''

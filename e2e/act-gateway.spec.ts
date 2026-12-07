@@ -2,11 +2,14 @@ import { expect, test } from '@playwright/test'
 
 test('Spanish readers can discover resources for Argentina independently of destination language', async ({ page }) => {
   await page.goto('/es/act/')
-  const finder = page.getByRole('region', { name: /Recursos donde vives/ })
+  const finder = page.getByRole('region', { name: /Recursos de tu país/ })
   await finder.getByRole('combobox', { name: 'País', exact: true }).selectOption('AR')
   await finder.getByRole('button', { name: /Muestra los recursos/ }).click()
   await expect(page).toHaveURL(/\/es\/act\/resources\/\?country=AR/)
   await expect(page.locator('#happycow')).toBeVisible()
+  // Spanish-language resources lead for a Spanish reader; worldwide tools in other languages follow.
+  await expect(page.locator('#veganuary-es')).toBeVisible()
+  await page.getByRole('button', { name: 'Muestra más recursos' }).click()
   await expect(page.locator('#barnivore')).toBeVisible()
   await expect(page.locator('#happycow').getByRole('link', { name: /Sitio externo/ })).toHaveAttribute('href', 'https://www.happycow.net/south_america/argentina/')
   await expect(page.locator('#veganuary-es')).toBeVisible()

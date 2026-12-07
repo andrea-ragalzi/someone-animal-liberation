@@ -2,6 +2,12 @@
 
 Immagina di essere rinchiuso in una società che considera normale ciò che ti accade. Alcune persone riconoscono l’ingiustizia e si rifiutano di partecipare. Che cosa avresti bisogno che facessero dopo?
 
+## independent-action | Agisci in autonomia
+
+Se agisci in autonomia, scegli un cambiamento concreto da chiedere questa settimana. Chiedi a chi decide il menù della mensa al lavoro o a scuola di sostituire un piatto abituale a base animale con un pasto vegan completo. Spiega perché, formula una richiesta precisa e concorda quando riparlarne.
+
+[Usa la guida per pianificare una campagna](/tools/#campaigns) o [esercitati in una conversazione di sensibilizzazione](/tools/#conversations).
+
 ## why-activism | Il veganismo è un movimento per la giustizia
 
 Essere vegan cambia il tuo rapporto con gli altri animali. L’attivismo aiuta a cambiare il rapporto della società con loro. Una gallina ancora sfruttata per le uova ha bisogno che qualcuno contesti le decisioni che la tengono lì.
@@ -83,6 +89,8 @@ Due ore al mese possono bastare per un compito ben definito. Se preferisci stare
 ## organizations | Trova gruppi e comunità
 
 Cerca un gruppo con cui condividi gli obiettivi. Chiedi come forma chi inizia, gestisce i disaccordi e rende accessibili le attività. La [directory](/directory/) raccoglie opportunità in presenza, a distanza e motori di ricerca per altre zone.
+
+Sei a Siviglia o cerchi un modo per contribuire a distanza? Scopri come [partecipare alle attività del Frente Antiespecista](/directory/#frente-antiespecista).
 
 ## first-action | Fai il primo passo
 

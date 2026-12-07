@@ -110,7 +110,9 @@ export function enhanceActDirectory(root: HTMLElement, listeners: AbortControlle
       else list.insertBefore(element, cursor)
     }
     if (active instanceof HTMLElement && document.activeElement !== active && list.contains(active) && !active.closest('[hidden]')) active.focus({ preventScroll: true })
-    const count = status.dataset.count!.replace('{n}', String(results.length))
+    // Name the active filters next to the count, so a filtered list never looks like the whole catalogue.
+    const applied = fields.filter(field => field.value).map(field => field.selectedOptions[0].text)
+    const count = [status.dataset.count!.replace('{n}', String(results.length)), ...applied].join(' · ')
     status.textContent = results.length ? (ranked.partial ? status.dataset.partial + ' · ' + count : count) : status.dataset.empty!
     more.hidden = limit >= results.length
     reset.hidden = !value && !Object.values(filters).some(Boolean)

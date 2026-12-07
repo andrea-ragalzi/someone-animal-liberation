@@ -16,9 +16,13 @@ Smetti di partecipare al suo sfruttamento.
 
 Unisciti ad altre persone per contrastare i sistemi che usano gli animali.
 
-## tools | Strumenti
+## connect | Comunità
 
-Fai pratica e rendi più efficace il tuo attivismo.
+Incontra persone, trova gruppi ed eventi.
+
+## tools | Strumenti e risorse
+
+Trova guide, risorse e risposte.
 
 ## watch | Guarda e ascolta
 

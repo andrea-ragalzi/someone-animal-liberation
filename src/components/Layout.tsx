@@ -2,15 +2,19 @@ import { useSyncExternalStore, type ReactNode } from 'react'
 import { Search } from 'lucide-react'
 import { editorial } from '../data/chapters'
 import { href } from '../data/navigation'
-import { animalUseCopy } from '../i18n/animalUse'
 import { t } from '../i18n/messages'
 import { formatDate, shareableFragment } from '../lib/core'
 import { journeys, languages } from '../types'
-import { editorialUpdated, repository } from '../data/site'
+import { contact, editorialUpdated } from '../data/site'
 import { useLang } from './Context'
 
 const languageNames = { en: 'English', it: 'Italiano', es: 'Español' }
-const pageLinks = [...journeys, 'faq'] as const
+const pageLinks = journeys
+const parentSection: Record<string, string> = { directory: 'defend', 'animal-use': 'understand', companions: 'understand', faq: 'tools', watch: 'tools', resources: 'tools' }
+
+function primaryTitle(language: ReturnType<typeof useLang>, page: typeof pageLinks[number]) {
+  return editorial[language].home.sections.find(section => section.id === page)!.title
+}
 const subscribeToHash = (notify: () => void) => {
   window.addEventListener('hashchange', notify)
   return () => window.removeEventListener('hashchange', notify)
@@ -40,8 +44,7 @@ function Wordmark() {
 
 export function Layout({ path, children }: { path: string; children: ReactNode }) {
   const language = useLang()
-  const pageTitle = (page: typeof pageLinks[number]) =>
-    editorial[language].home.sections.find(section => section.id === page)?.title ?? editorial[language][page].title
+  const activeSection = parentSection[path] ?? path.split('/')[0]
   return <>
     <a className="skip" href="#main">{t(language, 'skip')}</a>
     <header className="site-header">
@@ -51,10 +54,11 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
         <nav className="primary-nav" aria-label={t(language, 'menu')}>
           <ul>
             {pageLinks.map(page => <li key={page}>
-              <a href={href(language, page)} aria-current={path === page ? 'page' : page === 'act' && path.startsWith('act/') ? 'location' : undefined}>
-                {page === 'faq'
-                  ? <><span className="sr-only">{pageTitle(page)}</span><span aria-hidden="true">{t(language, 'faqShort')}</span></>
-                  : pageTitle(page)}
+              <a href={href(language, page)} aria-current={path === page ? 'page' : activeSection === page ? 'location' : undefined}>
+                {page === 'tools' ? <>
+                  <span className="nav-full">{primaryTitle(language, page)}</span>
+                  <span className="nav-short" aria-hidden="true">{t(language, 'toolsShort')}</span>
+                </> : primaryTitle(language, page)}
               </a>
             </li>)}
           </ul>
@@ -72,19 +76,22 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
       <div className="wrap footer-inner">
         <div className="footer-brand">
           <Wordmark />
-          <p className="footer-subtitle">{t(language, 'subtitle')}</p>
+          <p className="footer-subtitle">{t(language, 'independentProject')}</p>
           <p className="footer-updated">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>
         </div>
-        <nav aria-label="Someone">
-          <a href={href(language, 'directory')}>{t(language, 'directoryShort')}</a>
-          <a href={href(language, 'about')}>{editorial[language].about.title}</a>
-          <a href={href(language, 'companions')}>{editorial[language].companions.title}</a>
-          <a href={href(language, 'watch')}>{editorial[language].watch.title}</a>
-          <a href={href(language, 'animal-use')}>{animalUseCopy[language].title}</a>
-          <a href={href(language, 'resources')}>{t(language, 'resources')}</a>
-          <a href={href(language, 'credits')}>{t(language, 'credits')}</a>
-          <a href={repository}>{t(language, 'repository')}</a>
-        </nav>
+        <div className="footer-links">
+          <nav aria-label={t(language, 'footerNavigation')}>
+            {pageLinks.map(page => <a key={page} href={href(language, page)}>{primaryTitle(language, page)}</a>)}
+          </nav>
+          <nav aria-label={t(language, 'footerLinks')}>
+            <a href={href(language, 'about')}>{editorial[language].about.title}</a>
+            <a href={href(language, 'about#contribute')}>{t(language, 'contact')}</a>
+            {contact.instagram && <a href={contact.instagram}>Instagram</a>}
+            <a href={contact.repository}>GitHub</a>
+            <a href={href(language, 'privacy')}>{editorial[language].privacy.title}</a>
+            <a href={href(language, 'credits')}>{t(language, 'credits')}</a>
+          </nav>
+        </div>
       </div>
     </footer>
     <p className="sr-only" id="announcer" aria-live="polite" />

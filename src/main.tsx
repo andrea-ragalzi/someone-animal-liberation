@@ -2,7 +2,6 @@ import '@fontsource-variable/manrope/wght.css'
 import '@fontsource-variable/fraunces/wght.css'
 import './styles.css'
 import { preferredLanguage, shareableFragment } from './lib/core'
-import { enhance } from './enhance'
 
 const base = import.meta.env.BASE_URL
 const renderedPath = document.getElementById('root')?.dataset.renderedPath
@@ -29,7 +28,12 @@ if (negotiated !== 'en') {
   }
   updateLanguageLinks()
   window.addEventListener('hashchange', updateLanguageLinks)
-  enhance()
+  if (document.querySelector('.journey')) {
+    void import('./enhance').then(({ enhance }) => enhance()).catch(clientUnavailable)
+  }
+  if (document.querySelector('[data-page-share]')) {
+    void import('./enhancePageShare').then(({ pageSharing }) => pageSharing()).catch(clientUnavailable)
+  }
   const search = document.querySelector<HTMLElement>('.search-guide')
   if (search) void import('./enhanceSearch').then(({ enhanceSearch }) => enhanceSearch(search)).catch(clientUnavailable)
   if (path.endsWith('/directory')) void import('./enhanceDirectory').then(({ enhanceDirectory }) => enhanceDirectory()).catch(clientUnavailable)

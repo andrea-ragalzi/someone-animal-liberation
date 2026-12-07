@@ -45,6 +45,7 @@ export const directoryListings: Readonly<Record<string, Listing>> = {
   'santuario-gaia': { activity: ['care'], location: ['spain'], participation: ['in-person'] },
   microsanctuary: { activity: ['care', 'finder'], location: ['international'], participation: ['varies'] },
   'sanctuary-finder': { activity: ['care', 'finder'], location: ['international'], participation: ['varies'] },
+  'frente-antiespecista': { activity: ['outreach', 'campaigns'], location: ['spain'], participation: ['in-person', 'remote'] },
   'igualdad-animal': { activity: ['campaigns'], location: ['spain'], participation: ['remote'] },
   'humane-league': { activity: ['campaigns'], location: ['us'], participation: ['in-person', 'remote'] },
 }

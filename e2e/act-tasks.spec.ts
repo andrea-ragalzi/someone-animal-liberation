@@ -44,7 +44,7 @@ test('Task E: from vegan versus cruelty-free to the official directory', async (
   await page.goto('/es/act/')
   await page.getByRole('region', { name: 'Herramientas rápidas' }).getByRole('link', { name: /¿Vegano o cruelty-free\?/ }).click()
   await expect(page.getByRole('region', { name: '¿Vegano o cruelty-free?' })).toContainText('¿Se ha probado en animales?')
-  await page.getByRole('table').getByRole('link', { name: 'The Vegan Society Vegan Trademark' }).click()
+  await page.locator('.act-table-wide:visible, .act-comparison-cards:visible').getByRole('link', { name: 'The Vegan Society Vegan Trademark' }).click()
   await expect(page.locator('#vegan-trademark').getByRole('link', { name: /Directorio oficial/ })).toHaveAttribute('href', /vegansociety\.com/)
 })
 

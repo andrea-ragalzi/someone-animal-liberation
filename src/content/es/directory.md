@@ -70,6 +70,12 @@ Buscador internacional de santuarios acreditados o verificados, también para an
 
 [Busca un santuario](https://sanctuaryfederation.org/find-a-sanctuary/)
 
+## frente-antiespecista | Frente Antiespecista
+
+Colectivo antiespecista horizontal con sede en Sevilla. Organiza campañas, protestas pacíficas y actividades de formación. También puedes colaborar a distancia. En su web puedes indicar tus intereses y el tiempo del que dispones para ver propuestas de colaboración.
+
+[Descubre cómo participar](https://frente-antiespecista.pages.dev/#participa)
+
 ## igualdad-animal | Igualdad Animal España
 
 Investigaciones, sensibilización y campañas sobre prácticas ganaderas, incluidas reformas de bienestar animal. Defensores Animales propone acciones a distancia para personas con o sin experiencia. Inscríbete con el equipo español.

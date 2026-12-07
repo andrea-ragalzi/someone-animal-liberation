@@ -33,7 +33,7 @@ export const photos = [
 
 export type PhotoId = typeof photos[number]['id']
 
-export const routes = ['', 'understand', 'act', 'defend', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const
+export const routes = ['', 'understand', 'act', 'defend', 'connect', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'privacy', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const
 
 export function href(language: Language, path = '') {
   const [route, fragment] = path.split('#')

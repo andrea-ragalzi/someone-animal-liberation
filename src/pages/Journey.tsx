@@ -5,7 +5,8 @@ import { readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { local, type Journey } from '../types'
-import { editorialUpdated } from '../data/site'
+import { contact, editorialUpdated } from '../data/site'
+import { PageShare } from '../components/PageShare'
 import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
@@ -187,21 +188,25 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       </figure>}
       <div className="wrap opening-inner">
         <h1>{title}</h1>
-        {page === 'defend' && <a className="button primary defend-cta" href={href(language, 'directory')}>{t(language, 'directoryAction')}</a>}
+        {page === 'defend' && <div className="opening-actions">
+          <a className="button primary" href={href(language, 'directory')}>{t(language, 'directoryAction')}</a>
+          <a className="act-link" href="#independent-action">{sections[0].title}</a>
+        </div>}
+        {page === 'understand' && <PageShare path="understand" />}
         {page === 'about' && <p className="opening-meta">{t(language, 'lastUpdated')}: <time dateTime={editorialUpdated}>{formatDate(language, editorialUpdated)}</time></p>}
       </div>
     </header>
 
-    <details className="section-index-mobile wrap">
+    {longRead && <details className="section-index-mobile wrap">
       <summary>{contents}</summary>
       <nav aria-label={contents}>{sectionLinks}</nav>
-    </details>
+    </details>}
 
-    <div className="wrap reading-layout">
-      <nav className="section-index" aria-label={contents}>
+    <div className={longRead ? 'wrap reading-layout' : 'wrap page-body'}>
+      {longRead && <nav className="section-index" aria-label={contents}>
         <p>{contents}</p>
         {sectionLinks}
-      </nav>
+      </nav>}
       <article className={`reading page-${page}`} aria-label={title}>
         {moved.map(section => <p key={section.id} id={section.id} className="moved-chapter">
           <a href={href(language, `tools#${section.id}`)}>{section.title} · {t(language, 'activistTools')}</a>
@@ -216,6 +221,12 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
             <ReadingSection section={section} shareable={page === 'faq'} speakers={speakers}>
               {page === 'defend' && section.id === 'contribute' &&
                 <DocumentaryPhoto id="cube-outreach" caption={t(language, 'photoCubeCaption')} />}
+              {page === 'about' && section.id === 'contribute' && <ul className="prose contact-links">
+                {contact.email && <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}
+                {contact.instagram && <li><a href={contact.instagram}>Instagram</a></li>}
+                <li><a href={`${contact.repository}/issues/new`}>{local(['Send feedback or suggest a resource on GitHub', 'Invia un commento o suggerisci una risorsa su GitHub', 'Envía comentarios o sugiere un recurso en GitHub'], language)}</a></li>
+                <li><a href={`${contact.repository}/pulls`}>{local(['Contribute corrections or translations on GitHub', 'Contribuisci con correzioni o traduzioni su GitHub', 'Colabora con correcciones o traducciones en GitHub'], language)}</a></li>
+              </ul>}
               {optionalReadings.has(section.id) && subheadings}
             </ReadingSection>
             {page === 'tools' && section.id === 'conversations' &&

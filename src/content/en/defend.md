@@ -2,6 +2,12 @@
 
 Imagine being imprisoned in a society that considers what happens to you ordinary. Some people see the injustice and refuse to take part. What would you need them to do next?
 
+## independent-action | Take action independently
+
+If you’re working independently, choose one concrete change you can ask for this week. Ask the person who decides the menu at your workplace or school to replace a regular animal-based option with a complete vegan meal. Explain why, make a specific request and agree on when to follow up.
+
+[Use the campaign planning guide](/tools/#campaigns) or [practise an outreach conversation](/tools/#conversations).
+
 ## why-activism | Veganism is a movement for justice
 
 Being vegan changes your relationship with other animals. Activism helps change society’s relationship with them. A hen still used for eggs needs people to challenge the decisions that keep her there.
@@ -83,6 +89,8 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 ## organizations | Find organizations and communities
 
 Look for a group whose goals match yours. Ask how it trains volunteers, handles disagreement and makes tasks accessible. The [directory](/directory/) includes local and remote roles, plus finders for areas without a listed group.
+
+In Seville or looking for a remote role? See how to [take part with Frente Antiespecista](/directory/#frente-antiespecista).
 
 ## first-action | Take your first action
 

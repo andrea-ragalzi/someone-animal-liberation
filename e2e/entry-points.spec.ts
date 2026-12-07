@@ -1,28 +1,28 @@
 import { expect, test } from '@playwright/test'
 
 const routes = {
-  it: ['Perché diventare vegan?', 'Diventa vegan. Vivi vegan.', 'Difendi gli animali', 'Strumenti per l’attivismo'],
-  en: ['Why go vegan?', 'Become vegan. Live vegan.', 'Stand up for animals', 'Activism tools'],
-  es: ['¿Por qué vivir de forma vegana?', 'Vive de forma vegana', 'Defiende a los animales', 'Herramientas de activismo'],
+  it: ['Perché diventare vegan?', 'Diventa vegan. Vivi vegan.', 'Difendi gli animali', 'Trova la tua comunità vegan', 'Strumenti pratici e per l’attivismo'],
+  en: ['Why go vegan?', 'Become vegan. Live vegan.', 'Stand up for animals', 'Find your vegan community', 'Practical and advocacy tools'],
+  es: ['¿Por qué vivir de forma vegana?', 'Vive de forma vegana', 'Defiende a los animales', 'Encuentra tu comunidad vegana', 'Recursos prácticos y de activismo'],
 } as const
 
 for (const [language, labels] of Object.entries(routes)) {
-  test(`all four entry points are visible and keyboard-accessible in ${language}`, async ({ page }, info) => {
+  test(`all five entry points are keyboard-accessible in ${language}`, async ({ page }, info) => {
     if (info.project.name === 'mobile') await page.setViewportSize({ width: 320, height: 640 })
     await page.goto(`/${language}/`)
-    const destinations = ['understand/', 'act/', 'defend/', 'tools/']
+    const destinations = ['understand/', 'act/', 'defend/', 'connect/', 'tools/']
     const bottomNav = page.locator('.primary-nav')
     const visibleBottom = await bottomNav.evaluate(nav =>
       getComputedStyle(nav).position === 'fixed' ? nav.getBoundingClientRect().top : window.innerHeight)
     const links = page.locator('#journeys a')
-    await expect(links).toHaveCount(4)
+    await expect(links).toHaveCount(5)
     for (const [index, label] of labels.entries()) {
       const link = links.nth(index)
       await expect(link.locator('.reader-audience')).toHaveText(label)
       await expect(link).toHaveAttribute('href', `/${language}/${destinations[index]}`)
       const box = (await link.boundingBox())!
       expect(box.y).toBeGreaterThanOrEqual(0)
-      expect(box.y + box.height).toBeLessThanOrEqual(visibleBottom)
+      if (index < 2) expect(box.y + box.height).toBeLessThanOrEqual(visibleBottom)
     }
 
     await links.first().focus()

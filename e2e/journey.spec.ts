@@ -31,11 +31,12 @@ test('Understand reads as one argument and ends with a decision that leads to Ac
   await expect(page.getByRole('heading', { name: '¿Qué puedo hacer hoy?' })).toBeVisible()
 })
 
-test('the companion animal chapter and About page are linked from every page and show their evidence', async ({ page }) => {
+test('the footer leads to About and to the companion animal chapter through Tools', async ({ page }) => {
   await page.goto('/it/act/')
   const footer = page.getByRole('contentinfo')
   await expect(footer.getByText(/Ultimo aggiornamento: 7 dicembre 2026/)).toBeVisible()
-  await footer.getByRole('link', { name: 'Il tuo gatto è qualcuno, e lo sono anche gli altri' }).click()
+  await footer.getByRole('link', { name: 'Strumenti e risorse' }).click()
+  await page.getByRole('link', { name: 'capitolo sugli animali da compagnia' }).click()
   await expect(page).toHaveURL(/\/it\/companions\/$/)
   await expect(page.getByRole('heading', { name: 'Che cosa dicono le prove' })).toBeVisible()
   await expect(page.locator('#evidence + .prose').getByRole('link', { name: /British Veterinary Association/ }).first()).toHaveAttribute('href', '/it/resources/#bva-diets')
@@ -43,8 +44,8 @@ test('the companion animal chapter and About page are linked from every page and
   await page.goto('/en/about/')
   await expect(page.getByRole('heading', { level: 1, name: 'About Someone' })).toBeVisible()
   await expect(page.locator('.opening-meta time')).toHaveAttribute('datetime', '2026-12-07')
-  await expect(page.getByRole('link', { name: 'public repository on GitHub' })).toHaveAttribute('href', 'https://github.com/andrea-ragalzi/someone-animal-liberation')
-  await expect(page.getByText(/not an official Anonymous for the Voiceless publication/)).toBeVisible()
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: 'GitHub' })).toHaveAttribute('href', 'https://github.com/andrea-ragalzi/someone-animal-liberation')
+  await expect(page.getByText(/do not necessarily imply affiliation or endorsement/)).toBeVisible()
 })
 
 test('Tools offers the flowchart as an optional reference with the purpose of each question', async ({ page }) => {
