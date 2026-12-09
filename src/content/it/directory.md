@@ -87,3 +87,117 @@ Inchieste, sensibilizzazione e campagne sulle pratiche degli allevamenti, compre
 Campagne aziendali e politiche per il benessere animale, tra cui gli impegni contro le gabbie. Negli Stati Uniti puoi chiedere a chi coordina le attività di indicarti un gruppo locale. Ci sono anche azioni online brevi per cominciare.
 
 [Partecipa con un gruppo negli Stati Uniti](https://thehumaneleague.org/volunteer-with-us) · [Consulta le azioni online](https://thehumaneleague.org/take-action)
+
+## animal-equality | Animal Equality
+
+Organizzazione internazionale per gli animali allevati. Unisce investigazioni, campagne verso aziende e istituzioni ed educazione del pubblico a un’alimentazione senza animali. Le possibilità per i volontari cambiano da paese a paese: chiedi al gruppo nazionale che cosa è aperto.
+
+[Scopri come partecipare](https://animalequality.org/get-involved/)
+
+## mercy-for-animals | Mercy For Animals
+
+Organizzazione per gli animali allevati che svolge investigazioni sotto copertura, campagne verso aziende e istituzioni e sensibilizzazione. I volontari agiscono nella propria zona o online e puoi unirti alla squadra anche se vicino a te non c’è un gruppo locale. La maggior parte delle campagne chiede riforme del benessere animale.
+
+[Unisciti ai volontari](https://mercyforanimals.org/take-action/join-the-movement/)
+
+## animal-outlook | Animal Outlook
+
+Organizzazione statunitense che conduce investigazioni sotto copertura negli allevamenti e usa azioni legali e campagne verso le aziende per contestare le pratiche del settore. Ha programmi per volontari e tirocinanti. Chiedi che cosa è aperto ora e che cosa comporta il ruolo.
+
+[Sito ufficiale dell’organizzazione](https://animaloutlook.org/)
+
+## animal-save-movement | Animal Save Movement
+
+Rete globale di veglie davanti a macelli e allevamenti, in cui le persone testimoniano la presenza di animali trasportati e uccisi. Ogni gruppo organizza le proprie veglie. Contatta prima un gruppo e chiedi che cosa aspettarti: le scene possono essere dolorose.
+
+[Trova un gruppo](https://thesavemovement.org/find-a-chapter/)
+
+## direct-action-everywhere | Direct Action Everywhere
+
+Rete di base di attivisti per i diritti animali che usa proteste, investigazioni e salvataggi a viso aperto. Alcune azioni, in particolare i salvataggi a viso aperto, comportano rischi legali. Chiedi a un gruppo quali ruoli non ne comportano, per esempio organizzazione, sensibilizzazione o supporto.
+
+[Trova un gruppo](https://www.directactioneverywhere.com/chapters)
+
+## aldf | Animal Legal Defense Fund
+
+Organizzazione legale statunitense che avvia cause, sostiene i pubblici ministeri e lavora per leggi di tutela più forti. Cerca soprattutto protezione entro la legge attuale. La pagina delle azioni è il punto di partenza per allerte legislative e altre iniziative.
+
+[Passa all’azione legale e legislativa](https://aldf.org/article/take-action/)
+
+## animal-justice | Animal Justice
+
+Organizzazione canadese dedicata al diritto degli animali. I suoi avvocati lavorano per far approvare leggi di tutela, chiedere conto alle industrie e portare cause a nome degli animali. La pagina delle azioni elenca campagne a cui può partecipare chiunque in Canada.
+
+[Passa all’azione](https://animaljustice.ca/take-action)
+
+## anima-international | Anima International
+
+Rete di organizzazioni nazionali in Europa. Lavora su animali allevati e da pelliccia con investigazioni, campagne verso le aziende, iniziative legislative ed educazione del pubblico. Gli approcci cambiano da paese a paese: leggi la pagina della sede più vicina.
+
+[Scopri come partecipare](https://animainternational.org/get-involved/)
+
+## l214 | L214
+
+Organizzazione francese che documenta la vita negli allevamenti, durante il trasporto e nei macelli con investigazioni filmate e promuove campagne per cambiamenti legali e aziendali. I gruppi locali di volontari fanno sensibilizzazione e azioni in Francia. Il sito è in francese.
+
+[Unisciti a un gruppo locale di volontari (francese)](https://www.l214.com/agir/devenir-benevole/)
+
+## lav | LAV
+
+Organizzazione italiana attiva dal 1977 per gli animali usati in allevamento, ricerca, caccia e spettacolo. Unisce iniziative legislative e campagne e offre opportunità di volontariato. Il suo approccio punta a tutele legali e a riforme del benessere animale.
+
+[Scopri come fare volontariato](https://www.lav.it/aiutaci/volontariato)
+
+## essere-animali | Essere Animali
+
+Organizzazione italiana per gli animali allevati, nota per le investigazioni in allevamenti e macelli, le campagne e le azioni pubbliche. La pagina per attivisti spiega come partecipare e che cosa chiede il gruppo a chi arriva.
+
+[Diventa attivista](https://www.essereanimali.org/diventa-attivista/)
+
+## animal-rising | Animal Rising
+
+Organizzazione del Regno Unito che promuove proteste nonviolente e campagne sull’allevamento. Si occupa anche di natura e clima: prima di partecipare verifica che la campagna corrisponda ai tuoi obiettivi.
+
+[Sito ufficiale dell’organizzazione](https://www.animalrising.org/)
+
+## animanaturalis | AnimaNaturalis
+
+Organizzazione iberoamericana per i diritti animali, con gruppi in Spagna e in vari paesi latinoamericani, tra cui Colombia, Messico, Argentina e Venezuela. Verifica quale gruppo vicino a te organizza proteste, campagne o lavoro legislativo.
+
+[Sito ufficiale dell’organizzazione (spagnolo)](https://www.animanaturalis.org/es)
+
+## sinergia-animal | Sinergia Animal
+
+Organizzazione attiva nel Sud globale, con gruppi in America Latina e Sud-est asiatico. Il suo obiettivo dichiarato è un mondo in cui nessuno sia ferito per produrre cibo. Prima di aderire verifica se una campagna chiede riforme o la fine dell’uso.
+
+[Sito ufficiale dell’organizzazione](https://sinergiaanimal.org/)
+
+## vegan-australia | Vegan Australia
+
+Organizzazione australiana per i diritti animali che promuove il veganismo a livello nazionale e accoglie volontari. La pagina dedicata elenca i compiti necessari e come candidarsi.
+
+[Scopri i compiti per volontari](https://veganaustralia.org.au/volunteer/)
+
+## farm-transparency | Farm Transparency Project
+
+Associazione australiana che indaga sulle industrie animali e promuove trasparenza e riforme legislative. La pagina per volontari spiega come aiutare in questo momento.
+
+[Fai volontariato con il progetto](https://www.farmtransparency.org/volunteer)
+
+## safe-nz | SAFE
+
+Organizzazione neozelandese per gli animali che promuove campagne su allevamento, rodeo e legge sul benessere animale. La maggior parte delle campagne chiede riforme. Sul sito trovi petizioni e attività di volontariato locale.
+
+[Sito ufficiale dell’organizzazione](https://safe.org.nz/)
+
+## animal-advocacy-africa | Animal Advocacy Africa
+
+Programma dell’organizzazione sudafricana Credence Institute che sostiene attiviste, attivisti e gruppi per gli animali allevati in tutta l’Africa. Contattalo per conoscere gruppi locali, formazione e mentoring.
+
+[Sito ufficiale dell’organizzazione](https://www.animaladvocacyafrica.org/)
+
+## happycow-ambassadors | HappyCow Ambassadors
+
+Programma di volontariato della guida HappyCow ai ristoranti vegan. Gli ambasciatori fanno conoscere i locali vegan-friendly della propria città. Il ruolo serve a rendere più facile trovare cibo vegan, non riguarda direttamente la liberazione animale. Ci si candida con una richiesta al supporto.
+
+[Scopri come candidarti](https://www.happycow.net/ambassadors)

@@ -5,14 +5,14 @@ import { actContent } from '../data/actContent'
 import { actDocuments, actMoved } from '../data/actGuide'
 import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
-import { directoryListings } from '../data/directory'
+import { directoryFilters, directoryListings } from '../data/directory'
 import { legacyRoutes } from '../data/legacy'
 import { routes } from '../data/navigation'
 import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, directory: 14, faq: 32, watch: 13, companions: 8, about: 4, privacy: 4 }
+const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, directory: 33, faq: 32, watch: 13, companions: 8, about: 4, privacy: 4 }
 function hasAnchor(language: (typeof languages)[number], route: string, anchor: string) {
   if (route === 'resources') return sourcesById.has(anchor)
   if (route === 'act') return anchor === 'guide' || Object.hasOwn(actMoved, anchor)
@@ -55,8 +55,13 @@ describe('editorial content', () => {
         const body = [intro, ...sections.map(section => section.markdown)].join('\n')
         for (const citation of citationsIn(body)) expect(sourcesByKey.has(citation), citation).toBe(true)
         for (const link of linksIn(body)) {
-          const [route, anchor] = link.split('#')
+          const [location, anchor] = link.split('#')
+          const [route, query] = location.split('?')
           const destination = route ? route.replace(/^\/|\/$/g, '') : page
+          // Directory filters in the query string must name real filter options.
+          for (const [field, value] of new URLSearchParams(query)) {
+            expect(Object.keys(directoryFilters[field as keyof typeof directoryFilters]?.options ?? {}), link).toContain(value)
+          }
           expect(metadata(language, destination).found, link).toBe(true)
           if (anchor) {
             expect(hasAnchor(language, destination, anchor), link).toBe(true)
@@ -87,6 +92,15 @@ describe('editorial content', () => {
         expect(citationsIn(body), id).toEqual(citationsIn(master))
         for (const key of citationsIn(body)) expect(sourcesByKey.has(key), key).toBe(true)
         checkLinks(linksIn(body).map(link => link.startsWith('#') ? `act/${id}${link}` : link))
+      }
+    }
+  })
+
+  it('lists every directory filter option on at least one entry', () => {
+    for (const [field, { options }] of Object.entries(directoryFilters)) {
+      for (const option of Object.keys(options)) {
+        const used = Object.values(directoryListings).some(listing => (listing[field as keyof typeof directoryFilters] as readonly string[]).includes(option))
+        expect(used, `${field}:${option}`).toBe(true)
       }
     }
   })

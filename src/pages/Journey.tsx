@@ -6,6 +6,7 @@ import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { local, type Journey } from '../types'
 import { contact, editorialUpdated, introVideo } from '../data/site'
+import { GroupFinder } from '../components/GroupFinder'
 import { PageShare } from '../components/PageShare'
 import { formatDate } from '../lib/core'
 
@@ -261,7 +262,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
       <div className="wrap opening-inner">
         <h1>{title}</h1>
         {page === 'defend' && <div className="opening-actions">
-          <a className="button primary" href={href(language, 'directory')}>{t(language, 'directoryAction')}</a>
+          <a className="button primary" href="#find-groups">{t(language, 'directoryAction')}</a>
           <a className="act-link" href="#independent-action">{sections[0].title}</a>
         </div>}
         {page === 'understand' && <PageShare path="understand" />}
@@ -284,6 +285,12 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
           <a href={href(language, `tools#${section.id}`)}>{section.title} · {t(language, 'activistTools')}</a>
         </p>)}
         {intro && <div className="prose standfirst"><Markdown>{intro}</Markdown></div>}
+        {page === 'defend' && <section className="group-finder-section" id="find-groups" aria-labelledby="find-groups-title">
+          <h2 id="find-groups-title" tabIndex={-1}>{t(language, 'groupsTitle')}</h2>
+          <p>{t(language, 'groupsLede')}</p>
+          <GroupFinder level={3} limit={6} />
+          <p className="directory-full"><a href={href(language, 'directory')}>{t(language, 'groupsFull')}</a></p>
+        </section>}
         {page === 'faq' && <Filter label={t(language, 'filterFaq')} items=".page-faq > .reading-chapter" />}
         {chapters.map(({ section, subsections }) => {
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))

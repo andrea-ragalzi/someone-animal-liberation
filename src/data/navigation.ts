@@ -35,8 +35,9 @@ export const photos = [
 export type PhotoId = typeof photos[number]['id']
 
 export function href(language: Language, path = '') {
-  const [route, fragment] = path.split('#')
-  return asset(`${language}/${route ? `${route}/` : ''}${fragment ? `#${fragment}` : ''}`)
+  const [location, fragment] = path.split('#')
+  const [route, query] = location.split('?')
+  return asset(`${language}/${route ? `${route}/` : ''}${query ? `?${query}` : ''}${fragment ? `#${fragment}` : ''}`)
 }
 
 export const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`

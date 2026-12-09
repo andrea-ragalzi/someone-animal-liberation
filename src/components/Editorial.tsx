@@ -112,7 +112,7 @@ export function Markdown({ children, speakers = [] }: { children: string; speake
         return <sup><a className="citation" href={href(language, `resources#${id}`)}
           aria-label={`${t(language, 'reference')} ${children}, ${title}`} title={title}>{children}</a></sup>
       }
-      return <a href={url.startsWith('/') ? href(language, url.slice(1).replace(/\/(?=#|$)/, '')) : url}>{children}</a>
+      return <a href={url.startsWith('/') ? href(language, url.slice(1).replace(/\/(?=[#?]|$)/, '')) : url}>{children}</a>
     },
   }}>{markdown}</ReactMarkdown>
 }

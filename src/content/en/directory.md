@@ -87,3 +87,117 @@ Investigations, public education and campaigns on practices in animal farming, i
 Welfare-focused corporate and policy campaigns, including cage-free commitments. In the United States, volunteers can contact field organizers about local teams. Short online actions are also available for people starting out.
 
 [Volunteer with a US team](https://thehumaneleague.org/volunteer-with-us) · [Browse online actions](https://thehumaneleague.org/take-action)
+
+## animal-equality | Animal Equality
+
+International organization for farmed animals. It combines investigations, corporate and policy campaigns with public education about eating without animals. Volunteer options differ by country, so ask your national team what is open.
+
+[Find ways to get involved](https://animalequality.org/get-involved/)
+
+## mercy-for-animals | Mercy For Animals
+
+Farmed animal organization that runs undercover investigations, corporate and policy campaigns and public outreach. Volunteers act locally or online, and you can join the volunteer team even if no local hub exists near you. Most campaigns seek welfare reforms.
+
+[Join the volunteer team](https://mercyforanimals.org/take-action/join-the-movement/)
+
+## animal-outlook | Animal Outlook
+
+US organization that carries out undercover investigations of animal farms and uses legal advocacy and corporate campaigns to challenge industry practices. It runs volunteer and internship programs. Ask what is currently open and what the role involves.
+
+[Official organization site](https://animaloutlook.org/)
+
+## animal-save-movement | Animal Save Movement
+
+Global network of vigils at slaughterhouses and farms, where people bear witness to animals being transported and killed. Each chapter organizes its own vigils. Contact a chapter first and ask what to expect, because the scenes can be distressing.
+
+[Find a chapter](https://thesavemovement.org/find-a-chapter/)
+
+## direct-action-everywhere | Direct Action Everywhere
+
+Grassroots network of animal rights activists using protests, investigations and open rescue. Some actions, open rescue in particular, carry legal risk. Ask a chapter which roles carry none, such as organizing, outreach or support.
+
+[Find a chapter](https://www.directactioneverywhere.com/chapters)
+
+## aldf | Animal Legal Defense Fund
+
+US legal organization that files lawsuits, supports prosecutors and works for stronger animal protection laws. It mostly seeks protection within current law. Its take-action page is the place to start with legislative alerts and other actions.
+
+[Take legal and legislative action](https://aldf.org/article/take-action/)
+
+## animal-justice | Animal Justice
+
+Canada’s national animal law organization. Its lawyers work to pass animal protection laws, hold industries accountable and litigate on behalf of animals. Its take-action page lists campaigns that anyone in Canada can join.
+
+[Take action](https://animaljustice.ca/take-action)
+
+## anima-international | Anima International
+
+Network of national organizations in Europe. It works on farmed and fur-farmed animals through investigations, corporate campaigns, legislation and public education. Approaches differ between countries, so read the page of the branch nearest you.
+
+[See ways to get involved](https://animainternational.org/get-involved/)
+
+## l214 | L214
+
+French organization that documents life on farms, in transport and in slaughterhouses through filmed investigations, and campaigns for legal and corporate change. Local volunteer groups run outreach and actions in France. The site is in French.
+
+[Join a local volunteer group (French)](https://www.l214.com/agir/devenir-benevole/)
+
+## lav | LAV
+
+Italian organization active since 1977 for animals used in farming, research, hunting and entertainment. It combines legislative advocacy with campaigns and has volunteer opportunities. Its approach seeks legal protection and welfare reforms.
+
+[See volunteer opportunities (Italian)](https://www.lav.it/aiutaci/volontariato)
+
+## essere-animali | Essere Animali
+
+Italian organization for farmed animals, known for investigations in farms and slaughterhouses, public campaigns and actions. Its activist page explains how to join and what the group asks of new people.
+
+[Become an activist (Italian)](https://www.essereanimali.org/diventa-attivista/)
+
+## animal-rising | Animal Rising
+
+UK organization running nonviolent protests and campaigns on animal farming. Its work also covers nature and climate, so check that a campaign matches your aims before you join.
+
+[Official organization site](https://www.animalrising.org/)
+
+## animanaturalis | AnimaNaturalis
+
+Ibero-American organization for animal rights with teams in Spain and several Latin American countries, among them Colombia, Mexico, Argentina and Venezuela. Check which team near you runs protests, campaigns or legislative work.
+
+[Official organization site (Spanish)](https://www.animanaturalis.org/es)
+
+## sinergia-animal | Sinergia Animal
+
+Organization working in the Global South, with teams in Latin America and Southeast Asia. Its stated aim is a world where no one is hurt for food production. Check whether a given campaign seeks reforms or an end to use before joining.
+
+[Official organization site](https://sinergiaanimal.org/)
+
+## vegan-australia | Vegan Australia
+
+Australian animal rights organization that campaigns nationally for veganism and welcomes volunteers. Its volunteer page lists the tasks it needs and how to apply.
+
+[See volunteer tasks](https://veganaustralia.org.au/volunteer/)
+
+## farm-transparency | Farm Transparency Project
+
+Australian charity that investigates animal industries and campaigns for transparency and law reform. Its volunteer page explains current ways to help.
+
+[Volunteer with the project](https://www.farmtransparency.org/volunteer)
+
+## safe-nz | SAFE
+
+New Zealand animal advocacy organization that campaigns on animal farming, rodeo and the country’s animal welfare law. Most campaigns seek reforms. Check its site for current petitions and local volunteer work.
+
+[Official organization site](https://safe.org.nz/)
+
+## animal-advocacy-africa | Animal Advocacy Africa
+
+Program of the South African nonprofit Credence Institute that supports advocates and groups working for farmed animals across Africa. Contact it to learn about local groups, training and mentoring.
+
+[Official organization site](https://www.animaladvocacyafrica.org/)
+
+## happycow-ambassadors | HappyCow Ambassadors
+
+Volunteer program of the HappyCow vegan restaurant guide. Ambassadors help vegan-friendly places in their city get noticed. The role is about making vegan food easier to find, not about animal liberation directly. Apply with a support ticket.
+
+[See how to apply](https://www.happycow.net/ambassadors)

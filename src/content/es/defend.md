@@ -56,10 +56,14 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 - **Manifestaciones.** Haz visible una petición concreta. Puedes empezar preparando carteles o ayudando a orientar a la gente tras una sesión informativa. Ofrece ayuda para un acto y pregunta por el recorrido, la accesibilidad y los roles.
 - **Actividades educativas.** Ayuda a entender un problema y a encontrar una forma de actuar. Hace falta verificar fuentes y atender al público. Puedes empezar en una charla puntual o una proyección autorizada. Pregunta a un grupo local por su próxima actividad.
 
+[Grupos de divulgación](/directory/?activity=outreach) · [Grupos de manifestaciones](/directory/?activity=actions)
+
 ### animal-care | Santuarios y apoyo a animales rescatados
 
 - **Voluntariado en santuarios.** Limpia espacios y ayuda con la alimentación o el mantenimiento bajo supervisión para dar a los residentes unos cuidados seguros y constantes. Pregunta por la formación inicial y los requisitos físicos. La atención directa suele requerir turnos regulares. Consulta [Farm Sanctuary](/directory/#farm-sanctuary).
 - **Apoyo a animales rescatados.** Pregunta en un refugio qué suministros o mantenimiento necesita. Una entrega puntual o una tarea administrativa a distancia pueden encajar con tu tiempo y tus habilidades. Empieza por el [buscador de santuarios](/directory/#sanctuary-finder).
+
+[Santuarios y proyectos de voluntariado](/directory/?activity=sanctuaries)
 
 ### campaigns-local | Campañas, organización y logística
 
@@ -67,11 +71,15 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 - **Organización comunitaria.** Reúne a personas en torno a un objetivo. Escuchar y cumplir lo acordado importa. Organiza una reunión con alguien con experiencia. Pregunta a un grupo local qué necesita coordinación.
 - **Logística de eventos.** Reserva espacios accesibles, prepara materiales u organiza turnos. Puedes empezar con un turno o una tarea acotada a distancia. Pide una lista de tareas y una persona de contacto.
 
+[Grupos que hacen campañas](/directory/?activity=campaigns) · [Grupos que trabajan en leyes](/directory/?activity=advocacy)
+
 ### media-work | Investigación documental, fotografía, vídeo y redes
 
 - **Investigación documental.** Comprueba fechas, fuentes o grabaciones para que las afirmaciones se puedan verificar. Puedes empezar transcribiendo o revisando material público. Documentar sobre el terreno requiere formación y protocolos acordados. Pregunta qué tareas supervisadas ofrece el equipo.
 - **Fotografía y vídeo.** Documenta a residentes o acciones colectivas con permiso. Puedes empezar subtitulando o editando material autorizado en sesiones cortas. Pide indicaciones sobre consentimiento, contexto y publicación.
 - **Redes sociales.** Explica un tema y enlaza una acción concreta. Ayudan la escritura clara y la moderación. Puedes empezar con una publicación o un texto alternativo cuando tengas tiempo. Pregunta quién revisa los datos y responde a comentarios.
+
+[Grupos que investigan](/directory/?activity=campaigns)
 
 ### skilled-work | Diseño, software, traducción, investigación y escritura
 
@@ -80,6 +88,8 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 - **Traducción.** Haz accesible una guía en otra lengua. Importan la fluidez y el contexto cultural. Puedes traducir un recurso corto a distancia con revisión de alguien que domine la lengua.
 - **Investigación.** Comprueba una afirmación, averigua quién decide o resume la evidencia. Empieza por una fuente. Pregunta cómo registra el equipo las citas y la incertidumbre.
 - **Escritura.** Redacta un texto con fuentes, una guía para voluntariado o una carta con una petición. Puedes revisar una pieza breve a distancia con quien edita. Pregunta quién la va a usar.
+
+[Proyectos que necesitan tus habilidades](/directory/?activity=sanctuaries)
 
 ### sustain-team | Recaudación de fondos y apoyo al equipo
 

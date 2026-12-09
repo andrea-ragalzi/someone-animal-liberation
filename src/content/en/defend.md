@@ -56,10 +56,14 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 - **Demonstrations.** Make a specific demand visible. Beginners can prepare signs or steward with a briefing. Help at one event and ask the organizer about the route, access and roles.
 - **Educational events.** Help people understand an issue and find a way to act. Fact-checking and hosting help. Beginners can staff a one-off discussion or licensed screening. Ask a local group about its next event.
 
+[Groups for outreach](/directory/?activity=outreach) · [Groups for demonstrations](/directory/?activity=actions)
+
 ### animal-care | Sanctuary care and support for rescued animals
 
 - **Sanctuary volunteering.** Clean living spaces and help with feeding or maintenance under supervision so residents have safe, consistent care. Beginners can ask about induction and physical requirements. Direct care often needs a regular rota. See [Farm Sanctuary](/directory/#farm-sanctuary).
 - **Support rescued animals.** Ask a refuge which supplies or maintenance it needs. Match a one-off delivery or remote administrative task to your skills and schedule. Start with the [sanctuary finder](/directory/#sanctuary-finder).
+
+[Sanctuaries and volunteer projects](/directory/?activity=sanctuaries)
 
 ### campaigns-local | Campaigns, organizing and event logistics
 
@@ -67,11 +71,15 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 - **Community organizing.** Bring people together for a common goal. Listening and follow-through matter. Co-host one planning session with a more experienced organizer. Ask a local group what needs coordination.
 - **Event logistics.** Book accessible rooms, prepare materials or manage a rota so others can take part. Beginners can take one shift or handle a bounded remote task. Ask for a checklist and a contact person.
 
+[Groups running campaigns](/directory/?activity=campaigns) · [Groups working on law](/directory/?activity=advocacy)
+
 ### media-work | Investigations, photography, film and social media
 
 - **Investigative and documentary work.** Help verify dates, sources or recordings so claims can be checked. Beginners can transcribe or review published material. Field documentation calls for training and organizational protocols. Ask a team what supervised work is available.
 - **Photography and filmmaking.** Document residents or collective action with permission. Beginners can caption or edit approved material in short sessions. Ask for a brief covering consent, context and publication.
 - **Social media.** Explain one issue and link to a next action. Clear writing and moderation help. Beginners can draft a post or write alt text on their own time. Ask who reviews the facts and responds to comments.
+
+[Groups doing investigations](/directory/?activity=campaigns)
 
 ### skilled-work | Design, software, translation, research and writing
 
@@ -80,6 +88,8 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 - **Translation.** Make a guide accessible in another language. Fluency and cultural context matter. New volunteers can translate one short resource remotely with a fluent reviewer.
 - **Research.** Check a claim, map who makes a decision or summarize evidence. Beginners can verify one source at a time. Ask how the team records uncertainty and citations.
 - **Writing.** Draft a sourced explainer, volunteer guide or letter with one request. Beginners can revise one short piece remotely with an editor. Ask who will use it.
+
+[Projects that need your skills](/directory/?activity=sanctuaries)
 
 ### sustain-team | Fundraising and supporting other activists
 

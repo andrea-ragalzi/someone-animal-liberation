@@ -829,18 +829,38 @@ h3 { text-wrap: balance; }
 .chapter-contribute .editorial-disclosure { margin-top: var(--space-xs); }
 .directory-body { max-width: 61rem; padding-block: var(--space-l) var(--space-xl); }
 .directory-intro { max-width: var(--measure); }
-.directory [data-directory-filters] { margin-block: var(--space-l); }
-.directory fieldset { border: 0; padding: 0; min-width: 0; }
-.directory legend { font: 430 var(--step-2)/1.2 var(--font-display); margin-bottom: var(--space-s); }
+.group-finder [data-directory-filters] { margin-block: var(--space-l); }
+.group-finder fieldset { border: 0; padding: 0; min-width: 0; }
+.group-finder legend { font: 430 var(--step-2)/1.2 var(--font-display); margin-bottom: var(--space-s); }
+.directory-activity { margin-bottom: var(--space-s); }
+.directory-activity legend { font: 750 var(--step-0)/1.3 var(--font-sans); margin-bottom: var(--space-2xs); }
+.directory-choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+.directory-choices label { position: relative; display: inline-flex; margin: 0; }
+.directory-choices input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.directory-choices span { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem .9rem; border: 1px solid var(--rule-strong); border-radius: var(--radius-s); background: #fff; font-weight: 650; line-height: 1.25; }
+.directory-choices input:hover + span { border-color: var(--ink); }
+.directory-choices input:checked + span { background: var(--green-deep); border-color: var(--green-deep); color: var(--ivory); }
+.directory-choices input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
 .directory-fields { display: grid; gap: .6rem; align-items: end; }
 .directory-fields label { display: block; margin-bottom: .25rem; font-weight: 750; }
 .directory-fields .field { width: 100%; }
 .directory-fields .button { justify-self: start; color: var(--link); border: 1px solid var(--rule-strong); }
 .directory-fields .button:hover { background: var(--ivory-shade); }
-.directory [role="status"], .directory-meta { font-size: var(--step--1); color: var(--ink-muted); margin-top: var(--space-2xs); }
+.directory [role="status"], .group-finder [role="status"], .directory-meta { font-size: var(--step--1); color: var(--ink-muted); margin-top: var(--space-2xs); }
 .directory-list { margin-top: var(--space-l); }
 .directory-list > li { padding-block: var(--space-m); border-top: 1px solid var(--rule); }
-.directory-list h2 { font-size: var(--step-2); }
+.directory-list h2, .directory-list h3 { font-size: var(--step-2); }
+.directory-more { margin-top: var(--space-s); }
+.directory-more[hidden] { display: none; }
+.directory-more .button { color: var(--link); border: 1px solid var(--rule-strong); }
+.directory-more .button:hover { background: var(--ivory-shade); }
+.group-finder-section { margin-block: var(--space-l) var(--space-xl); padding-block: var(--space-m) 0; border-top: 1px solid var(--rule-strong); scroll-margin-top: calc(var(--nav-height) + var(--space-s)); }
+.group-finder-section > h2 { font-size: var(--step-3); }
+.group-finder-section > p { max-width: var(--measure); margin-top: var(--space-2xs); }
+.group-finder-section [data-directory-filters] { margin-block: var(--space-s); }
+.group-finder-section [data-directory-filters] > fieldset > legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.group-finder-section .directory-list { margin-top: var(--space-s); }
+.group-finder-section .directory-full { margin-top: var(--space-s); }
 .directory-list .prose { margin-top: var(--space-2xs); max-width: var(--measure); }
 .chapter-contribute > .reading-section > .documentary-photo { margin-top: var(--space-s); }
 @media (min-width: 48rem) {
@@ -1195,3 +1215,5 @@ h3 { text-wrap: balance; }
 @media (prefers-reduced-motion: reduce) {
   .act-step-index summary > span:first-child::before { transition: none; }
 }
+
+.group-finder-section .directory-full a { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 750; text-decoration: underline; text-underline-offset: .2em; }

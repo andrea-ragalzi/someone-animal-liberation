@@ -1,19 +1,53 @@
 import { expect, test } from '@playwright/test'
 
-test('Defend leads to real opportunities and filters by activity, region and format', async ({ page }) => {
+test('Defend shows groups at once and filters by activity, region and format', async ({ page }) => {
   await page.goto('/en/defend/')
   await page.getByRole('link', { name: 'Find a group or volunteer role', exact: true }).click()
-  await expect(page).toHaveURL('/en/directory/')
-  const filters = page.getByRole('group', { name: 'Filter opportunities' })
-  await filters.getByLabel('Activity').selectOption('care')
-  await filters.getByLabel('Location').selectOption('italy')
-  await filters.getByLabel('Participation').selectOption('in-person')
+  await expect(page).toHaveURL(/\/en\/defend\/#find-groups$/)
+  const finder = page.locator('#find-groups')
+  await expect(finder.getByRole('heading', { name: 'We The Free' })).toBeVisible()
+  // Only the first groups show until the reader asks for more.
+  await expect(finder.locator('[data-directory-listing]:visible')).toHaveCount(6)
+  await finder.getByRole('button', { name: /Show all 33 groups/ }).click()
+  await expect(finder.locator('[data-directory-listing]:visible')).toHaveCount(33)
+  const filters = finder.getByRole('group', { name: 'Filter groups' })
+  await filters.getByLabel('Sanctuaries and volunteering').check()
+  await filters.getByLabel('Where').selectOption('italy')
+  await filters.getByLabel('How you can join').selectOption('in-person')
   await expect(page.getByRole('heading', { name: 'Ippoasi ODV' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Farm Sanctuary' })).toBeHidden()
-  await filters.getByLabel('Participation').selectOption('remote')
+  await filters.getByLabel('How you can join').selectOption('remote')
   await expect(page.getByRole('status')).toContainText('No matches')
   await filters.getByRole('button', { name: 'Clear filters' }).click()
   await expect(page.getByRole('heading', { name: 'Farm Sanctuary' })).toBeVisible()
+})
+
+test('Defend category links open the directory with matching organizations, which can belong to several categories', async ({ page }) => {
+  await page.goto('/en/defend/#public-action')
+  await page.getByRole('heading', { name: 'Outreach, demonstrations and education' }).click()
+  await page.getByRole('link', { name: 'Groups for demonstrations' }).click()
+  await expect(page).toHaveURL(/\/en\/defend\/\?activity=actions/)
+  await expect(page.getByLabel('Demonstrations and direct action')).toBeChecked()
+  await expect(page.getByRole('heading', { name: 'Animal Save Movement' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Direct Action Everywhere' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Animal Legal Defense Fund' })).toBeHidden()
+  await page.getByLabel('Advocacy and legal change').check()
+  await page.getByRole('button', { name: /Show all/ }).click()
+  await expect(page.getByRole('heading', { name: 'Animal Legal Defense Fund' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Animal Save Movement' })).toBeHidden()
+  await expect(page.getByRole('heading', { name: 'L214' })).toBeVisible()
+  // Each listing states where it works and links to an official page.
+  const listing = page.locator('[data-directory-listing="l214"]')
+  await expect(listing.locator('.directory-meta')).toContainText('France')
+  await expect(listing.getByRole('link').first()).toHaveAttribute('href', /^https:\/\//)
+})
+
+test('the full directory opens already filtered from a shared link', async ({ page }) => {
+  await page.goto('/en/directory/?activity=sanctuaries&location=italy')
+  await expect(page.getByLabel('Sanctuaries and volunteering')).toBeChecked()
+  await expect(page.getByLabel('Where')).toHaveValue('italy')
+  await expect(page.getByRole('heading', { name: 'Ippoasi ODV' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'We The Free' })).toBeHidden()
 })
 
 test('old Defend chapter links have working Tools destinations without scripting', async ({ browser, baseURL }) => {

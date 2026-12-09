@@ -46,7 +46,7 @@ if (negotiated !== 'en') {
   }
   const search = document.querySelector<HTMLElement>('.search-guide')
   if (search) void import('./enhanceSearch').then(({ enhanceSearch }) => enhanceSearch(search)).catch(clientUnavailable)
-  if (path.endsWith('/directory')) void import('./enhanceDirectory').then(({ enhanceDirectory }) => enhanceDirectory()).catch(clientUnavailable)
+  if (document.querySelector('[data-directory-filters]')) void import('./enhanceDirectory').then(({ enhanceDirectory }) => enhanceDirectory()).catch(clientUnavailable)
   if (document.querySelector('[data-act-page]')) void import('./enhanceAct').then(({ enhanceActPage }) => enhanceActPage()).catch(clientUnavailable)
   if (path.endsWith('/animal-use')) void import('./enhanceAnimalUse').then(({ enhanceAnimalUse }) => enhanceAnimalUse())
 }
