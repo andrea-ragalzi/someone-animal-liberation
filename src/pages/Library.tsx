@@ -10,6 +10,9 @@ import { enhanceSearch } from '../enhanceSearch'
 import { useLang } from '../components/Context'
 import { formatDate } from '../lib/core'
 import { PageIntro } from '../components/Intro'
+import { editorial } from '../data/chapters'
+import { libraryPaths } from '../data/library'
+import { libraryLabel } from '../lib/library'
 
 export function SourcesPage() {
   const language = useLang()
@@ -84,6 +87,14 @@ export function SearchPage() {
             <p className="search-snippet">{result.description}</p>
           </li>)}
         </ul>
+        <section className="library search-library" aria-labelledby="search-library-title" data-library-search hidden
+          data-paths={JSON.stringify(Object.fromEntries(libraryPaths.map(path => [path, editorial[language].home.sections.find(section => section.id === path)!.title])))}>
+          <h2 id="search-library-title">{libraryLabel(language, 'inLibrary')}</h2>
+          <div className="library-facet-grid" data-library-search-filters />
+          <p className="library-count" role="status" data-library-search-status />
+          <ul className="library-list" data-library-search-results />
+          <button className="button" type="button" data-library-search-more hidden>{libraryLabel(language, 'showMore')}</button>
+        </section>
       </div>
     </div>
   </>

@@ -14,6 +14,7 @@ import { href } from '../data/navigation'
 import { actText } from '../i18n/act'
 import { t } from '../i18n/messages'
 import { local, type Language } from '../types'
+import { ResourceLibrary } from '../components/ResourceLibrary'
 import { ActDirectory, ResourceSearch } from './ActDirectory'
 import { CertificationComparison, CertificationGlance, CertificationGuide } from './CertificationGuide'
 
@@ -156,6 +157,7 @@ function Landing() {
         </ul>
       </section>
       <LocationFinder />
+      <ResourceLibrary path="act" />
     </div>
     <div className="next-step">
       <a className="wrap next-link" href={href(language, 'defend')}>
@@ -229,6 +231,7 @@ export function Act({ path }: { path: string }) {
     {document === 'resources' ? <>
       <ActHeading title={actText(language, 'directory')} intro={actText(language, 'directoryIntro')} />
       <ActDirectory />
+      <ResourceLibrary path="act" wide />
     </> : document === 'start' ? <ActOnboarding step={step} /> : document ? <ActDocumentPage document={document} /> : <Landing />}
   </div>
 }

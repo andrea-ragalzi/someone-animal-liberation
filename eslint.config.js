@@ -4,7 +4,7 @@ import globals from 'globals'
 import hooks from 'eslint-plugin-react-hooks'
 
 export default tseslint.config(
-  { ignores: ['dist', 'test-results', 'playwright-report', 'reports'] },
+  { ignores: ['dist', '.netlify', 'test-results', 'playwright-report', 'reports'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   { files: ['**/*.{ts,tsx,mjs}'], languageOptions: { globals: { ...globals.browser, ...globals.node } },

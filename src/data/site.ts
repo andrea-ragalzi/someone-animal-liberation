@@ -1,11 +1,6 @@
 import type { Localized } from '../types'
 
-// Set these only to contact details Andrea has designated for publication.
-export const contact: { email?: string; instagram?: string; repository: string } = {
-  email: 'contact.someoneal@gmail.com',
-  instagram: 'https://www.instagram.com/andreaseperso/',
-  repository: 'https://github.com/andrea-ragalzi/someone-animal-liberation',
-}
+export { contact } from './contact'
 
 // Date of the last change to reader-facing content, computed from git at build time (see vite.config.ts).
 declare const __CONTENT_UPDATED__: string

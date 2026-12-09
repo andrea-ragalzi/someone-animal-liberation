@@ -19,3 +19,12 @@ You can check the [sources](/resources/) for factual claims and find the photogr
 ## contribute | Contact and contributions
 
 I welcome feedback, resource suggestions, corrections, translation help and ideas for collaboration. If you’re flagging a factual error, please include a source.
+
+## resource-credits | Resource sources and credits
+
+Someone selects and describes external resources independently. Each entry identifies its source, and the original collections are available for browsing and contributions.
+
+- **Vegan Hacktivists** maintains the [Vegan Cheat Sheet](https://vegancheatsheet.org/). Browse the [original Google Sheet](https://docs.google.com/spreadsheets/d/19Cm5yHp16zSTSFrQ3B_3_vIK0b5QlJ8jpyPVrPrCKS0/edit) or [contact Vegan Hacktivists](https://veganhacktivists.org/contact) about contributing.
+- **[Expand Awareness](https://linktr.ee/ExpandAwareness)** curates links you can explore on its original profile.
+- **[HappyCow](https://www.happycow.net/)** publishes guides, directories and community tools. You can [suggest a listing](https://www.happycow.net/add-listing).
+- **[Meetup](https://www.meetup.com/topics/vegan/)** helps you find vegan groups and events around the world.

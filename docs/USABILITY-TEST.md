@@ -50,3 +50,12 @@ Also record:
 ## After the sessions
 
 Summarise findings in `reports/` with the date, number of participants, language and device for each session. Keep raw observations separate from interpretations. Do not report percentages from fewer than five people as if they were representative.
+
+## Library tasks (one per audience)
+
+Automated walk-throughs in `e2e/cheat-sheet.spec.ts` confirm that each task can be completed. They do not show that it is easy. Run these tasks with real participants and record time, wrong turns and comments.
+
+- **Not vegan yet (Understand):** “Find something short to watch or read that explains why people go vegan.” Expected: the first guided step (a talk, introduction level), with no need to open the catalogue.
+- **New vegan (Act):** “Find reliable information about vitamin B12 and planning meals.” Expected: *Nutrition and health* → a dietitian-informed pick. Note whether they notice *Selected by Someone* and the separate link check.
+- **Experienced activist (Defend):** “Find a book on the history of the movement.” Expected: full catalogue → Topic *Strategy and movement history* → *Narrow the topic: Movement history*, or the search field. Note whether the filters that appear and disappear are understood.
+- **Any participant:** search for a resource in their own language, e.g. “libri sui pesci”. Note whether the *In the library* results on the search page are found and whether English-language results are acceptable.

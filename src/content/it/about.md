@@ -19,3 +19,12 @@ Puoi consultare le [fonti](/resources/) per verificare le affermazioni e trovare
 ## contribute | Contatti e contributi
 
 Accolgo volentieri commenti, suggerimenti di risorse, correzioni, aiuto con le traduzioni e proposte di collaborazione. Se segnali un errore fattuale, indica anche una fonte.
+
+## resource-credits | Fonti e riconoscimenti
+
+Someone seleziona e descrive le risorse esterne in modo indipendente. Ogni voce indica la fonte e puoi consultare le raccolte originali per esplorarle o contribuire.
+
+- **Vegan Hacktivists** cura il [Vegan Cheat Sheet](https://vegancheatsheet.org/). Consulta il [foglio Google originale](https://docs.google.com/spreadsheets/d/19Cm5yHp16zSTSFrQ3B_3_vIK0b5QlJ8jpyPVrPrCKS0/edit) o [contatta Vegan Hacktivists](https://veganhacktivists.org/contact) per contribuire.
+- **[Expand Awareness](https://linktr.ee/ExpandAwareness)** raccoglie collegamenti che puoi esplorare sul profilo originale.
+- **[HappyCow](https://www.happycow.net/)** pubblica guide, elenchi e strumenti per la comunità. Puoi [segnalare un locale](https://www.happycow.net/add-listing).
+- **[Meetup](https://www.meetup.com/topics/vegan/)** aiuta a trovare gruppi ed eventi vegan in tutto il mondo.

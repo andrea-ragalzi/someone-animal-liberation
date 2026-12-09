@@ -7,6 +7,7 @@ import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speak
 import { local, type Journey } from '../types'
 import { contact, editorialUpdated, introVideo } from '../data/site'
 import { DefendStart } from '../components/DefendStart'
+import { ResourceLibrary } from '../components/ResourceLibrary'
 import { PageShare } from '../components/PageShare'
 import { formatDate } from '../lib/core'
 
@@ -308,6 +309,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
             {!optionalReadings.has(section.id) && subheadings}
           </div>
         })}
+        {(page === 'understand' || page === 'defend' || page === 'connect') && <ResourceLibrary path={page} />}
       </article>
     </div>
 

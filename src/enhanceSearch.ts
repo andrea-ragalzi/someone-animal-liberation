@@ -17,10 +17,19 @@ export function enhanceSearch(search: HTMLElement) {
     keywords: item.dataset.keywords,
   }))
   const candidates = scoped ? entries.filter(entry => entry.item.dataset.scope === 'act') : entries
-  const rank = createSearch(candidates, JSON.parse(search.dataset.searchTerms!) as SearchTerms)
+  const terms = JSON.parse(search.dataset.searchTerms!) as SearchTerms
+  const rank = createSearch(candidates, terms)
   const listeners = new AbortController()
   const options = { signal: listeners.signal }
   let correction = ''
+  // The library joins the results from the first query, loaded on demand to keep the page's initial script small.
+  const libraryRoot = search.querySelector<HTMLElement>('[data-library-search]')
+  let library: Promise<(query: string) => void> | undefined
+  const searchLibrary = (query: string) => {
+    if (libraryRoot && (library || query)) (library ??= import('./enhanceLibrarySearch')
+      .then(module => module.enhanceLibrarySearch(libraryRoot, terms, scoped ? 'act' : undefined)))
+      .then(show => show(input.value.trim()), console.error)
+  }
 
   const update = () => {
     const query = input.value.trim()
@@ -38,6 +47,7 @@ export function enhanceSearch(search: HTMLElement) {
     else url.searchParams.delete('q')
     history.replaceState(null, '', url)
     if (scoped) site.search = query ? 'q=' + encodeURIComponent(query) : ''
+    searchLibrary(query)
   }
   site.hidden = !scoped
   input.value = (url.searchParams.get('q') ?? input.value).slice(0, input.maxLength)

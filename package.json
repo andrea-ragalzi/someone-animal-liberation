@@ -18,11 +18,16 @@
     "test": "vitest run src/tests",
     "test:e2e": "playwright test",
     "validate": "vitest run src/tests/content.test.ts",
-    "check:act-links": "tsx scripts/check-act-links.ts"
+    "check:act-links": "tsx scripts/check-act-links.ts",
+    "preview:library": "tsx scripts/preview-library.ts"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/manrope": "^5.3.0",
+    "@netlify/blobs": "^11.1.12",
+    "fast-xml-parser": "^5.12.1",
+    "fflate": "^0.8.4",
+    "ipaddr.js": "^2.5.0",
     "lucide-react": "^1.86.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

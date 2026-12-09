@@ -1,6 +1,7 @@
 import '@fontsource-variable/manrope/wght.css'
 import '@fontsource-variable/fraunces/wght.css'
 import './styles.css'
+import { activateLibrary } from './activateLibrary'
 import { preferredLanguage, shareableFragment } from './lib/core'
 import { rememberLandingReferrer } from './lib/analyticsReferrer'
 
@@ -37,6 +38,7 @@ if (negotiated !== 'en') {
     }
   }
   updateLanguageLinks()
+  activateLibrary(document.querySelector('[data-library]'))
   window.addEventListener('hashchange', updateLanguageLinks)
   if (document.querySelector('.journey, [data-video]')) {
     void import('./enhance').then(({ enhance }) => enhance()).catch(clientUnavailable)

@@ -37,7 +37,8 @@ for (const language of ['en', 'it', 'es']) {
   test(`Community links the same international platforms in ${language}, with a remote path when nothing is near`, async ({ page }) => {
     await page.goto(`/${language}/connect/`)
     const article = page.locator('article')
-    for (const url of ['https://www.meetup.com/topics/vegan/', 'https://vgn.me/', 'https://www.happycow.net/forum', 'https://www.happycow.net/sitemap',
+    // Direct services are prerendered in the text or in the library's guided path and picks.
+    for (const url of ['https://www.meetup.com/topics/vegan/', 'https://vgn.me/', 'https://www.happycow.net/forum',
       'https://www.happycow.net/ambassadors', 'https://www.happycow.net/events', 'https://www.veggly.net/']) {
       await expect(article.locator(`a[href="${url}"]`)).toHaveCount(1)
     }

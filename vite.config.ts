@@ -19,9 +19,20 @@ function contentUpdated() {
 }
 
 export default defineConfig({
-  define: { __CONTENT_UPDATED__: JSON.stringify(contentUpdated()) },
+  define: {
+    __CONTENT_UPDATED__: JSON.stringify(contentUpdated()),
+    __RESOURCE_IMPORT_ENABLED__: JSON.stringify(process.env.VCS_REUSE_AUTHORIZED !== 'false'),
+  },
   base: process.env.BASE_PATH || '/',
   plugins: [react(), tailwind()],
+  server: {
+    proxy: {
+      '^/\\.netlify/functions/cheat-sheet(?:\\?|$)': {
+        target: 'https://someone-animal-liberation.netlify.app',
+        changeOrigin: true,
+      },
+    },
+  },
   build: {
     rolldownOptions: {
       output: {
