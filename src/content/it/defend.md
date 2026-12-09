@@ -52,18 +52,18 @@ Due ore al mese possono bastare per un compito ben definito. Se preferisci stare
 
 ### public-action | Sensibilizzazione, manifestazioni ed educazione
 
-- **Sensibilizzazione in strada.** Parla con chi passa per rendere visibile l’uso degli animali. Saper ascoltare aiuta. Se inizi, affianca il gruppo per un turno o dai una mano con l’allestimento. Chiedi a [We The Free](/directory/#we-the-free) di metterti in contatto con un gruppo.
+- **Sensibilizzazione in strada.** Parla con chi passa per rendere visibile l’uso degli animali. Saper ascoltare aiuta. Se inizi, affianca il gruppo per un turno o dai una mano con l’allestimento. Usa le [mappe per l’outreach di strada](#find-local-group) per trovare un gruppo e chiedi di essere presentato.
 - **Manifestazioni.** Rendi visibile una richiesta precisa. Se inizi, prepara cartelli o aiuta nell’accoglienza dopo un briefing. Offriti per un evento e chiedi informazioni su percorso, accessibilità e ruoli.
 - **Eventi educativi.** Aiuta chi partecipa a capire il problema e a trovare un’azione. Servono verifica delle fonti e accoglienza. Puoi cominciare con un singolo incontro o una proiezione autorizzata. Chiedi a un gruppo locale che cosa ha in programma.
 
-[Gruppi di sensibilizzazione](/directory/?activity=outreach) · [Gruppi per manifestazioni](/directory/?activity=actions)
+[Trova un gruppo vicino a te](#find-local-group) · [Partecipa a una campagna o fai formazione](#join-campaign)
 
 ### animal-care | Rifugi e sostegno agli animali salvati
 
-- **Volontariato in un rifugio.** Pulisci gli spazi e aiuta con alimentazione o manutenzione sotto supervisione, per garantire condizioni sicure agli animali. Chiedi come funziona l’inserimento e quali sono le richieste fisiche. La cura diretta spesso richiede turni regolari. Vedi [Farm Sanctuary](/directory/#farm-sanctuary).
-- **Sostegno agli animali salvati.** Chiedi al rifugio quali materiali o lavori servono. Una consegna o un compito amministrativo a distanza possono adattarsi al tuo tempo e alle tue capacità. Parti dall’[elenco dei rifugi](/directory/#sanctuary-finder).
+- **Volontariato in un rifugio.** Pulisci gli spazi e aiuta con alimentazione o manutenzione sotto supervisione, per garantire condizioni sicure agli animali. Chiedi come funziona l’inserimento e quali sono le richieste fisiche. La cura diretta spesso richiede turni regolari. Chiedi direttamente al rifugio se accoglie volontari.
+- **Sostegno agli animali salvati.** Chiedi al rifugio quali materiali o lavori servono. Una consegna o un compito amministrativo a distanza possono adattarsi al tuo tempo e alle tue capacità. Parti dalle [directory dei santuari](#find-sanctuary).
 
-[Rifugi e progetti di volontariato](/directory/?activity=sanctuaries)
+[Trova un santuario](#find-sanctuary)
 
 ### campaigns-local | Campagne, gruppi e logistica
 
@@ -71,7 +71,7 @@ Due ore al mese possono bastare per un compito ben definito. Se preferisci stare
 - **Organizzazione di comunità.** Riunisci persone attorno a un obiettivo. Servono ascolto e continuità. Organizza un incontro di pianificazione con una persona esperta. Chiedi a un gruppo locale che cosa va coordinato.
 - **Logistica degli eventi.** Prenota spazi accessibili, prepara materiali o organizza turni. Puoi iniziare con un turno o un compito a distanza ben delimitato. Chiedi un elenco delle cose da fare e un referente.
 
-[Gruppi che fanno campagne](/directory/?activity=campaigns) · [Gruppi che lavorano sulle leggi](/directory/?activity=advocacy)
+[Partecipa a una campagna o fai formazione](#join-campaign) · [Cerca nella tua regione](#find-by-region)
 
 ### media-work | Inchieste, fotografia, video e social
 
@@ -79,17 +79,17 @@ Due ore al mese possono bastare per un compito ben definito. Se preferisci stare
 - **Fotografia e video.** Documenta gli animali ospitati o un’azione collettiva con il permesso necessario. Puoi iniziare aggiungendo sottotitoli o montando materiale approvato. Chiedi indicazioni su consenso, contesto e pubblicazione.
 - **Social media.** Spiega un problema e collega un’azione concreta. Servono chiarezza e moderazione. Puoi scrivere un post o un testo alternativo quando hai tempo. Chiedi chi controlla le fonti e risponde ai commenti.
 
-[Gruppi che fanno investigazioni](/directory/?activity=campaigns)
+[Partecipa a una campagna o fai formazione](#join-campaign)
 
 ### skilled-work | Grafica, software, traduzione, ricerca e scrittura
 
 - **Grafica.** Crea un volantino accessibile o una locandina che aiuti a capire e a partecipare. Inizia adattando un modello a distanza e chiedi una revisione.
-- **Sviluppo software.** Correggi un problema di accessibilità o aiuta a mantenere un sito. Inizia con un intervento circoscritto, anche in differita. Chiedi chi segue il progetto e come verificare il lavoro. Vedi [Vegan Hacktivists](/directory/#vegan-hacktivists).
+- **Sviluppo software.** Correggi un problema di accessibilità o aiuta a mantenere un sito. Inizia con un intervento circoscritto, anche in differita. Chiedi chi segue il progetto e come verificare il lavoro. Cerca progetti da remoto con [Flockwork](#volunteer-remotely).
 - **Traduzione.** Rendi una guida accessibile in un’altra lingua. Servono padronanza e conoscenza del contesto. Puoi iniziare da remoto con un testo breve e una revisione da parte di chi conosce bene la lingua.
 - **Ricerca.** Verifica un’affermazione, individua chi decide o riassumi le prove. Puoi cominciare da una fonte alla volta. Chiedi come il gruppo documenta fonti e limiti dei dati.
 - **Scrittura.** Prepara un testo con fonti, una guida per chi inizia o una lettera con una richiesta precisa. Prova a rivedere un pezzo breve a distanza con chi cura i testi. Chiedi a chi sarà utile.
 
-[Progetti che cercano le tue competenze](/directory/?activity=sanctuaries)
+[Fai volontariato da remoto](#volunteer-remotely)
 
 ### sustain-team | Raccolta fondi e sostegno al gruppo
 
@@ -98,15 +98,13 @@ Due ore al mese possono bastare per un compito ben definito. Se preferisci stare
 
 ## organizations | Trova gruppi e comunità
 
-Cerca un gruppo con cui condividi gli obiettivi. Chiedi come forma chi inizia, gestisce i disaccordi e rende accessibili le attività. La [directory](/directory/) raccoglie opportunità in presenza, a distanza e motori di ricerca per altre zone.
-
-Sei a Siviglia o cerchi un modo per contribuire a distanza? Scopri come [partecipare alle attività del Frente Antiespecista](/directory/#frente-antiespecista).
+Cerca un gruppo con cui condividi gli obiettivi. Chiedi come forma chi inizia, gestisce i disaccordi e rende accessibili le attività. Le [directory e le reti](#find-groups) all’inizio di questa pagina portano a gruppi locali, progetti da remoto, santuari e reti regionali. La copertura cambia da luogo a luogo.
 
 ## first-action | Fai il primo passo
 
 Scegli un ruolo. Spiega al gruppo quanto tempo hai e chiedi in che cosa consiste il primo turno o compito. Per esempio: «Ho due ore al mese e posso dare una mano da remoto. C’è un compito che posso provare con qualcuno che riveda il lavoro?»
 
-[Trova un gruppo di sensibilizzazione](/directory/#we-the-free) · [Trova un progetto a distanza](/directory/#vegan-hacktivists)
+[Trova un gruppo vicino a te](#find-local-group) · [Fai volontariato da remoto](#volunteer-remotely)
 
 ## activist-tools | Sviluppa le tue capacità
 

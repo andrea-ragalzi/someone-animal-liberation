@@ -188,7 +188,7 @@ test('keyboard users can skip the header and follow a citation to its full refer
 
 for (const language of ['en', 'it', 'es']) {
   test(`primary screens fit the viewport and pass automated accessibility checks in ${language}`, async ({ page }) => {
-    for (const route of ['', 'understand/', 'act/', 'defend/', 'connect/', 'tools/', 'directory/', 'faq/', 'watch/', 'companions/', 'about/', 'privacy/', 'act/start/', 'resources/', 'credits/', 'search/']) {
+    for (const route of ['', 'understand/', 'act/', 'defend/', 'connect/', 'tools/', 'faq/', 'watch/', 'companions/', 'about/', 'privacy/', 'act/start/', 'resources/', 'credits/', 'search/']) {
       const url = `/${language}/${route}`
       await page.goto(url)
       await expect(page.locator('html')).toHaveAttribute('lang', language)

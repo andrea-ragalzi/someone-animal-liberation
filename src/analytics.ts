@@ -100,7 +100,7 @@ export function startAnalytics(websiteId: string) {
     const link = target.closest<HTMLAnchorElement>('a[href]')
     if (!link) return
     const { analyticsContact, resourceExternal } = link.dataset
-    const group = link.closest<HTMLElement>('[data-directory-listing]')?.dataset.directoryListing
+    const group = link.dataset.groupLink
     if (analyticsContact) {
       track('contact-click', 'channel', analyticsContact)
     } else if (resourceExternal) {

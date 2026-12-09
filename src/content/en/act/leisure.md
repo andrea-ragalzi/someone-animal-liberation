@@ -18,4 +18,4 @@ Ask where the residents came from, whether the organisation breeds or sells them
 
 ## related | Plan your next outing
 
-[Eating out](/act/food/#eating-out) · [Groups and sanctuaries](/directory/#sanctuary-finder)
+[Eating out](/act/food/#eating-out) · [Groups and sanctuaries](/defend/#find-sanctuary)

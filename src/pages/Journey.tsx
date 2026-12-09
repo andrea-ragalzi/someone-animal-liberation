@@ -6,12 +6,12 @@ import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { local, type Journey } from '../types'
 import { contact, editorialUpdated, introVideo } from '../data/site'
-import { GroupFinder } from '../components/GroupFinder'
+import { DefendStart } from '../components/DefendStart'
 import { PageShare } from '../components/PageShare'
 import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
-type ReadingPage = Exclude<EditorialPage, 'home' | 'directory' | 'act'>
+type ReadingPage = Exclude<EditorialPage, 'home' | 'act'>
 
 /** "PT3M42S" → "3:42", so the visible length and the machine-readable one share a source. */
 const clock = (duration: string) => {
@@ -285,12 +285,7 @@ export function JourneyPage({ page }: { page: ReadingPage }) {
           <a href={href(language, `tools#${section.id}`)}>{section.title} · {t(language, 'activistTools')}</a>
         </p>)}
         {intro && <div className="prose standfirst"><Markdown>{intro}</Markdown></div>}
-        {page === 'defend' && <section className="group-finder-section" id="find-groups" aria-labelledby="find-groups-title">
-          <h2 id="find-groups-title" tabIndex={-1}>{t(language, 'groupsTitle')}</h2>
-          <p>{t(language, 'groupsLede')}</p>
-          <GroupFinder level={3} limit={6} />
-          <p className="directory-full"><a href={href(language, 'directory')}>{t(language, 'groupsFull')}</a></p>
-        </section>}
+        {page === 'defend' && <DefendStart />}
         {page === 'faq' && <Filter label={t(language, 'filterFaq')} items=".page-faq > .reading-chapter" />}
         {chapters.map(({ section, subsections }) => {
           const speakers = speakersIn(subsections.map(subsection => subsection.markdown).join('\n'))

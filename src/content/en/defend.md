@@ -52,18 +52,18 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 
 ### public-action | Outreach, demonstrations and education
 
-- **Street outreach.** Speak with passers-by to make animal use visible. Listening matters. Beginners can shadow one shift or help set up. Ask [We The Free](/directory/#we-the-free) for a local introduction.
+- **Street outreach.** Speak with passers-by to make animal use visible. Listening matters. Beginners can shadow one shift or help set up. Use the [street outreach maps](#find-local-group) to find a local team, then ask for an introduction.
 - **Demonstrations.** Make a specific demand visible. Beginners can prepare signs or steward with a briefing. Help at one event and ask the organizer about the route, access and roles.
 - **Educational events.** Help people understand an issue and find a way to act. Fact-checking and hosting help. Beginners can staff a one-off discussion or licensed screening. Ask a local group about its next event.
 
-[Groups for outreach](/directory/?activity=outreach) · [Groups for demonstrations](/directory/?activity=actions)
+[Find a group near you](#find-local-group) · [Join a campaign or train](#join-campaign)
 
 ### animal-care | Sanctuary care and support for rescued animals
 
-- **Sanctuary volunteering.** Clean living spaces and help with feeding or maintenance under supervision so residents have safe, consistent care. Beginners can ask about induction and physical requirements. Direct care often needs a regular rota. See [Farm Sanctuary](/directory/#farm-sanctuary).
-- **Support rescued animals.** Ask a refuge which supplies or maintenance it needs. Match a one-off delivery or remote administrative task to your skills and schedule. Start with the [sanctuary finder](/directory/#sanctuary-finder).
+- **Sanctuary volunteering.** Clean living spaces and help with feeding or maintenance under supervision so residents have safe, consistent care. Beginners can ask about induction and physical requirements. Direct care often needs a regular rota. Ask the sanctuary directly whether it takes volunteers.
+- **Support rescued animals.** Ask a refuge which supplies or maintenance it needs. Match a one-off delivery or remote administrative task to your skills and schedule. Start with the [sanctuary directories](#find-sanctuary).
 
-[Sanctuaries and volunteer projects](/directory/?activity=sanctuaries)
+[Find a sanctuary](#find-sanctuary)
 
 ### campaigns-local | Campaigns, organizing and event logistics
 
@@ -71,7 +71,7 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 - **Community organizing.** Bring people together for a common goal. Listening and follow-through matter. Co-host one planning session with a more experienced organizer. Ask a local group what needs coordination.
 - **Event logistics.** Book accessible rooms, prepare materials or manage a rota so others can take part. Beginners can take one shift or handle a bounded remote task. Ask for a checklist and a contact person.
 
-[Groups running campaigns](/directory/?activity=campaigns) · [Groups working on law](/directory/?activity=advocacy)
+[Join a campaign or train](#join-campaign) · [Search your region](#find-by-region)
 
 ### media-work | Investigations, photography, film and social media
 
@@ -79,17 +79,17 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 - **Photography and filmmaking.** Document residents or collective action with permission. Beginners can caption or edit approved material in short sessions. Ask for a brief covering consent, context and publication.
 - **Social media.** Explain one issue and link to a next action. Clear writing and moderation help. Beginners can draft a post or write alt text on their own time. Ask who reviews the facts and responds to comments.
 
-[Groups doing investigations](/directory/?activity=campaigns)
+[Join a campaign or train](#join-campaign)
 
 ### skilled-work | Design, software, translation, research and writing
 
 - **Graphic design.** Make an accessible handout or event poster so people can understand and act. Start with one layout and ask for review. A beginner can adapt a template remotely.
-- **Software development.** Fix an accessibility issue or help maintain an advocacy site. Work asynchronously on one scoped issue. Ask for a maintainer and acceptance criteria. See [Vegan Hacktivists](/directory/#vegan-hacktivists).
+- **Software development.** Fix an accessibility issue or help maintain an advocacy site. Work asynchronously on one scoped issue. Ask for a maintainer and acceptance criteria. Look for remote projects through [Flockwork](#volunteer-remotely).
 - **Translation.** Make a guide accessible in another language. Fluency and cultural context matter. New volunteers can translate one short resource remotely with a fluent reviewer.
 - **Research.** Check a claim, map who makes a decision or summarize evidence. Beginners can verify one source at a time. Ask how the team records uncertainty and citations.
 - **Writing.** Draft a sourced explainer, volunteer guide or letter with one request. Beginners can revise one short piece remotely with an editor. Ask who will use it.
 
-[Projects that need your skills](/directory/?activity=sanctuaries)
+[Volunteer remotely](#volunteer-remotely)
 
 ### sustain-team | Fundraising and supporting other activists
 
@@ -98,15 +98,13 @@ Two hours a month can cover one defined task. If you prefer to work away from th
 
 ## organizations | Find organizations and communities
 
-Look for a group whose goals match yours. Ask how it trains volunteers, handles disagreement and makes tasks accessible. The [directory](/directory/) includes local and remote roles, plus finders for areas without a listed group.
-
-In Seville or looking for a remote role? See how to [take part with Frente Antiespecista](/directory/#frente-antiespecista).
+Look for a group whose goals match yours. Ask how it trains volunteers, handles disagreement and makes tasks accessible. The [directories and networks](#find-groups) at the top of this page lead to local groups, remote projects, sanctuaries and regional networks. Coverage differs from place to place.
 
 ## first-action | Take your first action
 
 Choose one role. Tell the organizer how much time you can offer and ask what a first shift or task would involve. For example, “I have two hours a month and can work remotely. Do you have a task I could try with someone to check my work?”
 
-[Find a local outreach team](/directory/#we-the-free) · [Find a remote project](/directory/#vegan-hacktivists)
+[Find a group near you](#find-local-group) · [Volunteer remotely](#volunteer-remotely)
 
 ## activist-tools | Build your advocacy skills
 

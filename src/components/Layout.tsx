@@ -10,7 +10,7 @@ import { useLang } from './Context'
 
 const languageNames = { en: 'English', it: 'Italiano', es: 'Español' }
 const pageLinks = journeys
-const parentSection: Record<string, string> = { directory: 'defend', 'animal-use': 'understand', companions: 'understand', faq: 'tools', watch: 'tools', resources: 'tools' }
+const parentSection: Record<string, string> = { 'animal-use': 'understand', companions: 'understand', faq: 'tools', watch: 'tools', resources: 'tools' }
 
 function primaryTitle(language: ReturnType<typeof useLang>, page: typeof pageLinks[number]) {
   return editorial[language].home.sections.find(section => section.id === page)!.title

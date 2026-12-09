@@ -19,7 +19,7 @@ test('visitors can reach mentoring, independent action, groups, and community pl
   await page.goto('/en/defend/')
   await page.getByRole('link', { name: 'Take action independently', exact: true }).first().click()
   await expect(page).toHaveURL(/#independent-action$/)
-  await page.getByRole('link', { name: 'Find a group or volunteer role', exact: true }).click()
+  await page.getByRole('link', { name: 'Find a group, campaign or sanctuary', exact: true }).click()
   await expect(page).toHaveURL(/\/en\/defend\/#find-groups$/)
   await page.locator('.primary-nav').getByRole('link', { name: 'Connect' }).click()
   await expect(page.getByRole('link', { name: 'vegan events on HappyCow' })).toHaveAttribute('href', 'https://www.happycow.net/events')

@@ -11,4 +11,4 @@ export type ActDocument = typeof actDocuments[number]
 
 export const actRoutes = ['act/resources', ...actDocuments.map(id => `act/${id}`), ...actModules.map(actStepPath)]
 
-export const routes = ['', 'understand', 'act', 'defend', 'connect', 'tools', 'directory', 'faq', 'watch', 'companions', 'about', 'privacy', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const
+export const routes = ['', 'understand', 'act', 'defend', 'connect', 'tools', 'faq', 'watch', 'companions', 'about', 'privacy', 'animal-use', 'resources', 'credits', 'search', ...actRoutes] as const

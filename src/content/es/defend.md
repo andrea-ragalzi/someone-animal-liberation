@@ -52,18 +52,18 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 
 ### public-action | Divulgación en la calle, manifestaciones y educación
 
-- **Divulgación en la calle.** Habla con quienes pasan para visibilizar el uso de animales. Saber escuchar ayuda. Si estás empezando, observa un turno o ayuda con el montaje. Pregunta a [We The Free](/directory/#we-the-free) por un equipo local.
+- **Divulgación en la calle.** Habla con quienes pasan para visibilizar el uso de animales. Saber escuchar ayuda. Si estás empezando, observa un turno o ayuda con el montaje. Usa los [mapas de divulgación en la calle](#find-local-group) para encontrar un equipo y pide que te presenten.
 - **Manifestaciones.** Haz visible una petición concreta. Puedes empezar preparando carteles o ayudando a orientar a la gente tras una sesión informativa. Ofrece ayuda para un acto y pregunta por el recorrido, la accesibilidad y los roles.
 - **Actividades educativas.** Ayuda a entender un problema y a encontrar una forma de actuar. Hace falta verificar fuentes y atender al público. Puedes empezar en una charla puntual o una proyección autorizada. Pregunta a un grupo local por su próxima actividad.
 
-[Grupos de divulgación](/directory/?activity=outreach) · [Grupos de manifestaciones](/directory/?activity=actions)
+[Encuentra un grupo cerca de ti](#find-local-group) · [Participa en una campaña o fórmate](#join-campaign)
 
 ### animal-care | Santuarios y apoyo a animales rescatados
 
-- **Voluntariado en santuarios.** Limpia espacios y ayuda con la alimentación o el mantenimiento bajo supervisión para dar a los residentes unos cuidados seguros y constantes. Pregunta por la formación inicial y los requisitos físicos. La atención directa suele requerir turnos regulares. Consulta [Farm Sanctuary](/directory/#farm-sanctuary).
-- **Apoyo a animales rescatados.** Pregunta en un refugio qué suministros o mantenimiento necesita. Una entrega puntual o una tarea administrativa a distancia pueden encajar con tu tiempo y tus habilidades. Empieza por el [buscador de santuarios](/directory/#sanctuary-finder).
+- **Voluntariado en santuarios.** Limpia espacios y ayuda con la alimentación o el mantenimiento bajo supervisión para dar a los residentes unos cuidados seguros y constantes. Pregunta por la formación inicial y los requisitos físicos. La atención directa suele requerir turnos regulares. Pregunta directamente al santuario si acepta voluntariado.
+- **Apoyo a animales rescatados.** Pregunta en un refugio qué suministros o mantenimiento necesita. Una entrega puntual o una tarea administrativa a distancia pueden encajar con tu tiempo y tus habilidades. Empieza por los [directorios de santuarios](#find-sanctuary).
 
-[Santuarios y proyectos de voluntariado](/directory/?activity=sanctuaries)
+[Encuentra un santuario](#find-sanctuary)
 
 ### campaigns-local | Campañas, organización y logística
 
@@ -71,7 +71,7 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 - **Organización comunitaria.** Reúne a personas en torno a un objetivo. Escuchar y cumplir lo acordado importa. Organiza una reunión con alguien con experiencia. Pregunta a un grupo local qué necesita coordinación.
 - **Logística de eventos.** Reserva espacios accesibles, prepara materiales u organiza turnos. Puedes empezar con un turno o una tarea acotada a distancia. Pide una lista de tareas y una persona de contacto.
 
-[Grupos que hacen campañas](/directory/?activity=campaigns) · [Grupos que trabajan en leyes](/directory/?activity=advocacy)
+[Participa en una campaña o fórmate](#join-campaign) · [Busca en tu región](#find-by-region)
 
 ### media-work | Investigación documental, fotografía, vídeo y redes
 
@@ -79,17 +79,17 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 - **Fotografía y vídeo.** Documenta a residentes o acciones colectivas con permiso. Puedes empezar subtitulando o editando material autorizado en sesiones cortas. Pide indicaciones sobre consentimiento, contexto y publicación.
 - **Redes sociales.** Explica un tema y enlaza una acción concreta. Ayudan la escritura clara y la moderación. Puedes empezar con una publicación o un texto alternativo cuando tengas tiempo. Pregunta quién revisa los datos y responde a comentarios.
 
-[Grupos que investigan](/directory/?activity=campaigns)
+[Participa en una campaña o fórmate](#join-campaign)
 
 ### skilled-work | Diseño, software, traducción, investigación y escritura
 
 - **Diseño gráfico.** Prepara un folleto accesible o un cartel para que la gente pueda entender y participar. Empieza adaptando una plantilla a distancia y pide que revisen el resultado.
-- **Desarrollo de software.** Corrige una barrera de accesibilidad o ayuda a mantener una web. Empieza con un problema acotado y trabaja en diferido. Pregunta quién mantiene el proyecto y cómo se comprobará el resultado. Consulta [Vegan Hacktivists](/directory/#vegan-hacktivists).
+- **Desarrollo de software.** Corrige una barrera de accesibilidad o ayuda a mantener una web. Empieza con un problema acotado y trabaja en diferido. Pregunta quién mantiene el proyecto y cómo se comprobará el resultado. Busca proyectos a distancia con [Flockwork](#volunteer-remotely).
 - **Traducción.** Haz accesible una guía en otra lengua. Importan la fluidez y el contexto cultural. Puedes traducir un recurso corto a distancia con revisión de alguien que domine la lengua.
 - **Investigación.** Comprueba una afirmación, averigua quién decide o resume la evidencia. Empieza por una fuente. Pregunta cómo registra el equipo las citas y la incertidumbre.
 - **Escritura.** Redacta un texto con fuentes, una guía para voluntariado o una carta con una petición. Puedes revisar una pieza breve a distancia con quien edita. Pregunta quién la va a usar.
 
-[Proyectos que necesitan tus habilidades](/directory/?activity=sanctuaries)
+[Haz voluntariado a distancia](#volunteer-remotely)
 
 ### sustain-team | Recaudación de fondos y apoyo al equipo
 
@@ -98,15 +98,13 @@ Dos horas al mes pueden bastar para una tarea concreta. Si prefieres estar lejos
 
 ## organizations | Encuentra organizaciones y comunidades
 
-Busca un grupo cuyos objetivos compartas. Pregunta cómo forma al voluntariado, gestiona los desacuerdos y hace accesibles las tareas. El [directorio](/directory/) incluye opciones presenciales y a distancia, además de buscadores para otras zonas.
-
-¿Estás en Sevilla o buscas una forma de colaborar a distancia? Descubre cómo [participar con el Frente Antiespecista](/directory/#frente-antiespecista).
+Busca un grupo cuyos objetivos compartas. Pregunta cómo forma al voluntariado, gestiona los desacuerdos y hace accesibles las tareas. Los [directorios y redes](#find-groups) del principio de esta página llevan a grupos locales, proyectos a distancia, santuarios y redes regionales. La cobertura cambia de un lugar a otro.
 
 ## first-action | Da el primer paso
 
 Elige una tarea. Explica cuánto tiempo puedes dedicar y pregunta cómo sería tu primer turno o encargo. Por ejemplo: «Tengo dos horas al mes y puedo colaborar a distancia. ¿Hay algo que pueda probar con alguien que revise mi trabajo?»
 
-[Encuentra un equipo de divulgación](/directory/#we-the-free) · [Encuentra un proyecto a distancia](/directory/#vegan-hacktivists)
+[Encuentra un grupo cerca de ti](#find-local-group) · [Haz voluntariado a distancia](#volunteer-remotely)
 
 ## activist-tools | Desarrolla tus habilidades
 

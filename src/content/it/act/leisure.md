@@ -18,4 +18,4 @@ Chiedi da dove provengono gli animali, se la struttura li fa riprodurre o li ven
 
 ## related | Organizza la prossima uscita
 
-[Mangiare fuori](/act/food/#eating-out) · [Gruppi e rifugi](/directory/#sanctuary-finder)
+[Mangiare fuori](/act/food/#eating-out) · [Gruppi e rifugi](/defend/#find-sanctuary)

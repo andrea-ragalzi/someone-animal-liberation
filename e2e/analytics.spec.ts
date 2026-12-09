@@ -141,10 +141,10 @@ test('analytics respects the production boundary and tracks sanitized navigation
   await page.locator('#veganmondo a[href="https://veganmondo.com/"]').click()
   await expect.poll(() => hits.find(hit => hit.name === 'external-resource-click')?.data).toEqual({ resource: 'veganmondo' })
 
-  await page.route('https://frente-antiespecista.pages.dev/', route => route.fulfill({ body: 'Frente Antiespecista' }))
-  await page.goto(origin + '/es/directory/')
-  await page.locator('[data-directory-listing] a[href*="frente-antiespecista.pages.dev"]').click()
-  await expect.poll(() => hits.find(hit => hit.name === 'activism-group-click')?.data).toEqual({ group: 'frente-antiespecista' })
+  await page.route('https://flockwork.org/', route => route.fulfill({ body: 'Flockwork' }))
+  await page.goto(origin + '/es/defend/')
+  await page.locator('a[data-group-link="flockwork"]').click()
+  await expect.poll(() => hits.find(hit => hit.name === 'activism-group-click')?.data).toEqual({ group: 'flockwork' })
 
   // The hero link starts the same film; its activation is attributed to the hero.
   await page.goto(origin + '/en/')

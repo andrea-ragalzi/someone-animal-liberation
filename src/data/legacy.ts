@@ -28,8 +28,10 @@ const byDestination = {
   'tools#conversations': ['defend/conversations', 'defend/difficult-conversations', 'defend/arguments', 'simulator', 'simulator/agrees', 'simulator/curious', 'simulator/defensive', 'simulator/indifferent', 'simulator/nutrition-focused', 'simulator/philosophical', 'simulator/traditional-farming', 'simulator/vegetarian'],
   'tools#campaigns': ['defend/campaigns', 'outreach'],
   'defend#contribute': ['defend/street-outreach', 'defend/digital-activism'],
-  'directory': ['defend/organisations', 'resources/action'],
-  'directory#sanctuary-finder': ['resources/sanctuary'],
+  // The directory of individual groups was replaced by the guide that opens Defend.
+  // Its former addresses land there, whatever filters or anchors they carried.
+  'defend#find-groups': ['directory', 'defend/organisations', 'resources/action'],
+  'defend#find-sanctuary': ['resources/sanctuary'],
   'tools#sustainability': ['defend/sustainability'],
   'faq': ['objections', 'dialogues', 'experiments'],
   'faq#eating-animals': ['objections/bred-purpose', 'objections/rights'],

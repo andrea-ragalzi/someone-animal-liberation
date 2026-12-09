@@ -25,3 +25,12 @@
 /connect/*  /it/connect/:splat  302  Language=it
 /connect/*  /es/connect/:splat  302  Language=es
 /connect/*  /en/connect/:splat  302
+
+# The volunteer directory was replaced by the guide that opens Defend. Its old addresses, with or without
+# filters, land there in the matching language. Forced, because the static redirect pages exist at these paths too.
+/en/directory/*  /en/defend/#find-groups  301!
+/it/directory/*  /it/defend/#find-groups  301!
+/es/directory/*  /es/defend/#find-groups  301!
+/directory/*  /it/defend/#find-groups  302  Language=it
+/directory/*  /es/defend/#find-groups  302  Language=es
+/directory/*  /en/defend/#find-groups  302

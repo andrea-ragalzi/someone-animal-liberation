@@ -18,4 +18,4 @@ Pregunta de dónde vienen los residentes, si el centro los cría o vende y si pu
 
 ## related | Organiza tu próxima salida
 
-[Comer fuera](/act/food/#eating-out) · [Grupos y santuarios](/directory/#sanctuary-finder)
+[Comer fuera](/act/food/#eating-out) · [Grupos y santuarios](/defend/#find-sanctuary)

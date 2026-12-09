@@ -5,14 +5,14 @@ import { actContent } from '../data/actContent'
 import { actDocuments, actMoved } from '../data/actGuide'
 import { animalUseCatalogue, catalogueEditions, catalogueSources } from '../data/animalUse'
 import { editorial, editorialPages, readEditorial } from '../data/chapters'
-import { directoryFilters, directoryListings } from '../data/directory'
+import { defendActions, defendRegions, defendStartIds, finderKinds } from '../data/defendStart'
 import { legacyRoutes } from '../data/legacy'
 import { routes } from '../data/navigation'
 import { sources, sourcesById, sourcesByKey } from '../data/sources'
 import { catalog, citationPattern, findEntries, metadata } from '../lib/catalog'
 import { journeys, languages } from '../types'
 
-const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, directory: 33, faq: 32, watch: 13, companions: 8, about: 4, privacy: 4 }
+const sectionCounts = { home: 6, understand: 31, act: 0, defend: 16, connect: 4, tools: 19, faq: 32, watch: 13, companions: 8, about: 4, privacy: 4 }
 function hasAnchor(language: (typeof languages)[number], route: string, anchor: string) {
   if (route === 'resources') return sourcesById.has(anchor)
   if (route === 'act') return anchor === 'guide' || Object.hasOwn(actMoved, anchor)
@@ -20,6 +20,7 @@ function hasAnchor(language: (typeof languages)[number], route: string, anchor: 
   if (route === 'act/certifications') return certifications.some(item => item.id === anchor) || actContent[language].certifications.sections.some(section => section.id === anchor)
   const document = actDocuments.find(id => route === 'act/' + id)
   if (document) return anchor === 'specialised' || actContent[language][document].sections.some(section => section.id === anchor)
+  if (route === 'defend' && defendStartIds.includes(anchor)) return true
   const page = editorialPages.find(id => id === route)
   return page !== undefined && editorial[language][page].sections.some(section => section.id === anchor)
 }
@@ -56,12 +57,9 @@ describe('editorial content', () => {
         for (const citation of citationsIn(body)) expect(sourcesByKey.has(citation), citation).toBe(true)
         for (const link of linksIn(body)) {
           const [location, anchor] = link.split('#')
-          const [route, query] = location.split('?')
-          const destination = route ? route.replace(/^\/|\/$/g, '') : page
-          // Directory filters in the query string must name real filter options.
-          for (const [field, value] of new URLSearchParams(query)) {
-            expect(Object.keys(directoryFilters[field as keyof typeof directoryFilters]?.options ?? {}), link).toContain(value)
-          }
+          const destination = location ? location.replace(/^\/|\/$/g, '') : page
+          // The retired directory has no page, so no link may point to it.
+          expect(destination, link).not.toBe('directory')
           expect(metadata(language, destination).found, link).toBe(true)
           if (anchor) {
             expect(hasAnchor(language, destination, anchor), link).toBe(true)
@@ -96,20 +94,32 @@ describe('editorial content', () => {
     }
   })
 
-  it('lists every directory filter option on at least one entry', () => {
-    for (const [field, { options }] of Object.entries(directoryFilters)) {
-      for (const option of Object.keys(options)) {
-        const used = Object.values(directoryListings).some(listing => (listing[field as keyof typeof directoryFilters] as readonly string[]).includes(option))
-        expect(used, `${field}:${option}`).toBe(true)
-      }
-    }
+  it('opens Defend with four actions and regional directories that are complete in every language', () => {
+    expect(defendActions.map(action => action.id)).toEqual(['find-local-group', 'join-campaign', 'volunteer-remotely', 'find-sanctuary'])
+    expect(defendRegions.map(region => region.id)).toEqual(['africa', 'latin-america', 'north-america', 'asia', 'mena', 'europe', 'oceania'])
+    const links = [...defendActions.flatMap(action => action.links), ...defendRegions.flatMap(region => region.links)]
+    expect(new Set(links.map(link => link.id)).size).toBe(links.length)
+    const localized = [
+      ...Object.values(finderKinds),
+      ...defendActions.flatMap(action => [action.title, action.intro, action.after]),
+      ...defendRegions.map(region => region.name),
+      ...links.flatMap(link => [link.label, link.note]),
+    ].filter(text => text !== undefined)
+    for (const text of localized) expect(text.map(word => word.trim()).every(Boolean), String(text)).toBe(true)
+    for (const link of links) expect(new URL(link.url).protocol, link.url).toBe('https:')
+    for (const action of defendActions) if (action.afterTo) expect(defendActions.some(target => target.id === action.afterTo), action.afterTo).toBe(true)
+    // Someone links to directories and networks, not to individual groups.
+    expect(defendActions.flatMap(action => action.links).length).toBeLessThan(10)
   })
 
-  it('gives every directory entry matching filter data and a localized contact link', () => {
-    for (const language of languages) {
-      const entries = editorial[language].directory.sections
-      expect(entries.map(entry => entry.id)).toEqual(Object.keys(directoryListings))
-      for (const entry of entries) expect(entry.markdown).toMatch(/\]\(https:\/\//)
+  it('sends the old public directory addresses to the Defend guide, whatever filters or anchors they carry', () => {
+    expect(routes).not.toContain('directory')
+    expect(legacyRoutes.get('directory')).toBe('defend#find-groups')
+    expect(legacyRoutes.get('resources/sanctuary')).toBe('defend#find-sanctuary')
+    for (const destination of new Set(legacyRoutes.values())) {
+      const [route, anchor] = destination.split('#')
+      expect(metadata('en', route).found, destination).toBe(true)
+      if (anchor) expect(hasAnchor('en', route, anchor), destination).toBe(true)
     }
   })
 
