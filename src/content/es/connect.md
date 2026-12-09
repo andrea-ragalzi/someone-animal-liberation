@@ -8,7 +8,7 @@ Prueba la [comunidad de HappyCow](https://www.happycow.net/members/benefits) par
 
 ## events | Encuentra grupos y eventos
 
-Consulta los [eventos veganos en HappyCow](https://www.happycow.net/events) o busca [grupos veganos en Meetup](https://www.meetup.com/topics/veganism/). Busca por ciudad o elige un evento en línea. Confirma el idioma, el coste y la accesibilidad con quienes lo organizan.
+Consulta los [eventos veganos en HappyCow](https://www.happycow.net/events) o busca [grupos veganos en Meetup](https://www.meetup.com/topics/vegan). Busca por ciudad o elige un evento en línea. Confirma el idioma, el coste y la accesibilidad con quienes lo organizan.
 
 ## dating | Conoce a alguien para una relación
 
