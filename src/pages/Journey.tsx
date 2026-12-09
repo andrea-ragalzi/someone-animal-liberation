@@ -5,21 +5,88 @@ import { readerRoutes, t } from '../i18n/messages'
 import { useLang } from '../components/Context'
 import { AnimalPortrait, DocumentaryPhoto, Markdown, PhotoCredit, Picture, speakersIn } from '../components/Editorial'
 import { local, type Journey } from '../types'
-import { contact, editorialUpdated } from '../data/site'
+import { contact, editorialUpdated, introVideo } from '../data/site'
 import { PageShare } from '../components/PageShare'
 import { formatDate } from '../lib/core'
 
 type Section = typeof editorial.en.understand.sections[number]
 type ReadingPage = Exclude<EditorialPage, 'home' | 'directory' | 'act'>
 
+/** "PT3M42S" → "3:42", so the visible length and the machine-readable one share a source. */
+const clock = (duration: string) => {
+  const [, minutes = '0', seconds = '0'] = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(duration) ?? []
+  return `${minutes}:${seconds.padStart(2, '0')}`
+}
+
+function IntroFilm() {
+  const language = useLang()
+  useEffect(() => {
+    let mounted = true
+    void import('../enhance').then(({ enhance }) => { if (mounted) enhance() })
+    return () => { mounted = false }
+  }, [])
+
+  const { embed, page, duration } = local(introVideo, language)
+  const title = t(language, 'videoTitle')
+
+  return <section className="film" id="film" aria-labelledby="film-title">
+    <div className="wrap film-inner">
+      <div className="film-intro">
+        <h2 id="film-title" className="film-title">{t(language, 'videoHeadline')}</h2>
+        <p className="film-lede">{t(language, 'videoLede')}</p>
+      </div>
+      <p className="intro-video-warning" id="intro-video-warning">{t(language, 'videoWarning')}</p>
+      <figure className="intro-video" data-video={embed} aria-label={title}>
+        <div className="intro-video-preview">
+          <div className="intro-video-stage">
+            <Picture id="sheep-pair" sizes="(min-width: 64rem) 46vw, 100vw" className="intro-video-cover" />
+          </div>
+          <button type="button" className="intro-video-play" hidden data-video-play aria-describedby="intro-video-warning">
+            <span className="intro-video-icon" aria-hidden="true" />
+            <span className="intro-video-cta">{t(language, 'videoPlay')} · <time dateTime={duration}>{clock(duration)}</time></span>
+          </button>
+          <p className="intro-video-next" hidden data-video-next>
+            <span>{t(language, 'videoNextLabel')}:</span> <a href={href(language, 'understand')}>{t(language, 'videoNext')}</a>
+          </p>
+        </div>
+        <figcaption className="intro-video-credits">
+          <span>{title}</span>
+          <PhotoCredit id="sheep-pair" />
+        </figcaption>
+      </figure>
+      <div className="film-links">
+        <a className="intro-video-source" href={page} rel="noopener" data-resource-external="3-minute-movie">
+          {t(language, 'videoLink')} <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+}
+
 export function Home() {
   const language = useLang()
   const { title, intro, sections } = editorial[language].home
   const watch = sections.find(section => section.id === 'watch')!
+  const { duration } = local(introVideo, language)
 
   return <>
     <section className="hero" aria-labelledby="home-title">
       <div className="hero-stage">
+        <div className="wrap hero-heading">
+          <h1 id="home-title" className="hero-title">{title}</h1>
+          <p className="hero-subtitle">{t(language, 'heroSubtitle')}</p>
+          {/* Without JavaScript the link leads to the film section and its external fallback. */}
+          <div className="hero-actions">
+            <div className="hero-film-group">
+              <a className="hero-film" href="#film" data-video-start aria-describedby="hero-warning">
+                <span className="hero-film-icon" aria-hidden="true" />
+                <span>{t(language, 'videoPlay')} · <time dateTime={duration}>{clock(duration)}</time></span>
+              </a>
+              <p className="hero-warning" id="hero-warning">{t(language, 'videoWarning')}</p>
+            </div>
+            <a className="hero-skip" href="#journeys">{t(language, 'chooseRoute')} <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
         <figure className="hero-media">
           <Picture id="horizon" sizes="100vw" className="hero-image" priority />
           <figcaption className="wrap hero-caption">
@@ -27,18 +94,19 @@ export function Home() {
             <PhotoCredit id="horizon" />
           </figcaption>
         </figure>
-        <div className="wrap hero-heading">
-          <h1 id="home-title" className="hero-title"><span className="sr-only">Someone. </span>{title}</h1>
-          <p className="hero-tagline">{t(language, 'tagline')}</p>
-        </div>
       </div>
-      <div className="wrap hero-body">
+    </section>
+
+    <IntroFilm key={language} />
+
+    <div className="home-paths">
+      <div className="wrap home-paths-inner">
         <ReaderLinks />
         <p id="history" className="moved-chapter"><a href={href(language, 'defend#collective-change')}>
           {editorial[language].defend.sections.find(section => section.id === 'collective-change')!.title}
         </a></p>
       </div>
-    </section>
+    </div>
 
     <section className="someone" aria-labelledby="someone-title">
       <div className="wrap someone-inner">
@@ -63,18 +131,22 @@ export function Home() {
   </>
 }
 
+// The first three routes name the three core readers; community and resources serve all of them.
 function ReaderLinks() {
   const language = useLang()
-  return <nav className="reader-routes" aria-label={t(language, 'readerRoutes')}>
-    <ul id="journeys">
-      {readerRoutes.map(({ destination, audience, action }) => <li key={destination}>
-        <a href={href(language, destination)}>
-          <span className="reader-destination">{editorial[language].home.sections.find(section => section.id === destination)!.title}</span>
-          <span className="reader-audience">{local(audience, language)}</span>
-          <span className="reader-question">{local(action, language)}</span>
-        </a>
-      </li>)}
-    </ul>
+  const route = ({ destination, audience, action }: typeof readerRoutes[number]) => <li key={destination} className={`reader-route reader-route--${destination}`}>
+    <a href={href(language, destination)}>
+      <span className="reader-destination">{editorial[language].home.sections.find(section => section.id === destination)!.title}</span>
+      <span className="reader-audience">{local(audience, language)}</span>
+      <span className="reader-question">{local(action, language)}</span>
+      <span className="reader-arrow" aria-hidden="true" />
+    </a>
+  </li>
+  return <nav className="reader-routes" id="journeys" tabIndex={-1} aria-labelledby="paths-title">
+    <h2 id="paths-title">{t(language, 'readerRoutes')}</h2>
+    <ul className="reader-core">{readerRoutes.slice(0, 3).map(route)}</ul>
+    <p className="reader-shared-label" id="shared-routes">{t(language, 'sharedRoutes')}</p>
+    <ul className="reader-shared" aria-labelledby="shared-routes">{readerRoutes.slice(3).map(route)}</ul>
   </nav>
 }
 

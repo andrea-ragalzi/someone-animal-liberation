@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test'
 
 const routes = {
-  it: ['Perché diventare vegan?', 'Diventa vegan. Vivi vegan.', 'Difendi gli animali', 'Trova la tua comunità vegan', 'Strumenti pratici e per l’attivismo'],
-  en: ['Why go vegan?', 'Become vegan. Live vegan.', 'Stand up for animals', 'Find your vegan community', 'Practical and advocacy tools'],
-  es: ['¿Por qué vivir de forma vegana?', 'Vive de forma vegana', 'Defiende a los animales', 'Encuentra tu comunidad vegana', 'Recursos prácticos y de activismo'],
+  it: ['Ti incuriosisce il veganismo?', 'Sei vegan o vuoi iniziare?', 'Vuoi difendere gli animali?', 'Trova la tua comunità vegan', 'Strumenti pratici e per l’attivismo'],
+  en: ['Curious about veganism?', 'Vegan, or ready to start?', 'Ready to defend animals?', 'Find your vegan community', 'Practical and advocacy tools'],
+  es: ['¿Te interesa el veganismo?', '¿Ya vives de forma vegana o quieres empezar?', '¿Quieres defender a los animales?', 'Encuentra tu comunidad vegana', 'Recursos prácticos y de activismo'],
 } as const
 
 for (const [language, labels] of Object.entries(routes)) {
@@ -14,7 +14,12 @@ for (const [language, labels] of Object.entries(routes)) {
     const bottomNav = page.locator('.primary-nav')
     const visibleBottom = await bottomNav.evaluate(nav =>
       getComputedStyle(nav).position === 'fixed' ? nav.getBoundingClientRect().top : window.innerHeight)
-    const links = page.locator('#journeys a')
+    const journeys = page.locator('#journeys')
+    const explore = page.locator('.hero a[href="#journeys"]')
+    await expect(explore).toBeVisible()
+    await explore.press('Enter')
+    await expect(page).toHaveURL(/#journeys$/)
+    const links = journeys.locator('a')
     await expect(links).toHaveCount(5)
     for (const [index, label] of labels.entries()) {
       const link = links.nth(index)
@@ -25,7 +30,9 @@ for (const [language, labels] of Object.entries(routes)) {
       if (index < 2) expect(box.y + box.height).toBeLessThanOrEqual(visibleBottom)
     }
 
-    await links.first().focus()
+    await expect(journeys).toBeFocused()
+    await page.keyboard.press('Tab')
+    await expect(links.first()).toBeFocused()
     for (let index = 1; index < labels.length; index++) {
       await page.keyboard.press('Tab')
       await expect(links.nth(index)).toBeFocused()

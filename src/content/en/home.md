@@ -1,4 +1,4 @@
-# Not Ours.
+# Freedom is not a human privilege.
 
 A hen looks for a quiet place to lay an egg. An octopus explores the seabed and retreats when disturbed. Each has a life that matters to them.
 

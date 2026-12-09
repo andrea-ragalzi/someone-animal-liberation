@@ -12,11 +12,13 @@ Netlify delivers the site and may process request information such as your IP ad
 
 These requests are processed to deliver and secure the site, in my legitimate interest in keeping it available. Netlify’s data processing terms describe safeguards for international transfers, including standard contractual clauses where applicable.
 
+The video on the homepage loads from the We The Free player (Bunny Stream) only when you choose to watch it, from the preview or from the button at the top of the page. See [Bunny.net’s privacy policy](https://bunny.net/privacy/).
+
 ## analytics | Site analytics
 
-When enabled on the official site, Umami Cloud helps me understand how readers find and use Someone. It counts pageviews and estimates unique visitors, with reports on referring sites, countries and other approximate location data, device types and campaign labels. It also counts clicks on reading pathways, language links, selected resources, activist groups and contact links.
+When enabled on the official site, Umami Cloud helps me understand how readers find and use Someone. It counts pageviews and estimates unique visitors, with reports on referring sites, countries and other approximate location data, device types and campaign labels. It also counts clicks on reading pathways, language links, selected resources, activist groups, contact links and the homepage video: when it is opened, whether it starts playing and whether it is watched to the end.
 
-Analytics uses no cookies, account identifiers or session recordings. Clicks send the resource, group, pathway, language or contact channel. Search text, fragments, other URL parameters and the contents of messages are excluded. Umami uses the IP address to estimate location and generate a rotating session identifier. The raw IP address is not stored in the analytics session record. If the browser redirects to another language at the homepage, the referring site’s origin is held temporarily in the tab’s session storage and cleared after the redirect. The tracker respects the browser’s Do Not Track setting. See [Umami’s privacy policy](https://umami.is/privacy).
+Analytics uses no cookies, account identifiers or session recordings. Clicks send the resource, group, pathway, language, contact channel or video. Search text, fragments, other URL parameters and the contents of messages are excluded. Umami uses the IP address to estimate location and generate a rotating session identifier. The raw IP address is not stored in the analytics session record. If the browser redirects to another language at the homepage, the referring site’s origin is held temporarily in the tab’s session storage and cleared after the redirect. The tracker respects the browser’s Do Not Track setting. See [Umami’s privacy policy](https://umami.is/privacy).
 
 ## contact | Correspondence and your rights
 

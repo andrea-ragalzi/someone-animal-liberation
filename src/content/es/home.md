@@ -1,4 +1,4 @@
-# No nos pertenecen.
+# La libertad no es un privilegio humano.
 
 Una gallina busca un lugar tranquilo para poner un huevo. Un pulpo explora el fondo marino y se retira cuando algo lo perturba. Para cada uno, su vida importa.
 

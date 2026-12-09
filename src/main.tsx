@@ -38,7 +38,7 @@ if (negotiated !== 'en') {
   }
   updateLanguageLinks()
   window.addEventListener('hashchange', updateLanguageLinks)
-  if (document.querySelector('.journey')) {
+  if (document.querySelector('.journey, [data-video]')) {
     void import('./enhance').then(({ enhance }) => enhance()).catch(clientUnavailable)
   }
   if (document.querySelector('[data-page-share]')) {

@@ -81,13 +81,24 @@ export function startAnalytics(websiteId: string) {
   }
   window.addEventListener('popstate', pageview)
 
-  function linkClick(event: MouseEvent) {
-    const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null
+  function selectedClick(event: MouseEvent) {
+    const target = event.target instanceof Element ? event.target : null
     const path = canonicalPath(location.pathname)
-    if (!link || !pages.has(path)) return
+    if (!target || !pages.has(path)) return
 
-    const track = (name: string, key: string, value: string) =>
-      send({ url: path, referrer: '', name, data: { [key]: value } })
+    const track = (name: string, key: string, value: string, extra?: Record<string, string>) =>
+      send({ url: path, referrer: '', name, data: { [key]: value, ...extra } })
+    // `video-click` counts the activation of the preview (or the hero link that starts it), once per page;
+    // `video-play` and `video-complete` come from the player itself, below.
+    const starter = event.type === 'click' ? target.closest('[data-video-play], [data-video-start]') : null
+    if (starter) {
+      const ready = document.querySelector('[data-video-play]:not([hidden])') && !document.querySelector('[data-video] iframe')
+      if (ready) track('video-click', 'video', '3-minute-movie', starter.matches('[data-video-start]') ? { source: 'hero' } : undefined)
+      return
+    }
+
+    const link = target.closest<HTMLAnchorElement>('a[href]')
+    if (!link) return
     const { analyticsContact, resourceExternal } = link.dataset
     const group = link.closest<HTMLElement>('[data-directory-listing]')?.dataset.directoryListing
     if (analyticsContact) {
@@ -98,15 +109,24 @@ export function startAnalytics(websiteId: string) {
       track('activism-group-click', 'group', group)
     } else if (link.origin === location.origin) {
       const language = languages.find(code => code === link.hreflang)
-      const pathway = /^\/(?:en|it|es)\/(understand|act|defend)\/$/.exec(link.pathname)?.[1]
+      const pathway = /^\/(?:en|it|es)\/(understand|act|defend|connect|tools)\/$/.exec(link.pathname)?.[1]
       if (language && link.closest('.languages')) track('language-change', 'to', language)
-      else if (pathway && !link.hash && link.pathname !== path) track('pathway-selection', 'pathway', pathway)
+      else if (pathway && !link.hash && link.pathname !== path) {
+        track('pathway-selection', 'pathway', pathway, link.closest('[data-video-next]') ? { source: 'video' } : undefined)
+      }
     }
   }
 
-  document.addEventListener('click', linkClick, { capture: true, passive: true })
+  document.addEventListener('video-progress', event => {
+    const path = canonicalPath(location.pathname)
+    const detail = (event as CustomEvent<unknown>).detail
+    if (pages.has(path) && (detail === 'play' || detail === 'complete')) {
+      send({ url: path, referrer: '', name: `video-${detail}`, data: { video: '3-minute-movie' } })
+    }
+  })
+  document.addEventListener('click', selectedClick, { capture: true, passive: true })
   document.addEventListener('auxclick', event => {
-    if (event.button === 1) linkClick(event)
+    if (event.button === 1) selectedClick(event)
   }, { capture: true, passive: true })
   pageview()
   document.head.append(script)

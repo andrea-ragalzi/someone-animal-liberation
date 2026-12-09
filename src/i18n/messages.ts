@@ -1,9 +1,38 @@
 import { local, type Language, type Localized } from '../types'
 
 const messages = {
+  videoTitle: ['3 Minute Movie · We The Free', '3 Minute Movie · We The Free', '3 Minute Movie · We The Free'],
+  videoHeadline: [
+    'What really happens on animal farms?',
+    'Cosa succede davvero negli allevamenti?',
+    '¿Qué ocurre realmente en las granjas?',
+  ],
+  videoLede: [
+    'Three minutes inside places most people rarely get to see.',
+    'Tre minuti dentro luoghi che raramente abbiamo modo di vedere.',
+    'Tres minutos dentro de lugares que casi nunca llegamos a ver.',
+  ],
+  videoWarning: [
+    'Contains graphic footage of animals on farms.',
+    'Contiene filmati espliciti di animali negli allevamenti.',
+    'Contiene imágenes explícitas de animales en granjas.',
+  ],
+  videoPlay: ['Watch the film', 'Guarda il film', 'Mira el corto'],
+  videoNextLabel: ['After the film', 'Dopo il film', 'Después del corto'],
+  videoNext: ['Understand why their lives belong to them', 'Scopri perché la loro vita appartiene a loro', 'Descubre por qué sus vidas les pertenecen'],
+  chooseRoute: ['Explore the guide', 'Esplora la guida', 'Explora la guía'],
+  heroSubtitle: [
+    'Discover why animals do not belong to us, how to live without exploiting them, and how to defend their freedom.',
+    'Scopri perché gli animali non ci appartengono, come vivere senza sfruttarli e come difendere la loro libertà.',
+    'Descubre por qué los animales no nos pertenecen, cómo vivir sin explotarlos y cómo defender su libertad.',
+  ],
+  cardTagline: ['Their lives belong to them.', 'La loro vita appartiene a loro.', 'Sus vidas les pertenecen.'],
+  heroCaption: ['Cattle graze at sunrise on a ridge in Mandalpatti, India.', 'Bovini al pascolo all’alba su un crinale a Mandalpatti, in India.', 'El ganado pasta al amanecer en una loma de Mandalpatti, India.'],
+  sharedRoutes: ['Community and resources, for everyone', 'Comunità e risorse, per tutti', 'Comunidad y recursos, para todo el mundo'],
+  videoLink: ['Watch on 3minutes.wtf', 'Guarda su 3minutes.wtf', 'Ver en 3minutes.wtf'],
   tagline: ['Their lives are not ours to use.', 'La loro vita non ci appartiene.', 'Sus vidas no son nuestras para que las usemos.'],
   subtitle: ['Antispeciesism and animal liberation', 'Antispecismo e liberazione animale', 'Antiespecismo y liberación animal'],
-  readerRoutes: ['Where to start', 'Da dove cominciare', 'Por dónde empezar'],
+  readerRoutes: ['Where are you on your journey?', 'A che punto sei del tuo percorso?', '¿En qué punto de tu camino estás?'],
   activistTools: ['Tools to defend animals', 'Strumenti per difenderli', 'Herramientas para defenderlos'],
   summary: [
     'Someone is an abolitionist and antispeciesist guide to going vegan and taking action for animal liberation.',
@@ -20,7 +49,6 @@ const messages = {
   credits: ['Photo credits', 'Crediti fotografici', 'Créditos fotográficos'],
   portraits: ['Animal portraits', 'Ritratti di animali', 'Retratos de animales'],
   photoOctopus: ['A common octopus among seaweed on the seabed, looking towards the camera', 'Un polpo comune tra le alghe sul fondale, con lo sguardo verso l’obiettivo', 'Un pulpo común entre algas en el fondo marino, mirando hacia la cámara'],
-  heroCaption: ['Cattle graze at sunrise on a ridge in Mandalpatti, India.', 'Bovini al pascolo all’alba su un crinale a Mandalpatti, in India.', 'El ganado pasta al amanecer en una loma de Mandalpatti, India.'],
   photoHorizon: ['Cattle grazing on an open ridge at sunrise, silhouetted against the sky', 'Bovini al pascolo su un crinale aperto all’alba, in controluce contro il cielo', 'Ganado pastando en una loma abierta al amanecer, a contraluz contra el cielo'],
   photoSheepPair: ['Two sheep looking out of a dark barn towards the light at Wishing Well Sanctuary', 'Due pecore guardano fuori da una stalla buia, verso la luce, al Wishing Well Sanctuary', 'Dos ovejas miran desde un establo oscuro hacia la luz en Wishing Well Sanctuary'],
   photoGoats: ['Goats walking in a long line across a meadow at Buttercups Sanctuary for Goats', 'Capre che attraversano un prato in una lunga fila al Buttercups Sanctuary for Goats', 'Cabras caminando en fila por un prado en Buttercups Sanctuary for Goats'],
@@ -92,17 +120,17 @@ const messages = {
 export const readerRoutes = [
   {
     destination: 'understand',
-    audience: ['Why go vegan?', 'Perché diventare vegan?', '¿Por qué vivir de forma vegana?'],
+    audience: ['Curious about veganism?', 'Ti incuriosisce il veganismo?', '¿Te interesa el veganismo?'],
     action: ['Why using animals is unjust.', 'Perché usare animali è ingiusto.', 'Por qué usar animales es injusto.'],
   },
   {
     destination: 'act',
-    audience: ['Become vegan. Live vegan.', 'Diventa vegan. Vivi vegan.', 'Vive de forma vegana'],
+    audience: ['Vegan, or ready to start?', 'Sei vegan o vuoi iniziare?', '¿Ya vives de forma vegana o quieres empezar?'],
     action: ['A guide for your first steps, tools for every day after.', 'Una guida per i primi passi, strumenti per tutti i giorni.', 'Una guía para empezar y herramientas para cada día.'],
   },
   {
     destination: 'defend',
-    audience: ['Stand up for animals', 'Difendi gli animali', 'Defiende a los animales'],
+    audience: ['Ready to defend animals?', 'Vuoi difendere gli animali?', '¿Quieres defender a los animales?'],
     action: ['Find a way to help.', 'Trova come contribuire.', 'Encuentra cómo ayudar.'],
   },
   {

@@ -116,7 +116,68 @@ function sharing() {
   }
 }
 
+/**
+ * Relays the player's own "play" and "ended" events (player.js protocol, spoken by the Bunny Stream player)
+ * as a `video-progress` DOM event, once each. Nothing is sent to the player before it announces itself.
+ */
+function playerEvents(iframe: HTMLIFrameElement, figure: HTMLElement) {
+  const origin = new URL(iframe.src).origin
+  const reported = new Set<string>()
+  window.addEventListener('message', event => {
+    if (event.origin !== origin || event.source !== iframe.contentWindow) return
+    let data: unknown = event.data
+    if (typeof data === 'string') {
+      try { data = JSON.parse(data) } catch { return }
+    }
+    if (!data || typeof data !== 'object') return
+    const { context, event: name, version } = data as Record<string, unknown>
+    if (context !== 'player.js') return
+    if (name === 'ready') {
+      for (const value of ['play', 'ended']) {
+        iframe.contentWindow?.postMessage(JSON.stringify({ context, version, method: 'addEventListener', value, listener: value }), origin)
+      }
+    } else if ((name === 'play' || name === 'ended') && !reported.has(name)) {
+      reported.add(name)
+      figure.dispatchEvent(new CustomEvent('video-progress', { bubbles: true, detail: name === 'play' ? 'play' : 'complete' }))
+    }
+  })
+}
+
+/** The preview and the hero link share one activation: the player loads and starts where the browser allows. */
+function videos() {
+  for (const figure of $$('[data-video]')) {
+    const play = $<HTMLButtonElement>('[data-video-play]', figure)!
+    if (!play.hidden) continue
+    let iframe: HTMLIFrameElement | undefined
+    const start = () => {
+      if (iframe) return iframe
+      iframe = document.createElement('iframe')
+      iframe.title = figure.getAttribute('aria-label')!
+      iframe.src = `${figure.dataset.video}?autoplay=true&preload=true&responsive=true`
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
+      iframe.allowFullscreen = true
+      playerEvents(iframe, figure)
+      $('.intro-video-stage', figure)!.append(iframe)
+      const next = figure.closest('section')?.querySelector<HTMLElement>('[data-video-next]')
+      if (next) next.hidden = false
+      return iframe
+    }
+    play.addEventListener('click', () => start().focus())
+    for (const link of $$<HTMLAnchorElement>('[data-video-start]')) {
+      link.addEventListener('click', event => {
+        event.preventDefault()
+        const player = start()
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        figure.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' })
+        player.focus({ preventScroll: true })
+      })
+    }
+    play.hidden = false
+  }
+}
+
 export function enhance() {
+  videos()
   orientation()
   filters()
   sharing()

@@ -1,4 +1,4 @@
-# Non ci appartengono.
+# La libertà non è un privilegio umano.
 
 Una gallina cerca un posto tranquillo dove deporre un uovo. Un polpo esplora il fondale e si ritira quando viene disturbato. Per ciascuno, la propria vita conta.
 

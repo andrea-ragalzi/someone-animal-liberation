@@ -10,9 +10,9 @@ const fonts = path.join(root, 'node_modules/@fontsource-variable')
 const fraunces = (await readdir(path.join(fonts, 'fraunces/files'))).find(file => file === 'fraunces-latin-wght-normal.woff2')
 const manrope = (await readdir(path.join(fonts, 'manrope/files'))).find(file => file === 'manrope-latin-wght-normal.woff2')
 const cards = {
-  en: ['Not Ours.', 'Their lives are not ours to use.', 'Ethical Veganism & Animal Liberation'],
-  it: ['Non è nostra.', 'La loro vita non ci appartiene.', 'Veganismo etico e liberazione animale'],
-  es: ['No son nuestras.', 'Sus vidas no son nuestras para que las usemos.', 'Veganismo ético y liberación animal'],
+  en: [['Freedom is not', 'a human privilege.'], 'Their lives belong to them.', 'Ethical Veganism & Animal Liberation'],
+  it: [['La libertà non è', 'un privilegio umano.'], 'La loro vita appartiene a loro.', 'Veganismo etico e liberazione animale'],
+  es: [['La libertad no es', 'un privilegio humano.'], 'Sus vidas les pertenecen.', 'Veganismo ético y liberación animal'],
 }
 const dir = await mkdtemp(path.join(tmpdir(), 'someone-og-'))
 const browser = await chromium.launch()
@@ -29,7 +29,7 @@ for (const [language, [claim, tagline, descriptor]] of Object.entries(cards)) {
     p { margin: 26px 0 0; font: 380 34px/1.25 F; color: #c5d0ca; max-width: 24ch; text-wrap: balance; }
     small { position: absolute; left: 72px; bottom: 54px; font: 650 22px/1 M; color: #c5d0ca; }
     small b { color: #a3cb9d; font-weight: 650; }
-  </style><main><h1><span>Someone.</span><span>${claim}</span></h1><p>${tagline}</p></main><small>${descriptor}</small></html>`
+  </style><main><h1>${claim.map(line => `<span>${line}</span>`).join('')}</h1><p>${tagline}</p></main><small>${descriptor}</small></html>`
   const file = path.join(dir, `${language}.html`)
   await writeFile(file, html)
   await page.goto(`file://${file}`)

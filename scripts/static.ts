@@ -32,6 +32,7 @@ try {
     for (const route of [...routes, '404']) {
       const current = [language, route].filter(Boolean).join('/')
       const page = metadata(language, route)
+      const cardAlt = `${metadata(language, '').title} ${t(language, 'cardTagline')} ${t(language, 'photoHorizon')}`
       const home = !route
       const title = home ? `Someone — ${t(language, 'subtitle')}` : `${page.title} — Someone`
       const description = home ? `${t(language, 'tagline')} ${t(language, 'summary')}` : page.description
@@ -70,13 +71,13 @@ try {
         `<meta property="og:image:type" content="image/jpeg" />`,
         `<meta property="og:image:width" content="1200" />`,
         `<meta property="og:image:height" content="630" />`,
-        `<meta property="og:image:alt" content="${escape(`Someone. ${t(language, 'tagline')} ${t(language, 'photoHorizon')}`)}" />`,
+        `<meta property="og:image:alt" content="${escape(cardAlt)}" />`,
         `<meta property="og:locale" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[language]}" />`,
         ...languages.filter(code => code !== language).map(code => `<meta property="og:locale:alternate" content="${{ en: 'en_GB', it: 'it_IT', es: 'es_ES' }[code]}" />`),
         `<meta name="twitter:title" content="${escape(title)}" />`,
         `<meta name="twitter:description" content="${escape(description)}" />`,
         `<meta name="twitter:image" content="${escape(absolute(`og-${language}.jpg`))}" />`,
-        `<meta name="twitter:image:alt" content="${escape(`Someone. ${t(language, 'tagline')} ${t(language, 'photoHorizon')}`)}" />`,
+        `<meta name="twitter:image:alt" content="${escape(cardAlt)}" />`,
         structuredData ? `<script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, '\\u003c')}</script>` : '',
       ].filter(Boolean).join('\n')
       const markup = renderPage(`${base}${current}`, base)

@@ -13,7 +13,7 @@ test('a visitor arriving at the bare root sees the edition for their browser lan
   const page = await context.newPage()
   try {
     await page.goto('/')
-    await expect(page.getByRole('heading', { level: 1, name: 'Someone. Not Ours.' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Freedom is not a human privilege.' })).toBeVisible()
     // An explicit language path is never renegotiated.
     await page.goto('/en/understand/')
     await expect(page).toHaveURL(/\/en\/understand\/$/)
