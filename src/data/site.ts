@@ -7,8 +7,9 @@ export const contact: { email?: string; instagram?: string; repository: string }
   repository: 'https://github.com/andrea-ragalzi/someone-animal-liberation',
 }
 
-// Date of the last editorial review of the guide. Update it when the published content changes meaningfully.
-export const editorialUpdated = '2026-12-07'
+// Date of the last change to reader-facing content, computed from git at build time (see vite.config.ts).
+declare const __CONTENT_UPDATED__: string
+export const editorialUpdated = __CONTENT_UPDATED__
 
 const player = 'https://iframe.mediadelivery.net/embed/245757/'
 export const introVideo: Localized<{ embed: string; page: string; duration: string }> = [
